@@ -39,9 +39,9 @@ The current `tag_library.db` snapshot contains approximately:
 - **24,000 tag implications**
 - **21,000 active implications**
 
-Database size: approximately **866 MB**.
+Database size: approximately **874 MB**.
 
-Snapshot date: **2026-08-25**.
+Snapshot date: **2026-12-13**.
 
 These counts refer to the published database snapshot and may change between releases.
 

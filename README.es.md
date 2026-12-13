@@ -23,11 +23,11 @@ El snapshot actual de `tag_library.db` contiene aproximadamente:
 - **24,000 implicaciones de tags**
 - **21,000 implicaciones activas**
 
-Tamaño de la base: aproximadamente **866 MB**.
+Tamaño de la base: aproximadamente **874 MB**.
 
 Perfiles de apariencia publicados: **989** (base + variantes). Lista completa: [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md).
 
-Fecha del snapshot: **2026-08-25**.
+Fecha del snapshot: **2026-12-13**.
 
 Estas cifras corresponden al snapshot publicado y pueden cambiar entre versiones.
 
