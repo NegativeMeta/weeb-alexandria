@@ -904,8 +904,21 @@ class SearchRegressionTests(unittest.TestCase):
             {
                 "inugami_korone",
                 "inugami_korone_(1st_costume)",
-                "inugami_korone_(street)",
+                "inugami_korone_(9th_costume)",
+                "inugami_korone_(holonatsu_paradise)",
+                "inugami_korone_(jungle_fever_dance)",
                 "inugami_korone_(new_year)",
+                "inugami_korone_(okako_rock)",
+                "inugami_korone_(outlaw_puppy_rhyme)",
+                "inugami_korone_(roomwear)",
+                "inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+                "inugami_korone_(sonikoro)",
+                "inugami_korone_(street)",
+                "inugami_korone_(summer_2022)",
+                "inugami_korone_(vibrant_skater)",
+                "inugami_korone_(viking)",
+                "inugami_korone_(wonderland)",
+                "inugami_korone_(yb_2_overalls)",
             },
         )
         base_tags = {

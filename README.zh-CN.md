@@ -25,6 +25,8 @@ Weeb Alexandria 是一个项目，旨在将动漫、御宅族、Weeb、NSFW 和 
 
 数据库大小：约 **866 MB**。
 
+已发布的外观档案：**989** 个（基础 + 服装变体）。完整列表：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
+
 快照日期：**2026-08-25**。
 
 这些统计数据对应已发布的数据库快照，可能会在不同版本之间发生变化。
@@ -187,6 +189,8 @@ hermes mcp add weeb-alexandria \
 已知的多词标签（例如 `red face` 和 `closed mouth`）会保持完整。角色或作品系列的上下文查询（例如 `Fuwawa Hololive` 和 `Mococo Hololive`）也会保留，不会被拆分。
 
 ## 外观与服装卡片
+
+已发布的 **989** 个外观档案（基础 + 服装变体）完整列表：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
 
 外观数据分为基础外观以及彼此独立的服装/变体档案。规范数据位于 `tag_library.db`：
 

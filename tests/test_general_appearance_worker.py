@@ -79,6 +79,76 @@ class GeneralAppearanceWorkerContractTests(unittest.TestCase):
                     self.assertEqual(worker.gate(), 0)
                 self.assertEqual(worker.load_state()["phase"], "promoted")
 
+    def test_closed_manifest_repairs_missing_report_before_release(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            state_path = root / "state.json"
+            report_path = root / "report.md"
+            db_path = root / "tag_library.sqlite"
+            exclusions_path = root / "exclusions.json"
+            report_path.write_text("# Appearance queue\n", encoding="utf-8")
+            db_path.write_bytes(b"testdb")
+            state = {
+                "schema_version": 1,
+                "scope": "general_appearance",
+                "run_id": "run-closed-repair",
+                "batch_number": 58,
+                "phase": "closed",
+                "selected": ["alice"],
+                "ranking": [{"name": "alice", "total": 10, "danbooru": 10, "gelbooru": 0, "e621": 0}],
+                "source_snapshot": {"size": 6, "sha256": "before"},
+                "candidate_snapshot": {"observations": 1, "candidates": 1},
+                "candidate_final": {"observations": 1, "candidates": 1},
+                "decisions": {
+                    "alice": {
+                        "decision": "deferred",
+                        "seed_path": None,
+                        "reason": "insufficient evidence",
+                    },
+                },
+                "promotion": {"seeds": {}, "totals": {}},
+                "exclusions_added": [],
+                "next_queue": [],
+                "mcp_probe": {"status": "ok"},
+                "canonical_metrics": {
+                    "published_profiles": 0,
+                    "published_features": 0,
+                    "all_evidence_links": 0,
+                    "published_evidence_links": 0,
+                    "retired_evidence_links": 0,
+                    "unjoined_evidence_links": 0,
+                    "evidence_gaps": 0,
+                    "duplicate_active_assignments": 0,
+                    "missing_facet_links": 0,
+                    "active_unclassified": 0,
+                    "last_promoted_seed": "",
+                    "integrity": "ok",
+                    "foreign_key_errors": 0,
+                },
+                "seed_archive": {
+                    "policy": "closed_published_seeds_v1",
+                    "status": "not_applicable",
+                    "items": [],
+                },
+                "last_error": "",
+            }
+            with mock.patch.object(worker, "STATE_PATH", state_path), \
+                    mock.patch.object(worker, "REPORT", report_path), \
+                    mock.patch.object(worker, "DB", db_path), \
+                    mock.patch.object(worker, "EXCLUSION_PATH", exclusions_path), \
+                    mock.patch.object(worker, "source_fingerprint", return_value={"size": 6, "sha256": "after"}), \
+                    mock.patch.object(worker, "_preflight", return_value=(True, "state=READY")), \
+                    mock.patch.object(worker, "_rank", side_effect=AssertionError("reranked")):
+                worker.create_state_exclusive(state)
+                self.assertEqual(worker.gate(), 0)
+                self.assertIsNone(worker.load_state())
+
+            self.assertEqual(json.loads(exclusions_path.read_text(encoding="utf-8")), ["alice"])
+            report = report_path.read_text(encoding="utf-8")
+            self.assertIn("## General appearance batch 58", report)
+            self.assertIn("worker_run_id=run-closed-repair", report)
+            self.assertIn("batch_close=complete", report)
+
     def test_dynamic_exclusions_are_strict_and_deduplicated(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "exclusions.json"

@@ -223,19 +223,32 @@ def gate(*, dry_run: bool = False) -> int:
             )
             save_state(state)
         else:
-            ready, output = _preflight()
-            print(output)
-            if ready and not dry_run:
-                STATE_PATH.unlink(missing_ok=True)
-                state = None
-            elif not ready and not dry_run:
+            if dry_run:
+                _print_gate_state(state, continuation=True)
+                print("worker_dry_run=1")
+                print(json.dumps({"wakeAgent": False}, separators=(",", ":")))
+                return 0
+            try:
+                if not _closed_artifacts_complete(state):
+                    _repair_closed_artifacts(state)
+            except Exception as exc:
+                state["phase"] = "promoted"
+                state["last_error"] = (
+                    "closed manifest is missing durable close artifacts; "
+                    f"retrying close: {exc}"
+                )[-1200:]
+                save_state(state)
+            if state["phase"] == "closed":
+                ready, output = _preflight()
+                print(output)
+                if ready:
+                    STATE_PATH.unlink(missing_ok=True)
+                    print("worker_state=released")
+                    print(json.dumps({"wakeAgent": False}, separators=(",", ":")))
+                    return 0
                 state["phase"] = "promoted"
                 state["last_error"] = "closed manifest failed its final preflight; retrying close"
                 save_state(state)
-            else:
-                _print_gate_state(state, continuation=True)
-                print(json.dumps({"wakeAgent": False}, separators=(",", ":")))
-                return 0
 
     if state:
         _print_gate_state(state, continuation=True)
@@ -1386,6 +1399,74 @@ def _report_metric(section: str, key: str) -> str | None:
     return match.group(1).strip() if match else None
 
 
+def _report_section_for_state(state: dict[str, Any]) -> str | None:
+    if not REPORT.exists():
+        return None
+    existing = REPORT.read_text(encoding="utf-8", errors="replace")
+    heading_prefix = f"## General appearance batch {state['batch_number']} "
+    headings = list(re.finditer(rf"(?m)^{re.escape(heading_prefix)}", existing))
+    if len(headings) != 1:
+        return None
+    start = headings[0].start()
+    following = re.search(r"(?m)^## ", existing[start + len(heading_prefix):])
+    end = start + len(heading_prefix) + following.start() if following else len(existing)
+    return existing[start:end]
+
+
+def _closed_report_complete(state: dict[str, Any]) -> bool:
+    section = _report_section_for_state(state)
+    metrics = state.get("canonical_metrics")
+    if section is None or not isinstance(metrics, dict):
+        return False
+    required = {
+        "worker_run_id": str(state["run_id"]),
+        "batch_close": "complete",
+        "canonical_db_size": str(DB.stat().st_size),
+        "canonical_db_sha256": source_fingerprint()["sha256"],
+    }
+    for key in (
+        "published_profiles", "published_features", "all_evidence_links",
+        "published_evidence_links", "retired_evidence_links", "unjoined_evidence_links",
+    ):
+        if key not in metrics:
+            return False
+        required[f"canonical_{key}"] = str(metrics[key])
+    return all(_report_metric(section, key) == value for key, value in required.items())
+
+
+def _closed_exclusions_complete(state: dict[str, Any]) -> bool:
+    deferred = {
+        character for character in state["selected"]
+        if state["decisions"][character]["decision"] == "deferred"
+    }
+    if not deferred:
+        return True
+    if not EXCLUSION_PATH.exists():
+        return False
+    try:
+        value = json.loads(EXCLUSION_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    return isinstance(value, list) and deferred <= set(value)
+
+
+def _closed_artifacts_complete(state: dict[str, Any]) -> bool:
+    return _closed_report_complete(state) and _closed_exclusions_complete(state)
+
+
+def _repair_closed_artifacts(state: dict[str, Any]) -> None:
+    """Rebuild durable report/exclusion artifacts before releasing a closed run."""
+    _all_decisions(state)
+    metrics = state.get("canonical_metrics")
+    if not isinstance(metrics, dict):
+        raise RuntimeError("closed manifest has no canonical metrics for report recovery")
+    state["exclusions_added"] = _update_exclusions(state)
+    save_state(state)
+    _append_report(state, metrics, state.get("next_queue") or [])
+    if not _closed_artifacts_complete(state):
+        raise RuntimeError("closed report or exclusion ledger failed verification")
+
+
 def _reconcile_latest_report(metrics: dict[str, Any]) -> None:
     """Update canonical metrics in the latest close without inventing a batch."""
     if not REPORT.exists():
@@ -1484,6 +1565,8 @@ def close(run_id: str) -> int:
         state["exclusions_added"] = _update_exclusions(state)
         state["next_queue"] = _rank(10)
         _append_report(state, state["canonical_metrics"], state["next_queue"])
+        if not _closed_artifacts_complete(state):
+            raise RuntimeError("close report or exclusion ledger failed verification")
         state["phase"] = "closed"
         save_state(state)
         ready, output = _preflight()
@@ -1494,6 +1577,8 @@ def close(run_id: str) -> int:
         save_state(state)
         state["seed_archive"] = _archive_seeds_after_close(state)
         state["phase"] = "closed"
+        if not _closed_artifacts_complete(state):
+            raise RuntimeError("close artifacts missing before manifest release")
         save_state(state)
         STATE_PATH.unlink(missing_ok=True)
         print("worker_close=complete")

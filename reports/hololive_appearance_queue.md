@@ -3564,3 +3564,7794 @@ exclusions_added=["female_admiral_(kancolle)", "shu_(arknights)"]
 10. `jinx_(league_of_legends)` — total=7003, danbooru=2494, gelbooru=4509, e621=0
 
 <!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 56 (worker deterministic close)
+
+worker_run_id=492aed731b2e49719f65b06f800ff245
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b634c9a6ea7169cba757bc942f4e2434dfd69f996991fc73f607491e800d65bb
+source_snapshot_size=869949440
+last_promoted_seed=sephiroth.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `hiei_(kancolle)` | 7066 | deferred | `—` | auto-deferred by strict validation: hiei_(kancolle).json: CANDIDATE_FAIL context/miko; hiei_(kancolle).json: CANDIDATE_FAIL context/nontraditional_miko; hiei_(kancolle).json: CANDIDATE_FAIL dress/uniform; hiei_(kancolle).json: CANDIDATE_FAIL footwear/boots; hiei_(kancolle).json: CANDIDATE_FAIL footwear/thigh_boots; hiei_(kancolle).json: CANDIDATE_FAIL hair/brown_hair; hiei_(kancolle).json: CANDIDATE_FAIL hair/flipped_hair; hiei_(kancolle).json: CANDIDATE_FAIL hair/hair; hiei_(kancolle).json: CANDIDATE_FAIL hair/short_hair; hiei_(kancolle).json: CANDIDATE_FAIL hair_accessory/hairband; hiei_(kancolle).json: CANDIDATE_FAIL hair_accessory/hairclip; hiei_(kancolle).json: CANDIDATE_FAIL jewelry/ring; hiei_(kancolle).json: CANDIDATE_FAIL lower_body/green_skirt; hiei_(kancolle).json: CANDIDATE_FAIL lower_body/skirt |
+| `karin_(bunny)_(blue_archive)` | 7064 | deferred | `—` | auto-deferred by strict validation: karin_(bunny)_(blue_archive).json: CANDIDATE_FAIL footwear/pumps |
+| `tachikawa_mimi` | 7054 | deferred | `—` | Wiki sin descripción de apariencia visual: solo identidad (Digimon Adventure, Crest of Purity, tamer of Palmon); sin rasgos faciales, cabello, vestimenta ni accesorios deterministas. |
+| `unicorn_(azur_lane)` | 7042 | deferred | `—` | auto-deferred by strict validation: unicorn_(azur_lane).json: CANDIDATE_FAIL body/petite; unicorn_(azur_lane).json: CANDIDATE_FAIL dress/dress; unicorn_(azur_lane).json: CANDIDATE_FAIL dress/white_dress; unicorn_(azur_lane).json: CANDIDATE_FAIL eyes/purple_eyes; unicorn_(azur_lane).json: CANDIDATE_FAIL hair/hair; unicorn_(azur_lane).json: CANDIDATE_FAIL hair/long_hair; unicorn_(azur_lane).json: CANDIDATE_FAIL hair/purple_hair; unicorn_(azur_lane).json: CANDIDATE_FAIL jewelry/ring |
+| `yahata_umiri` | 7040 | deferred | `—` | auto-deferred by strict validation: yahata_umiri.json: CANDIDATE_FAIL dress/hanasakigawa_school_uniform; yahata_umiri.json: CANDIDATE_FAIL dress/uniform; yahata_umiri.json: CANDIDATE_FAIL hair_accessory/ave_mujica_(bang_dream!); yahata_umiri.json: CANDIDATE_FAIL jewelry/ring |
+
+review_observations=121
+review_candidates=47
+final_observations=121
+final_candidates=47
+
+### Canonical close metrics
+
+canonical_db_size=869949440
+canonical_db_sha256=b634c9a6ea7169cba757bc942f4e2434dfd69f996991fc73f607491e800d65bb
+canonical_published_profiles=476
+canonical_published_features=4517
+canonical_all_evidence_links=7347
+canonical_published_evidence_links=7321
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hiei_(kancolle)", "karin_(bunny)_(blue_archive)", "tachikawa_mimi", "unicorn_(azur_lane)", "yahata_umiri"]
+
+### Next ranked queue
+
+1. `oda_nobunaga_(fate)` — total=7029, danbooru=3030, gelbooru=3999, e621=0
+2. `darkness_(konosuba)` — total=7028, danbooru=2505, gelbooru=4523, e621=0
+3. `izuna_(blue_archive)` — total=7028, danbooru=2938, gelbooru=4090, e621=0
+4. `kizuna_akari` — total=7014, danbooru=2632, gelbooru=4382, e621=0
+5. `jinx_(league_of_legends)` — total=7003, danbooru=2494, gelbooru=4509, e621=0
+6. `takatsuki_yayoi` — total=6994, danbooru=2283, gelbooru=4711, e621=0
+7. `kuchiki_rukia` — total=6993, danbooru=1603, gelbooru=5390, e621=0
+8. `alice_(alice_in_wonderland)` — total=6990, danbooru=2421, gelbooru=4569, e621=0
+9. `ex-keine` — total=6989, danbooru=2877, gelbooru=4112, e621=0
+10. `kurosawa_ruby` — total=6983, danbooru=1685, gelbooru=5298, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 57 (worker deterministic close)
+
+worker_run_id=f1d8b997ca174a1e82b6b6cd93b71a34
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b634c9a6ea7169cba757bc942f4e2434dfd69f996991fc73f607491e800d65bb
+source_snapshot_size=869949440
+last_promoted_seed=kizuna_akari.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `oda_nobunaga_(fate)` | 7029 | deferred | `—` | Deferred: unique visual canonical feature is naked_cape but that tag is NOT present in the controlled appearance_feature_catalog, so it cannot clear the candidate-gate check. Wiki also lists only variants/costumes, not other base visual traits. |
+| `darkness_(konosuba)` | 7028 | deferred | `—` | auto-deferred by strict validation: darkness_(konosuba).json: CANDIDATE_FAIL dress/boobplate; darkness_(konosuba).json: EXCERPT_FAIL danbooru:darkness_(konosuba) |
+| `izuna_(blue_archive)` | 7028 | deferred | `—` | Deferred: no deterministic physical description in any captured wiki body. Danbooru wiki has only character membership + custom SMG + meme reference + a 'Dress' variant post link; it does not describe hair/eyes/shape/base clothing. No publishable base visual features. |
+| `kizuna_akari` | 7014 | published | `kizuna_akari.json` | Published: base VOCALOID design from danbooru+gelbooru wiki with full base visual description (hair, eyes, jacket, dress, legwear, boots, accessories). 10 deterministic visual features. |
+| `jinx_(league_of_legends)` | 7003 | deferred | `—` | Deferred: zero candidates in derived DB; all wiki tags are skin/costume entries (Original Costume, Crime City, Firecracker, etc.) with no base visual feature described. No publishable base appearance. |
+
+review_observations=126
+review_candidates=61
+final_observations=126
+final_candidates=61
+
+### Canonical close metrics
+
+canonical_db_size=869957632
+canonical_db_sha256=2743a7b2de3a11df5f5beba36d7923216bf0df9da7b6b3473fc020d65484202a
+canonical_published_profiles=477
+canonical_published_features=4527
+canonical_all_evidence_links=7365
+canonical_published_evidence_links=7339
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `takatsuki_yayoi` — total=6994, danbooru=2283, gelbooru=4711, e621=0
+2. `kuchiki_rukia` — total=6993, danbooru=1603, gelbooru=5390, e621=0
+3. `alice_(alice_in_wonderland)` — total=6990, danbooru=2421, gelbooru=4569, e621=0
+4. `ex-keine` — total=6989, danbooru=2877, gelbooru=4112, e621=0
+5. `kurosawa_ruby` — total=6983, danbooru=1685, gelbooru=5298, e621=0
+6. `yuuka_(track)_(blue_archive)` — total=6982, danbooru=3177, gelbooru=3805, e621=0
+7. `pecorine_(princess_connect!)` — total=6981, danbooru=3077, gelbooru=3904, e621=0
+8. `fujishima_megumi` — total=6942, danbooru=983, gelbooru=5959, e621=0
+9. `kirigiri_kyoko` — total=6912, danbooru=2489, gelbooru=4423, e621=0
+10. `hiroi_kikuri` — total=6904, danbooru=2870, gelbooru=4034, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 58 (worker deterministic close)
+
+worker_run_id=25c72b097b264af79d44eb0f74f33c73
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2743a7b2de3a11df5f5beba36d7923216bf0df9da7b6b3473fc020d65484202a
+source_snapshot_size=869957632
+last_promoted_seed=kizuna_akari.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `takatsuki_yayoi` | 6994 | deferred | `—` | Sin candidatos de apariencia base. wiki:5 obs (elf, cosplay, official_alternate_costume); página takatsuki_yayoi existe (cat=Character) pero sin bloque Appearance explícito con rasgos visuales auditables. |
+| `kuchiki_rukia` | 6993 | deferred | `—` | Candidatos solapados/contestados: miko (context, no rasgo visual claro), demon_girl (species — no vestimenta), ring (jewelry, 1/1). Fuentes wiki describen rol/capacidades, no outfit base. Sin evidence determinista de vestimenta para perfil base. |
+| `alice_(alice_in_wonderland)` | 6990 | deferred | `—` | auto-deferred by strict validation: alice_(alice_in_wonderland).json: CANDIDATE_FAIL dress/blue_dress; alice_(alice_in_wonderland).json: CANDIDATE_FAIL legwear/bloomers; alice_(alice_in_wonderland).json: CANDIDATE_FAIL hair_accessory/black_hairband; alice_(alice_in_wonderland).json: CANDIDATE_FAIL footwear/mary_janes |
+| `ex-keine` | 6989 | deferred | `—` | Cero observaciones/candidatos. ex-keine es forma Hakutaku de Kamishirasawa Keine; wiki existente pero sin rasgos visuales auditables para perfil de apariencia. |
+| `kurosawa_ruby` | 6983 | deferred | `—` | auto-deferred by strict validation: kurosawa_ruby.json: EXCERPT_FAIL gelbooru:kurosawa_ruby |
+
+review_observations=79
+review_candidates=32
+final_observations=79
+final_candidates=32
+
+### Canonical close metrics
+
+canonical_db_size=869957632
+canonical_db_sha256=2743a7b2de3a11df5f5beba36d7923216bf0df9da7b6b3473fc020d65484202a
+canonical_published_profiles=477
+canonical_published_features=4527
+canonical_all_evidence_links=7365
+canonical_published_evidence_links=7339
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["alice_(alice_in_wonderland)", "ex-keine", "kuchiki_rukia", "kurosawa_ruby", "takatsuki_yayoi"]
+
+### Next ranked queue
+
+1. `yuuka_(track)_(blue_archive)` — total=6982, danbooru=3177, gelbooru=3805, e621=0
+2. `pecorine_(princess_connect!)` — total=6981, danbooru=3077, gelbooru=3904, e621=0
+3. `fujishima_megumi` — total=6942, danbooru=983, gelbooru=5959, e621=0
+4. `kirigiri_kyoko` — total=6912, danbooru=2489, gelbooru=4423, e621=0
+5. `hiroi_kikuri` — total=6904, danbooru=2870, gelbooru=4034, e621=0
+6. `nia_(xenoblade)` — total=6900, danbooru=2627, gelbooru=4273, e621=0
+7. `shiroko_terror_(blue_archive)` — total=6888, danbooru=2803, gelbooru=4085, e621=0
+8. `yuubari_(kancolle)` — total=6881, danbooru=2867, gelbooru=4014, e621=0
+9. `joseph_joestar_(young)` — total=6868, danbooru=497, gelbooru=6371, e621=0
+10. `yaoyorozu_momo` — total=6867, danbooru=1595, gelbooru=5272, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 59 (worker deterministic close)
+
+worker_run_id=d14342de7c03485c9efa6f64bcc18930
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2743a7b2de3a11df5f5beba36d7923216bf0df9da7b6b3473fc020d65484202a
+source_snapshot_size=869957632
+last_promoted_seed=hiroi_kikuri.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `yuuka_(track)_(blue_archive)` | 6982 | deferred | `—` | Track/gym uniform costume wiki page. Not a base identity profile. Outfit-specific content requires separate variant profile. |
+| `pecorine_(princess_connect!)` | 6981 | deferred | `—` | Wiki lists only costume variants (summer, princess, new year, overload, christmas, real) without describing base visual features. No deterministic base appearance evidence in captured wiki. |
+| `fujishima_megumi` | 6942 | published | `fujishima_megumi.json` | — |
+| `kirigiri_kyoko` | 6912 | published | `kirigiri_kyoko.json` | — |
+| `hiroi_kikuri` | 6904 | published | `hiroi_kikuri.json` | — |
+
+review_observations=243
+review_candidates=89
+final_observations=243
+final_candidates=89
+
+### Canonical close metrics
+
+canonical_db_size=869986304
+canonical_db_sha256=c25bc9a4215c865a530d1d4c271d860eda4d3355e7782c74a731824d083d83c0
+canonical_published_profiles=480
+canonical_published_features=4559
+canonical_all_evidence_links=7397
+canonical_published_evidence_links=7371
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["pecorine_(princess_connect!)", "yuuka_(track)_(blue_archive)"]
+
+### Next ranked queue
+
+1. `nia_(xenoblade)` — total=6900, danbooru=2627, gelbooru=4273, e621=0
+2. `shiroko_terror_(blue_archive)` — total=6888, danbooru=2803, gelbooru=4085, e621=0
+3. `yuubari_(kancolle)` — total=6881, danbooru=2867, gelbooru=4014, e621=0
+4. `joseph_joestar_(young)` — total=6868, danbooru=497, gelbooru=6371, e621=0
+5. `yaoyorozu_momo` — total=6867, danbooru=1595, gelbooru=5272, e621=0
+6. `lilith_(darkstalkers)` — total=6861, danbooru=2103, gelbooru=4758, e621=0
+7. `zuihou_(kancolle)` — total=6856, danbooru=3104, gelbooru=3752, e621=0
+8. `black_rock_shooter_(character)` — total=6845, danbooru=2337, gelbooru=4508, e621=0
+9. `takebe_saori` — total=6837, danbooru=2829, gelbooru=4008, e621=0
+10. `lum` — total=6833, danbooru=2236, gelbooru=4597, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 60 (worker deterministic close)
+
+worker_run_id=6b4ecadfc1ad45b9800e468d5526d09c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=c25bc9a4215c865a530d1d4c271d860eda4d3355e7782c74a731824d083d83c0
+source_snapshot_size=869986304
+last_promoted_seed=yaoyorozu_momo.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `nia_(xenoblade)` | 6900 | published | `nia_(xenoblade).json` | Seed corregido y validado contra el snapshot de candidatos y excerpts literales del wiki local. |
+| `shiroko_terror_(blue_archive)` | 6888 | published | `shiroko_terror_(blue_archive).json` | Seed conservador y validado contra el snapshot de candidatos y excerpts literales del wiki local. |
+| `yuubari_(kancolle)` | 6881 | published | `yuubari_(kancolle).json` | Seed corregido, separado del atuendo alternativo y validado contra el snapshot de candidatos y excerpts literales del wiki local. |
+| `joseph_joestar_(young)` | 6868 | published | `joseph_joestar_(young).json` | Seed conservador y validado contra el snapshot de candidatos y excerpt literal del wiki local. |
+| `yaoyorozu_momo` | 6867 | published | `yaoyorozu_momo.json` | Seed corregido y validado contra el snapshot de candidatos y excerpts literales del wiki local. |
+
+review_observations=138
+review_candidates=57
+final_observations=138
+final_candidates=57
+
+### Canonical close metrics
+
+canonical_db_size=870010880
+canonical_db_sha256=12867dc79d6de653c474fc117608d0fea50fdea0dbf6590ca1a09b56ad4516f6
+canonical_published_profiles=485
+canonical_published_features=4593
+canonical_all_evidence_links=7451
+canonical_published_evidence_links=7425
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `lilith_(darkstalkers)` — total=6861, danbooru=2103, gelbooru=4758, e621=0
+2. `zuihou_(kancolle)` — total=6856, danbooru=3104, gelbooru=3752, e621=0
+3. `black_rock_shooter_(character)` — total=6845, danbooru=2337, gelbooru=4508, e621=0
+4. `takebe_saori` — total=6837, danbooru=2829, gelbooru=4008, e621=0
+5. `lum` — total=6833, danbooru=2236, gelbooru=4597, e621=0
+6. `iori_(blue_archive)` — total=6822, danbooru=2972, gelbooru=3850, e621=0
+7. `lucario` — total=6802, danbooru=1482, gelbooru=5320, e621=0
+8. `camilla_(fire_emblem)` — total=6787, danbooru=1865, gelbooru=4922, e621=0
+9. `jeanne_d'arc_(fate)` — total=6783, danbooru=6783, gelbooru=0, e621=0
+10. `neptune_(neptunia)` — total=6775, danbooru=1701, gelbooru=5074, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 61 (worker deterministic close)
+
+worker_run_id=1e205f60946840c8826c30fddd6f32a5
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=12867dc79d6de653c474fc117608d0fea50fdea0dbf6590ca1a09b56ad4516f6
+source_snapshot_size=870010880
+last_promoted_seed=lum.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `lilith_(darkstalkers)` | 6861 | published | `lilith_(darkstalkers).json` | Seed conservador validado contra el snapshot de candidatos y excerpts literales del wiki local. |
+| `zuihou_(kancolle)` | 6856 | published | `zuihou_(kancolle).json` | Seed de la forma base validado contra el snapshot de candidatos y excerpts literales del wiki local; variantes excluidas. |
+| `black_rock_shooter_(character)` | 6845 | published | `black_rock_shooter_(character).json` | Seed del diseño central validado contra el snapshot de candidatos y excerpt literal del wiki local. |
+| `takebe_saori` | 6837 | deferred | `—` | Deferred: el único candidato ring no está respaldado por el texto literal de las fuentes wiki disponibles. |
+| `lum` | 6833 | published | `lum.json` | Seed conservador con alternativas de cabello respaldadas y candidato ring excluido por falta de evidencia textual. |
+
+review_observations=109
+review_candidates=36
+final_observations=109
+final_candidates=36
+
+### Canonical close metrics
+
+canonical_db_size=870027264
+canonical_db_sha256=d79d3e64bc1757ce3ccac79b259794f874bf3c2fd1e6d075caa3a6bbbe95e89c
+canonical_published_profiles=489
+canonical_published_features=4622
+canonical_all_evidence_links=7503
+canonical_published_evidence_links=7477
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["takebe_saori"]
+
+### Next ranked queue
+
+1. `iori_(blue_archive)` — total=6822, danbooru=2972, gelbooru=3850, e621=0
+2. `lucario` — total=6802, danbooru=1482, gelbooru=5320, e621=0
+3. `camilla_(fire_emblem)` — total=6787, danbooru=1865, gelbooru=4922, e621=0
+4. `jeanne_d'arc_(fate)` — total=6783, danbooru=6783, gelbooru=0, e621=0
+5. `neptune_(neptunia)` — total=6775, danbooru=1701, gelbooru=5074, e621=0
+6. `ayase_momo` — total=6772, danbooru=2118, gelbooru=4654, e621=0
+7. `kurosawa_dia` — total=6755, danbooru=1960, gelbooru=4795, e621=0
+8. `sonia_(pokemon)` — total=6736, danbooru=2085, gelbooru=4651, e621=0
+9. `avatar_(ff14)` — total=6723, danbooru=0, gelbooru=6723, e621=0
+10. `lize_helesta` — total=6722, danbooru=2231, gelbooru=4491, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 62 (worker deterministic close)
+
+worker_run_id=172e65ec5cb24fe1bfae6466a0745066
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d79d3e64bc1757ce3ccac79b259794f874bf3c2fd1e6d075caa3a6bbbe95e89c
+source_snapshot_size=870027264
+last_promoted_seed=neptune_(neptunia).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `iori_(blue_archive)` | 6822 | published | `iori_(blue_archive).json` | Seed de la apariencia base validado contra el snapshot de candidatos y excerpt literal del wiki local; traje de baño excluido. |
+| `lucario` | 6802 | published | `lucario.json` | Seed conservador validado contra el snapshot de candidatos y excerpt literal del wiki local; ring excluido por falta de evidencia textual. |
+| `camilla_(fire_emblem)` | 6787 | published | `camilla_(fire_emblem).json` | Seed de la apariencia base validado contra los snapshots de candidatos y excerpts literales de los wikis locales; flower y ring excluidos por falta de evidencia textual. |
+| `jeanne_d'arc_(fate)` | 6783 | published | `jeanne_d'arc_(fate).json` | Seed base validado contra el snapshot de candidatos y excerpt literal del wiki local; Alter, Santa, Laeticia y variantes de vestuario excluidas. |
+| `neptune_(neptunia)` | 6775 | published | `neptune_(neptunia).json` | Seed de la apariencia regular validado contra los snapshots de candidatos y excerpts literales de los wikis locales; ring y formas HDD excluidos. |
+
+review_observations=151
+review_candidates=59
+final_observations=151
+final_candidates=59
+
+### Canonical close metrics
+
+canonical_db_size=870674432
+canonical_db_sha256=4839d5e5bbea4f63a46e406efd7970fd9ef4abbf5e33e75c8054f19aab6fecad
+canonical_published_profiles=494
+canonical_published_features=4669
+canonical_all_evidence_links=7564
+canonical_published_evidence_links=7538
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `ayase_momo` — total=6772, danbooru=2118, gelbooru=4654, e621=0
+2. `kurosawa_dia` — total=6755, danbooru=1960, gelbooru=4795, e621=0
+3. `sonia_(pokemon)` — total=6736, danbooru=2085, gelbooru=4651, e621=0
+4. `avatar_(ff14)` — total=6723, danbooru=0, gelbooru=6723, e621=0
+5. `lize_helesta` — total=6722, danbooru=2231, gelbooru=4491, e621=0
+6. `gokou_ruri` — total=6721, danbooru=2813, gelbooru=3908, e621=0
+7. `angelina_(arknights)` — total=6705, danbooru=2335, gelbooru=4370, e621=0
+8. `kouzuki_kallen` — total=6705, danbooru=1988, gelbooru=4717, e621=0
+9. `tendou_akane` — total=6701, danbooru=945, gelbooru=5756, e621=0
+10. `makise_kurisu` — total=6688, danbooru=2246, gelbooru=4442, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 63 (worker deterministic close)
+
+worker_run_id=d3888ac78d764452b2bd10aaae2f7fc3
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=4839d5e5bbea4f63a46e406efd7970fd9ef4abbf5e33e75c8054f19aab6fecad
+source_snapshot_size=870674432
+last_promoted_seed=lize_helesta.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ayase_momo` | 6772 | deferred | `—` | Local wiki record identifies the character but provides no stable visual appearance description or supported appearance candidates. |
+| `kurosawa_dia` | 6755 | published | `kurosawa_dia.json` | — |
+| `sonia_(pokemon)` | 6736 | published | `sonia_(pokemon).json` | — |
+| `avatar_(ff14)` | 6723 | deferred | `—` | The player avatar is customizable and has no single canonical appearance to publish as a character profile. |
+| `lize_helesta` | 6722 | published | `lize_helesta.json` | — |
+
+review_observations=231
+review_candidates=105
+final_observations=231
+final_candidates=105
+
+### Canonical close metrics
+
+canonical_db_size=870678528
+canonical_db_sha256=0f99071cc447746f08c8245fe14e04ed31333db82d968733b66e848b7e71aa71
+canonical_published_profiles=497
+canonical_published_features=4694
+canonical_all_evidence_links=7592
+canonical_published_evidence_links=7566
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["avatar_(ff14)", "ayase_momo"]
+
+### Next ranked queue
+
+1. `gokou_ruri` — total=6721, danbooru=2813, gelbooru=3908, e621=0
+2. `angelina_(arknights)` — total=6705, danbooru=2335, gelbooru=4370, e621=0
+3. `kouzuki_kallen` — total=6705, danbooru=1988, gelbooru=4717, e621=0
+4. `tendou_akane` — total=6701, danbooru=945, gelbooru=5756, e621=0
+5. `makise_kurisu` — total=6688, danbooru=2246, gelbooru=4442, e621=0
+6. `sylveon` — total=6681, danbooru=1753, gelbooru=4928, e621=0
+7. `dan_heng_(honkai:_star_rail)` — total=6679, danbooru=2663, gelbooru=4016, e621=0
+8. `asahina_mikuru` — total=6670, danbooru=1563, gelbooru=5107, e621=0
+9. `shiroko_(swimsuit)_(blue_archive)` — total=6666, danbooru=3180, gelbooru=3486, e621=0
+10. `dusk_(arknights)` — total=6660, danbooru=2823, gelbooru=3837, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 64 (worker deterministic close)
+
+worker_run_id=158e4f0a944146b292c49313ef90349a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=0f99071cc447746f08c8245fe14e04ed31333db82d968733b66e848b7e71aa71
+source_snapshot_size=870678528
+last_promoted_seed=makise_kurisu.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `gokou_ruri` | 6721 | deferred | `—` | Local wiki describes dark hair, a beauty mark, Gothic Lolita clothing and cat ears, but the batch snapshot has no validated appearance candidates for these traits (Gothic Lolita is unclassified). Defer until the tags map to supported appearance facets. |
+| `angelina_(arknights)` | 6705 | deferred | `—` | Local character wiki lists her default and Elite II states plus named skins, but provides no stable visual traits or outfit description. Defer until source evidence supports a concrete appearance profile. |
+| `kouzuki_kallen` | 6705 | published | `kouzuki_kallen.json` | — |
+| `tendou_akane` | 6701 | published | `tendou_akane.json` | — |
+| `makise_kurisu` | 6688 | published | `makise_kurisu.json` | — |
+
+review_observations=72
+review_candidates=35
+final_observations=72
+final_candidates=35
+
+### Canonical close metrics
+
+canonical_db_size=870686720
+canonical_db_sha256=0a4a3ef9740b8af4dc37d54bcc371ac3679ca927889f8f30cfce853d825a70d0
+canonical_published_profiles=500
+canonical_published_features=4708
+canonical_all_evidence_links=7617
+canonical_published_evidence_links=7591
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["angelina_(arknights)", "gokou_ruri"]
+
+### Next ranked queue
+
+1. `sylveon` — total=6681, danbooru=1753, gelbooru=4928, e621=0
+2. `dan_heng_(honkai:_star_rail)` — total=6679, danbooru=2663, gelbooru=4016, e621=0
+3. `asahina_mikuru` — total=6670, danbooru=1563, gelbooru=5107, e621=0
+4. `shiroko_(swimsuit)_(blue_archive)` — total=6666, danbooru=3180, gelbooru=3486, e621=0
+5. `dusk_(arknights)` — total=6660, danbooru=2823, gelbooru=3837, e621=0
+6. `shantae` — total=6637, danbooru=1382, gelbooru=5255, e621=0
+7. `sakurai_momoka` — total=6634, danbooru=2617, gelbooru=4017, e621=0
+8. `hk416_(girls&#039;_frontline)` — total=6619, danbooru=0, gelbooru=6619, e621=0
+9. `kochou_shinobu` — total=6611, danbooru=2154, gelbooru=4457, e621=0
+10. `aubrey_(omori)` — total=6604, danbooru=1322, gelbooru=5282, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 65 (worker deterministic close)
+
+worker_run_id=396c24fbd46d45bbbf3f67fd909e7ba9
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=0a4a3ef9740b8af4dc37d54bcc371ac3679ca927889f8f30cfce853d825a70d0
+source_snapshot_size=870686720
+last_promoted_seed=dan_heng_(honkai:_star_rail).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sylveon` | 6681 | published | `sylveon.json` | — |
+| `dan_heng_(honkai:_star_rail)` | 6679 | published | `dan_heng_(honkai:_star_rail).json` | — |
+| `asahina_mikuru` | 6670 | deferred | `—` | Local wiki mentions maid and other imposed costumes but gives no stable default appearance description; the only validated candidate is a generic dress reference, not a concrete outfit. |
+| `shiroko_(swimsuit)_(blue_archive)` | 6666 | deferred | `—` | This is an official Shiroko costume tag, but the current worker treats it as a standalone character and only validates a generic hair row and ponytail. Defer until it can be linked to Shiroko's parent profile and the swimsuit, bag, and ornament traits map to supported facets. |
+| `dusk_(arknights)` | 6660 | deferred | `—` | The local character wiki lists named skins but does not describe Dusk's default visual design; its lone ring candidate is not supported as a worn feature by the page text. |
+
+review_observations=49
+review_candidates=14
+final_observations=49
+final_candidates=14
+
+### Canonical close metrics
+
+canonical_db_size=870699008
+canonical_db_sha256=c021111f906137a4c473cbca50af70b4942db96c72f0e70670ae4009f3b10586
+canonical_published_profiles=502
+canonical_published_features=4712
+canonical_all_evidence_links=7625
+canonical_published_evidence_links=7599
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["asahina_mikuru", "dusk_(arknights)", "shiroko_(swimsuit)_(blue_archive)"]
+
+### Next ranked queue
+
+1. `shantae` — total=6637, danbooru=1382, gelbooru=5255, e621=0
+2. `sakurai_momoka` — total=6634, danbooru=2617, gelbooru=4017, e621=0
+3. `hk416_(girls&#039;_frontline)` — total=6619, danbooru=0, gelbooru=6619, e621=0
+4. `kochou_shinobu` — total=6611, danbooru=2154, gelbooru=4457, e621=0
+5. `aubrey_(omori)` — total=6604, danbooru=1322, gelbooru=5282, e621=0
+6. `ichika_(blue_archive)` — total=6602, danbooru=2524, gelbooru=4078, e621=0
+7. `kourin` — total=6587, danbooru=0, gelbooru=6587, e621=0
+8. `symboli_rudolf_(umamusume)` — total=6583, danbooru=2856, gelbooru=3727, e621=0
+9. `akamatsu_kaede` — total=6577, danbooru=1788, gelbooru=4789, e621=0
+10. `amber_(genshin_impact)` — total=6571, danbooru=2822, gelbooru=3749, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 66 (worker deterministic close)
+
+worker_run_id=178cf776cffc458c9fa27fcc06c3a58e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=c021111f906137a4c473cbca50af70b4942db96c72f0e70670ae4009f3b10586
+source_snapshot_size=870699008
+last_promoted_seed=kochou_shinobu.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `shantae` | 6637 | published | `shantae.json` | — |
+| `sakurai_momoka` | 6634 | deferred | `—` | La wiki local no define una apariencia base estable: kimono, gafas y motivos florales describen preferencias o motivos de vestuario, no rasgos de un diseño canónico fijo. |
+| `hk416_(girls&#039;_frontline)` | 6619 | deferred | `—` | La etiqueta seleccionada está escapada y su wiki local describe el rifle HK416; la wiki de personaje usa otra etiqueta con apóstrofo literal. Aplazada hasta corregir la normalización o el alias de la cola. |
+| `kochou_shinobu` | 6611 | published | `kochou_shinobu.json` | — |
+| `aubrey_(omori)` | 6604 | deferred | `—` | La wiki describe por separado las apariencias FARAWAY y HEADSPACE, pero el snapshot actual mezcla sus candidatos bajo una sola variante y produciría rasgos contradictorios en un perfil base. |
+
+review_observations=180
+review_candidates=96
+final_observations=181
+final_candidates=96
+
+### Canonical close metrics
+
+canonical_db_size=870719488
+canonical_db_sha256=940d00de4fd7c2c58d3f7bae1692cf552909fdadb5a63b40b15e614effbe240a
+canonical_published_profiles=504
+canonical_published_features=4740
+canonical_all_evidence_links=7673
+canonical_published_evidence_links=7647
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["aubrey_(omori)", "hk416_(girls&#039;_frontline)", "sakurai_momoka"]
+
+### Next ranked queue
+
+1. `ichika_(blue_archive)` — total=6602, danbooru=2524, gelbooru=4078, e621=0
+2. `kourin` — total=6587, danbooru=0, gelbooru=6587, e621=0
+3. `symboli_rudolf_(umamusume)` — total=6583, danbooru=2856, gelbooru=3727, e621=0
+4. `akamatsu_kaede` — total=6577, danbooru=1788, gelbooru=4789, e621=0
+5. `amber_(genshin_impact)` — total=6571, danbooru=2822, gelbooru=3749, e621=0
+6. `falin_touden` — total=6560, danbooru=2781, gelbooru=3779, e621=0
+7. `jougasaki_rika` — total=6535, danbooru=2774, gelbooru=3761, e621=0
+8. `murasame_(kancolle)` — total=6525, danbooru=2959, gelbooru=3566, e621=0
+9. `izumi_sagiri` — total=6520, danbooru=2674, gelbooru=3846, e621=0
+10. `shimada_arisu` — total=6513, danbooru=2892, gelbooru=3621, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 67 (worker deterministic close)
+
+worker_run_id=256dcbcd9cf34fd9a9f6f46e0af7b3dc
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=940d00de4fd7c2c58d3f7bae1692cf552909fdadb5a63b40b15e614effbe240a
+source_snapshot_size=870719488
+last_promoted_seed=amber_genshin_impact.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ichika_(blue_archive)` | 6602 | published | `ichika_blue_archive.json` | — |
+| `kourin` | 6587 | deferred | `—` | La wiki local identifica kourin como un peinado tradicional japonés, no como un personaje; se excluye del conjunto de perfiles de personajes. |
+| `symboli_rudolf_(umamusume)` | 6583 | published | `symboli_rudolf_umamusume.json` | — |
+| `akamatsu_kaede` | 6577 | published | `akamatsu_kaede.json` | — |
+| `amber_(genshin_impact)` | 6571 | published | `amber_genshin_impact.json` | — |
+
+review_observations=76
+review_candidates=37
+final_observations=76
+final_candidates=37
+
+### Canonical close metrics
+
+canonical_db_size=870739968
+canonical_db_sha256=d0fb5526e317ea5a35238eeee7e913c1d7654fb14f8bf7a2a64bc69964d68c8e
+canonical_published_profiles=508
+canonical_published_features=4764
+canonical_all_evidence_links=7710
+canonical_published_evidence_links=7684
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kourin"]
+
+### Next ranked queue
+
+1. `falin_touden` — total=6560, danbooru=2781, gelbooru=3779, e621=0
+2. `jougasaki_rika` — total=6535, danbooru=2774, gelbooru=3761, e621=0
+3. `murasame_(kancolle)` — total=6525, danbooru=2959, gelbooru=3566, e621=0
+4. `izumi_sagiri` — total=6520, danbooru=2674, gelbooru=3846, e621=0
+5. `shimada_arisu` — total=6513, danbooru=2892, gelbooru=3621, e621=0
+6. `kunikida_hanamaru` — total=6505, danbooru=1871, gelbooru=4634, e621=0
+7. `panty_(psg)` — total=6496, danbooru=1783, gelbooru=4713, e621=0
+8. `doremy_sweet` — total=6489, danbooru=2745, gelbooru=3744, e621=0
+9. `dizzy_(guilty_gear)` — total=6486, danbooru=2170, gelbooru=4316, e621=0
+10. `wo-class_aircraft_carrier` — total=6474, danbooru=2732, gelbooru=3742, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 68 (worker deterministic close)
+
+worker_run_id=404250549d324bf9ab05d15dd4c2f04a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d0fb5526e317ea5a35238eeee7e913c1d7654fb14f8bf7a2a64bc69964d68c8e
+source_snapshot_size=870739968
+last_promoted_seed=izumi_sagiri.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `falin_touden` | 6560 | published | `falin_touden.json` | — |
+| `jougasaki_rika` | 6535 | published | `jougasaki_rika.json` | — |
+| `murasame_(kancolle)` | 6525 | published | `murasame_kancolle.json` | — |
+| `izumi_sagiri` | 6520 | published | `izumi_sagiri.json` | — |
+| `shimada_arisu` | 6513 | deferred | `—` | El personaje está confirmado, pero esta revisión no produce candidatos visuales. La wiki local y la biografía oficial consultada no describen rasgos físicos o vestuario en texto que se puedan enlazar a candidatos del snapshot actual. |
+
+review_observations=104
+review_candidates=42
+final_observations=104
+final_candidates=42
+
+### Canonical close metrics
+
+canonical_db_size=870748160
+canonical_db_sha256=487769d6ffbdb79e1f8259d42d1ef6e290e4972c8fe36a633ee24fc20a85ae1d
+canonical_published_profiles=512
+canonical_published_features=4780
+canonical_all_evidence_links=7739
+canonical_published_evidence_links=7713
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["shimada_arisu"]
+
+### Next ranked queue
+
+1. `kunikida_hanamaru` — total=6505, danbooru=1871, gelbooru=4634, e621=0
+2. `panty_(psg)` — total=6496, danbooru=1783, gelbooru=4713, e621=0
+3. `doremy_sweet` — total=6489, danbooru=2745, gelbooru=3744, e621=0
+4. `dizzy_(guilty_gear)` — total=6486, danbooru=2170, gelbooru=4316, e621=0
+5. `wo-class_aircraft_carrier` — total=6474, danbooru=2732, gelbooru=3742, e621=0
+6. `osaka_shizuku` — total=6471, danbooru=1536, gelbooru=4935, e621=0
+7. `nitta_minami` — total=6466, danbooru=2788, gelbooru=3678, e621=0
+8. `kirishima_(kancolle)` — total=6464, danbooru=2699, gelbooru=3765, e621=0
+9. `satonaka_chie` — total=6464, danbooru=2076, gelbooru=4388, e621=0
+10. `yang_xiao_long` — total=6458, danbooru=2155, gelbooru=4303, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 69 (worker deterministic close)
+
+worker_run_id=07192b87f6c248988f2f6fa49414089b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=487769d6ffbdb79e1f8259d42d1ef6e290e4972c8fe36a633ee24fc20a85ae1d
+source_snapshot_size=870748160
+last_promoted_seed=dizzy_guilty_gear.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kunikida_hanamaru` | 6505 | published | `kunikida_hanamaru.json` | — |
+| `panty_(psg)` | 6496 | published | `panty_psg.json` | — |
+| `doremy_sweet` | 6489 | published | `doremy_sweet.json` | — |
+| `dizzy_(guilty_gear)` | 6486 | published | `dizzy_guilty_gear.json` | — |
+| `wo-class_aircraft_carrier` | 6474 | deferred | `—` | La etiqueta identifica una clase de nave enemiga y esta proyección no generó candidatos de apariencia para el tag. Se aplaza hasta poder asociar rasgos visuales compatibles y aclarar su relación con un personaje individual. |
+
+review_observations=103
+review_candidates=41
+final_observations=106
+final_candidates=42
+
+### Canonical close metrics
+
+canonical_db_size=870752256
+canonical_db_sha256=a5a9a4b3df44eaef55875bee15702247baf70461985d33061362d050a68364b4
+canonical_published_profiles=516
+canonical_published_features=4798
+canonical_all_evidence_links=7774
+canonical_published_evidence_links=7748
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["wo-class_aircraft_carrier"]
+
+### Next ranked queue
+
+1. `osaka_shizuku` — total=6471, danbooru=1536, gelbooru=4935, e621=0
+2. `nitta_minami` — total=6466, danbooru=2788, gelbooru=3678, e621=0
+3. `kirishima_(kancolle)` — total=6464, danbooru=2699, gelbooru=3765, e621=0
+4. `satonaka_chie` — total=6464, danbooru=2076, gelbooru=4388, e621=0
+5. `yang_xiao_long` — total=6458, danbooru=2155, gelbooru=4303, e621=0
+6. `yamakaze_(kancolle)` — total=6454, danbooru=3110, gelbooru=3344, e621=0
+7. `anastasia_(idolmaster)` — total=6447, danbooru=2830, gelbooru=3617, e621=0
+8. `yuzu_(blue_archive)` — total=6445, danbooru=2767, gelbooru=3678, e621=0
+9. `ram_(re:zero)` — total=6434, danbooru=2635, gelbooru=3799, e621=0
+10. `roll_(mega_man)` — total=6431, danbooru=1401, gelbooru=5030, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 70 (worker deterministic close)
+
+worker_run_id=5a5dd484fc72428998c1f2a44ce897c8
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a5a9a4b3df44eaef55875bee15702247baf70461985d33061362d050a68364b4
+source_snapshot_size=870752256
+last_promoted_seed=yang_xiao_long.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `osaka_shizuku` | 6471 | published | `osaka_shizuku.json` | — |
+| `nitta_minami` | 6466 | deferred | `—` | Las wikis locales solo informan biografía, unidad y categoría de franquicia; el único candidato tipo flor es una categoría promocional, no un rasgo visual. No hay rasgos de apariencia base que publicar. |
+| `kirishima_(kancolle)` | 6464 | published | `kirishima_kancolle.json` | — |
+| `satonaka_chie` | 6464 | published | `satonaka_chie.json` | — |
+| `yang_xiao_long` | 6458 | published | `yang_xiao_long.json` | — |
+
+review_observations=175
+review_candidates=87
+final_observations=175
+final_candidates=87
+
+### Canonical close metrics
+
+canonical_db_size=870772736
+canonical_db_sha256=865db794c93cb4172b5f4ce2594b35865e72354107553bf19d365c0693fc3ed1
+canonical_published_profiles=520
+canonical_published_features=4840
+canonical_all_evidence_links=7836
+canonical_published_evidence_links=7810
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["nitta_minami"]
+
+### Next ranked queue
+
+1. `yamakaze_(kancolle)` — total=6454, danbooru=3110, gelbooru=3344, e621=0
+2. `anastasia_(idolmaster)` — total=6447, danbooru=2830, gelbooru=3617, e621=0
+3. `yuzu_(blue_archive)` — total=6445, danbooru=2767, gelbooru=3678, e621=0
+4. `ram_(re:zero)` — total=6434, danbooru=2635, gelbooru=3799, e621=0
+5. `roll_(mega_man)` — total=6431, danbooru=1401, gelbooru=5030, e621=0
+6. `touhoku_kiritan` — total=6430, danbooru=1962, gelbooru=4468, e621=0
+7. `ayanami_(azur_lane)` — total=6424, danbooru=3057, gelbooru=3367, e621=0
+8. `commander_(azur_lane)` — total=6421, danbooru=3725, gelbooru=2696, e621=0
+9. `tsukino_mito` — total=6412, danbooru=2417, gelbooru=3995, e621=0
+10. `aino_minako` — total=6411, danbooru=1737, gelbooru=4674, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 71 (worker deterministic close)
+
+worker_run_id=15918103a9954043832fbe6133478a4f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=865db794c93cb4172b5f4ce2594b35865e72354107553bf19d365c0693fc3ed1
+source_snapshot_size=870772736
+last_promoted_seed=ram_re_zero.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `yamakaze_(kancolle)` | 6454 | published | `yamakaze_kancolle.json` | — |
+| `anastasia_(idolmaster)` | 6447 | deferred | `—` | La wiki de Danbooru solo aporta la etiqueta de franquicia; e621 describe temas de imagen invernal/estelar pero no rasgos físicos del diseño base ni hay candidatos visuales aplicables. |
+| `yuzu_(blue_archive)` | 6445 | deferred | `—` | La wiki enumera un post de apariencia por defecto y trajes separados, pero el snapshot no produjo candidatos visuales y la descripción textual no cubre un diseño físico. |
+| `ram_(re:zero)` | 6434 | published | `ram_re_zero.json` | — |
+| `roll_(mega_man)` | 6431 | deferred | `—` | Las wikis locales solo describen su función de robot de limpieza y sus relaciones; no hay descripción de apariencia ni candidatos visuales en este snapshot. |
+
+review_observations=122
+review_candidates=43
+final_observations=122
+final_candidates=43
+
+### Canonical close metrics
+
+canonical_db_size=870797312
+canonical_db_sha256=ef4b10df28d3355ec343be886bc63a27706883259a81f2cbcca8b77ca62822d1
+canonical_published_profiles=522
+canonical_published_features=4864
+canonical_all_evidence_links=7884
+canonical_published_evidence_links=7858
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["anastasia_(idolmaster)", "roll_(mega_man)", "yuzu_(blue_archive)"]
+
+### Next ranked queue
+
+1. `touhoku_kiritan` — total=6430, danbooru=1962, gelbooru=4468, e621=0
+2. `ayanami_(azur_lane)` — total=6424, danbooru=3057, gelbooru=3367, e621=0
+3. `commander_(azur_lane)` — total=6421, danbooru=3725, gelbooru=2696, e621=0
+4. `tsukino_mito` — total=6412, danbooru=2417, gelbooru=3995, e621=0
+5. `aino_minako` — total=6411, danbooru=1737, gelbooru=4674, e621=0
+6. `sanya_v._litvyak` — total=6409, danbooru=2514, gelbooru=3895, e621=0
+7. `special_week_(umamusume)` — total=6400, danbooru=2661, gelbooru=3739, e621=0
+8. `hoto_cocoa` — total=6398, danbooru=2685, gelbooru=3713, e621=0
+9. `kasane_teto_(sv)` — total=6394, danbooru=2088, gelbooru=4306, e621=0
+10. `nitocris_(fate)` — total=6384, danbooru=2982, gelbooru=3402, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 72 (worker deterministic close)
+
+worker_run_id=cb03a3bc05544353877db7d85515e764
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=ef4b10df28d3355ec343be886bc63a27706883259a81f2cbcca8b77ca62822d1
+source_snapshot_size=870797312
+last_promoted_seed=aino_minako.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `touhoku_kiritan` | 6430 | published | `touhoku_kiritan.json` | — |
+| `ayanami_(azur_lane)` | 6424 | published | `ayanami_azur_lane.json` | — |
+| `commander_(azur_lane)` | 6421 | deferred | `—` | No existe una apariencia base definida para el personaje jugador. Los candidatos detectados apuntan a variantes distintas (Little Boy Commander y una armadura) y no describen un diseño canónico común. |
+| `tsukino_mito` | 6412 | published | `tsukino_mito.json` | — |
+| `aino_minako` | 6411 | published | `aino_minako.json` | — |
+
+review_observations=511
+review_candidates=179
+final_observations=511
+final_candidates=179
+
+### Canonical close metrics
+
+canonical_db_size=870805504
+canonical_db_sha256=9e187ce10b420722fc9b38a5d3d1fa96a8270a826cc4eddadc01f2333a7b424e
+canonical_published_profiles=526
+canonical_published_features=4877
+canonical_all_evidence_links=7905
+canonical_published_evidence_links=7879
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["commander_(azur_lane)"]
+
+### Next ranked queue
+
+1. `sanya_v._litvyak` — total=6409, danbooru=2514, gelbooru=3895, e621=0
+2. `special_week_(umamusume)` — total=6400, danbooru=2661, gelbooru=3739, e621=0
+3. `hoto_cocoa` — total=6398, danbooru=2685, gelbooru=3713, e621=0
+4. `kasane_teto_(sv)` — total=6394, danbooru=2088, gelbooru=4306, e621=0
+5. `nitocris_(fate)` — total=6384, danbooru=2982, gelbooru=3402, e621=0
+6. `aisaka_taiga` — total=6368, danbooru=2263, gelbooru=4105, e621=0
+7. `mallow_(pokemon)` — total=6368, danbooru=1827, gelbooru=4541, e621=0
+8. `trafalgar_law` — total=6354, danbooru=1157, gelbooru=5197, e621=0
+9. `felicia_(darkstalkers)` — total=6346, danbooru=1566, gelbooru=4780, e621=0
+10. `eila_ilmatar_juutilainen` — total=6342, danbooru=2440, gelbooru=3902, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 73 (worker deterministic close)
+
+worker_run_id=03c5099b47c840839ed0deac83b3582f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=9e187ce10b420722fc9b38a5d3d1fa96a8270a826cc4eddadc01f2333a7b424e
+source_snapshot_size=870805504
+last_promoted_seed=nitocris_fate.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sanya_v._litvyak` | 6409 | deferred | `—` | La wiki local solo ofrece biografía y una referencia a arte oficial, sin describir rasgos visuales. El candidato genérico de cabello no tiene respaldo visual textual. |
+| `special_week_(umamusume)` | 6400 | published | `special_week_umamusume.json` | — |
+| `hoto_cocoa` | 6398 | deferred | `—` | La wiki local solo apunta a una imagen oficial y no genera candidatos visuales; no hay un diseño base textual validable en este snapshot. |
+| `kasane_teto_(sv)` | 6394 | published | `kasane_teto_sv.json` | — |
+| `nitocris_(fate)` | 6384 | published | `nitocris_fate.json` | — |
+
+review_observations=75
+review_candidates=26
+final_observations=75
+final_candidates=26
+
+### Canonical close metrics
+
+canonical_db_size=870817792
+canonical_db_sha256=c895ca1ec01404270df36e0e7d839d87ada644ecc297a82122137586e81dc3bb
+canonical_published_profiles=529
+canonical_published_features=4889
+canonical_all_evidence_links=7924
+canonical_published_evidence_links=7898
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hoto_cocoa", "sanya_v._litvyak"]
+
+### Next ranked queue
+
+1. `aisaka_taiga` — total=6368, danbooru=2263, gelbooru=4105, e621=0
+2. `mallow_(pokemon)` — total=6368, danbooru=1827, gelbooru=4541, e621=0
+3. `trafalgar_law` — total=6354, danbooru=1157, gelbooru=5197, e621=0
+4. `felicia_(darkstalkers)` — total=6346, danbooru=1566, gelbooru=4780, e621=0
+5. `eila_ilmatar_juutilainen` — total=6342, danbooru=2440, gelbooru=3902, e621=0
+6. `angewomon` — total=6340, danbooru=702, gelbooru=5638, e621=0
+7. `nagisa_kaworu` — total=6335, danbooru=1366, gelbooru=4969, e621=0
+8. `ryuuguu_rena` — total=6334, danbooru=2059, gelbooru=4275, e621=0
+9. `ashido_mina` — total=6333, danbooru=1377, gelbooru=4956, e621=0
+10. `midna` — total=6333, danbooru=1466, gelbooru=4867, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 74 (worker deterministic close)
+
+worker_run_id=26c5c199271c418192ea250110707729
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=c895ca1ec01404270df36e0e7d839d87ada644ecc297a82122137586e81dc3bb
+source_snapshot_size=870817792
+last_promoted_seed=felicia_darkstalkers.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `aisaka_taiga` | 6368 | published | `aisaka_taiga.json` | — |
+| `mallow_(pokemon)` | 6368 | published | `mallow_pokemon.json` | — |
+| `trafalgar_law` | 6354 | deferred | `—` | Current wiki has no textual appearance description; its lone candidate points to the Straw Hat Pirates faction mention, not a trait worn by Law. |
+| `felicia_(darkstalkers)` | 6346 | published | `felicia_darkstalkers.json` | — |
+| `eila_ilmatar_juutilainen` | 6342 | deferred | `—` | Available wiki text describes biography and equipment but no visual appearance; the ring candidate is unsupported as a worn trait. |
+
+review_observations=113
+review_candidates=44
+final_observations=113
+final_candidates=44
+
+### Canonical close metrics
+
+canonical_db_size=870830080
+canonical_db_sha256=77f5b6ae4cf7d3772a3e08a36f866a33cfcbda9ec0166cf7ae7d25693e1f82af
+canonical_published_profiles=532
+canonical_published_features=4912
+canonical_all_evidence_links=7947
+canonical_published_evidence_links=7921
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["eila_ilmatar_juutilainen", "trafalgar_law"]
+
+### Next ranked queue
+
+1. `angewomon` — total=6340, danbooru=702, gelbooru=5638, e621=0
+2. `nagisa_kaworu` — total=6335, danbooru=1366, gelbooru=4969, e621=0
+3. `ryuuguu_rena` — total=6334, danbooru=2059, gelbooru=4275, e621=0
+4. `ashido_mina` — total=6333, danbooru=1377, gelbooru=4956, e621=0
+5. `midna` — total=6333, danbooru=1466, gelbooru=4867, e621=0
+6. `byleth_(male)_(fire_emblem)` — total=6325, danbooru=1609, gelbooru=4716, e621=0
+7. `kasumi_(doa)` — total=6325, danbooru=1190, gelbooru=5135, e621=0
+8. `nakano_yotsuba` — total=6316, danbooru=2451, gelbooru=3865, e621=0
+9. `naganami_(kancolle)` — total=6313, danbooru=2902, gelbooru=3411, e621=0
+10. `satou_kazuma` — total=6313, danbooru=2453, gelbooru=3860, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 75 (worker deterministic close)
+
+worker_run_id=f5a01e430b6b4e8bb8b9f961b1b6164e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=77f5b6ae4cf7d3772a3e08a36f866a33cfcbda9ec0166cf7ae7d25693e1f82af
+source_snapshot_size=870830080
+last_promoted_seed=midna.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `angewomon` | 6340 | published | `angewomon.json` | — |
+| `nagisa_kaworu` | 6335 | deferred | `—` | The local Gelbooru wiki describes white hair and red eyes, but this snapshot has no accepted appearance candidates for Kaworu; defer until the candidate projection can represent those traits. |
+| `ryuuguu_rena` | 6334 | published | `ryuuguu_rena.json` | — |
+| `ashido_mina` | 6333 | published | `ashido_mina.json` | — |
+| `midna` | 6333 | published | `midna.json` | — |
+
+review_observations=81
+review_candidates=43
+final_observations=82
+final_candidates=43
+
+### Canonical close metrics
+
+canonical_db_size=870850560
+canonical_db_sha256=bd3bc1bf8e80292b8478ace6edaa0b40bf9df5cc25a13c55bd49532f5620fc0a
+canonical_published_profiles=536
+canonical_published_features=4927
+canonical_all_evidence_links=7963
+canonical_published_evidence_links=7937
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["nagisa_kaworu"]
+
+### Next ranked queue
+
+1. `byleth_(male)_(fire_emblem)` — total=6325, danbooru=1609, gelbooru=4716, e621=0
+2. `kasumi_(doa)` — total=6325, danbooru=1190, gelbooru=5135, e621=0
+3. `nakano_yotsuba` — total=6316, danbooru=2451, gelbooru=3865, e621=0
+4. `naganami_(kancolle)` — total=6313, danbooru=2902, gelbooru=3411, e621=0
+5. `satou_kazuma` — total=6313, danbooru=2453, gelbooru=3860, e621=0
+6. `mizuno_ami` — total=6309, danbooru=1752, gelbooru=4557, e621=0
+7. `ange_katrina` — total=6286, danbooru=1822, gelbooru=4464, e621=0
+8. `ohara_mari` — total=6286, danbooru=1564, gelbooru=4722, e621=0
+9. `medicine_melancholy` — total=6272, danbooru=2578, gelbooru=3694, e621=0
+10. `elizabeth_bathory_(fate)` — total=6269, danbooru=2757, gelbooru=3512, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 76 (worker deterministic close)
+
+worker_run_id=1320fdf43cfb4a25b42ddc675cefbe81
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=bd3bc1bf8e80292b8478ace6edaa0b40bf9df5cc25a13c55bd49532f5620fc0a
+source_snapshot_size=870850560
+last_promoted_seed=satou_kazuma.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `byleth_(male)_(fire_emblem)` | 6325 | deferred | `—` | The local wiki only identifies this as the male version of Byleth and provides no visual description; there are zero accepted candidates in this snapshot. |
+| `kasumi_(doa)` | 6325 | deferred | `—` | The local text reports different hair and eye colors across game eras, while the candidate snapshot has no supported color/look tags and only generic hair plus an unsupported ring. |
+| `nakano_yotsuba` | 6316 | published | `nakano_yotsuba.json` | — |
+| `naganami_(kancolle)` | 6313 | published | `naganami_kancolle.json` | — |
+| `satou_kazuma` | 6313 | published | `satou_kazuma.json` | — |
+
+review_observations=144
+review_candidates=67
+final_observations=144
+final_candidates=67
+
+### Canonical close metrics
+
+canonical_db_size=870862848
+canonical_db_sha256=a1249e4ead74171532d0e9c3f3414c384b7b67ff3794e7ea2376103c56d256bf
+canonical_published_profiles=539
+canonical_published_features=4963
+canonical_all_evidence_links=8023
+canonical_published_evidence_links=7997
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["byleth_(male)_(fire_emblem)", "kasumi_(doa)"]
+
+### Next ranked queue
+
+1. `mizuno_ami` — total=6309, danbooru=1752, gelbooru=4557, e621=0
+2. `ange_katrina` — total=6286, danbooru=1822, gelbooru=4464, e621=0
+3. `ohara_mari` — total=6286, danbooru=1564, gelbooru=4722, e621=0
+4. `medicine_melancholy` — total=6272, danbooru=2578, gelbooru=3694, e621=0
+5. `elizabeth_bathory_(fate)` — total=6269, danbooru=2757, gelbooru=3512, e621=0
+6. `yorigami_shion` — total=6253, danbooru=2776, gelbooru=3477, e621=0
+7. `yuuki_asuna` — total=6244, danbooru=0, gelbooru=6244, e621=0
+8. `lusamine_(pokemon)` — total=6219, danbooru=1793, gelbooru=4426, e621=0
+9. `iroha_(blue_archive)` — total=6217, danbooru=2619, gelbooru=3598, e621=0
+10. `aventurine_(honkai:_star_rail)` — total=6213, danbooru=2417, gelbooru=3796, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 77 (worker deterministic close)
+
+worker_run_id=cec0bde892054dc3ba51fc6aae931a95
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a1249e4ead74171532d0e9c3f3414c384b7b67ff3794e7ea2376103c56d256bf
+source_snapshot_size=870862848
+last_promoted_seed=elizabeth_bathory_fate.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `mizuno_ami` | 6309 | deferred | `—` | The wiki says she has blue hair, but the only accepted candidate is the generic hair tag; defer until a color-specific appearance candidate is available. |
+| `ange_katrina` | 6286 | published | `ange_katrina.json` | — |
+| `ohara_mari` | 6286 | published | `ohara_mari.json` | — |
+| `medicine_melancholy` | 6272 | deferred | `—` | The only accepted candidate is flower, which describes the lily-of-the-valley setting around her abandonment, not a stable feature of Medicine herself; the wiki has no visual description. |
+| `elizabeth_bathory_(fate)` | 6269 | published | `elizabeth_bathory_fate.json` | — |
+
+review_observations=277
+review_candidates=120
+final_observations=277
+final_candidates=120
+
+### Canonical close metrics
+
+canonical_db_size=870875136
+canonical_db_sha256=15f71931da951438e9bb094d785be8ab0459040017ce21d5df7660b1fa2fa5a4
+canonical_published_profiles=542
+canonical_published_features=4983
+canonical_all_evidence_links=8043
+canonical_published_evidence_links=8017
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["medicine_melancholy", "mizuno_ami"]
+
+### Next ranked queue
+
+1. `yorigami_shion` — total=6253, danbooru=2776, gelbooru=3477, e621=0
+2. `yuuki_asuna` — total=6244, danbooru=0, gelbooru=6244, e621=0
+3. `lusamine_(pokemon)` — total=6219, danbooru=1793, gelbooru=4426, e621=0
+4. `iroha_(blue_archive)` — total=6217, danbooru=2619, gelbooru=3598, e621=0
+5. `aventurine_(honkai:_star_rail)` — total=6213, danbooru=2417, gelbooru=3796, e621=0
+6. `juliana_(pokemon)` — total=6203, danbooru=2298, gelbooru=3905, e621=0
+7. `rika_(pokemon)` — total=6203, danbooru=2607, gelbooru=3596, e621=0
+8. `octoling_girl` — total=6197, danbooru=2247, gelbooru=3950, e621=0
+9. `diluc_(genshin_impact)` — total=6193, danbooru=2482, gelbooru=3711, e621=0
+10. `glaceon` — total=6193, danbooru=1666, gelbooru=4527, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 78 (worker deterministic close)
+
+worker_run_id=ca2f6cefa7b448c9a0e73a15c638237c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=15f71931da951438e9bb094d785be8ab0459040017ce21d5df7660b1fa2fa5a4
+source_snapshot_size=870875136
+last_promoted_seed=aventurine_star_rail.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `yorigami_shion` | 6253 | published | `yorigami_shion.json` | — |
+| `yuuki_asuna` | 6244 | published | `yuuki_asuna.json` | — |
+| `lusamine_(pokemon)` | 6219 | published | `lusamine_pokemon.json` | — |
+| `iroha_(blue_archive)` | 6217 | deferred | `—` | There are zero accepted appearance candidates in this snapshot, and the local wiki only lists her school affiliation, weapon, and tank rather than describing her appearance. |
+| `aventurine_(honkai:_star_rail)` | 6213 | published | `aventurine_star_rail.json` | — |
+
+review_observations=128
+review_candidates=48
+final_observations=130
+final_candidates=48
+
+### Canonical close metrics
+
+canonical_db_size=870899712
+canonical_db_sha256=a090c813e7192ec02171b2fd3a91a1b0150d4ff62fa0d1f56775a425009a46af
+canonical_published_profiles=546
+canonical_published_features=5010
+canonical_all_evidence_links=8070
+canonical_published_evidence_links=8044
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["iroha_(blue_archive)"]
+
+### Next ranked queue
+
+1. `juliana_(pokemon)` — total=6203, danbooru=2298, gelbooru=3905, e621=0
+2. `rika_(pokemon)` — total=6203, danbooru=2607, gelbooru=3596, e621=0
+3. `octoling_girl` — total=6197, danbooru=2247, gelbooru=3950, e621=0
+4. `diluc_(genshin_impact)` — total=6193, danbooru=2482, gelbooru=3711, e621=0
+5. `glaceon` — total=6193, danbooru=1666, gelbooru=4527, e621=0
+6. `lopunny` — total=6191, danbooru=1478, gelbooru=4713, e621=0
+7. `illustrious_(azur_lane)` — total=6182, danbooru=2730, gelbooru=3452, e621=0
+8. `elysia_(herrscher_of_human:_ego)_(honkai_impact)` — total=6181, danbooru=2067, gelbooru=4114, e621=0
+9. `tennoji_rina` — total=6180, danbooru=1499, gelbooru=4681, e621=0
+10. `eren_yeager` — total=6174, danbooru=1532, gelbooru=4642, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 79 (worker deterministic close)
+
+worker_run_id=00390662e10c40d6b761967269c49aca
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a090c813e7192ec02171b2fd3a91a1b0150d4ff62fa0d1f56775a425009a46af
+source_snapshot_size=870899712
+last_promoted_seed=glaceon.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `juliana_(pokemon)` | 6203 | published | `juliana_pokemon.json` | — |
+| `rika_(pokemon)` | 6203 | deferred | `—` | The local wiki has no appearance description; the only accepted candidates are ring and scar and cannot be tied to Rika's design from the available text. |
+| `octoling_girl` | 6197 | deferred | `—` | The wiki describes gendered eyelash and mask-marking differences, but the only accepted candidate is generic hair; defer until the candidate projection can represent the actual visual traits. |
+| `diluc_(genshin_impact)` | 6193 | deferred | `—` | The local wiki lists roles and appearance post links but no visual description, and this snapshot has zero accepted candidates. |
+| `glaceon` | 6193 | published | `glaceon.json` | — |
+
+review_observations=56
+review_candidates=15
+final_observations=56
+final_candidates=15
+
+### Canonical close metrics
+
+canonical_db_size=870899712
+canonical_db_sha256=3976d7be98460d7793808378e0e11a4d13db9e4fcf5e16959ff0fd04455968cc
+canonical_published_profiles=548
+canonical_published_features=5013
+canonical_all_evidence_links=8073
+canonical_published_evidence_links=8047
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["diluc_(genshin_impact)", "octoling_girl", "rika_(pokemon)"]
+
+### Next ranked queue
+
+1. `lopunny` — total=6191, danbooru=1478, gelbooru=4713, e621=0
+2. `illustrious_(azur_lane)` — total=6182, danbooru=2730, gelbooru=3452, e621=0
+3. `elysia_(herrscher_of_human:_ego)_(honkai_impact)` — total=6181, danbooru=2067, gelbooru=4114, e621=0
+4. `tennoji_rina` — total=6180, danbooru=1499, gelbooru=4681, e621=0
+5. `eren_yeager` — total=6174, danbooru=1532, gelbooru=4642, e621=0
+6. `kisume` — total=6165, danbooru=2549, gelbooru=3616, e621=0
+7. `byleth_(fire_emblem)` — total=6162, danbooru=6162, gelbooru=0, e621=0
+8. `marina_(splatoon)` — total=6162, danbooru=1813, gelbooru=4349, e621=0
+9. `march_7th_(preservation)_(honkai:_star_rail)` — total=6161, danbooru=2750, gelbooru=3411, e621=0
+10. `palutena` — total=6139, danbooru=1619, gelbooru=4520, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 80 (worker deterministic close)
+
+worker_run_id=c855934f692247a59c7624f1fbbc85c2
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3976d7be98460d7793808378e0e11a4d13db9e4fcf5e16959ff0fd04455968cc
+source_snapshot_size=870899712
+last_promoted_seed=tennoji_rina.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `lopunny` | 6191 | published | `lopunny.json` | — |
+| `illustrious_(azur_lane)` | 6182 | published | `illustrious_azur_lane.json` | — |
+| `elysia_(herrscher_of_human:_ego)_(honkai_impact)` | 6181 | published | `elysia_herrscher_human_ego.json` | — |
+| `tennoji_rina` | 6180 | published | `tennoji_rina.json` | — |
+| `eren_yeager` | 6174 | deferred | `—` | The local wiki has no visual appearance description and the prepared candidate snapshot contains zero appearance candidates. |
+
+review_observations=120
+review_candidates=43
+final_observations=120
+final_candidates=43
+
+### Canonical close metrics
+
+canonical_db_size=870903808
+canonical_db_sha256=cb8e32536de70fccccc2b7288ec3a600405957a0e4b7c75e3d971be7ff954384
+canonical_published_profiles=552
+canonical_published_features=5038
+canonical_all_evidence_links=8098
+canonical_published_evidence_links=8072
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["eren_yeager"]
+
+### Next ranked queue
+
+1. `kisume` — total=6165, danbooru=2549, gelbooru=3616, e621=0
+2. `byleth_(fire_emblem)` — total=6162, danbooru=6162, gelbooru=0, e621=0
+3. `marina_(splatoon)` — total=6162, danbooru=1813, gelbooru=4349, e621=0
+4. `march_7th_(preservation)_(honkai:_star_rail)` — total=6161, danbooru=2750, gelbooru=3411, e621=0
+5. `palutena` — total=6139, danbooru=1619, gelbooru=4520, e621=0
+6. `serika_(blue_archive)` — total=6132, danbooru=2655, gelbooru=3477, e621=0
+7. `luigi` — total=6114, danbooru=1453, gelbooru=4661, e621=0
+8. `murano_sayaka` — total=6113, danbooru=695, gelbooru=5418, e621=0
+9. `miura_azusa` — total=6110, danbooru=2168, gelbooru=3942, e621=0
+10. `tamamo_no_mae_(fate/extra)` — total=6108, danbooru=6108, gelbooru=0, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 81 (worker deterministic close)
+
+worker_run_id=ddae5c5f2d464fc99f0d4de1ce8d507a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=cb8e32536de70fccccc2b7288ec3a600405957a0e4b7c75e3d971be7ff954384
+source_snapshot_size=870903808
+last_promoted_seed=palutena.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kisume` | 6165 | deferred | `—` | No visual description in the local source and zero accepted appearance candidates. |
+| `byleth_(fire_emblem)` | 6162 | published | `byleth_fire_emblem.json` | — |
+| `marina_(splatoon)` | 6162 | published | `marina_splatoon.json` | — |
+| `march_7th_(preservation)_(honkai:_star_rail)` | 6161 | published | `march7_preservation.json` | — |
+| `palutena` | 6139 | published | `palutena.json` | — |
+
+review_observations=159
+review_candidates=71
+final_observations=159
+final_candidates=71
+
+### Canonical close metrics
+
+canonical_db_size=870932480
+canonical_db_sha256=d08cc427d9a07e5d5558e92a08855a161dd2e3c7067d97b7b46584f1eb67ee85
+canonical_published_profiles=556
+canonical_published_features=5075
+canonical_all_evidence_links=8135
+canonical_published_evidence_links=8109
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kisume"]
+
+### Next ranked queue
+
+1. `serika_(blue_archive)` — total=6132, danbooru=2655, gelbooru=3477, e621=0
+2. `luigi` — total=6114, danbooru=1453, gelbooru=4661, e621=0
+3. `murano_sayaka` — total=6113, danbooru=695, gelbooru=5418, e621=0
+4. `miura_azusa` — total=6110, danbooru=2168, gelbooru=3942, e621=0
+5. `tamamo_no_mae_(fate/extra)` — total=6108, danbooru=6108, gelbooru=0, e621=0
+6. `anis_(nikke)` — total=6107, danbooru=1735, gelbooru=4372, e621=0
+7. `shirogane_naoto` — total=6099, danbooru=1997, gelbooru=4102, e621=0
+8. `hilda_valentine_goneril` — total=6095, danbooru=2288, gelbooru=3807, e621=0
+9. `hiiragi_tsukasa` — total=6086, danbooru=1767, gelbooru=4319, e621=0
+10. `chouzetsusaikawa_tenshi-chan` — total=6074, danbooru=2252, gelbooru=3822, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 82 (worker deterministic close)
+
+worker_run_id=9b8308504eae407b92f3d3240fecad1e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d08cc427d9a07e5d5558e92a08855a161dd2e3c7067d97b7b46584f1eb67ee85
+source_snapshot_size=870932480
+last_promoted_seed=tamamo_no_mae_fate_extra.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `serika_(blue_archive)` | 6132 | deferred | `—` | Local wikis list character context but give no visual description; the beret candidate is a Beretta weapon-name false positive. |
+| `luigi` | 6114 | published | `luigi.json` | — |
+| `murano_sayaka` | 6113 | published | `murano_sayaka.json` | — |
+| `miura_azusa` | 6110 | deferred | `—` | Local wiki lists game-era appearance references but provides no visual description, and the snapshot has zero accepted appearance candidates. |
+| `tamamo_no_mae_(fate/extra)` | 6108 | published | `tamamo_no_mae_fate_extra.json` | — |
+
+review_observations=414
+review_candidates=150
+final_observations=414
+final_candidates=150
+
+### Canonical close metrics
+
+canonical_db_size=870957056
+canonical_db_sha256=9fdc991b36f65626776d0eb11780d01c3e136b82d5f46f46ddf2cdc02af138cf
+canonical_published_profiles=559
+canonical_published_features=5107
+canonical_all_evidence_links=8198
+canonical_published_evidence_links=8172
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["miura_azusa", "serika_(blue_archive)"]
+
+### Next ranked queue
+
+1. `anis_(nikke)` — total=6107, danbooru=1735, gelbooru=4372, e621=0
+2. `shirogane_naoto` — total=6099, danbooru=1997, gelbooru=4102, e621=0
+3. `hilda_valentine_goneril` — total=6095, danbooru=2288, gelbooru=3807, e621=0
+4. `hiiragi_tsukasa` — total=6086, danbooru=1767, gelbooru=4319, e621=0
+5. `chouzetsusaikawa_tenshi-chan` — total=6074, danbooru=2252, gelbooru=3822, e621=0
+6. `chi-chi_(dragon_ball)` — total=6063, danbooru=1116, gelbooru=4947, e621=0
+7. `herta_(honkai:_star_rail)` — total=6039, danbooru=2388, gelbooru=3651, e621=0
+8. `i-19_(kancolle)` — total=6023, danbooru=2584, gelbooru=3439, e621=0
+9. `don-chan_(usada_pekora)` — total=6017, danbooru=3073, gelbooru=2944, e621=0
+10. `kiyohime_(fate)` — total=6015, danbooru=2831, gelbooru=3184, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 83 (worker deterministic close)
+
+worker_run_id=ff1ea12c7fc14c71b11eb1751f5679da
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=9fdc991b36f65626776d0eb11780d01c3e136b82d5f46f46ddf2cdc02af138cf
+source_snapshot_size=870957056
+last_promoted_seed=hiiragi_tsukasa.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `anis_(nikke)` | 6107 | published | `anis_nikke.json` | — |
+| `shirogane_naoto` | 6099 | published | `shirogane_naoto.json` | — |
+| `hilda_valentine_goneril` | 6095 | published | `hilda_valentine_goneril.json` | — |
+| `hiiragi_tsukasa` | 6086 | published | `hiiragi_tsukasa.json` | — |
+| `chouzetsusaikawa_tenshi-chan` | 6074 | deferred | `—` | The local source only lists costume links and reference-sheet posts, with no visual description and zero accepted appearance candidates. |
+
+review_observations=145
+review_candidates=60
+final_observations=145
+final_candidates=60
+
+### Canonical close metrics
+
+canonical_db_size=870969344
+canonical_db_sha256=c4fdacd5107183ca3a3d9cf123d98875e3e57673186cfa64760d182669cc1363
+canonical_published_profiles=563
+canonical_published_features=5128
+canonical_all_evidence_links=8231
+canonical_published_evidence_links=8205
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["chouzetsusaikawa_tenshi-chan"]
+
+### Next ranked queue
+
+1. `chi-chi_(dragon_ball)` — total=6063, danbooru=1116, gelbooru=4947, e621=0
+2. `herta_(honkai:_star_rail)` — total=6039, danbooru=2388, gelbooru=3651, e621=0
+3. `i-19_(kancolle)` — total=6023, danbooru=2584, gelbooru=3439, e621=0
+4. `don-chan_(usada_pekora)` — total=6017, danbooru=3073, gelbooru=2944, e621=0
+5. `kiyohime_(fate)` — total=6015, danbooru=2831, gelbooru=3184, e621=0
+6. `vegeta` — total=6000, danbooru=1626, gelbooru=4374, e621=0
+7. `arima_kana` — total=5999, danbooru=2399, gelbooru=3600, e621=0
+8. `katyusha_(girls_und_panzer)` — total=5995, danbooru=2671, gelbooru=3324, e621=0
+9. `hiryuu_(kancolle)` — total=5988, danbooru=2380, gelbooru=3608, e621=0
+10. `otomune_kozue` — total=5950, danbooru=722, gelbooru=5228, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 84 (worker deterministic close)
+
+worker_run_id=b674897a1e6a4fd282c6367252793a76
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=c4fdacd5107183ca3a3d9cf123d98875e3e57673186cfa64760d182669cc1363
+source_snapshot_size=870969344
+last_promoted_seed=kiyohime_fate.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `chi-chi_(dragon_ball)` | 6063 | deferred | `—` | The local wikis contain family and personality context but no visual description, and the snapshot has zero accepted appearance candidates. |
+| `herta_(honkai:_star_rail)` | 6039 | published | `herta_honkai_star_rail.json` | — |
+| `i-19_(kancolle)` | 6023 | deferred | `—` | The local wikis describe the swimsuit, hair, and eyes, but this candidate snapshot contains zero accepted appearance features to validate. |
+| `don-chan_(usada_pekora)` | 6017 | deferred | `—` | The local wiki describes Don-chan as a rabbit-like scarf creature, but the snapshot contains zero accepted appearance candidates. |
+| `kiyohime_(fate)` | 6015 | published | `kiyohime_fate.json` | — |
+
+review_observations=57
+review_candidates=23
+final_observations=57
+final_candidates=23
+
+### Canonical close metrics
+
+canonical_db_size=870973440
+canonical_db_sha256=b72d4cf467fbab0607b10729f58ec1bd4307f52fb63aba03f9df8c1fd6bc1ad8
+canonical_published_profiles=565
+canonical_published_features=5142
+canonical_all_evidence_links=8258
+canonical_published_evidence_links=8232
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["chi-chi_(dragon_ball)", "don-chan_(usada_pekora)", "i-19_(kancolle)"]
+
+### Next ranked queue
+
+1. `vegeta` — total=6000, danbooru=1626, gelbooru=4374, e621=0
+2. `arima_kana` — total=5999, danbooru=2399, gelbooru=3600, e621=0
+3. `katyusha_(girls_und_panzer)` — total=5995, danbooru=2671, gelbooru=3324, e621=0
+4. `hiryuu_(kancolle)` — total=5988, danbooru=2380, gelbooru=3608, e621=0
+5. `otomune_kozue` — total=5950, danbooru=722, gelbooru=5228, e621=0
+6. `kokona_(blue_archive)` — total=5945, danbooru=2342, gelbooru=3603, e621=0
+7. `umbreon` — total=5943, danbooru=1441, gelbooru=4502, e621=0
+8. `mostima_(arknights)` — total=5938, danbooru=2617, gelbooru=3321, e621=0
+9. `curren_chan_(umamusume)` — total=5935, danbooru=2166, gelbooru=3769, e621=0
+10. `yamato_(one_piece)` — total=5934, danbooru=1497, gelbooru=4437, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 85 (worker deterministic close)
+
+worker_run_id=d9da217a990149fc9c07e143b5e5ec54
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b72d4cf467fbab0607b10729f58ec1bd4307f52fb63aba03f9df8c1fd6bc1ad8
+source_snapshot_size=870973440
+last_promoted_seed=otomune_kozue.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `vegeta` | 6000 | deferred | `—` | The local wikis provide no visual appearance description; the geta candidate is a substring false positive from the character name, with no useful accepted trait. |
+| `arima_kana` | 5999 | published | `arima_kana.json` | — |
+| `katyusha_(girls_und_panzer)` | 5995 | deferred | `—` | The local wiki gives character context and stature but no visual-design description; the snapshot has zero accepted appearance candidates. |
+| `hiryuu_(kancolle)` | 5988 | published | `hiryuu_kancolle.json` | — |
+| `otomune_kozue` | 5950 | published | `otomune_kozue.json` | — |
+
+review_observations=268
+review_candidates=79
+final_observations=268
+final_candidates=79
+
+### Canonical close metrics
+
+canonical_db_size=870989824
+canonical_db_sha256=78419b274e258dc6769d29743b57d449d42827b92b08312047a78ec3a91e8e3c
+canonical_published_profiles=568
+canonical_published_features=5161
+canonical_all_evidence_links=8294
+canonical_published_evidence_links=8268
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["katyusha_(girls_und_panzer)", "vegeta"]
+
+### Next ranked queue
+
+1. `kokona_(blue_archive)` — total=5945, danbooru=2342, gelbooru=3603, e621=0
+2. `umbreon` — total=5943, danbooru=1441, gelbooru=4502, e621=0
+3. `mostima_(arknights)` — total=5938, danbooru=2617, gelbooru=3321, e621=0
+4. `curren_chan_(umamusume)` — total=5935, danbooru=2166, gelbooru=3769, e621=0
+5. `yamato_(one_piece)` — total=5934, danbooru=1497, gelbooru=4437, e621=0
+6. `qiqi_(genshin_impact)` — total=5931, danbooru=2661, gelbooru=3270, e621=0
+7. `hibiki_(blue_archive)` — total=5919, danbooru=2492, gelbooru=3427, e621=0
+8. `azusa_(blue_archive)` — total=5907, danbooru=2535, gelbooru=3372, e621=0
+9. `kirito` — total=5906, danbooru=1960, gelbooru=3946, e621=0
+10. `higashiyama_kobeni` — total=5905, danbooru=2277, gelbooru=3628, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 86 (worker deterministic close)
+
+worker_run_id=83fa02ee2fb14aa5bb4c9cad8e6a672a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=78419b274e258dc6769d29743b57d449d42827b92b08312047a78ec3a91e8e3c
+source_snapshot_size=870989824
+last_promoted_seed=yamato_one_piece.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kokona_(blue_archive)` | 5945 | deferred | `—` | The local wikis provide character and weapon context plus a reference link, but no visual description or accepted appearance candidates. |
+| `umbreon` | 5943 | published | `umbreon.json` | — |
+| `mostima_(arknights)` | 5938 | published | `mostima_arknights.json` | — |
+| `curren_chan_(umamusume)` | 5935 | published | `curren_chan_umamusume.json` | — |
+| `yamato_(one_piece)` | 5934 | published | `yamato_one_piece.json` | — |
+
+review_observations=68
+review_candidates=17
+final_observations=68
+final_candidates=17
+
+### Canonical close metrics
+
+canonical_db_size=871002112
+canonical_db_sha256=0f05637b5287a7e0fbbed1592192a4fa7b852c972dd5f8b2d81761f363659884
+canonical_published_profiles=572
+canonical_published_features=5171
+canonical_all_evidence_links=8306
+canonical_published_evidence_links=8280
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kokona_(blue_archive)"]
+
+### Next ranked queue
+
+1. `qiqi_(genshin_impact)` — total=5931, danbooru=2661, gelbooru=3270, e621=0
+2. `hibiki_(blue_archive)` — total=5919, danbooru=2492, gelbooru=3427, e621=0
+3. `azusa_(blue_archive)` — total=5907, danbooru=2535, gelbooru=3372, e621=0
+4. `kirito` — total=5906, danbooru=1960, gelbooru=3946, e621=0
+5. `higashiyama_kobeni` — total=5905, danbooru=2277, gelbooru=3628, e621=0
+6. `kurosaki_ichigo` — total=5900, danbooru=1254, gelbooru=4646, e621=0
+7. `tsukishiro_yanagi` — total=5900, danbooru=2428, gelbooru=3472, e621=0
+8. `star_sapphire` — total=5898, danbooru=2466, gelbooru=3432, e621=0
+9. `lucy_heartfilia` — total=5894, danbooru=873, gelbooru=5021, e621=0
+10. `gojo_satoru` — total=5893, danbooru=0, gelbooru=5893, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 87 (worker deterministic close)
+
+worker_run_id=8882b81faeab457080afaa305e0ed6f3
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=0f05637b5287a7e0fbbed1592192a4fa7b852c972dd5f8b2d81761f363659884
+source_snapshot_size=871002112
+last_promoted_seed=kirito.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `qiqi_(genshin_impact)` | 5931 | published | `qiqi_genshin_impact.json` | Local wiki description supports the petite build; named outfits remain separate. |
+| `hibiki_(blue_archive)` | 5919 | published | `hibiki_blue_archive.json` | Gelbooru wiki identifies the default appearance and 60mm ANTOS mortar; alternate Cheer Squad look remains separate. |
+| `azusa_(blue_archive)` | 5907 | published | `azusa_blue_archive.json` | Both local wikis describe the default Make-Up Work Club look; published only supported candidates and omitted conflicting neckwear. |
+| `kirito` | 5906 | published | `kirito.json` | Both local wikis describe short black hair and black eyes for the real-life/Aincrad appearance; ALO and GGO remain separate. |
+| `higashiyama_kobeni` | 5905 | deferred | `—` | Local wiki pages contain no visual description and the candidate snapshot has zero accepted appearance traits. |
+
+review_observations=152
+review_candidates=59
+final_observations=153
+final_candidates=59
+
+### Canonical close metrics
+
+canonical_db_size=871026688
+canonical_db_sha256=2fc059c907b9d85a118b057810ceed4b0767f644b25a37e18428fe4284881420
+canonical_published_profiles=576
+canonical_published_features=5203
+canonical_all_evidence_links=8369
+canonical_published_evidence_links=8343
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["higashiyama_kobeni"]
+
+### Next ranked queue
+
+1. `kurosaki_ichigo` — total=5900, danbooru=1254, gelbooru=4646, e621=0
+2. `tsukishiro_yanagi` — total=5900, danbooru=2428, gelbooru=3472, e621=0
+3. `star_sapphire` — total=5898, danbooru=2466, gelbooru=3432, e621=0
+4. `lucy_heartfilia` — total=5894, danbooru=873, gelbooru=5021, e621=0
+5. `gojo_satoru` — total=5893, danbooru=0, gelbooru=5893, e621=0
+6. `faust_(project_moon)` — total=5881, danbooru=1915, gelbooru=3966, e621=0
+7. `kanroji_mitsuri` — total=5870, danbooru=1932, gelbooru=3938, e621=0
+8. `koshimizu_sachiko` — total=5870, danbooru=2385, gelbooru=3485, e621=0
+9. `zhu_yuan` — total=5870, danbooru=2282, gelbooru=3588, e621=0
+10. `wakamo_(blue_archive)` — total=5869, danbooru=2308, gelbooru=3561, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 88 (worker deterministic close)
+
+worker_run_id=68cd96c0ef634322a57a54cf87987590
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2fc059c907b9d85a118b057810ceed4b0767f644b25a37e18428fe4284881420
+source_snapshot_size=871026688
+last_promoted_seed=gojo_satoru.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kurosaki_ichigo` | 5900 | deferred | `—` | The base appearance has no accepted candidates. The only variant candidate is ring, a substring match from during episode 304; the Halloween page only names the Frankenstein costume. |
+| `tsukishiro_yanagi` | 5900 | published | `tsukishiro_yanagi.json` | Danbooru wiki supports pink hair, pink eyes, glasses, and her naginata; the cat depiction remains separate. |
+| `star_sapphire` | 5898 | deferred | `—` | Local wikis identify her Touhou role and star representation, list a profile post, and provide zero accepted appearance candidates. |
+| `lucy_heartfilia` | 5894 | deferred | `—` | The accepted candidates are substring false positives: tail from Fairy Tail, ring from during, and scar from Scarlet. Blonde hair is stated in Gelbooru text but has no accepted candidate. |
+| `gojo_satoru` | 5893 | published | `gojo_satoru.json` | Both local wikis support white hair, blue eyes, and the usual black blindfold. |
+
+review_observations=33
+review_candidates=14
+final_observations=33
+final_candidates=14
+
+### Canonical close metrics
+
+canonical_db_size=871026688
+canonical_db_sha256=f24967e42231fe4221386cf1f2b1bbe6fbc8ac1defcb9d51927803f7de3c5c76
+canonical_published_profiles=578
+canonical_published_features=5210
+canonical_all_evidence_links=8379
+canonical_published_evidence_links=8353
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kurosaki_ichigo", "lucy_heartfilia", "star_sapphire"]
+
+### Next ranked queue
+
+1. `faust_(project_moon)` — total=5881, danbooru=1915, gelbooru=3966, e621=0
+2. `kanroji_mitsuri` — total=5870, danbooru=1932, gelbooru=3938, e621=0
+3. `koshimizu_sachiko` — total=5870, danbooru=2385, gelbooru=3485, e621=0
+4. `zhu_yuan` — total=5870, danbooru=2282, gelbooru=3588, e621=0
+5. `wakamo_(blue_archive)` — total=5869, danbooru=2308, gelbooru=3561, e621=0
+6. `kousaka_kirino` — total=5857, danbooru=2048, gelbooru=3809, e621=0
+7. `fushiguro_megumi` — total=5852, danbooru=1498, gelbooru=4354, e621=0
+8. `goku` — total=5844, danbooru=0, gelbooru=5844, e621=0
+9. `kuujou_joutarou` — total=5831, danbooru=0, gelbooru=5831, e621=0
+10. `alhaitham_(genshin_impact)` — total=5821, danbooru=2354, gelbooru=3467, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 89 (worker deterministic close)
+
+worker_run_id=1b4ddc3a8a9e49af939bd9e07974c409
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=f24967e42231fe4221386cf1f2b1bbe6fbc8ac1defcb9d51927803f7de3c5c76
+source_snapshot_size=871026688
+last_promoted_seed=wakamo_blue_archive.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `faust_(project_moon)` | 5881 | published | `faust_project_moon.json` | Both local wikis describe the base identity; the white-shirt candidate is excluded because the source says she wears a turtleneck instead. |
+| `kanroji_mitsuri` | 5870 | published | `kanroji_mitsuri.json` | Both local wikis describe pink-to-green gradient hair and two moles under the eyes. |
+| `koshimizu_sachiko` | 5870 | deferred | `—` | The only accepted candidate is tagged as the Idolmaster Cinderella Girls franchise under species; local wikis provide no usable visual features. |
+| `zhu_yuan` | 5870 | published | `zhu_yuan.json` | Danbooru appearance wiki supports the profile-art police uniform features; the substring-derived tail candidate is excluded. |
+| `wakamo_(blue_archive)` | 5869 | published | `wakamo_blue_archive.json` | Danbooru appearance wiki describes the default look and distinguishes yellow eyes from the red glow behind the fox mask. |
+
+review_observations=121
+review_candidates=75
+final_observations=121
+final_candidates=75
+
+### Canonical close metrics
+
+canonical_db_size=871063552
+canonical_db_sha256=83203c824620c491a3540f2c5ac530e2ec82f2b7d488efa10d040f7064f51e29
+canonical_published_profiles=582
+canonical_published_features=5258
+canonical_all_evidence_links=8443
+canonical_published_evidence_links=8417
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["koshimizu_sachiko"]
+
+### Next ranked queue
+
+1. `kousaka_kirino` — total=5857, danbooru=2048, gelbooru=3809, e621=0
+2. `fushiguro_megumi` — total=5852, danbooru=1498, gelbooru=4354, e621=0
+3. `goku` — total=5844, danbooru=0, gelbooru=5844, e621=0
+4. `kuujou_joutarou` — total=5831, danbooru=0, gelbooru=5831, e621=0
+5. `alhaitham_(genshin_impact)` — total=5821, danbooru=2354, gelbooru=3467, e621=0
+6. `z3_max_schultz_(kancolle)` — total=5818, danbooru=2600, gelbooru=3218, e621=0
+7. `lyn_(fire_emblem)` — total=5815, danbooru=2063, gelbooru=3752, e621=0
+8. `mydei_(honkai:_star_rail)` — total=5798, danbooru=0, gelbooru=5798, e621=0
+9. `hanako_(swimsuit)_(blue_archive)` — total=5796, danbooru=2609, gelbooru=3187, e621=0
+10. `makinami_mari_illustrious` — total=5783, danbooru=2093, gelbooru=3690, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 90 (worker deterministic close)
+
+worker_run_id=058c43420d3747398a85599db45ab20d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=83203c824620c491a3540f2c5ac530e2ec82f2b7d488efa10d040f7064f51e29
+source_snapshot_size=871063552
+last_promoted_seed=alhaitham_genshin_impact.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kousaka_kirino` | 5857 | published | `kousaka_kirino.json` | Gelbooru wiki describes a noticeable fang; hair has prose support but no accepted candidate. |
+| `fushiguro_megumi` | 5852 | deferred | `—` | The local wiki pages contain character lore but no visual description, and the candidate snapshot has zero accepted appearance traits. |
+| `goku` | 5844 | deferred | `—` | Gelbooru has broad appearance prose, but the candidate snapshot provides zero accepted appearance traits to validate. |
+| `kuujou_joutarou` | 5831 | deferred | `—` | Gelbooru mentions his coat and hat, but the candidate snapshot provides zero accepted appearance traits. |
+| `alhaitham_(genshin_impact)` | 5821 | published | `alhaitham_genshin_impact.json` | Danbooru wiki supports 15 accepted default-look features; misclassified cape and substring-derived ring candidates are omitted. |
+
+review_observations=33
+review_candidates=24
+final_observations=33
+final_candidates=24
+
+### Canonical close metrics
+
+canonical_db_size=871075840
+canonical_db_sha256=531069534209035bbae32b32358bbb8407938bd3667a3cbec52a8d5264309f5a
+canonical_published_profiles=584
+canonical_published_features=5274
+canonical_all_evidence_links=8459
+canonical_published_evidence_links=8433
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["fushiguro_megumi", "goku", "kuujou_joutarou"]
+
+### Next ranked queue
+
+1. `z3_max_schultz_(kancolle)` — total=5818, danbooru=2600, gelbooru=3218, e621=0
+2. `lyn_(fire_emblem)` — total=5815, danbooru=2063, gelbooru=3752, e621=0
+3. `mydei_(honkai:_star_rail)` — total=5798, danbooru=0, gelbooru=5798, e621=0
+4. `hanako_(swimsuit)_(blue_archive)` — total=5796, danbooru=2609, gelbooru=3187, e621=0
+5. `makinami_mari_illustrious` — total=5783, danbooru=2093, gelbooru=3690, e621=0
+6. `nian_(arknights)` — total=5782, danbooru=2610, gelbooru=3172, e621=0
+7. `kirima_syaro` — total=5775, danbooru=2410, gelbooru=3365, e621=0
+8. `seele_vollerei` — total=5775, danbooru=2431, gelbooru=3344, e621=0
+9. `tomoe_gozen_(fate)` — total=5772, danbooru=2660, gelbooru=3112, e621=0
+10. `kiso_(kancolle)` — total=5750, danbooru=1970, gelbooru=3780, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 91 (worker deterministic close)
+
+worker_run_id=8702c6be550e4889af348036d75469f3
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=531069534209035bbae32b32358bbb8407938bd3667a3cbec52a8d5264309f5a
+source_snapshot_size=871075840
+last_promoted_seed=hanako_swimsuit_blue_archive.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `z3_max_schultz_(kancolle)` | 5818 | published | `z3_max_schultz_kancolle.json` | Both local wikis describe the base Kantai Collection design; summer bikini details remain separate and the ring candidate is a substring false positive. |
+| `lyn_(fire_emblem)` | 5815 | published | `lyn_fire_emblem.json` | Danbooru and Gelbooru wiki passages agree on green eyes, very long green hair, and a ponytail. |
+| `mydei_(honkai:_star_rail)` | 5798 | published | `mydei_honkai_star_rail.json` | Both local wikis support the default hair, eyes, and boots; candidate cape and armor facets are omitted because their facets are misclassified. |
+| `hanako_(swimsuit)_(blue_archive)` | 5796 | published | `hanako_swimsuit_blue_archive.json` | Danbooru appearance page describes this named swimsuit costume; only explicit accepted traits are included. |
+| `makinami_mari_illustrious` | 5783 | deferred | `—` | Local wikis contain character and Evangelion unit lore but no visual description; the candidate snapshot has zero accepted appearance traits. |
+
+review_observations=103
+review_candidates=44
+final_observations=103
+final_candidates=44
+
+### Canonical close metrics
+
+canonical_db_size=871096320
+canonical_db_sha256=8c15214be0ec0eb59fa47c429286555dff4c5d5f6caa4205624329d11505037c
+canonical_published_profiles=588
+canonical_published_features=5293
+canonical_all_evidence_links=8492
+canonical_published_evidence_links=8466
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["makinami_mari_illustrious"]
+
+### Next ranked queue
+
+1. `nian_(arknights)` — total=5782, danbooru=2610, gelbooru=3172, e621=0
+2. `kirima_syaro` — total=5775, danbooru=2410, gelbooru=3365, e621=0
+3. `seele_vollerei` — total=5775, danbooru=2431, gelbooru=3344, e621=0
+4. `tomoe_gozen_(fate)` — total=5772, danbooru=2660, gelbooru=3112, e621=0
+5. `kiso_(kancolle)` — total=5750, danbooru=1970, gelbooru=3780, e621=0
+6. `elysia_(miss_pink_elf)_(honkai_impact)` — total=5737, danbooru=2152, gelbooru=3585, e621=0
+7. `kagari_atsuko` — total=5737, danbooru=2051, gelbooru=3686, e621=0
+8. `seaport_princess` — total=5735, danbooru=2404, gelbooru=3331, e621=0
+9. `charizard` — total=5722, danbooru=1304, gelbooru=4418, e621=0
+10. `atlanta_(kancolle)` — total=5717, danbooru=2744, gelbooru=2973, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 92 (worker deterministic close)
+
+worker_run_id=5bc3a4d2fa1645dbb7012e7be7217d71
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=8c15214be0ec0eb59fa47c429286555dff4c5d5f6caa4205624329d11505037c
+source_snapshot_size=871096320
+last_promoted_seed=kiso_kancolle.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `nian_(arknights)` | 5782 | published | `nian_arknights.json` | Both local wikis describe the default Arknights appearance with consistent physical and outfit details. |
+| `kirima_syaro` | 5775 | published | `kirima_syaro.json` | Both local wikis agree on short wavy blonde hair and blunt bangs; eye colors are documented as alternatives across depictions. |
+| `seele_vollerei` | 5775 | published | `seele_vollerei.json` | Both local wikis support the blue-eyed, black-and-blue two-tone base look; named forms remain separate. |
+| `tomoe_gozen_(fate)` | 5772 | published | `tomoe_gozen_fate.json` | Both local wikis describe the ascension-specific horns, hair variants, kimono outfit, and weapons. |
+| `kiso_(kancolle)` | 5750 | published | `kiso_kancolle.json` | Both local wikis describe Kiso base serafuku, hair alternatives, eyepatch, hat, pauldron, and conditional damaged-eye appearance. |
+
+review_observations=240
+review_candidates=94
+final_observations=241
+final_candidates=95
+
+### Canonical close metrics
+
+canonical_db_size=871124992
+canonical_db_sha256=deb981c55f2efedc440823e0835a6958f16f1d7ad688d093c8957827d2b7016b
+canonical_published_profiles=593
+canonical_published_features=5341
+canonical_all_evidence_links=8588
+canonical_published_evidence_links=8562
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `elysia_(miss_pink_elf)_(honkai_impact)` — total=5737, danbooru=2152, gelbooru=3585, e621=0
+2. `kagari_atsuko` — total=5737, danbooru=2051, gelbooru=3686, e621=0
+3. `seaport_princess` — total=5735, danbooru=2404, gelbooru=3331, e621=0
+4. `charizard` — total=5722, danbooru=1304, gelbooru=4418, e621=0
+5. `atlanta_(kancolle)` — total=5717, danbooru=2744, gelbooru=2973, e621=0
+6. `natsuki_subaru` — total=5714, danbooru=1543, gelbooru=4171, e621=0
+7. `leon_s._kennedy` — total=5704, danbooru=1002, gelbooru=4702, e621=0
+8. `osawa_rurino` — total=5700, danbooru=571, gelbooru=5129, e621=0
+9. `maekawa_miku` — total=5692, danbooru=2548, gelbooru=3144, e621=0
+10. `kyon` — total=5686, danbooru=1377, gelbooru=4309, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 93 (worker deterministic close)
+
+worker_run_id=eb3a99b3eb254ba7b99ed5b688ceb759
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=deb981c55f2efedc440823e0835a6958f16f1d7ad688d093c8957827d2b7016b
+source_snapshot_size=871124992
+last_promoted_seed=atlanta_kancolle.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `elysia_(miss_pink_elf)_(honkai_impact)` | 5737 | published | `elysia_miss_pink_elf_honkai_impact.json` | Both local wikis describe the default Miss Pink Elf outfit; unsupported strapless-top and shrug details are omitted. |
+| `kagari_atsuko` | 5737 | deferred | `—` | The only candidates are hat from the substring in that and ring from considering; the local wikis do not describe these as appearance traits. |
+| `seaport_princess` | 5735 | published | `seaport_princess.json` | Local visual descriptions support white hair, red eyes, one horn, and a short ribbed dress; the ring candidate comes from during. |
+| `charizard` | 5722 | published | `charizard.json` | Danbooru and e621 wikis support horns, wings, a flame-tipped tail, and visible fangs for the canon feral form. |
+| `atlanta_(kancolle)` | 5717 | published | `atlanta_kancolle.json` | Both local wikis provide a detailed, consistent visual description; the ring candidate is unrelated prose and omitted. |
+
+review_observations=140
+review_candidates=55
+final_observations=142
+final_candidates=55
+
+### Canonical close metrics
+
+canonical_db_size=871161856
+canonical_db_sha256=effabab97d0febad91ad7d648447ec51d0113af2e0ae6a55ff59cd549ff3aea9
+canonical_published_profiles=597
+canonical_published_features=5377
+canonical_all_evidence_links=8659
+canonical_published_evidence_links=8633
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kagari_atsuko"]
+
+### Next ranked queue
+
+1. `natsuki_subaru` — total=5714, danbooru=1543, gelbooru=4171, e621=0
+2. `leon_s._kennedy` — total=5704, danbooru=1002, gelbooru=4702, e621=0
+3. `osawa_rurino` — total=5700, danbooru=571, gelbooru=5129, e621=0
+4. `maekawa_miku` — total=5692, danbooru=2548, gelbooru=3144, e621=0
+5. `kyon` — total=5686, danbooru=1377, gelbooru=4309, e621=0
+6. `senjougahara_hitagi` — total=5677, danbooru=2176, gelbooru=3501, e621=0
+7. `hanekawa_tsubasa` — total=5675, danbooru=2067, gelbooru=3608, e621=0
+8. `lunasa_prismriver` — total=5669, danbooru=2126, gelbooru=3543, e621=0
+9. `yoru_(chainsaw_man)` — total=5665, danbooru=2216, gelbooru=3449, e621=0
+10. `kikyou_(blue_archive)` — total=5641, danbooru=1955, gelbooru=3686, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 94 (worker deterministic close)
+
+worker_run_id=2f10c723fb8d4f9bac6e6db478975782
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=effabab97d0febad91ad7d648447ec51d0113af2e0ae6a55ff59cd549ff3aea9
+source_snapshot_size=871161856
+last_promoted_seed=maekawa_miku.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `natsuki_subaru` | 5714 | published | `natsuki_subaru.json` | Both local wikis describe the same everyday tracksuit look; alternate-universe versions remain separate. |
+| `leon_s._kennedy` | 5704 | published | `leon_s_kennedy.json` | The profile captures the Resident Evil 2 R.P.D. look and keeps Resident Evil 4 and 6 outfits separate. |
+| `osawa_rurino` | 5700 | published | `osawa_rurino.json` | Both local wikis support her gradient hair, eyes, bangs, twintails, flowers, and fang; the wedding ring is marked as a third-year feature. |
+| `maekawa_miku` | 5692 | published | `maekawa_miku.json` | Both local wikis explicitly describe her wearing cat ears and a cat tail with her costume. |
+| `kyon` | 5686 | deferred | `—` | Local wikis provide character lore and a profile post reference but no visual description; the candidate snapshot has zero accepted traits. |
+
+review_observations=219
+review_candidates=77
+final_observations=219
+final_candidates=77
+
+### Canonical close metrics
+
+canonical_db_size=871194624
+canonical_db_sha256=94f92d453d76cfdbd927ff6baead29a1010fa8980d7051f0e40817cf67e8fc78
+canonical_published_profiles=601
+canonical_published_features=5413
+canonical_all_evidence_links=8729
+canonical_published_evidence_links=8703
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kyon"]
+
+### Next ranked queue
+
+1. `senjougahara_hitagi` — total=5677, danbooru=2176, gelbooru=3501, e621=0
+2. `hanekawa_tsubasa` — total=5675, danbooru=2067, gelbooru=3608, e621=0
+3. `lunasa_prismriver` — total=5669, danbooru=2126, gelbooru=3543, e621=0
+4. `yoru_(chainsaw_man)` — total=5665, danbooru=2216, gelbooru=3449, e621=0
+5. `kikyou_(blue_archive)` — total=5641, danbooru=1955, gelbooru=3686, e621=0
+6. `z1_leberecht_maass_(kancolle)` — total=5632, danbooru=2450, gelbooru=3182, e621=0
+7. `son_gohan` — total=5630, danbooru=1294, gelbooru=4336, e621=0
+8. `yukine_chris` — total=5626, danbooru=2296, gelbooru=3330, e621=0
+9. `rider` — total=5614, danbooru=0, gelbooru=5614, e621=0
+10. `asakura_toru` — total=5602, danbooru=2351, gelbooru=3251, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 95 (worker deterministic close)
+
+worker_run_id=4c3495ccbe7f4da38604958b32c28b66
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=94f92d453d76cfdbd927ff6baead29a1010fa8980d7051f0e40817cf67e8fc78
+source_snapshot_size=871194624
+last_promoted_seed=yoru_chainsaw_man.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `senjougahara_hitagi` | 5677 | published | `senjougahara_hitagi.json` | Both local wikis support her purple hair, Naoetsu uniform, and its clothing details; the bowtie or necktie ambiguity is retained in the feature value. |
+| `hanekawa_tsubasa` | 5675 | published | `hanekawa_tsubasa.json` | Both local wikis support her usual black hair, purple eyes, glasses, and twin braids; Black Hanekawa is kept as a distinct appearance. |
+| `lunasa_prismriver` | 5669 | deferred | `—` | The only appearance candidate is flower, a false positive from the game title Phantasmagoria of Flower View; the local descriptions provide no outfit or physical traits. |
+| `yoru_(chainsaw_man)` | 5665 | published | `yoru_chainsaw_man.json` | Danbooru and Gelbooru wikis both identify the facial scars and ringed eyes that distinguish Yoru while she possesses Asa. |
+| `kikyou_(blue_archive)` | 5641 | deferred | `—` | There are zero accepted appearance candidates. The local wiki links default and swimsuit posts but contains no visual description; rifle is equipment rather than an appearance trait. |
+
+review_observations=82
+review_candidates=33
+final_observations=82
+final_candidates=33
+
+### Canonical close metrics
+
+canonical_db_size=871211008
+canonical_db_sha256=54f16311467f1898290a9811eb9101301c73f0ede2b547dd29b372d6c1e99f17
+canonical_published_profiles=604
+canonical_published_features=5428
+canonical_all_evidence_links=8758
+canonical_published_evidence_links=8732
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kikyou_(blue_archive)", "lunasa_prismriver"]
+
+### Next ranked queue
+
+1. `z1_leberecht_maass_(kancolle)` — total=5632, danbooru=2450, gelbooru=3182, e621=0
+2. `son_gohan` — total=5630, danbooru=1294, gelbooru=4336, e621=0
+3. `yukine_chris` — total=5626, danbooru=2296, gelbooru=3330, e621=0
+4. `rider` — total=5614, danbooru=0, gelbooru=5614, e621=0
+5. `asakura_toru` — total=5602, danbooru=2351, gelbooru=3251, e621=0
+6. `komi_shouko` — total=5594, danbooru=1846, gelbooru=3748, e621=0
+7. `admire_vega_(umamusume)` — total=5584, danbooru=2324, gelbooru=3260, e621=0
+8. `citlali_(genshin_impact)` — total=5559, danbooru=2054, gelbooru=3505, e621=0
+9. `melusine_(fate)` — total=5542, danbooru=2261, gelbooru=3281, e621=0
+10. `mika_(girls_und_panzer)` — total=5539, danbooru=2480, gelbooru=3059, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 96 (worker deterministic close)
+
+worker_run_id=edee66f602b747d0aba9f5d4ffbee25a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=54f16311467f1898290a9811eb9101301c73f0ede2b547dd29b372d6c1e99f17
+source_snapshot_size=871211008
+last_promoted_seed=asakura_toru.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `z1_leberecht_maass_(kancolle)` | 5632 | published | `z1_leberecht_maass_kancolle.json` | Both local wikis describe the default in-game sailor uniform and agree on her hair, eyes, hat, and dress; summer outfits remain separate. |
+| `son_gohan` | 5630 | deferred | `—` | The local pages contain biographical lore and a list of alternate forms but no visual description for the base character; the candidate snapshot has zero accepted appearance traits. |
+| `yukine_chris` | 5626 | deferred | `—` | The Gelbooru page gives biographical details but no appearance description; its sole ring candidate comes from the phrase during the epilogue. |
+| `rider` | 5614 | published | `rider_fate_stay_night.json` | The Gelbooru page identifies the Fate/Stay Night and Fate/Hollow Ataraxia Rider and supports the purple hair and eyes, dress, boots, gloves, collar, and alternative eye coverings. |
+| `asakura_toru` | 5602 | published | `asakura_toru.json` | Both local wikis agree on Toru's school uniform, gradient hair, eyes, earrings, and outfit details; the pen inside the breast pocket is kept as context. |
+
+review_observations=128
+review_candidates=58
+final_observations=128
+final_candidates=58
+
+### Canonical close metrics
+
+canonical_db_size=871235584
+canonical_db_sha256=fc50d120a904c01f880fc1c1137dbc0338075a1e1a728f5bf9567fbfe94fd910
+canonical_published_profiles=607
+canonical_published_features=5458
+canonical_all_evidence_links=8809
+canonical_published_evidence_links=8783
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["son_gohan", "yukine_chris"]
+
+### Next ranked queue
+
+1. `komi_shouko` — total=5594, danbooru=1846, gelbooru=3748, e621=0
+2. `admire_vega_(umamusume)` — total=5584, danbooru=2324, gelbooru=3260, e621=0
+3. `citlali_(genshin_impact)` — total=5559, danbooru=2054, gelbooru=3505, e621=0
+4. `melusine_(fate)` — total=5542, danbooru=2261, gelbooru=3281, e621=0
+5. `mika_(girls_und_panzer)` — total=5539, danbooru=2480, gelbooru=3059, e621=0
+6. `female_rover_(wuthering_waves)` — total=5535, danbooru=1314, gelbooru=4221, e621=0
+7. `houjou_satoko` — total=5535, danbooru=1948, gelbooru=3587, e621=0
+8. `basil_(faraway)_(omori)` — total=5533, danbooru=774, gelbooru=4759, e621=0
+9. `momose_ginko` — total=5530, danbooru=337, gelbooru=5193, e621=0
+10. `kugisaki_nobara` — total=5527, danbooru=1632, gelbooru=3895, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 97 (worker deterministic close)
+
+worker_run_id=102c45697bd549a9b914ee77f37f4e91
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=fc50d120a904c01f880fc1c1137dbc0338075a1e1a728f5bf9567fbfe94fd910
+source_snapshot_size=871235584
+last_promoted_seed=citlali_genshin_impact.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `komi_shouko` | 5594 | published | `komi_shouko.json` | The Danbooru wiki describes Komi's school uniform, hair, eyes, bangs, and footwear in detail; the black/purple hair wording is preserved. |
+| `admire_vega_(umamusume)` | 5584 | published | `admire_vega_umamusume.json` | Both local wikis list Tracen School Uniform as her base appearance; the source does not provide further clothing or physical details. |
+| `citlali_(genshin_impact)` | 5559 | published | `citlali_genshin_impact.json` | The Danbooru wiki provides a detailed default design description for Citlali, with 13 accepted visual features. |
+| `melusine_(fate)` | 5542 | deferred | `—` | The sole candidate belt is a false positive from the term Lostbelt; local pages list ascensions and costumes but provide no physical appearance details. |
+| `mika_(girls_und_panzer)` | 5539 | deferred | `—` | The wiki says Mika loves tulip hats but does not state that she wears one as part of her appearance; there are no other accepted visual traits. |
+
+review_observations=76
+review_candidates=50
+final_observations=76
+final_candidates=50
+
+### Canonical close metrics
+
+canonical_db_size=871260160
+canonical_db_sha256=32a6a50401a4d4b7096d42ef2e05b2acd50d95f98ead5afc05725f1df2707bb6
+canonical_published_profiles=610
+canonical_published_features=5486
+canonical_all_evidence_links=8838
+canonical_published_evidence_links=8812
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["melusine_(fate)", "mika_(girls_und_panzer)"]
+
+### Next ranked queue
+
+1. `female_rover_(wuthering_waves)` — total=5535, danbooru=1314, gelbooru=4221, e621=0
+2. `houjou_satoko` — total=5535, danbooru=1948, gelbooru=3587, e621=0
+3. `basil_(faraway)_(omori)` — total=5533, danbooru=774, gelbooru=4759, e621=0
+4. `momose_ginko` — total=5530, danbooru=337, gelbooru=5193, e621=0
+5. `kugisaki_nobara` — total=5527, danbooru=1632, gelbooru=3895, e621=0
+6. `kal&#039;tsit_(arknights)` — total=5521, danbooru=0, gelbooru=5521, e621=0
+7. `hagiwara_yukiho` — total=5518, danbooru=1824, gelbooru=3694, e621=0
+8. `nakasu_kasumi` — total=5511, danbooru=1269, gelbooru=4242, e621=0
+9. `rias_gremory` — total=5508, danbooru=1243, gelbooru=4265, e621=0
+10. `piplup` — total=5492, danbooru=1611, gelbooru=3881, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 98 (worker deterministic close)
+
+worker_run_id=e99d33fe0f7a4d07b07418af4ddd24f7
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=32a6a50401a4d4b7096d42ef2e05b2acd50d95f98ead5afc05725f1df2707bb6
+source_snapshot_size=871260160
+last_promoted_seed=momose_ginko.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `female_rover_(wuthering_waves)` | 5535 | published | `female_rover_wuthering_waves.json` | Both local wikis place Rover's Tacet Mark on her right hand; the appearance snapshot provides no further accepted visual traits. |
+| `houjou_satoko` | 5535 | published | `houjou_satoko.json` | Both local wikis describe her school uniform and casual clothes; this seed captures the school look and records her eye-color variations. |
+| `basil_(faraway)_(omori)` | 5533 | published | `basil_faraway_omori.json` | Both local wikis agree on Basil's Faraway Town hair, flower, collared shirt, and green vest; alternate age and outfits stay separate. |
+| `momose_ginko` | 5530 | published | `momose_ginko.json` | Both local wikis support Ginko's green eyes, greenish-black hair, left-side flower ornaments, school uniform, and black pantyhose; named costumes remain separate. |
+| `kugisaki_nobara` | 5527 | deferred | `—` | Gelbooru provides a brief short-hair description, but the candidate snapshot contains zero accepted visual rows, so the strict publisher cannot record it as a structured feature. |
+
+review_observations=225
+review_candidates=66
+final_observations=225
+final_candidates=66
+
+### Canonical close metrics
+
+canonical_db_size=871280640
+canonical_db_sha256=833232c1300bd304e66478ce1158a03d9dedcb4c3854cd767a01946dde327850
+canonical_published_profiles=614
+canonical_published_features=5510
+canonical_all_evidence_links=8886
+canonical_published_evidence_links=8860
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kugisaki_nobara"]
+
+### Next ranked queue
+
+1. `kal&#039;tsit_(arknights)` — total=5521, danbooru=0, gelbooru=5521, e621=0
+2. `hagiwara_yukiho` — total=5518, danbooru=1824, gelbooru=3694, e621=0
+3. `nakasu_kasumi` — total=5511, danbooru=1269, gelbooru=4242, e621=0
+4. `rias_gremory` — total=5508, danbooru=1243, gelbooru=4265, e621=0
+5. `piplup` — total=5492, danbooru=1611, gelbooru=3881, e621=0
+6. `mankanshoku_mako` — total=5491, danbooru=1864, gelbooru=3627, e621=0
+7. `hayami_kanade` — total=5476, danbooru=2512, gelbooru=2964, e621=0
+8. `i-401_(kancolle)` — total=5475, danbooru=2535, gelbooru=2940, e621=0
+9. `mifune_shioriko` — total=5471, danbooru=1057, gelbooru=4414, e621=0
+10. `female_corrin_(fire_emblem)` — total=5468, danbooru=0, gelbooru=5468, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 99 (worker deterministic close)
+
+worker_run_id=4ec2c686a35743a380db7d10631690f4
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=833232c1300bd304e66478ce1158a03d9dedcb4c3854cd767a01946dde327850
+source_snapshot_size=871280640
+last_promoted_seed=rias_gremory.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kal&#039;tsit_(arknights)` | 5521 | deferred | `—` | The Gelbooru wiki provides short visual prose, but the escaped character tag has zero accepted candidate rows, so strict structured publishing is unavailable. |
+| `hagiwara_yukiho` | 5518 | deferred | `—` | The local visual text says she has brown hair, but the only accepted candidate is a false-positive hat match from the phrase in that; no feature passes strict validation. |
+| `nakasu_kasumi` | 5511 | published | `nakasu_kasumi.json` | The Danbooru wiki details Kasumi's face, hair ornament, school uniform, and sweater; alternate summer and anime vests are kept distinct. |
+| `rias_gremory` | 5508 | published | `rias_gremory.json` | Both local wikis describe Rias's long red hair and Kuoh uniform, and report blue or green eyes as alternatives. |
+| `piplup` | 5492 | deferred | `—` | The e621 wiki contains detailed physical traits, but the only accepted candidates are false positives for hat and ring; strict publishing requires mapped visual candidates. |
+
+review_observations=84
+review_candidates=28
+final_observations=84
+final_candidates=28
+
+### Canonical close metrics
+
+canonical_db_size=871297024
+canonical_db_sha256=dddc40464c34b8c8515d137305cd46cb3b251169240f44d40642205997fa5546
+canonical_published_profiles=616
+canonical_published_features=5526
+canonical_all_evidence_links=8910
+canonical_published_evidence_links=8884
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hagiwara_yukiho", "kal&#039;tsit_(arknights)", "piplup"]
+
+### Next ranked queue
+
+1. `mankanshoku_mako` — total=5491, danbooru=1864, gelbooru=3627, e621=0
+2. `hayami_kanade` — total=5476, danbooru=2512, gelbooru=2964, e621=0
+3. `i-401_(kancolle)` — total=5475, danbooru=2535, gelbooru=2940, e621=0
+4. `mifune_shioriko` — total=5471, danbooru=1057, gelbooru=4414, e621=0
+5. `female_corrin_(fire_emblem)` — total=5468, danbooru=0, gelbooru=5468, e621=0
+6. `nagatoro_hayase` — total=5452, danbooru=1560, gelbooru=3892, e621=0
+7. `narukami_yu` — total=5447, danbooru=0, gelbooru=5447, e621=0
+8. `hachimiya_meguru` — total=5446, danbooru=2312, gelbooru=3134, e621=0
+9. `taihou_(kancolle)` — total=5440, danbooru=2360, gelbooru=3080, e621=0
+10. `nagisa_(blue_archive)` — total=5436, danbooru=1768, gelbooru=3668, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 100 (worker deterministic close)
+
+worker_run_id=4f55312da79841b6a2b7c475e181426c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=dddc40464c34b8c8515d137305cd46cb3b251169240f44d40642205997fa5546
+source_snapshot_size=871297024
+last_promoted_seed=female_corrin_fire_emblem.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `mankanshoku_mako` | 5491 | published | `mankanshoku_mako.json` | Danbooru and Gelbooru describe her short brown bob; Danbooru identifies her standard blue serafuku. |
+| `hayami_kanade` | 5476 | deferred | `—` | The local pages contain biography and measurements but no visual description; the accepted hat candidate has no supporting appearance wording. |
+| `i-401_(kancolle)` | 5475 | deferred | `—` | Both local wikis provide detailed base and seasonal outfits, but the candidate snapshot generated zero accepted visual rows, so the strict publisher cannot structure them. |
+| `mifune_shioriko` | 5471 | published | `mifune_shioriko.json` | The Danbooru wiki describes her alternate eye colors, green-black bob, side ribbon, fang, and Nijigasaki uniform. |
+| `female_corrin_(fire_emblem)` | 5468 | published | `female_corrin_fire_emblem.json` | Both local wikis agree on the default Fates design's hair, eyes, ears, hairband, and collar; armor details are captured in profile notes. |
+
+review_observations=74
+review_candidates=32
+final_observations=74
+final_candidates=32
+
+### Canonical close metrics
+
+canonical_db_size=871301120
+canonical_db_sha256=ff17f00a2c9750d4298c3c66c1830d0246b095aeda1674720107c94aca39f3f9
+canonical_published_profiles=619
+canonical_published_features=5544
+canonical_all_evidence_links=8934
+canonical_published_evidence_links=8908
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hayami_kanade", "i-401_(kancolle)"]
+
+### Next ranked queue
+
+1. `nagatoro_hayase` — total=5452, danbooru=1560, gelbooru=3892, e621=0
+2. `narukami_yu` — total=5447, danbooru=0, gelbooru=5447, e621=0
+3. `hachimiya_meguru` — total=5446, danbooru=2312, gelbooru=3134, e621=0
+4. `taihou_(kancolle)` — total=5440, danbooru=2360, gelbooru=3080, e621=0
+5. `nagisa_(blue_archive)` — total=5436, danbooru=1768, gelbooru=3668, e621=0
+6. `oberon_(fate)` — total=5432, danbooru=2109, gelbooru=3323, e621=0
+7. `maya_(kancolle)` — total=5429, danbooru=2323, gelbooru=3106, e621=0
+8. `laffey_(azur_lane)` — total=5427, danbooru=2523, gelbooru=2904, e621=0
+9. `leon_(pokemon)` — total=5422, danbooru=1193, gelbooru=4229, e621=0
+10. `changli_(wuthering_waves)` — total=5413, danbooru=2022, gelbooru=3391, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 101 (worker deterministic close)
+
+worker_run_id=7d732ce5bf6b4e34879c288643ba2909
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=ff17f00a2c9750d4298c3c66c1830d0246b095aeda1674720107c94aca39f3f9
+source_snapshot_size=871301120
+last_promoted_seed=nagisa_blue_archive.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `nagatoro_hayase` | 5452 | published | `nagatoro_hayase.json` | Gelbooru's local page supports her long dark hair and small-breast description; the profile keeps those traits source-backed. |
+| `narukami_yu` | 5447 | deferred | `—` | The geta candidate belongs to his starting Persona Izanagi, and the dress candidate comes from a sukeban costume during a contest; neither describes Yu's default appearance. |
+| `hachimiya_meguru` | 5446 | deferred | `—` | The local pages provide only links to appearance posts and no visual description; the candidate snapshot has zero accepted traits. |
+| `taihou_(kancolle)` | 5440 | published | `taihou_kancolle.json` | Both local wikis describe Taihou's brown hair and eyes, petite build, and crossbow; the historical ship's armor mention is excluded. |
+| `nagisa_(blue_archive)` | 5436 | published | `nagisa_blue_archive.json` | Both local wikis give a detailed default design for Nagisa's hair, wings, sailor dress, sleeves, footwear, and legwear. |
+
+review_observations=118
+review_candidates=39
+final_observations=118
+final_candidates=39
+
+### Canonical close metrics
+
+canonical_db_size=871317504
+canonical_db_sha256=45c8cd2014e6043606f8e9d90e99e0c74676c5b77faf23ac8a8bebedb80f49fa
+canonical_published_profiles=622
+canonical_published_features=5566
+canonical_all_evidence_links=8974
+canonical_published_evidence_links=8948
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hachimiya_meguru", "narukami_yu"]
+
+### Next ranked queue
+
+1. `oberon_(fate)` — total=5432, danbooru=2109, gelbooru=3323, e621=0
+2. `maya_(kancolle)` — total=5429, danbooru=2323, gelbooru=3106, e621=0
+3. `laffey_(azur_lane)` — total=5427, danbooru=2523, gelbooru=2904, e621=0
+4. `leon_(pokemon)` — total=5422, danbooru=1193, gelbooru=4229, e621=0
+5. `changli_(wuthering_waves)` — total=5413, danbooru=2022, gelbooru=3391, e621=0
+6. `hilbert_(pokemon)` — total=5410, danbooru=1525, gelbooru=3885, e621=0
+7. `kino_makoto` — total=5405, danbooru=1408, gelbooru=3997, e621=0
+8. `shinjou_akane` — total=5401, danbooru=2081, gelbooru=3320, e621=0
+9. `sakura_futaba` — total=5400, danbooru=1948, gelbooru=3452, e621=0
+10. `natsu_(blue_archive)` — total=5394, danbooru=2209, gelbooru=3185, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 102 (worker deterministic close)
+
+worker_run_id=5fbc8cf1f81b4000847c244571306353
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=45c8cd2014e6043606f8e9d90e99e0c74676c5b77faf23ac8a8bebedb80f49fa
+source_snapshot_size=871317504
+last_promoted_seed=changli_wuthering_waves.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `oberon_(fate)` | 5432 | deferred | `—` | Only candidate is a false-positive belt match from British Lostbelt; the local wiki lists ascensions and costumes but provides no visual trait descriptions for a specific appearance. |
+| `maya_(kancolle)` | 5429 | published | `maya_kancolle.json` | Default appearance traits are directly described in both local wikis and the seed passes strict candidate validation. |
+| `laffey_(azur_lane)` | 5427 | published | `laffey_azur_lane.json` | Default appearance traits are directly described in both local wikis and the seed passes strict candidate validation. |
+| `leon_(pokemon)` | 5422 | published | `leon_pokemon.json` | Default outfit, hair and eye traits are supported by both local wikis; the seed passes strict candidate validation. |
+| `changli_(wuthering_waves)` | 5413 | published | `changli_wuthering_waves.json` | The Tacet Mark and its location are directly described by both local wikis; the seed passes strict candidate validation. |
+
+review_observations=154
+review_candidates=64
+final_observations=158
+final_candidates=65
+
+### Canonical close metrics
+
+canonical_db_size=871337984
+canonical_db_sha256=8a1b8fd723bc72825fd7c0e9d5ec97a96e4106bb4265f5610904c7f992c0634e
+canonical_published_profiles=626
+canonical_published_features=5604
+canonical_all_evidence_links=9048
+canonical_published_evidence_links=9022
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["oberon_(fate)"]
+
+### Next ranked queue
+
+1. `hilbert_(pokemon)` — total=5410, danbooru=1525, gelbooru=3885, e621=0
+2. `kino_makoto` — total=5405, danbooru=1408, gelbooru=3997, e621=0
+3. `shinjou_akane` — total=5401, danbooru=2081, gelbooru=3320, e621=0
+4. `sakura_futaba` — total=5400, danbooru=1948, gelbooru=3452, e621=0
+5. `natsu_(blue_archive)` — total=5394, danbooru=2209, gelbooru=3185, e621=0
+6. `sakayori_iroha` — total=5388, danbooru=0, gelbooru=5388, e621=0
+7. `fujita_kotone` — total=5382, danbooru=1808, gelbooru=3574, e621=0
+8. `mari_(omori)` — total=5379, danbooru=1016, gelbooru=4363, e621=0
+9. `motoori_kosuzu` — total=5378, danbooru=2344, gelbooru=3034, e621=0
+10. `naka_(kancolle)` — total=5365, danbooru=2079, gelbooru=3286, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 103 (worker deterministic close)
+
+worker_run_id=4ad8bf62c5ee4c6597128a3244deaeff
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=8a1b8fd723bc72825fd7c0e9d5ec97a96e4106bb4265f5610904c7f992c0634e
+source_snapshot_size=871337984
+last_promoted_seed=kino_makoto.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `hilbert_(pokemon)` | 5410 | published | `hilbert_pokemon.json` | Default outfit, hair, eye and accessory traits are described by both local wikis; seed passes strict candidate validation. |
+| `kino_makoto` | 5405 | published | `kino_makoto.json` | The Gelbooru wiki directly describes pink rose earrings; seed passes strict candidate validation. Other appearance prose lacks accepted candidate mappings. |
+| `shinjou_akane` | 5401 | deferred | `—` | Local wikis contain plot summaries but no visual description; hat and ring candidates are unsupported substring matches. |
+| `sakura_futaba` | 5400 | deferred | `—` | Local wikis list default and alternate costumes but provide no visual trait prose and the candidate snapshot has no accepted visual rows. |
+| `natsu_(blue_archive)` | 5394 | deferred | `—` | Local wikis list default, band and Halloween appearances but provide no visual trait prose; the candidate snapshot has no accepted visual rows. |
+
+review_observations=73
+review_candidates=24
+final_observations=73
+final_candidates=24
+
+### Canonical close metrics
+
+canonical_db_size=871350272
+canonical_db_sha256=b73f837267885cc4a65d18339297347d784c2892e4752c61c6d9f2b8f2b9a5f3
+canonical_published_profiles=628
+canonical_published_features=5618
+canonical_all_evidence_links=9074
+canonical_published_evidence_links=9048
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["natsu_(blue_archive)", "sakura_futaba", "shinjou_akane"]
+
+### Next ranked queue
+
+1. `sakayori_iroha` — total=5388, danbooru=0, gelbooru=5388, e621=0
+2. `fujita_kotone` — total=5382, danbooru=1808, gelbooru=3574, e621=0
+3. `mari_(omori)` — total=5379, danbooru=1016, gelbooru=4363, e621=0
+4. `motoori_kosuzu` — total=5378, danbooru=2344, gelbooru=3034, e621=0
+5. `naka_(kancolle)` — total=5365, danbooru=2079, gelbooru=3286, e621=0
+6. `warspite_(kancolle)` — total=5364, danbooru=2531, gelbooru=2833, e621=0
+7. `lysithea_von_ordelia` — total=5357, danbooru=2209, gelbooru=3148, e621=0
+8. `mayano_top_gun_(umamusume)` — total=5353, danbooru=2223, gelbooru=3130, e621=0
+9. `shibuya_kanon` — total=5353, danbooru=1222, gelbooru=4131, e621=0
+10. `black_swan_(honkai:_star_rail)` — total=5351, danbooru=2351, gelbooru=3000, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 104 (worker deterministic close)
+
+worker_run_id=8f308cf05a484032a8a238fc2e919bcf
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b73f837267885cc4a65d18339297347d784c2892e4752c61c6d9f2b8f2b9a5f3
+source_snapshot_size=871350272
+last_promoted_seed=naka_kancolle.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sakayori_iroha` | 5388 | deferred | `—` | The local wiki lists default, in-Tsukuyomi and fox-costume posts but contains no visual descriptions or accepted candidate rows. |
+| `fujita_kotone` | 5382 | published | `fujita_kotone.json` | Typical outfit and hair traits are described by both local wikis; seed passes strict candidate validation. |
+| `mari_(omori)` | 5379 | deferred | `—` | The local wiki lists HEADSPACE and FARAWAY appearance variants but gives no visual trait prose and the candidate snapshot has no accepted visual rows. |
+| `motoori_kosuzu` | 5378 | published | `motoori_kosuzu.json` | Default hair, eye, kimono and accessory traits are directly described by both local wikis; seed passes strict candidate validation. |
+| `naka_(kancolle)` | 5365 | published | `naka_kancolle.json` | Unremodelled class uniform and Naka's hair and eye traits are described by both local wikis; seed passes strict candidate validation. |
+
+review_observations=110
+review_candidates=48
+final_observations=110
+final_candidates=48
+
+### Canonical close metrics
+
+canonical_db_size=871366656
+canonical_db_sha256=af0554dbd7a41e7577e0d148e3839140cf48cd43d5a0480ce80fd45dc593d3fb
+canonical_published_profiles=631
+canonical_published_features=5648
+canonical_all_evidence_links=9133
+canonical_published_evidence_links=9107
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["mari_(omori)", "sakayori_iroha"]
+
+### Next ranked queue
+
+1. `warspite_(kancolle)` — total=5364, danbooru=2531, gelbooru=2833, e621=0
+2. `lysithea_von_ordelia` — total=5357, danbooru=2209, gelbooru=3148, e621=0
+3. `mayano_top_gun_(umamusume)` — total=5353, danbooru=2223, gelbooru=3130, e621=0
+4. `shibuya_kanon` — total=5353, danbooru=1222, gelbooru=4131, e621=0
+5. `black_swan_(honkai:_star_rail)` — total=5351, danbooru=2351, gelbooru=3000, e621=0
+6. `common_raccoon_(kemono_friends)` — total=5336, danbooru=2371, gelbooru=2965, e621=0
+7. `fairy_(kancolle)` — total=5326, danbooru=2255, gelbooru=3071, e621=0
+8. `urakaze_(kancolle)` — total=5321, danbooru=2393, gelbooru=2928, e621=0
+9. `ethan_(pokemon)` — total=5319, danbooru=1336, gelbooru=3983, e621=0
+10. `saten_ruiko` — total=5312, danbooru=2055, gelbooru=3257, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 105 (worker deterministic close)
+
+worker_run_id=523cd89c6ef94c84a0c49a28c5aca3dc
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=af0554dbd7a41e7577e0d148e3839140cf48cd43d5a0480ce80fd45dc593d3fb
+source_snapshot_size=871366656
+last_promoted_seed=black_swan_honkai_star_rail.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `warspite_(kancolle)` | 5364 | published | `warspite_kancolle.json` | Default look traits are described in both local wiki entries and the seed passes strict candidate validation. |
+| `lysithea_von_ordelia` | 5357 | published | `lysithea_von_ordelia.json` | Base appearance hair and eye traits are described in both local wikis; seed passes strict candidate validation. |
+| `mayano_top_gun_(umamusume)` | 5353 | published | `mayano_top_gun_umamusume.json` | The local pages identify Mayano as a horse girl and list her Tracen School Uniform; seed passes strict candidate validation. |
+| `shibuya_kanon` | 5353 | published | `shibuya_kanon.json` | Hair length, color, flipped bangs and eye color are described by the local wikis; seed passes strict candidate validation. |
+| `black_swan_(honkai:_star_rail)` | 5351 | published | `black_swan_honkai_star_rail.json` | Default hair, eye, clothing and footwear traits are directly described in both local wikis; seed passes strict candidate validation. |
+
+review_observations=172
+review_candidates=64
+final_observations=172
+final_candidates=64
+
+### Canonical close metrics
+
+canonical_db_size=871383040
+canonical_db_sha256=ffb53a192fdc32c80fe9584f50f30ec97f1b2f50e57245d22b66bad75d46a0fb
+canonical_published_profiles=636
+canonical_published_features=5680
+canonical_all_evidence_links=9194
+canonical_published_evidence_links=9168
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `common_raccoon_(kemono_friends)` — total=5336, danbooru=2371, gelbooru=2965, e621=0
+2. `fairy_(kancolle)` — total=5326, danbooru=2255, gelbooru=3071, e621=0
+3. `urakaze_(kancolle)` — total=5321, danbooru=2393, gelbooru=2928, e621=0
+4. `ethan_(pokemon)` — total=5319, danbooru=1336, gelbooru=3983, e621=0
+5. `saten_ruiko` — total=5312, danbooru=2055, gelbooru=3257, e621=0
+6. `tokitsukaze_(kancolle)` — total=5308, danbooru=2354, gelbooru=2954, e621=0
+7. `rowlet` — total=5292, danbooru=1703, gelbooru=3589, e621=0
+8. `yagami_taichi` — total=5284, danbooru=435, gelbooru=4849, e621=0
+9. `gengar` — total=5276, danbooru=1511, gelbooru=3765, e621=0
+10. `makaino_ririmu` — total=5265, danbooru=1687, gelbooru=3578, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 106 (worker deterministic close)
+
+worker_run_id=1d08e76dfb934c01be38f64d3397a418
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=ffb53a192fdc32c80fe9584f50f30ec97f1b2f50e57245d22b66bad75d46a0fb
+source_snapshot_size=871383040
+last_promoted_seed=saten_ruiko.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `common_raccoon_(kemono_friends)` | 5336 | published | `common_raccoon_kemono_friends.json` | Both local wikis identify Common Raccoon as a raccoon girl; seed passes strict candidate validation. The stolen-hat line refers to Kaban's hat. |
+| `fairy_(kancolle)` | 5326 | deferred | `—` | This is a collective tag covering many equipment fairies with distinct, incompatible appearances; local text provides no single canonical design. |
+| `urakaze_(kancolle)` | 5321 | published | `urakaze_kancolle.json` | Default appearance traits are directly described in both local wikis; seed passes strict candidate validation. |
+| `ethan_(pokemon)` | 5319 | published | `ethan_pokemon.json` | Ethan's HGSS design is described by both local wikis; the manga counterpart is kept separate and the seed passes strict candidate validation. |
+| `saten_ruiko` | 5312 | published | `saten_ruiko.json` | Base appearance traits are directly described in both local wikis; the Blue Archive crossover is kept separate and the seed passes strict candidate validation. |
+
+review_observations=172
+review_candidates=70
+final_observations=172
+final_candidates=70
+
+### Canonical close metrics
+
+canonical_db_size=871395328
+canonical_db_sha256=e5b29f463e2aa02cff37572e128272982364379c0e96d5b14ac3ed591b605b79
+canonical_published_profiles=640
+canonical_published_features=5708
+canonical_all_evidence_links=9248
+canonical_published_evidence_links=9222
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["fairy_(kancolle)"]
+
+### Next ranked queue
+
+1. `tokitsukaze_(kancolle)` — total=5308, danbooru=2354, gelbooru=2954, e621=0
+2. `rowlet` — total=5292, danbooru=1703, gelbooru=3589, e621=0
+3. `yagami_taichi` — total=5284, danbooru=435, gelbooru=4849, e621=0
+4. `gengar` — total=5276, danbooru=1511, gelbooru=3765, e621=0
+5. `makaino_ririmu` — total=5265, danbooru=1687, gelbooru=3578, e621=0
+6. `katsushika_hokusai_(fate)` — total=5260, danbooru=2461, gelbooru=2799, e621=0
+7. `male_byleth_(fire_emblem)` — total=5259, danbooru=0, gelbooru=5259, e621=0
+8. `kashiwazaki_sena` — total=5255, danbooru=1978, gelbooru=3277, e621=0
+9. `luna_child` — total=5252, danbooru=2261, gelbooru=2991, e621=0
+10. `tailmon` — total=5252, danbooru=320, gelbooru=4932, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 107 (worker deterministic close)
+
+worker_run_id=205fcaa088ec4fb7af3777b53008a1f6
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=e5b29f463e2aa02cff37572e128272982364379c0e96d5b14ac3ed591b605b79
+source_snapshot_size=871395328
+last_promoted_seed=makaino_ririmu.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `tokitsukaze_(kancolle)` | 5308 | published | `tokitsukaze_kancolle.json` | Default hair, clothing, legwear and footwear traits are directly described by both local wikis; seed passes strict candidate validation. |
+| `rowlet` | 5292 | published | `rowlet.json` | The e621 wiki explicitly describes the leaf bowtie, black eyes, wings and leaf tail; seed passes strict candidate validation. |
+| `yagami_taichi` | 5284 | deferred | `—` | Local wiki entries identify Taichi's role and family but provide no visual descriptions; the candidate snapshot has no accepted visual rows. |
+| `gengar` | 5276 | published | `gengar.json` | The e621 wiki directly describes Gengar's red eyes and stubby tail; seed passes strict candidate validation. |
+| `makaino_ririmu` | 5265 | published | `makaino_ririmu.json` | Local pages identify Serafuku as her current default and describe accepted core traits; distinct costumes remain separate, and this seed passes strict candidate validation. |
+
+review_observations=316
+review_candidates=177
+final_observations=316
+final_candidates=177
+
+### Canonical close metrics
+
+canonical_db_size=871424000
+canonical_db_sha256=6347e0b6698df3765c979bf1500fe8617a95e40df9cb101f20dab5640377328b
+canonical_published_profiles=644
+canonical_published_features=5741
+canonical_all_evidence_links=9301
+canonical_published_evidence_links=9275
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["yagami_taichi"]
+
+### Next ranked queue
+
+1. `katsushika_hokusai_(fate)` — total=5260, danbooru=2461, gelbooru=2799, e621=0
+2. `male_byleth_(fire_emblem)` — total=5259, danbooru=0, gelbooru=5259, e621=0
+3. `kashiwazaki_sena` — total=5255, danbooru=1978, gelbooru=3277, e621=0
+4. `luna_child` — total=5252, danbooru=2261, gelbooru=2991, e621=0
+5. `tailmon` — total=5252, danbooru=320, gelbooru=4932, e621=0
+6. `akagi_miria` — total=5248, danbooru=2024, gelbooru=3224, e621=0
+7. `reizei_mako` — total=5244, danbooru=2252, gelbooru=2992, e621=0
+8. `mihono_bourbon_(umamusume)` — total=5240, danbooru=2174, gelbooru=3066, e621=0
+9. `peroro_(blue_archive)` — total=5240, danbooru=2337, gelbooru=2903, e621=0
+10. `shinomiya_kaguya` — total=5231, danbooru=2041, gelbooru=3190, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 108 (worker deterministic close)
+
+worker_run_id=868a80cb053b4030b7928978055b44f8
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=6347e0b6698df3765c979bf1500fe8617a95e40df9cb101f20dab5640377328b
+source_snapshot_size=871424000
+last_promoted_seed=tailmon.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `katsushika_hokusai_(fate)` | 5260 | deferred | `—` | La única fila candidata asigna el pulpo acompañante a upper_body; no representa un rasgo corporal o de vestimenta de Hokusai y no hay evidencia coincidente para publicarlo. |
+| `male_byleth_(fire_emblem)` | 5259 | deferred | `—` | Las páginas locales solo enumeran enlaces a variantes; no ofrecen descripción visual y no hay candidatos aceptados que sustenten un perfil. |
+| `kashiwazaki_sena` | 5255 | published | `kashiwazaki_sena.json` | Las fuentes locales describen cabello rubio largo, pecho grande y el distintivo adorno de mariposa; se aceptan dos candidatos exactos y se descarta hat por falso positivo de subcadena. |
+| `luna_child` | 5252 | deferred | `—` | La documentación local identifica su afiliación y tema lunar, pero no describe rasgos visuales; tampoco hay filas candidatas. |
+| `tailmon` | 5252 | published | `tailmon.json` | Las fuentes concuerdan en la forma felina, las garras delanteras grandes y el anillo integrado en la cola; se aceptan dos candidatos exactos. |
+
+review_observations=29
+review_candidates=7
+final_observations=29
+final_candidates=7
+
+### Canonical close metrics
+
+canonical_db_size=871424000
+canonical_db_sha256=5c934ca5e921b324ae4a17f3a4ccf8a915c62b1856b3fcc2a7fbdbd092630be5
+canonical_published_profiles=646
+canonical_published_features=5745
+canonical_all_evidence_links=9307
+canonical_published_evidence_links=9281
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["katsushika_hokusai_(fate)", "luna_child", "male_byleth_(fire_emblem)"]
+
+### Next ranked queue
+
+1. `akagi_miria` — total=5248, danbooru=2024, gelbooru=3224, e621=0
+2. `reizei_mako` — total=5244, danbooru=2252, gelbooru=2992, e621=0
+3. `mihono_bourbon_(umamusume)` — total=5240, danbooru=2174, gelbooru=3066, e621=0
+4. `peroro_(blue_archive)` — total=5240, danbooru=2337, gelbooru=2903, e621=0
+5. `shinomiya_kaguya` — total=5231, danbooru=2041, gelbooru=3190, e621=0
+6. `9s_(nier:automata)` — total=5230, danbooru=1874, gelbooru=3356, e621=0
+7. `laios_touden` — total=5228, danbooru=2323, gelbooru=2905, e621=0
+8. `yuffie_kisaragi` — total=5226, danbooru=1701, gelbooru=3525, e621=0
+9. `caesar_anthonio_zeppeli` — total=5223, danbooru=226, gelbooru=4997, e621=0
+10. `takao_(azur_lane)` — total=5217, danbooru=2332, gelbooru=2885, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 109 (worker deterministic close)
+
+worker_run_id=0b1bf295a4114f6385bf1a283901977a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=5c934ca5e921b324ae4a17f3a4ccf8a915c62b1856b3fcc2a7fbdbd092630be5
+source_snapshot_size=871424000
+last_promoted_seed=shinomiya_kaguya.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `akagi_miria` | 5248 | deferred | `—` | La wiki local solo enlaza una publicación de apariencia y no describe rasgos visuales; el único candidato hat procede de una coincidencia de subcadena, no de un sombrero descrito. |
+| `reizei_mako` | 5244 | deferred | `—` | Las wikis locales describen su papel en el equipo y el Panzer IV, pero no rasgos visuales; el candidato hat es un falso positivo de subcadena. |
+| `mihono_bourbon_(umamusume)` | 5240 | published | `mihono_bourbon_umamusume.json` | Perfil base sustentado por la descripción de cabello y accesorios de Danbooru y por la lista de apariencias coincidente de ambas wikis; se excluyen variantes separadas y candidatos genéricos o accidentales. |
+| `peroro_(blue_archive)` | 5240 | deferred | `—` | La wiki lo identifica como mascota pingüino y menciona atuendo ninja, pero no hay candidatos visuales exactos para esos datos; hat y ring son falsos positivos de subcadena. |
+| `shinomiya_kaguya` | 5231 | published | `shinomiya_kaguya.json` | Las wikis coinciden en los rasgos de su forma habitual; los rasgos de cabello suelto y ojos tsurime se reservan para su forma Ice y no se mezclan en el perfil predeterminado. |
+
+review_observations=74
+review_candidates=32
+final_observations=74
+final_candidates=32
+
+### Canonical close metrics
+
+canonical_db_size=871432192
+canonical_db_sha256=96a483aaf5fc2f5276b34f4b4f42f007102d48624089eeaa268bae093a925ab2
+canonical_published_profiles=648
+canonical_published_features=5759
+canonical_all_evidence_links=9331
+canonical_published_evidence_links=9305
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["akagi_miria", "peroro_(blue_archive)", "reizei_mako"]
+
+### Next ranked queue
+
+1. `9s_(nier:automata)` — total=5230, danbooru=1874, gelbooru=3356, e621=0
+2. `laios_touden` — total=5228, danbooru=2323, gelbooru=2905, e621=0
+3. `yuffie_kisaragi` — total=5226, danbooru=1701, gelbooru=3525, e621=0
+4. `caesar_anthonio_zeppeli` — total=5223, danbooru=226, gelbooru=4997, e621=0
+5. `takao_(azur_lane)` — total=5217, danbooru=2332, gelbooru=2885, e621=0
+6. `kei_(blue_archive)` — total=5213, danbooru=765, gelbooru=4448, e621=0
+7. `lucoa_(maidragon)` — total=5209, danbooru=1068, gelbooru=4141, e621=0
+8. `specter_(arknights)` — total=5206, danbooru=2413, gelbooru=2793, e621=0
+9. `saki_(blue_archive)` — total=5184, danbooru=2253, gelbooru=2931, e621=0
+10. `dimitri_alexandre_blaiddyd` — total=5180, danbooru=1120, gelbooru=4060, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 110 (worker deterministic close)
+
+worker_run_id=626fb0e2f69144019903764eb9fb17f2
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=96a483aaf5fc2f5276b34f4b4f42f007102d48624089eeaa268bae093a925ab2
+source_snapshot_size=871432192
+last_promoted_seed=takao_azur_lane.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `9s_(nier:automata)` | 5230 | deferred | `—` | Las wikis locales solo lo identifican como personaje de NieR:Automata; no describen rasgos visuales y no hay candidatos. |
+| `laios_touden` | 5228 | published | `laios_touden.json` | El perfil usa rasgos explícitos de las wikis; conserva el desacuerdo de color de ojos entre e621 y Danbooru/Gelbooru en las notas y excluye falsos candidatos y formas separadas. |
+| `yuffie_kisaragi` | 5226 | published | `yuffie_kisaragi.json` | El perfil base se apoya en descripciones concordantes; registra como alternativas explícitas el color de ojos, el tamaño de pecho y el color de los shorts, y excluye los candidatos de atuendos nombrados. |
+| `caesar_anthonio_zeppeli` | 5223 | deferred | `—` | Las wikis locales describen su papel en Battle Tendency, pero no aportan rasgos de apariencia ni candidatos visuales. |
+| `takao_(azur_lane)` | 5217 | published | `takao_azur_lane.json` | Ambas wikis describen los rasgos de la apariencia estándar; se excluyen variantes artísticas de las orejas y falsos positivos procedentes del apartado histórico. |
+
+review_observations=272
+review_candidates=109
+final_observations=272
+final_candidates=109
+
+### Canonical close metrics
+
+canonical_db_size=871456768
+canonical_db_sha256=5b716ca3bd57f8faf5e0db173a908e44a57c6b4c218ec0d649326337629e0527
+canonical_published_profiles=651
+canonical_published_features=5795
+canonical_all_evidence_links=9401
+canonical_published_evidence_links=9375
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["9s_(nier:automata)", "caesar_anthonio_zeppeli"]
+
+### Next ranked queue
+
+1. `kei_(blue_archive)` — total=5213, danbooru=765, gelbooru=4448, e621=0
+2. `lucoa_(maidragon)` — total=5209, danbooru=1068, gelbooru=4141, e621=0
+3. `specter_(arknights)` — total=5206, danbooru=2413, gelbooru=2793, e621=0
+4. `saki_(blue_archive)` — total=5184, danbooru=2253, gelbooru=2931, e621=0
+5. `dimitri_alexandre_blaiddyd` — total=5180, danbooru=1120, gelbooru=4060, e621=0
+6. `shadow_the_hedgehog` — total=5180, danbooru=1588, gelbooru=3592, e621=0
+7. `akigumo_(kancolle)` — total=5179, danbooru=2179, gelbooru=3000, e621=0
+8. `princess_rosalina` — total=5179, danbooru=0, gelbooru=5179, e621=0
+9. `hoshino_(swimsuit)_(blue_archive)` — total=5172, danbooru=2327, gelbooru=2845, e621=0
+10. `theresa_apocalypse` — total=5171, danbooru=2100, gelbooru=3071, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 111 (worker deterministic close)
+
+worker_run_id=e76bdb625e61416f8fb23dfa7ed9b067
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=5b716ca3bd57f8faf5e0db173a908e44a57c6b4c218ec0d649326337629e0527
+source_snapshot_size=871456768
+last_promoted_seed=dimitri_alexandre_blaiddyd.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kei_(blue_archive)` | 5213 | published | `kei_blue_archive.json` | Se registra su forma original semejante a Aris con ojos rosados brillantes y halo rojo ocasional; los cuerpos robóticos y el vestido blanco de Decagrammaton se mantienen separados. |
+| `lucoa_(maidragon)` | 5209 | published | `lucoa_maidragon.json` | Ambas wikis coinciden en cuatro rasgos visuales candidatos de su apariencia habitual. |
+| `specter_(arknights)` | 5206 | published | `specter_arknights.json` | Aunque la wiki local no describe ropa o cuerpo, ambas fuentes identifican la sierra circular como arma preferida; se publica ese rasgo confirmado de forma aislada y se dejan las skins separadas. |
+| `saki_(blue_archive)` | 5184 | published | `saki_blue_archive.json` | Ambas wikis describen el uniforme predeterminado, cabello, ojos y casco de orejas de conejo; se excluyen el uniforme Angel 24 y el traje de bano. |
+| `dimitri_alexandre_blaiddyd` | 5180 | published | `dimitri_alexandre_blaiddyd.json` | El perfil registra el cabello rubio y el parche ocular condicional de la forma post-timeskip; las coincidencias hat y flower son falsos positivos de subcadena. |
+
+review_observations=87
+review_candidates=27
+final_observations=87
+final_candidates=27
+
+### Canonical close metrics
+
+canonical_db_size=871473152
+canonical_db_sha256=6dbc8a294ade29584413f62772fa1252acf3d24266a07c2ab2fd0adfd7ab5f5b
+canonical_published_profiles=656
+canonical_published_features=5810
+canonical_all_evidence_links=9428
+canonical_published_evidence_links=9402
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `shadow_the_hedgehog` — total=5180, danbooru=1588, gelbooru=3592, e621=0
+2. `akigumo_(kancolle)` — total=5179, danbooru=2179, gelbooru=3000, e621=0
+3. `princess_rosalina` — total=5179, danbooru=0, gelbooru=5179, e621=0
+4. `hoshino_(swimsuit)_(blue_archive)` — total=5172, danbooru=2327, gelbooru=2845, e621=0
+5. `theresa_apocalypse` — total=5171, danbooru=2100, gelbooru=3071, e621=0
+6. `emma_verde` — total=5165, danbooru=1289, gelbooru=3876, e621=0
+7. `hk416_(girls'_frontline)` — total=5165, danbooru=5165, gelbooru=0, e621=0
+8. `takamatsu_tomori` — total=5164, danbooru=1014, gelbooru=4150, e621=0
+9. `erza_scarlet` — total=5159, danbooru=704, gelbooru=4455, e621=0
+10. `usami_sumireko` — total=5159, danbooru=2212, gelbooru=2947, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 112 (worker deterministic close)
+
+worker_run_id=5110bb3afafd43aebc9d12fe8d92b9e4
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=6dbc8a294ade29584413f62772fa1252acf3d24266a07c2ab2fd0adfd7ab5f5b
+source_snapshot_size=871473152
+last_promoted_seed=theresa_apocalypse_valkyrie_pledge.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `shadow_the_hedgehog` | 5180 | published | `shadow_the_hedgehog.json` | Se publican hover shoes y anillos inhibidores en las muñecas y tobillos, descritos directamente; alas y trajes oficiales pertenecen a formas o apariencias separadas. |
+| `akigumo_(kancolle)` | 5179 | published | `akigumo_kancolle.json` | Ambas wikis describen la apariencia estándar y coinciden en diez rasgos; se separan los atuendos casuales de temporada y se descartan falsos positivos. |
+| `princess_rosalina` | 5179 | deferred | `—` | Las dos wikis indican que este tag no debe usarse y remiten al alias rosalina_(mario); no hay descripción ni candidatos para publicarlo como personaje aparte. |
+| `hoshino_(swimsuit)_(blue_archive)` | 5172 | published | `hoshino_swimsuit_blue_archive.json` | La wiki describe directamente la variante oficial de verano: bikini blanco con volantes, chaqueta azul y gafas de sol sobre la cabeza; se excluye el falso candidato ring. |
+| `theresa_apocalypse` | 5171 | published | `theresa_apocalypse_valkyrie_pledge.json` | La apariencia nominada Valkyrie Pledge está descrita y sus candidatos corresponden a ese variant_tag; se registra como costume independiente porque la página general solo enumera atuendos. |
+
+review_observations=318
+review_candidates=111
+final_observations=319
+final_candidates=112
+
+### Canonical close metrics
+
+canonical_db_size=871485440
+canonical_db_sha256=a059182b575953b7bef8991177a02f5fd30333207b062f76d6092984ec494a44
+canonical_published_profiles=660
+canonical_published_features=5835
+canonical_all_evidence_links=9464
+canonical_published_evidence_links=9438
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["princess_rosalina"]
+
+### Next ranked queue
+
+1. `emma_verde` — total=5165, danbooru=1289, gelbooru=3876, e621=0
+2. `hk416_(girls'_frontline)` — total=5165, danbooru=5165, gelbooru=0, e621=0
+3. `takamatsu_tomori` — total=5164, danbooru=1014, gelbooru=4150, e621=0
+4. `erza_scarlet` — total=5159, danbooru=704, gelbooru=4455, e621=0
+5. `usami_sumireko` — total=5159, danbooru=2212, gelbooru=2947, e621=0
+6. `gran_(granblue_fantasy)` — total=5155, danbooru=2172, gelbooru=2983, e621=0
+7. `sinclair_(project_moon)` — total=5153, danbooru=1479, gelbooru=3674, e621=0
+8. `mash_kyrielight_(dangerous_beast)` — total=5150, danbooru=2271, gelbooru=2879, e621=0
+9. `katsuragi_misato` — total=5147, danbooru=1347, gelbooru=3800, e621=0
+10. `miyafuji_yoshika` — total=5145, danbooru=1902, gelbooru=3243, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 113 (worker deterministic close)
+
+worker_run_id=b24b78607de44cd0a76a47601039de4d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a059182b575953b7bef8991177a02f5fd30333207b062f76d6092984ec494a44
+source_snapshot_size=871485440
+last_promoted_seed=usami_sumireko.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `emma_verde` | 5165 | published | `emma_verde.json` | El perfil se apoya en rasgos directos de la wiki; se conserva como variación la longitud larga o media del cabello y se excluyen los atuendos de presentaciones. |
+| `hk416_(girls'_frontline)` | 5165 | published | `hk416_girls_frontline.json` | Se publican los rasgos del atuendo estándar descritos en Danbooru; gris se usa como color de pelo base y aqua/blanco quedan como depicciones alternas. Fang y el escuadrón 404 no son rasgos físicos. |
+| `takamatsu_tomori` | 5164 | published | `takamatsu_tomori.json` | Danbooru confirma cabello gris corto y ojos marrones, y nombra el uniforme Haneoka como primera apariencia; no se infieren colores o detalles de ropa ausentes. |
+| `erza_scarlet` | 5159 | published | `erza_scarlet.json` | Se aceptan rasgos descritos por ambas wikis; scar es un falso positivo de Scarlet y el tatuaje del gremio no tiene candidato válido. |
+| `usami_sumireko` | 5159 | published | `usami_sumireko.json` | Las wikis describen su cabello, gafas y vestimenta a cuadros; se dejan fuera clasp y runas porque no hay candidatos aceptados para esos rasgos. |
+
+review_observations=113
+review_candidates=62
+final_observations=113
+final_candidates=62
+
+### Canonical close metrics
+
+canonical_db_size=871514112
+canonical_db_sha256=5536c4b094e2fac83ccf083f72f45da3a1777ebfe3a78a669b8f17b51430b629
+canonical_published_profiles=665
+canonical_published_features=5867
+canonical_all_evidence_links=9505
+canonical_published_evidence_links=9479
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `gran_(granblue_fantasy)` — total=5155, danbooru=2172, gelbooru=2983, e621=0
+2. `sinclair_(project_moon)` — total=5153, danbooru=1479, gelbooru=3674, e621=0
+3. `mash_kyrielight_(dangerous_beast)` — total=5150, danbooru=2271, gelbooru=2879, e621=0
+4. `katsuragi_misato` — total=5147, danbooru=1347, gelbooru=3800, e621=0
+5. `miyafuji_yoshika` — total=5145, danbooru=1902, gelbooru=3243, e621=0
+6. `hino_rei` — total=5143, danbooru=1460, gelbooru=3683, e621=0
+7. `miyashita_ai` — total=5140, danbooru=1168, gelbooru=3972, e621=0
+8. `noelle_silva` — total=5139, danbooru=360, gelbooru=4779, e621=0
+9. `okita_souji_(koha/ace)` — total=5139, danbooru=0, gelbooru=5139, e621=0
+10. `asaka_karin` — total=5128, danbooru=1164, gelbooru=3964, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 114 (worker deterministic close)
+
+worker_run_id=8b979a71023741df93d934b6c879bd58
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=5536c4b094e2fac83ccf083f72f45da3a1777ebfe3a78a669b8f17b51430b629
+source_snapshot_size=871514112
+last_promoted_seed=miyafuji_yoshika.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `gran_(granblue_fantasy)` | 5155 | published | `gran_granblue_fantasy.json` | Danbooru y Gelbooru describen literalmente pelo corto castano y ojos castanos; el atuendo depende de la clase, asi que no se publica ropa. |
+| `sinclair_(project_moon)` | 5153 | published | `sinclair_project_moon.json` | Ambas wikis describen el uniforme de pecador de Limbus Company con colores explicitos; el chaleco negro se excluye porque el texto dice que lo reemplaza con tirantes. |
+| `mash_kyrielight_(dangerous_beast)` | 5150 | deferred | `—` | Las wikis solo describen un outfit muy revelador 'criss-cross' de un Craft Essence de Halloween 2016, sin prendas, colores ni pares de faceta controlada; el unico candidato (ring) es un falso positivo por subcadena de 'during' y 'revealing'. |
+| `katsuragi_misato` | 5147 | published | `katsuragi_misato.json` | Danbooru describe pelo largo ondulado purpura, ojos castanos y el atuendo principal; el conjunto casual marcado como official alternate costume queda fuera y se descartan falsos positivos tail y ring. |
+| `miyafuji_yoshika` | 5145 | published | `miyafuji_yoshika.json` | Danbooru describe pelo corto castano y uniforme escolar azul; Gelbooru confirma el pelo. Solo se publican los pares con candidato valido. |
+
+review_observations=129
+review_candidates=64
+final_observations=129
+final_candidates=64
+
+### Canonical close metrics
+
+canonical_db_size=871542784
+canonical_db_sha256=a1c71d08e0acf9e4b16a643ff9ae66219644bd48ed221b667be56a83608c629b
+canonical_published_profiles=669
+canonical_published_features=5894
+canonical_all_evidence_links=9546
+canonical_published_evidence_links=9520
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["mash_kyrielight_(dangerous_beast)"]
+
+### Next ranked queue
+
+1. `hino_rei` — total=5143, danbooru=1460, gelbooru=3683, e621=0
+2. `miyashita_ai` — total=5140, danbooru=1168, gelbooru=3972, e621=0
+3. `noelle_silva` — total=5139, danbooru=360, gelbooru=4779, e621=0
+4. `okita_souji_(koha/ace)` — total=5139, danbooru=0, gelbooru=5139, e621=0
+5. `asaka_karin` — total=5128, danbooru=1164, gelbooru=3964, e621=0
+6. `haru_urara_(umamusume)` — total=5126, danbooru=1517, gelbooru=3609, e621=0
+7. `anzai_chiyomi` — total=5124, danbooru=0, gelbooru=5124, e621=0
+8. `tsunade` — total=5121, danbooru=0, gelbooru=5121, e621=0
+9. `rebecca_(cyberpunk)` — total=5118, danbooru=1688, gelbooru=3430, e621=0
+10. `sunny_milk` — total=5118, danbooru=2152, gelbooru=2966, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 115 (worker deterministic close)
+
+worker_run_id=12189c80059e41299ac5995e7a036e3f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a1c71d08e0acf9e4b16a643ff9ae66219644bd48ed221b667be56a83608c629b
+source_snapshot_size=871542784
+last_promoted_seed=asaka_karin.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `hino_rei` | 5143 | published | `hino_rei.json` | — |
+| `miyashita_ai` | 5140 | published | `miyashita_ai.json` | — |
+| `noelle_silva` | 5139 | deferred | `—` | No wiki/source evidence in tag_library.db for noelle_silva; cannot build auditable seed. |
+| `okita_souji_(koha/ace)` | 5139 | deferred | `—` | No wiki/source evidence in tag_library.db for okita_souji_(koha/ace); cannot build auditable seed. |
+| `asaka_karin` | 5128 | published | `asaka_karin.json` | — |
+
+review_observations=55
+review_candidates=33
+final_observations=55
+final_candidates=33
+
+### Canonical close metrics
+
+canonical_db_size=871555072
+canonical_db_sha256=28473c07f68bb2767b284586ef5efb066481bc3a493ba502cc551fd129eb18a4
+canonical_published_profiles=672
+canonical_published_features=5927
+canonical_all_evidence_links=9612
+canonical_published_evidence_links=9586
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["noelle_silva", "okita_souji_(koha/ace)"]
+
+### Next ranked queue
+
+1. `haru_urara_(umamusume)` — total=5126, danbooru=1517, gelbooru=3609, e621=0
+2. `anzai_chiyomi` — total=5124, danbooru=0, gelbooru=5124, e621=0
+3. `tsunade` — total=5121, danbooru=0, gelbooru=5121, e621=0
+4. `rebecca_(cyberpunk)` — total=5118, danbooru=1688, gelbooru=3430, e621=0
+5. `sunny_milk` — total=5118, danbooru=2152, gelbooru=2966, e621=0
+6. `i-58_(kancolle)` — total=5117, danbooru=2124, gelbooru=2993, e621=0
+7. `kujikawa_rise` — total=5116, danbooru=1674, gelbooru=3442, e621=0
+8. `boko_(girls_und_panzer)` — total=5115, danbooru=2411, gelbooru=2704, e621=0
+9. `yagami_hayate` — total=5107, danbooru=1531, gelbooru=3576, e621=0
+10. `robin_(female)_(fire_emblem)` — total=5090, danbooru=1913, gelbooru=3177, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 116 (worker deterministic close)
+
+worker_run_id=a06d4ce06fbd45758ba0d9f1db29ae5c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=28473c07f68bb2767b284586ef5efb066481bc3a493ba502cc551fd129eb18a4
+source_snapshot_size=871555072
+last_promoted_seed=rebecca_(cyberpunk).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `haru_urara_(umamusume)` | 5126 | published | `haru_urara_(umamusume).json` | — |
+| `anzai_chiyomi` | 5124 | deferred | `—` | No wiki evidence beyond a short gelbooru note; no candidate features. |
+| `tsunade` | 5121 | deferred | `—` | No candidate features from wiki evidence; tsunade has only generic tags (human/ninja/slug) with no canonical appearance facets. |
+| `rebecca_(cyberpunk)` | 5118 | published | `rebecca_(cyberpunk).json` | — |
+| `sunny_milk` | 5118 | deferred | `—` | No candidate features from wiki evidence; only generic sun tag. |
+
+review_observations=73
+review_candidates=18
+final_observations=73
+final_candidates=18
+
+### Canonical close metrics
+
+canonical_db_size=871571456
+canonical_db_sha256=a3fa8d3469c118e9a3e2900f154ddd2aa63af790e1aabdb7bffe837460db9015
+canonical_published_profiles=674
+canonical_published_features=5945
+canonical_all_evidence_links=9648
+canonical_published_evidence_links=9622
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["anzai_chiyomi", "sunny_milk", "tsunade"]
+
+### Next ranked queue
+
+1. `i-58_(kancolle)` — total=5117, danbooru=2124, gelbooru=2993, e621=0
+2. `kujikawa_rise` — total=5116, danbooru=1674, gelbooru=3442, e621=0
+3. `boko_(girls_und_panzer)` — total=5115, danbooru=2411, gelbooru=2704, e621=0
+4. `yagami_hayate` — total=5107, danbooru=1531, gelbooru=3576, e621=0
+5. `robin_(female)_(fire_emblem)` — total=5090, danbooru=1913, gelbooru=3177, e621=0
+6. `sumino_takumi` — total=5088, danbooru=0, gelbooru=5088, e621=0
+7. `hatsuzuki_(kancolle)` — total=5086, danbooru=2405, gelbooru=2681, e621=0
+8. `ohtsuki_yui` — total=5076, danbooru=2325, gelbooru=2751, e621=0
+9. `sessyoin_kiara` — total=5070, danbooru=2281, gelbooru=2789, e621=0
+10. `akizuki_ritsuko` — total=5067, danbooru=1704, gelbooru=3363, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 117 (worker deterministic close)
+
+worker_run_id=39a28f5194324c579012f078de56ab1d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a3fa8d3469c118e9a3e2900f154ddd2aa63af790e1aabdb7bffe837460db9015
+source_snapshot_size=871571456
+last_promoted_seed=robin_(female)_(fire_emblem).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `i-58_(kancolle)` | 5117 | deferred | `—` | No wiki/candidate evidence in tag_library.db. |
+| `kujikawa_rise` | 5116 | published | `kujikawa_rise.json` | — |
+| `boko_(girls_und_panzer)` | 5115 | deferred | `—` | Only teddy_bear tag, no canonical appearance facets. |
+| `yagami_hayate` | 5107 | deferred | `—` | No candidate features from wiki evidence. |
+| `robin_(female)_(fire_emblem)` | 5090 | published | `robin_(female)_(fire_emblem).json` | — |
+
+review_observations=36
+review_candidates=16
+final_observations=36
+final_candidates=16
+
+### Canonical close metrics
+
+canonical_db_size=871579648
+canonical_db_sha256=da32d17447422bae7caa5d5b61988e748a4999d856b2188585036d0fa2df27fb
+canonical_published_profiles=676
+canonical_published_features=5961
+canonical_all_evidence_links=9680
+canonical_published_evidence_links=9654
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["boko_(girls_und_panzer)", "i-58_(kancolle)", "yagami_hayate"]
+
+### Next ranked queue
+
+1. `sumino_takumi` — total=5088, danbooru=0, gelbooru=5088, e621=0
+2. `hatsuzuki_(kancolle)` — total=5086, danbooru=2405, gelbooru=2681, e621=0
+3. `ohtsuki_yui` — total=5076, danbooru=2325, gelbooru=2751, e621=0
+4. `sessyoin_kiara` — total=5070, danbooru=2281, gelbooru=2789, e621=0
+5. `akizuki_ritsuko` — total=5067, danbooru=1704, gelbooru=3363, e621=0
+6. `burnice_white` — total=5063, danbooru=1758, gelbooru=3305, e621=0
+7. `vaporeon` — total=5061, danbooru=1275, gelbooru=3786, e621=0
+8. `android_21` — total=5051, danbooru=1421, gelbooru=3630, e621=0
+9. `akiyama_mizuki` — total=5043, danbooru=1773, gelbooru=3270, e621=0
+10. `inkling_boy` — total=5040, danbooru=1230, gelbooru=3810, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 118 (worker deterministic close)
+
+worker_run_id=f11e4744711340d1a894672910d9b366
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=da32d17447422bae7caa5d5b61988e748a4999d856b2188585036d0fa2df27fb
+source_snapshot_size=871579648
+last_promoted_seed=akizuki_ritsuko.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sumino_takumi` | 5088 | published | `sumino_takumi.json` | — |
+| `hatsuzuki_(kancolle)` | 5086 | published | `hatsuzuki_(kancolle).json` | — |
+| `ohtsuki_yui` | 5076 | published | `ohtsuki_yui.json` | — |
+| `sessyoin_kiara` | 5070 | published | `sessyoin_kiara.json` | — |
+| `akizuki_ritsuko` | 5067 | published | `akizuki_ritsuko.json` | — |
+
+review_observations=165
+review_candidates=72
+final_observations=165
+final_candidates=72
+
+### Canonical close metrics
+
+canonical_db_size=871600128
+canonical_db_sha256=8a2c71b77b55bdc6c25a8dd94082efe9ca425f95cfa76a6cd999c2f61e08c848
+canonical_published_profiles=681
+canonical_published_features=6002
+canonical_all_evidence_links=9762
+canonical_published_evidence_links=9736
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `burnice_white` — total=5063, danbooru=1758, gelbooru=3305, e621=0
+2. `vaporeon` — total=5061, danbooru=1275, gelbooru=3786, e621=0
+3. `android_21` — total=5051, danbooru=1421, gelbooru=3630, e621=0
+4. `akiyama_mizuki` — total=5043, danbooru=1773, gelbooru=3270, e621=0
+5. `inkling_boy` — total=5040, danbooru=1230, gelbooru=3810, e621=0
+6. `asahina_mafuyu` — total=5039, danbooru=1752, gelbooru=3287, e621=0
+7. `aotsuki_eito` — total=5035, danbooru=0, gelbooru=5035, e621=0
+8. `louise_francoise_le_blanc_de_la_valliere` — total=5031, danbooru=1580, gelbooru=3451, e621=0
+9. `fennec_(kemono_friends)` — total=5030, danbooru=2268, gelbooru=2762, e621=0
+10. `jessie_(pokemon)` — total=5027, danbooru=1334, gelbooru=3693, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 119 (worker deterministic close)
+
+worker_run_id=90561e9824df49da995399360f2d2964
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=8a2c71b77b55bdc6c25a8dd94082efe9ca425f95cfa76a6cd999c2f61e08c848
+source_snapshot_size=871600128
+last_promoted_seed=inkling_boy.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `burnice_white` | 5063 | published | `burnice_white.json` | — |
+| `vaporeon` | 5061 | published | `vaporeon.json` | — |
+| `android_21` | 5051 | published | `android_21.json` | — |
+| `akiyama_mizuki` | 5043 | published | `akiyama_mizuki.json` | — |
+| `inkling_boy` | 5040 | published | `inkling_boy.json` | — |
+
+review_observations=164
+review_candidates=93
+final_observations=165
+final_candidates=93
+
+### Canonical close metrics
+
+canonical_db_size=871649280
+canonical_db_sha256=7da3180b26e231e5bd52bf29825ea18137d4814165597eeb85f5000856362923
+canonical_published_profiles=686
+canonical_published_features=6077
+canonical_all_evidence_links=9912
+canonical_published_evidence_links=9886
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `asahina_mafuyu` — total=5039, danbooru=1752, gelbooru=3287, e621=0
+2. `aotsuki_eito` — total=5035, danbooru=0, gelbooru=5035, e621=0
+3. `louise_francoise_le_blanc_de_la_valliere` — total=5031, danbooru=1580, gelbooru=3451, e621=0
+4. `fennec_(kemono_friends)` — total=5030, danbooru=2268, gelbooru=2762, e621=0
+5. `jessie_(pokemon)` — total=5027, danbooru=1334, gelbooru=3693, e621=0
+6. `saber_extra` — total=5022, danbooru=0, gelbooru=5022, e621=0
+7. `twin_turbo_(umamusume)` — total=5015, danbooru=2292, gelbooru=2723, e621=0
+8. `blade_(honkai:_star_rail)` — total=5013, danbooru=2025, gelbooru=2988, e621=0
+9. `lyra_(pokemon)` — total=5013, danbooru=1616, gelbooru=3397, e621=0
+10. `saratoga_(kancolle)` — total=5009, danbooru=2311, gelbooru=2698, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 120 (worker deterministic close)
+
+worker_run_id=254021ac1353478b8dbe48a831887238
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=7da3180b26e231e5bd52bf29825ea18137d4814165597eeb85f5000856362923
+source_snapshot_size=871649280
+last_promoted_seed=fennec_(kemono_friends).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `asahina_mafuyu` | 5039 | published | `asahina_mafuyu.json` | — |
+| `aotsuki_eito` | 5035 | published | `aotsuki_eito.json` | — |
+| `louise_francoise_le_blanc_de_la_valliere` | 5031 | published | `louise_francoise_le_blanc_de_la_valliere.json` | — |
+| `fennec_(kemono_friends)` | 5030 | published | `fennec_(kemono_friends).json` | — |
+| `jessie_(pokemon)` | 5027 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=115
+review_candidates=59
+final_observations=117
+final_candidates=59
+
+### Canonical close metrics
+
+canonical_db_size=871677952
+canonical_db_sha256=75ecbb24ba65ba0c61a951e6197a365b789dc68138a4559c06ee8c3daa37c2d7
+canonical_published_profiles=690
+canonical_published_features=6136
+canonical_all_evidence_links=10030
+canonical_published_evidence_links=10004
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["jessie_(pokemon)"]
+
+### Next ranked queue
+
+1. `saber_extra` — total=5022, danbooru=0, gelbooru=5022, e621=0
+2. `twin_turbo_(umamusume)` — total=5015, danbooru=2292, gelbooru=2723, e621=0
+3. `blade_(honkai:_star_rail)` — total=5013, danbooru=2025, gelbooru=2988, e621=0
+4. `lyra_(pokemon)` — total=5013, danbooru=1616, gelbooru=3397, e621=0
+5. `saratoga_(kancolle)` — total=5009, danbooru=2311, gelbooru=2698, e621=0
+6. `carmine_(pokemon)` — total=4994, danbooru=1886, gelbooru=3108, e621=0
+7. `sakura_saber` — total=4992, danbooru=0, gelbooru=4992, e621=0
+8. `omori_(omori)` — total=4988, danbooru=642, gelbooru=4346, e621=0
+9. `jill_valentine` — total=4987, danbooru=833, gelbooru=4154, e621=0
+10. `enterprise_(azur_lane)` — total=4986, danbooru=2308, gelbooru=2678, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 121 (worker deterministic close)
+
+worker_run_id=898a62deaf784557ba38f3be7aa8be4c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=75ecbb24ba65ba0c61a951e6197a365b789dc68138a4559c06ee8c3daa37c2d7
+source_snapshot_size=871677952
+last_promoted_seed=saratoga_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `saber_extra` | 5022 | deferred | `—` | No candidate features from wiki evidence. |
+| `twin_turbo_(umamusume)` | 5015 | published | `twin_turbo_(umamusume).json` | — |
+| `blade_(honkai:_star_rail)` | 5013 | published | `blade_(honkai:_star_rail).json` | — |
+| `lyra_(pokemon)` | 5013 | published | `lyra_(pokemon).json` | — |
+| `saratoga_(kancolle)` | 5009 | published | `saratoga_(kancolle).json` | — |
+
+review_observations=161
+review_candidates=72
+final_observations=161
+final_candidates=72
+
+### Canonical close metrics
+
+canonical_db_size=871731200
+canonical_db_sha256=1b1cfadaf4716b28332e1d18c6d5cc1dbdc8252a931f9316b5366f7f9bd9cf27
+canonical_published_profiles=694
+canonical_published_features=6207
+canonical_all_evidence_links=10172
+canonical_published_evidence_links=10146
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["saber_extra"]
+
+### Next ranked queue
+
+1. `carmine_(pokemon)` — total=4994, danbooru=1886, gelbooru=3108, e621=0
+2. `sakura_saber` — total=4992, danbooru=0, gelbooru=4992, e621=0
+3. `omori_(omori)` — total=4988, danbooru=642, gelbooru=4346, e621=0
+4. `jill_valentine` — total=4987, danbooru=833, gelbooru=4154, e621=0
+5. `enterprise_(azur_lane)` — total=4986, danbooru=2308, gelbooru=2678, e621=0
+6. `noire_(neptunia)` — total=4980, danbooru=1401, gelbooru=3579, e621=0
+7. `male_rover_(wuthering_waves)` — total=4979, danbooru=1004, gelbooru=3975, e621=0
+8. `rouge_the_bat` — total=4979, danbooru=1133, gelbooru=3846, e621=0
+9. `kumano_(kancolle)` — total=4978, danbooru=2079, gelbooru=2899, e621=0
+10. `sheryl_nome` — total=4969, danbooru=1424, gelbooru=3545, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 122 (worker deterministic close)
+
+worker_run_id=9f421a6cf44b40dbaa733fadeb161682
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=1b1cfadaf4716b28332e1d18c6d5cc1dbdc8252a931f9316b5366f7f9bd9cf27
+source_snapshot_size=871731200
+last_promoted_seed=enterprise_(azur_lane).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `carmine_(pokemon)` | 4994 | published | `carmine_(pokemon).json` | — |
+| `sakura_saber` | 4992 | deferred | `—` | No candidate features from wiki evidence. |
+| `omori_(omori)` | 4988 | published | `omori_(omori).json` | — |
+| `jill_valentine` | 4987 | published | `jill_valentine.json` | — |
+| `enterprise_(azur_lane)` | 4986 | published | `enterprise_(azur_lane).json` | — |
+
+review_observations=140
+review_candidates=64
+final_observations=140
+final_candidates=64
+
+### Canonical close metrics
+
+canonical_db_size=871768064
+canonical_db_sha256=373e5cdcd71071b0ba1222920894d1303991a62dd3515812b9b452989eafe8bb
+canonical_published_profiles=698
+canonical_published_features=6271
+canonical_all_evidence_links=10300
+canonical_published_evidence_links=10274
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["sakura_saber"]
+
+### Next ranked queue
+
+1. `noire_(neptunia)` — total=4980, danbooru=1401, gelbooru=3579, e621=0
+2. `male_rover_(wuthering_waves)` — total=4979, danbooru=1004, gelbooru=3975, e621=0
+3. `rouge_the_bat` — total=4979, danbooru=1133, gelbooru=3846, e621=0
+4. `kumano_(kancolle)` — total=4978, danbooru=2079, gelbooru=2899, e621=0
+5. `sheryl_nome` — total=4969, danbooru=1424, gelbooru=3545, e621=0
+6. `ningguang_(genshin_impact)` — total=4966, danbooru=2283, gelbooru=2683, e621=0
+7. `kudamaki_tsukasa` — total=4965, danbooru=2124, gelbooru=2841, e621=0
+8. `yahagi_(kancolle)` — total=4958, danbooru=2218, gelbooru=2740, e621=0
+9. `monika_(doki_doki_literature_club)` — total=4947, danbooru=1678, gelbooru=3269, e621=0
+10. `rotom_phone` — total=4938, danbooru=1335, gelbooru=3603, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 123 (worker deterministic close)
+
+worker_run_id=ad13414c26a24809a9980f92a6018e7b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=373e5cdcd71071b0ba1222920894d1303991a62dd3515812b9b452989eafe8bb
+source_snapshot_size=871768064
+last_promoted_seed=sheryl_nome.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `noire_(neptunia)` | 4980 | published | `noire_(neptunia).json` | — |
+| `male_rover_(wuthering_waves)` | 4979 | published | `male_rover_(wuthering_waves).json` | — |
+| `rouge_the_bat` | 4979 | published | `rouge_the_bat.json` | — |
+| `kumano_(kancolle)` | 4978 | published | `kumano_(kancolle).json` | — |
+| `sheryl_nome` | 4969 | published | `sheryl_nome.json` | — |
+
+review_observations=219
+review_candidates=87
+final_observations=219
+final_candidates=87
+
+### Canonical close metrics
+
+canonical_db_size=871796736
+canonical_db_sha256=1cf2e9331e0d80800c1985517eea68ff0fa244f6d23896c9c96cd0e591646677
+canonical_published_profiles=703
+canonical_published_features=6308
+canonical_all_evidence_links=10374
+canonical_published_evidence_links=10348
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `ningguang_(genshin_impact)` — total=4966, danbooru=2283, gelbooru=2683, e621=0
+2. `kudamaki_tsukasa` — total=4965, danbooru=2124, gelbooru=2841, e621=0
+3. `yahagi_(kancolle)` — total=4958, danbooru=2218, gelbooru=2740, e621=0
+4. `monika_(doki_doki_literature_club)` — total=4947, danbooru=1678, gelbooru=3269, e621=0
+5. `rotom_phone` — total=4938, danbooru=1335, gelbooru=3603, e621=0
+6. `junketsu` — total=4936, danbooru=1800, gelbooru=3136, e621=0
+7. `blake_belladonna` — total=4934, danbooru=1745, gelbooru=3189, e621=0
+8. `chibi_usa` — total=4933, danbooru=1226, gelbooru=3707, e621=0
+9. `leaf_(pokemon)` — total=4932, danbooru=1753, gelbooru=3179, e621=0
+10. `cheval_grand_(umamusume)` — total=4930, danbooru=1764, gelbooru=3166, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 124 (worker deterministic close)
+
+worker_run_id=21e83f1915da46eab06553ba0d1da922
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=1cf2e9331e0d80800c1985517eea68ff0fa244f6d23896c9c96cd0e591646677
+source_snapshot_size=871796736
+last_promoted_seed=rotom_phone.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ningguang_(genshin_impact)` | 4966 | published | `ningguang_(genshin_impact).json` | — |
+| `kudamaki_tsukasa` | 4965 | published | `kudamaki_tsukasa.json` | — |
+| `yahagi_(kancolle)` | 4958 | published | `yahagi_(kancolle).json` | — |
+| `monika_(doki_doki_literature_club)` | 4947 | published | `monika_(doki_doki_literature_club).json` | — |
+| `rotom_phone` | 4938 | published | `rotom_phone.json` | — |
+
+review_observations=144
+review_candidates=53
+final_observations=144
+final_candidates=53
+
+### Canonical close metrics
+
+canonical_db_size=871837696
+canonical_db_sha256=1e3feb1b6a2069b6824e0d533edcec846862a09e28579475aafca0d072616759
+canonical_published_profiles=708
+canonical_published_features=6361
+canonical_all_evidence_links=10480
+canonical_published_evidence_links=10454
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `junketsu` — total=4936, danbooru=1800, gelbooru=3136, e621=0
+2. `blake_belladonna` — total=4934, danbooru=1745, gelbooru=3189, e621=0
+3. `chibi_usa` — total=4933, danbooru=1226, gelbooru=3707, e621=0
+4. `leaf_(pokemon)` — total=4932, danbooru=1753, gelbooru=3179, e621=0
+5. `cheval_grand_(umamusume)` — total=4930, danbooru=1764, gelbooru=3166, e621=0
+6. `ashigara_(kancolle)` — total=4923, danbooru=2158, gelbooru=2765, e621=0
+7. `kiyoshimo_(kancolle)` — total=4923, danbooru=2184, gelbooru=2739, e621=0
+8. `matara_okina` — total=4921, danbooru=2062, gelbooru=2859, e621=0
+9. `nia_teppelin` — total=4919, danbooru=1549, gelbooru=3370, e621=0
+10. `tony_tony_chopper` — total=4919, danbooru=957, gelbooru=3962, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 125 (worker deterministic close)
+
+worker_run_id=28251f924bac40bfb61ab71d0cacbdb7
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=1e3feb1b6a2069b6824e0d533edcec846862a09e28579475aafca0d072616759
+source_snapshot_size=871837696
+last_promoted_seed=cheval_grand_(umamusume).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `junketsu` | 4936 | published | `junketsu.json` | — |
+| `blake_belladonna` | 4934 | published | `blake_belladonna.json` | — |
+| `chibi_usa` | 4933 | published | `chibi_usa.json` | — |
+| `leaf_(pokemon)` | 4932 | published | `leaf_(pokemon).json` | — |
+| `cheval_grand_(umamusume)` | 4930 | published | `cheval_grand_(umamusume).json` | — |
+
+review_observations=130
+review_candidates=71
+final_observations=130
+final_candidates=71
+
+### Canonical close metrics
+
+canonical_db_size=871870464
+canonical_db_sha256=f31f717a7ec2fa94ca67856faad4e00b069415f4b788ed78aea5dce6fc63c143
+canonical_published_profiles=713
+canonical_published_features=6431
+canonical_all_evidence_links=10620
+canonical_published_evidence_links=10594
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `ashigara_(kancolle)` — total=4923, danbooru=2158, gelbooru=2765, e621=0
+2. `kiyoshimo_(kancolle)` — total=4923, danbooru=2184, gelbooru=2739, e621=0
+3. `matara_okina` — total=4921, danbooru=2062, gelbooru=2859, e621=0
+4. `nia_teppelin` — total=4919, danbooru=1549, gelbooru=3370, e621=0
+5. `tony_tony_chopper` — total=4919, danbooru=957, gelbooru=3962, e621=0
+6. `fujiwara_chika` — total=4916, danbooru=1664, gelbooru=3252, e621=0
+7. `yugiri_tsuzuri` — total=4915, danbooru=465, gelbooru=4450, e621=0
+8. `erica_hartmann` — total=4913, danbooru=1927, gelbooru=2986, e621=0
+9. `chitanda_eru` — total=4910, danbooru=2006, gelbooru=2904, e621=0
+10. `isokaze_(kancolle)` — total=4905, danbooru=2216, gelbooru=2689, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 126 (worker deterministic close)
+
+worker_run_id=38bc49b8115a43ed8bd0697454ebaa79
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=f31f717a7ec2fa94ca67856faad4e00b069415f4b788ed78aea5dce6fc63c143
+source_snapshot_size=871870464
+last_promoted_seed=tony_tony_chopper.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ashigara_(kancolle)` | 4923 | published | `ashigara_(kancolle).json` | — |
+| `kiyoshimo_(kancolle)` | 4923 | published | `kiyoshimo_(kancolle).json` | — |
+| `matara_okina` | 4921 | published | `matara_okina.json` | — |
+| `nia_teppelin` | 4919 | published | `nia_teppelin.json` | — |
+| `tony_tony_chopper` | 4919 | published | `tony_tony_chopper.json` | — |
+
+review_observations=150
+review_candidates=66
+final_observations=151
+final_candidates=66
+
+### Canonical close metrics
+
+canonical_db_size=871895040
+canonical_db_sha256=587cf119f5a4d2b0d7c13d38cc4bc26b51826a9b9e125c9eee91a4e79e4e5871
+canonical_published_profiles=718
+canonical_published_features=6494
+canonical_all_evidence_links=10746
+canonical_published_evidence_links=10720
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `fujiwara_chika` — total=4916, danbooru=1664, gelbooru=3252, e621=0
+2. `yugiri_tsuzuri` — total=4915, danbooru=465, gelbooru=4450, e621=0
+3. `erica_hartmann` — total=4913, danbooru=1927, gelbooru=2986, e621=0
+4. `chitanda_eru` — total=4910, danbooru=2006, gelbooru=2904, e621=0
+5. `isokaze_(kancolle)` — total=4905, danbooru=2216, gelbooru=2689, e621=0
+6. `takeba_yukari` — total=4904, danbooru=1615, gelbooru=3289, e621=0
+7. `hong_lu_(project_moon)` — total=4902, danbooru=1221, gelbooru=3681, e621=0
+8. `kicchou_yachie` — total=4902, danbooru=2106, gelbooru=2796, e621=0
+9. `giorno_giovanna` — total=4899, danbooru=676, gelbooru=4223, e621=0
+10. `yamanaka_ino` — total=4895, danbooru=579, gelbooru=4316, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 127 (worker deterministic close)
+
+worker_run_id=33b7fec3af1d4d6d9d53630a97d20da3
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=587cf119f5a4d2b0d7c13d38cc4bc26b51826a9b9e125c9eee91a4e79e4e5871
+source_snapshot_size=871895040
+last_promoted_seed=isokaze_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `fujiwara_chika` | 4916 | published | `fujiwara_chika.json` | — |
+| `yugiri_tsuzuri` | 4915 | published | `yugiri_tsuzuri.json` | — |
+| `erica_hartmann` | 4913 | published | `erica_hartmann.json` | — |
+| `chitanda_eru` | 4910 | deferred | `—` | No candidate features from wiki evidence. |
+| `isokaze_(kancolle)` | 4905 | published | `isokaze_(kancolle).json` | — |
+
+review_observations=190
+review_candidates=62
+final_observations=190
+final_candidates=62
+
+### Canonical close metrics
+
+canonical_db_size=871923712
+canonical_db_sha256=fb692be1dfdc9b21672b64f7954e9e1ebe2549dd10baa9efe7912148c6f9f89e
+canonical_published_profiles=722
+canonical_published_features=6553
+canonical_all_evidence_links=10864
+canonical_published_evidence_links=10838
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["chitanda_eru"]
+
+### Next ranked queue
+
+1. `takeba_yukari` — total=4904, danbooru=1615, gelbooru=3289, e621=0
+2. `hong_lu_(project_moon)` — total=4902, danbooru=1221, gelbooru=3681, e621=0
+3. `kicchou_yachie` — total=4902, danbooru=2106, gelbooru=2796, e621=0
+4. `giorno_giovanna` — total=4899, danbooru=676, gelbooru=4223, e621=0
+5. `yamanaka_ino` — total=4895, danbooru=579, gelbooru=4316, e621=0
+6. `lelouch_vi_britannia` — total=4894, danbooru=1438, gelbooru=3456, e621=0
+7. `tighnari_(genshin_impact)` — total=4891, danbooru=2067, gelbooru=2824, e621=0
+8. `king_halo_(umamusume)` — total=4889, danbooru=1863, gelbooru=3026, e621=0
+9. `unryuu_(kancolle)` — total=4887, danbooru=2223, gelbooru=2664, e621=0
+10. `inui_toko` — total=4884, danbooru=1781, gelbooru=3103, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 128 (worker deterministic close)
+
+worker_run_id=7969f0e2682f491286229e6952648c5a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=fb692be1dfdc9b21672b64f7954e9e1ebe2549dd10baa9efe7912148c6f9f89e
+source_snapshot_size=871923712
+last_promoted_seed=giorno_giovanna.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `takeba_yukari` | 4904 | published | `takeba_yukari.json` | — |
+| `hong_lu_(project_moon)` | 4902 | published | `hong_lu_(project_moon).json` | — |
+| `kicchou_yachie` | 4902 | published | `kicchou_yachie.json` | — |
+| `giorno_giovanna` | 4899 | published | `giorno_giovanna.json` | — |
+| `yamanaka_ino` | 4895 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=88
+review_candidates=42
+final_observations=88
+final_candidates=42
+
+### Canonical close metrics
+
+canonical_db_size=871944192
+canonical_db_sha256=b4782fed1e978223a942fb1cc378054da61ece78ef6c05d5c956309203bf73ff
+canonical_published_profiles=726
+canonical_published_features=6594
+canonical_all_evidence_links=10946
+canonical_published_evidence_links=10920
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["yamanaka_ino"]
+
+### Next ranked queue
+
+1. `lelouch_vi_britannia` — total=4894, danbooru=1438, gelbooru=3456, e621=0
+2. `tighnari_(genshin_impact)` — total=4891, danbooru=2067, gelbooru=2824, e621=0
+3. `king_halo_(umamusume)` — total=4889, danbooru=1863, gelbooru=3026, e621=0
+4. `unryuu_(kancolle)` — total=4887, danbooru=2223, gelbooru=2664, e621=0
+5. `inui_toko` — total=4884, danbooru=1781, gelbooru=3103, e621=0
+6. `clorinde_(genshin_impact)` — total=4882, danbooru=2287, gelbooru=2595, e621=0
+7. `sakura_miku` — total=4882, danbooru=1628, gelbooru=3254, e621=0
+8. `konoe_kanata` — total=4881, danbooru=1211, gelbooru=3670, e621=0
+9. `harukawa_maki` — total=4872, danbooru=1444, gelbooru=3428, e621=0
+10. `ibaraki_douji_(fate)` — total=4870, danbooru=2124, gelbooru=2746, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 129 (worker deterministic close)
+
+worker_run_id=7881033ac66f4febbfe4db1a1dfb8726
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b4782fed1e978223a942fb1cc378054da61ece78ef6c05d5c956309203bf73ff
+source_snapshot_size=871944192
+last_promoted_seed=inui_toko.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `lelouch_vi_britannia` | 4894 | deferred | `—` | No candidate features from wiki evidence. |
+| `tighnari_(genshin_impact)` | 4891 | published | `tighnari_(genshin_impact).json` | — |
+| `king_halo_(umamusume)` | 4889 | published | `king_halo_(umamusume).json` | — |
+| `unryuu_(kancolle)` | 4887 | published | `unryuu_(kancolle).json` | — |
+| `inui_toko` | 4884 | published | `inui_toko.json` | — |
+
+review_observations=412
+review_candidates=169
+final_observations=412
+final_candidates=169
+
+### Canonical close metrics
+
+canonical_db_size=871993344
+canonical_db_sha256=732cd4735128389969eb2194b6ae815ec2989e5bbf11ff126d298d4e1e8d6648
+canonical_published_profiles=730
+canonical_published_features=6656
+canonical_all_evidence_links=11070
+canonical_published_evidence_links=11044
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["lelouch_vi_britannia"]
+
+### Next ranked queue
+
+1. `clorinde_(genshin_impact)` — total=4882, danbooru=2287, gelbooru=2595, e621=0
+2. `sakura_miku` — total=4882, danbooru=1628, gelbooru=3254, e621=0
+3. `konoe_kanata` — total=4881, danbooru=1211, gelbooru=3670, e621=0
+4. `harukawa_maki` — total=4872, danbooru=1444, gelbooru=3428, e621=0
+5. `ibaraki_douji_(fate)` — total=4870, danbooru=2124, gelbooru=2746, e621=0
+6. `uzuki_(kancolle)` — total=4867, danbooru=2058, gelbooru=2809, e621=0
+7. `tokisaki_kurumi` — total=4864, danbooru=1900, gelbooru=2964, e621=0
+8. `jeanne_d'arc_(ruler)_(fate)` — total=4854, danbooru=4854, gelbooru=0, e621=0
+9. `wei_wuxian` — total=4850, danbooru=0, gelbooru=4850, e621=0
+10. `kaeya_(genshin_impact)` — total=4849, danbooru=1995, gelbooru=2854, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 130 (worker deterministic close)
+
+worker_run_id=0d1eb64ce21d4eff971c3ad6d1c89ced
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=732cd4735128389969eb2194b6ae815ec2989e5bbf11ff126d298d4e1e8d6648
+source_snapshot_size=871993344
+last_promoted_seed=ibaraki_douji_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `clorinde_(genshin_impact)` | 4882 | published | `clorinde_(genshin_impact).json` | — |
+| `sakura_miku` | 4882 | published | `sakura_miku.json` | — |
+| `konoe_kanata` | 4881 | published | `konoe_kanata.json` | — |
+| `harukawa_maki` | 4872 | published | `harukawa_maki.json` | — |
+| `ibaraki_douji_(fate)` | 4870 | published | `ibaraki_douji_(fate).json` | — |
+
+review_observations=206
+review_candidates=104
+final_observations=207
+final_candidates=104
+
+### Canonical close metrics
+
+canonical_db_size=872009728
+canonical_db_sha256=26e881cc7b16ded479852028a376609dde2c293cdd055e831577f6e681d3a9cb
+canonical_published_profiles=735
+canonical_published_features=6722
+canonical_all_evidence_links=11202
+canonical_published_evidence_links=11176
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `uzuki_(kancolle)` — total=4867, danbooru=2058, gelbooru=2809, e621=0
+2. `tokisaki_kurumi` — total=4864, danbooru=1900, gelbooru=2964, e621=0
+3. `jeanne_d'arc_(ruler)_(fate)` — total=4854, danbooru=4854, gelbooru=0, e621=0
+4. `wei_wuxian` — total=4850, danbooru=0, gelbooru=4850, e621=0
+5. `kaeya_(genshin_impact)` — total=4849, danbooru=1995, gelbooru=2854, e621=0
+6. `skadi_the_corrupting_heart_(arknights)` — total=4830, danbooru=2251, gelbooru=2579, e621=0
+7. `niijima_makoto` — total=4815, danbooru=1400, gelbooru=3415, e621=0
+8. `shiratsuyu_(kancolle)` — total=4807, danbooru=2140, gelbooru=2667, e621=0
+9. `sasaki_chie` — total=4806, danbooru=1782, gelbooru=3024, e621=0
+10. `hayakawa_aki` — total=4804, danbooru=1693, gelbooru=3111, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 131 (worker deterministic close)
+
+worker_run_id=3df6b43da43c420ca2bc3645c3e18722
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=26e881cc7b16ded479852028a376609dde2c293cdd055e831577f6e681d3a9cb
+source_snapshot_size=872009728
+last_promoted_seed=wei_wuxian.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `uzuki_(kancolle)` | 4867 | published | `uzuki_(kancolle).json` | — |
+| `tokisaki_kurumi` | 4864 | published | `tokisaki_kurumi.json` | — |
+| `jeanne_d'arc_(ruler)_(fate)` | 4854 | published | `jeanne_d'arc_(ruler)_(fate).json` | — |
+| `wei_wuxian` | 4850 | published | `wei_wuxian.json` | — |
+| `kaeya_(genshin_impact)` | 4849 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=135
+review_candidates=80
+final_observations=135
+final_candidates=80
+
+### Canonical close metrics
+
+canonical_db_size=872054784
+canonical_db_sha256=3bc5cdc92d8bfbcd4af7b898560fc0796be5d3735636394faaa927e06fa27067
+canonical_published_profiles=739
+canonical_published_features=6796
+canonical_all_evidence_links=11342
+canonical_published_evidence_links=11316
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kaeya_(genshin_impact)"]
+
+### Next ranked queue
+
+1. `skadi_the_corrupting_heart_(arknights)` — total=4830, danbooru=2251, gelbooru=2579, e621=0
+2. `niijima_makoto` — total=4815, danbooru=1400, gelbooru=3415, e621=0
+3. `shiratsuyu_(kancolle)` — total=4807, danbooru=2140, gelbooru=2667, e621=0
+4. `sasaki_chie` — total=4806, danbooru=1782, gelbooru=3024, e621=0
+5. `hayakawa_aki` — total=4804, danbooru=1693, gelbooru=3111, e621=0
+6. `tiki_(fire_emblem)` — total=4804, danbooru=1677, gelbooru=3127, e621=0
+7. `elesa_(pokemon)` — total=4795, danbooru=1510, gelbooru=3285, e621=0
+8. `tippy_(gochiusa)` — total=4792, danbooru=2164, gelbooru=2628, e621=0
+9. `eris_greyrat` — total=4788, danbooru=1596, gelbooru=3192, e621=0
+10. `oboro_(kancolle)` — total=4787, danbooru=1976, gelbooru=2811, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 132 (worker deterministic close)
+
+worker_run_id=4fd49820742446faaad0cb83fc4944f6
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3bc5cdc92d8bfbcd4af7b898560fc0796be5d3735636394faaa927e06fa27067
+source_snapshot_size=872054784
+last_promoted_seed=sasaki_chie.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `skadi_the_corrupting_heart_(arknights)` | 4830 | published | `skadi_the_corrupting_heart_(arknights).json` | — |
+| `niijima_makoto` | 4815 | published | `niijima_makoto.json` | — |
+| `shiratsuyu_(kancolle)` | 4807 | published | `shiratsuyu_(kancolle).json` | — |
+| `sasaki_chie` | 4806 | published | `sasaki_chie.json` | — |
+| `hayakawa_aki` | 4804 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=59
+review_candidates=27
+final_observations=59
+final_candidates=27
+
+### Canonical close metrics
+
+canonical_db_size=872071168
+canonical_db_sha256=3e7c944436c32a4f6565deebc956ec2d73cd42423c23569192435af86efc3013
+canonical_published_profiles=743
+canonical_published_features=6823
+canonical_all_evidence_links=11396
+canonical_published_evidence_links=11370
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hayakawa_aki"]
+
+### Next ranked queue
+
+1. `tiki_(fire_emblem)` — total=4804, danbooru=1677, gelbooru=3127, e621=0
+2. `elesa_(pokemon)` — total=4795, danbooru=1510, gelbooru=3285, e621=0
+3. `tippy_(gochiusa)` — total=4792, danbooru=2164, gelbooru=2628, e621=0
+4. `eris_greyrat` — total=4788, danbooru=1596, gelbooru=3192, e621=0
+5. `oboro_(kancolle)` — total=4787, danbooru=1976, gelbooru=2811, e621=0
+6. `professor_niyaniya_(blue_archive)` — total=4785, danbooru=1580, gelbooru=3205, e621=0
+7. `cyrene_(demiurge)_(honkai:_star_rail)` — total=4782, danbooru=0, gelbooru=4782, e621=0
+8. `eishin_flash_(umamusume)` — total=4780, danbooru=2007, gelbooru=2773, e621=0
+9. `akagi_(azur_lane)` — total=4773, danbooru=2269, gelbooru=2504, e621=0
+10. `nishizumi_shiho` — total=4767, danbooru=1664, gelbooru=3103, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 133 (worker deterministic close)
+
+worker_run_id=019a8599cd0541f9adff9a8cae46bc87
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3e7c944436c32a4f6565deebc956ec2d73cd42423c23569192435af86efc3013
+source_snapshot_size=872071168
+last_promoted_seed=oboro_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `tiki_(fire_emblem)` | 4804 | published | `tiki_(fire_emblem).json` | — |
+| `elesa_(pokemon)` | 4795 | published | `elesa_(pokemon).json` | — |
+| `tippy_(gochiusa)` | 4792 | published | `tippy_(gochiusa).json` | — |
+| `eris_greyrat` | 4788 | deferred | `—` | No candidate features from wiki evidence. |
+| `oboro_(kancolle)` | 4787 | published | `oboro_(kancolle).json` | — |
+
+review_observations=139
+review_candidates=53
+final_observations=139
+final_candidates=53
+
+### Canonical close metrics
+
+canonical_db_size=872108032
+canonical_db_sha256=7bd7346d4acd4cf5ff055e8d92db6f2ec47711af704b74ddba91a0d15850b235
+canonical_published_profiles=747
+canonical_published_features=6876
+canonical_all_evidence_links=11502
+canonical_published_evidence_links=11476
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["eris_greyrat"]
+
+### Next ranked queue
+
+1. `professor_niyaniya_(blue_archive)` — total=4785, danbooru=1580, gelbooru=3205, e621=0
+2. `cyrene_(demiurge)_(honkai:_star_rail)` — total=4782, danbooru=0, gelbooru=4782, e621=0
+3. `eishin_flash_(umamusume)` — total=4780, danbooru=2007, gelbooru=2773, e621=0
+4. `akagi_(azur_lane)` — total=4773, danbooru=2269, gelbooru=2504, e621=0
+5. `nishizumi_shiho` — total=4767, danbooru=1664, gelbooru=3103, e621=0
+6. `morpeko` — total=4765, danbooru=1991, gelbooru=2774, e621=0
+7. `zani_(wuthering_waves)` — total=4764, danbooru=0, gelbooru=4764, e621=0
+8. `kaenbyou_rin_(cat)` — total=4748, danbooru=2116, gelbooru=2632, e621=0
+9. `haruna_(blue_archive)` — total=4742, danbooru=2032, gelbooru=2710, e621=0
+10. `416_(girls&#039;_frontline)` — total=4739, danbooru=0, gelbooru=4739, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 134 (worker deterministic close)
+
+worker_run_id=404178da849b46a4b56b85d7dbe8093b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=7bd7346d4acd4cf5ff055e8d92db6f2ec47711af704b74ddba91a0d15850b235
+source_snapshot_size=872108032
+last_promoted_seed=nishizumi_shiho.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `professor_niyaniya_(blue_archive)` | 4785 | published | `professor_niyaniya_(blue_archive).json` | — |
+| `cyrene_(demiurge)_(honkai:_star_rail)` | 4782 | published | `cyrene_(demiurge)_(honkai__star_rail).json` | — |
+| `eishin_flash_(umamusume)` | 4780 | published | `eishin_flash_(umamusume).json` | — |
+| `akagi_(azur_lane)` | 4773 | published | `akagi_(azur_lane).json` | — |
+| `nishizumi_shiho` | 4767 | published | `nishizumi_shiho.json` | — |
+
+review_observations=113
+review_candidates=57
+final_observations=113
+final_candidates=57
+
+### Canonical close metrics
+
+canonical_db_size=872157184
+canonical_db_sha256=4411abe1b38059e44802634889d21f6f537ecb0b26688afdcc1078d36c5da60e
+canonical_published_profiles=752
+canonical_published_features=6933
+canonical_all_evidence_links=11616
+canonical_published_evidence_links=11590
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `morpeko` — total=4765, danbooru=1991, gelbooru=2774, e621=0
+2. `zani_(wuthering_waves)` — total=4764, danbooru=0, gelbooru=4764, e621=0
+3. `kaenbyou_rin_(cat)` — total=4748, danbooru=2116, gelbooru=2632, e621=0
+4. `haruna_(blue_archive)` — total=4742, danbooru=2032, gelbooru=2710, e621=0
+5. `416_(girls&#039;_frontline)` — total=4739, danbooru=0, gelbooru=4739, e621=0
+6. `beatrice_(umineko)` — total=4739, danbooru=1420, gelbooru=3319, e621=0
+7. `brendan_(pokemon)` — total=4736, danbooru=1417, gelbooru=3319, e621=0
+8. `reisa_(blue_archive)` — total=4735, danbooru=1579, gelbooru=3156, e621=0
+9. `sora_harewataru` — total=4735, danbooru=1889, gelbooru=2846, e621=0
+10. `ryoshu_(project_moon)` — total=4731, danbooru=1442, gelbooru=3289, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 135 (worker deterministic close)
+
+worker_run_id=bdba9aeafeb84602ae5cd5c746ffbb9b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=4411abe1b38059e44802634889d21f6f537ecb0b26688afdcc1078d36c5da60e
+source_snapshot_size=872157184
+last_promoted_seed=haruna_(blue_archive).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `morpeko` | 4765 | deferred | `—` | No candidate features from wiki evidence. |
+| `zani_(wuthering_waves)` | 4764 | published | `zani_(wuthering_waves).json` | — |
+| `kaenbyou_rin_(cat)` | 4748 | deferred | `—` | No candidate features from wiki evidence. |
+| `haruna_(blue_archive)` | 4742 | published | `haruna_(blue_archive).json` | — |
+| `416_(girls&#039;_frontline)` | 4739 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=18
+review_candidates=3
+final_observations=18
+final_candidates=3
+
+### Canonical close metrics
+
+canonical_db_size=872161280
+canonical_db_sha256=8dfaa078168db83600e066eb785d9670fd66361fe485aae95f4155c49440f376
+canonical_published_profiles=754
+canonical_published_features=6936
+canonical_all_evidence_links=11622
+canonical_published_evidence_links=11596
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["416_(girls&#039;_frontline)", "kaenbyou_rin_(cat)", "morpeko"]
+
+### Next ranked queue
+
+1. `beatrice_(umineko)` — total=4739, danbooru=1420, gelbooru=3319, e621=0
+2. `brendan_(pokemon)` — total=4736, danbooru=1417, gelbooru=3319, e621=0
+3. `reisa_(blue_archive)` — total=4735, danbooru=1579, gelbooru=3156, e621=0
+4. `sora_harewataru` — total=4735, danbooru=1889, gelbooru=2846, e621=0
+5. `ryoshu_(project_moon)` — total=4731, danbooru=1442, gelbooru=3289, e621=0
+6. `amate_yuzuriha` — total=4726, danbooru=0, gelbooru=4726, e621=0
+7. `lisa_(genshin_impact)` — total=4725, danbooru=1940, gelbooru=2785, e621=0
+8. `futami_mami` — total=4724, danbooru=1650, gelbooru=3074, e621=0
+9. `kirlia` — total=4718, danbooru=1131, gelbooru=3587, e621=0
+10. `shinonome_ena` — total=4718, danbooru=1706, gelbooru=3012, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 136 (worker deterministic close)
+
+worker_run_id=27e08c759ac74315a5a60866ad5c836f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=8dfaa078168db83600e066eb785d9670fd66361fe485aae95f4155c49440f376
+source_snapshot_size=872161280
+last_promoted_seed=ryoshu_(project_moon).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `beatrice_(umineko)` | 4739 | deferred | `—` | No candidate features from wiki evidence. |
+| `brendan_(pokemon)` | 4736 | published | `brendan_(pokemon).json` | — |
+| `reisa_(blue_archive)` | 4735 | published | `reisa_(blue_archive).json` | — |
+| `sora_harewataru` | 4735 | published | `sora_harewataru.json` | — |
+| `ryoshu_(project_moon)` | 4731 | published | `ryoshu_(project_moon).json` | — |
+
+review_observations=173
+review_candidates=85
+final_observations=174
+final_candidates=85
+
+### Canonical close metrics
+
+canonical_db_size=872194048
+canonical_db_sha256=f43bc3923dbc57e859d3ac0491c2b4ab076813a60d72e88d8666e0816745a5d2
+canonical_published_profiles=758
+canonical_published_features=7021
+canonical_all_evidence_links=11792
+canonical_published_evidence_links=11766
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["beatrice_(umineko)"]
+
+### Next ranked queue
+
+1. `amate_yuzuriha` — total=4726, danbooru=0, gelbooru=4726, e621=0
+2. `lisa_(genshin_impact)` — total=4725, danbooru=1940, gelbooru=2785, e621=0
+3. `futami_mami` — total=4724, danbooru=1650, gelbooru=3074, e621=0
+4. `kirlia` — total=4718, danbooru=1131, gelbooru=3587, e621=0
+5. `shinonome_ena` — total=4718, danbooru=1706, gelbooru=3012, e621=0
+6. `harusame_(kancolle)` — total=4716, danbooru=2010, gelbooru=2706, e621=0
+7. `barghest_(fate)` — total=4713, danbooru=1800, gelbooru=2913, e621=0
+8. `albedo_(genshin_impact)` — total=4707, danbooru=1985, gelbooru=2722, e621=0
+9. `tamamo_cross_(umamusume)` — total=4707, danbooru=1612, gelbooru=3095, e621=0
+10. `tamamo_cat_(fate)` — total=4704, danbooru=2156, gelbooru=2548, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 137 (worker deterministic close)
+
+worker_run_id=93777e2e9cb54a479be1d29139636d3e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=f43bc3923dbc57e859d3ac0491c2b4ab076813a60d72e88d8666e0816745a5d2
+source_snapshot_size=872194048
+last_promoted_seed=shinonome_ena.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `amate_yuzuriha` | 4726 | published | `amate_yuzuriha.json` | — |
+| `lisa_(genshin_impact)` | 4725 | published | `lisa_(genshin_impact).json` | — |
+| `futami_mami` | 4724 | published | `futami_mami.json` | — |
+| `kirlia` | 4718 | published | `kirlia.json` | — |
+| `shinonome_ena` | 4718 | published | `shinonome_ena.json` | — |
+
+review_observations=83
+review_candidates=37
+final_observations=83
+final_candidates=37
+
+### Canonical close metrics
+
+canonical_db_size=872226816
+canonical_db_sha256=806a87b47f1bc3e776d62f53b914297db2f86ddd1d341bb5c7a38321e70bd613
+canonical_published_profiles=763
+canonical_published_features=7057
+canonical_all_evidence_links=11864
+canonical_published_evidence_links=11838
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `harusame_(kancolle)` — total=4716, danbooru=2010, gelbooru=2706, e621=0
+2. `barghest_(fate)` — total=4713, danbooru=1800, gelbooru=2913, e621=0
+3. `albedo_(genshin_impact)` — total=4707, danbooru=1985, gelbooru=2722, e621=0
+4. `tamamo_cross_(umamusume)` — total=4707, danbooru=1612, gelbooru=3095, e621=0
+5. `tamamo_cat_(fate)` — total=4704, danbooru=2156, gelbooru=2548, e621=0
+6. `neuvillette_(genshin_impact)` — total=4703, danbooru=2057, gelbooru=2646, e621=0
+7. `kel_(omori)` — total=4702, danbooru=685, gelbooru=4017, e621=0
+8. `momochi_kiruya` — total=4693, danbooru=0, gelbooru=4693, e621=0
+9. `navia_(genshin_impact)` — total=4690, danbooru=2125, gelbooru=2565, e621=0
+10. `roxy_migurdia` — total=4687, danbooru=1742, gelbooru=2945, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 138 (worker deterministic close)
+
+worker_run_id=fc517fea086c4eeab59d8221744da724
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=806a87b47f1bc3e776d62f53b914297db2f86ddd1d341bb5c7a38321e70bd613
+source_snapshot_size=872226816
+last_promoted_seed=tamamo_cat_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `harusame_(kancolle)` | 4716 | published | `harusame_(kancolle).json` | — |
+| `barghest_(fate)` | 4713 | published | `barghest_(fate).json` | — |
+| `albedo_(genshin_impact)` | 4707 | published | `albedo_(genshin_impact).json` | — |
+| `tamamo_cross_(umamusume)` | 4707 | published | `tamamo_cross_(umamusume).json` | — |
+| `tamamo_cat_(fate)` | 4704 | published | `tamamo_cat_(fate).json` | — |
+
+review_observations=119
+review_candidates=58
+final_observations=119
+final_candidates=58
+
+### Canonical close metrics
+
+canonical_db_size=872259584
+canonical_db_sha256=3ef9a32a56681001884624dbb83fd0905ab82bb96202e126ef60c6573e500968
+canonical_published_profiles=768
+canonical_published_features=7115
+canonical_all_evidence_links=11980
+canonical_published_evidence_links=11954
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `neuvillette_(genshin_impact)` — total=4703, danbooru=2057, gelbooru=2646, e621=0
+2. `kel_(omori)` — total=4702, danbooru=685, gelbooru=4017, e621=0
+3. `momochi_kiruya` — total=4693, danbooru=0, gelbooru=4693, e621=0
+4. `navia_(genshin_impact)` — total=4690, danbooru=2125, gelbooru=2565, e621=0
+5. `roxy_migurdia` — total=4687, danbooru=1742, gelbooru=2945, e621=0
+6. `kim_dokja` — total=4682, danbooru=261, gelbooru=4421, e621=0
+7. `mega_gardevoir` — total=4682, danbooru=1181, gelbooru=3501, e621=0
+8. `haruka_(blue_archive)` — total=4677, danbooru=1911, gelbooru=2766, e621=0
+9. `takagi-san` — total=4670, danbooru=1462, gelbooru=3208, e621=0
+10. `bb_(fate/extra)` — total=4669, danbooru=2086, gelbooru=2583, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 139 (worker deterministic close)
+
+worker_run_id=0c02ebedc6764ba2b15e7504d467fbb5
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3ef9a32a56681001884624dbb83fd0905ab82bb96202e126ef60c6573e500968
+source_snapshot_size=872259584
+last_promoted_seed=roxy_migurdia.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `neuvillette_(genshin_impact)` | 4703 | published | `neuvillette_(genshin_impact).json` | — |
+| `kel_(omori)` | 4702 | published | `kel_(omori).json` | — |
+| `momochi_kiruya` | 4693 | published | `momochi_kiruya.json` | — |
+| `navia_(genshin_impact)` | 4690 | deferred | `—` | No candidate features from wiki evidence. |
+| `roxy_migurdia` | 4687 | published | `roxy_migurdia.json` | — |
+
+review_observations=80
+review_candidates=49
+final_observations=80
+final_candidates=49
+
+### Canonical close metrics
+
+canonical_db_size=872296448
+canonical_db_sha256=22ac847ac1fd120cb9f84fe669ece518e99b113f9e5b5eaca6db52589753daa2
+canonical_published_profiles=772
+canonical_published_features=7164
+canonical_all_evidence_links=12077
+canonical_published_evidence_links=12051
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["navia_(genshin_impact)"]
+
+### Next ranked queue
+
+1. `kim_dokja` — total=4682, danbooru=261, gelbooru=4421, e621=0
+2. `mega_gardevoir` — total=4682, danbooru=1181, gelbooru=3501, e621=0
+3. `haruka_(blue_archive)` — total=4677, danbooru=1911, gelbooru=2766, e621=0
+4. `takagi-san` — total=4670, danbooru=1462, gelbooru=3208, e621=0
+5. `bb_(fate/extra)` — total=4669, danbooru=2086, gelbooru=2583, e621=0
+6. `fusou_(kancolle)` — total=4668, danbooru=1835, gelbooru=2833, e621=0
+7. `bowser` — total=4666, danbooru=1222, gelbooru=3444, e621=0
+8. `satsuki_(kancolle)` — total=4663, danbooru=1934, gelbooru=2729, e621=0
+9. `yu_mei-ren_(fate)` — total=4656, danbooru=1994, gelbooru=2662, e621=0
+10. `isabelle_(animal_crossing)` — total=4654, danbooru=1046, gelbooru=3608, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 140 (worker deterministic close)
+
+worker_run_id=be05f50028b74974b60c0058c24ef525
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=22ac847ac1fd120cb9f84fe669ece518e99b113f9e5b5eaca6db52589753daa2
+source_snapshot_size=872296448
+last_promoted_seed=bb_(fate_extra).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kim_dokja` | 4682 | published | `kim_dokja.json` | — |
+| `mega_gardevoir` | 4682 | published | `mega_gardevoir.json` | — |
+| `haruka_(blue_archive)` | 4677 | published | `haruka_(blue_archive).json` | — |
+| `takagi-san` | 4670 | deferred | `—` | No candidate features from wiki evidence. |
+| `bb_(fate/extra)` | 4669 | published | `bb_(fate_extra).json` | — |
+
+review_observations=68
+review_candidates=31
+final_observations=68
+final_candidates=31
+
+### Canonical close metrics
+
+canonical_db_size=872325120
+canonical_db_sha256=8f2d8c86a58e9880b0d9e74ab6eaabbfa7d3fd875bd45299991565a2439143d0
+canonical_published_profiles=776
+canonical_published_features=7195
+canonical_all_evidence_links=12139
+canonical_published_evidence_links=12113
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["takagi-san"]
+
+### Next ranked queue
+
+1. `fusou_(kancolle)` — total=4668, danbooru=1835, gelbooru=2833, e621=0
+2. `bowser` — total=4666, danbooru=1222, gelbooru=3444, e621=0
+3. `satsuki_(kancolle)` — total=4663, danbooru=1934, gelbooru=2729, e621=0
+4. `yu_mei-ren_(fate)` — total=4656, danbooru=1994, gelbooru=2662, e621=0
+5. `isabelle_(animal_crossing)` — total=4654, danbooru=1046, gelbooru=3608, e621=0
+6. `shana` — total=4654, danbooru=1423, gelbooru=3231, e621=0
+7. `bangboo_(zenless_zone_zero)` — total=4653, danbooru=0, gelbooru=4653, e621=0
+8. `frisk_(undertale)` — total=4651, danbooru=1197, gelbooru=3454, e621=0
+9. `aoba_(kancolle)` — total=4649, danbooru=1925, gelbooru=2724, e621=0
+10. `takenouchi_sora` — total=4647, danbooru=243, gelbooru=4404, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 141 (worker deterministic close)
+
+worker_run_id=ace5040076c047b5b384e5f83c2edf18
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=8f2d8c86a58e9880b0d9e74ab6eaabbfa7d3fd875bd45299991565a2439143d0
+source_snapshot_size=872325120
+last_promoted_seed=isabelle_(animal_crossing).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `fusou_(kancolle)` | 4668 | published | `fusou_(kancolle).json` | — |
+| `bowser` | 4666 | published | `bowser.json` | — |
+| `satsuki_(kancolle)` | 4663 | published | `satsuki_(kancolle).json` | — |
+| `yu_mei-ren_(fate)` | 4656 | deferred | `—` | No candidate features from wiki evidence. |
+| `isabelle_(animal_crossing)` | 4654 | published | `isabelle_(animal_crossing).json` | — |
+
+review_observations=157
+review_candidates=78
+final_observations=157
+final_candidates=78
+
+### Canonical close metrics
+
+canonical_db_size=872357888
+canonical_db_sha256=82458af968819c20a983a309ff004a8005b9387270830e8573b7eacc7fa45cd6
+canonical_published_profiles=780
+canonical_published_features=7258
+canonical_all_evidence_links=12285
+canonical_published_evidence_links=12259
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["yu_mei-ren_(fate)"]
+
+### Next ranked queue
+
+1. `shana` — total=4654, danbooru=1423, gelbooru=3231, e621=0
+2. `bangboo_(zenless_zone_zero)` — total=4653, danbooru=0, gelbooru=4653, e621=0
+3. `frisk_(undertale)` — total=4651, danbooru=1197, gelbooru=3454, e621=0
+4. `aoba_(kancolle)` — total=4649, danbooru=1925, gelbooru=2724, e621=0
+5. `takenouchi_sora` — total=4647, danbooru=243, gelbooru=4404, e621=0
+6. `iris_(pokemon)` — total=4642, danbooru=1206, gelbooru=3436, e621=0
+7. `taigei_(kancolle)` — total=4642, danbooru=2073, gelbooru=2569, e621=0
+8. `takakura_ken_(dandadan)` — total=4640, danbooru=1480, gelbooru=3160, e621=0
+9. `kirigaya_suguha` — total=4630, danbooru=1648, gelbooru=2982, e621=0
+10. `raihan_(pokemon)` — total=4626, danbooru=936, gelbooru=3690, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 142 (worker deterministic close)
+
+worker_run_id=1a5591f790f543b39f6443ffd863ddef
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=82458af968819c20a983a309ff004a8005b9387270830e8573b7eacc7fa45cd6
+source_snapshot_size=872357888
+last_promoted_seed=takenouchi_sora.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `shana` | 4654 | published | `shana.json` | — |
+| `bangboo_(zenless_zone_zero)` | 4653 | published | `bangboo_(zenless_zone_zero).json` | — |
+| `frisk_(undertale)` | 4651 | published | `frisk_(undertale).json` | — |
+| `aoba_(kancolle)` | 4649 | published | `aoba_(kancolle).json` | — |
+| `takenouchi_sora` | 4647 | published | `takenouchi_sora.json` | — |
+
+review_observations=134
+review_candidates=70
+final_observations=137
+final_candidates=70
+
+### Canonical close metrics
+
+canonical_db_size=872411136
+canonical_db_sha256=3bd0c595d53af6f43b4bb0a26bd5e945ff473828fc87674ce81f3c71872d5c2f
+canonical_published_profiles=785
+canonical_published_features=7325
+canonical_all_evidence_links=12455
+canonical_published_evidence_links=12429
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `iris_(pokemon)` — total=4642, danbooru=1206, gelbooru=3436, e621=0
+2. `taigei_(kancolle)` — total=4642, danbooru=2073, gelbooru=2569, e621=0
+3. `takakura_ken_(dandadan)` — total=4640, danbooru=1480, gelbooru=3160, e621=0
+4. `kirigaya_suguha` — total=4630, danbooru=1648, gelbooru=2982, e621=0
+5. `raihan_(pokemon)` — total=4626, danbooru=936, gelbooru=3690, e621=0
+6. `kaga_(azur_lane)` — total=4616, danbooru=2233, gelbooru=2383, e621=0
+7. `mari_(track)_(blue_archive)` — total=4612, danbooru=2033, gelbooru=2579, e621=0
+8. `st._louis_(azur_lane)` — total=4608, danbooru=1901, gelbooru=2707, e621=0
+9. `kasugano_sakura` — total=4607, danbooru=1365, gelbooru=3242, e621=0
+10. `tsumiki_mikan` — total=4605, danbooru=1462, gelbooru=3143, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 143 (worker deterministic close)
+
+worker_run_id=647be98a93224edfa4a986efd7e180ae
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3bd0c595d53af6f43b4bb0a26bd5e945ff473828fc87674ce81f3c71872d5c2f
+source_snapshot_size=872411136
+last_promoted_seed=raihan_(pokemon).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `iris_(pokemon)` | 4642 | published | `iris_(pokemon).json` | — |
+| `taigei_(kancolle)` | 4642 | published | `taigei_(kancolle).json` | — |
+| `takakura_ken_(dandadan)` | 4640 | deferred | `—` | No candidate features from wiki evidence. |
+| `kirigaya_suguha` | 4630 | published | `kirigaya_suguha.json` | — |
+| `raihan_(pokemon)` | 4626 | published | `raihan_(pokemon).json` | — |
+
+review_observations=116
+review_candidates=56
+final_observations=116
+final_candidates=56
+
+### Canonical close metrics
+
+canonical_db_size=872452096
+canonical_db_sha256=58f488994c7164271f71426c60782ac62b3db12c496263bc303c6f694be550ed
+canonical_published_profiles=789
+canonical_published_features=7381
+canonical_all_evidence_links=12574
+canonical_published_evidence_links=12548
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["takakura_ken_(dandadan)"]
+
+### Next ranked queue
+
+1. `kaga_(azur_lane)` — total=4616, danbooru=2233, gelbooru=2383, e621=0
+2. `mari_(track)_(blue_archive)` — total=4612, danbooru=2033, gelbooru=2579, e621=0
+3. `st._louis_(azur_lane)` — total=4608, danbooru=1901, gelbooru=2707, e621=0
+4. `kasugano_sakura` — total=4607, danbooru=1365, gelbooru=3242, e621=0
+5. `tsumiki_mikan` — total=4605, danbooru=1462, gelbooru=3143, e621=0
+6. `daisy_(mario)` — total=4600, danbooru=0, gelbooru=4600, e621=0
+7. `vodka_(umamusume)` — total=4596, danbooru=1864, gelbooru=2732, e621=0
+8. `anastasia_(fate)` — total=4590, danbooru=2095, gelbooru=2495, e621=0
+9. `bayonetta` — total=4587, danbooru=1198, gelbooru=3389, e621=0
+10. `takasaki_yu` — total=4579, danbooru=1636, gelbooru=2943, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 144 (worker deterministic close)
+
+worker_run_id=e5b5da6dfad64880b11665545777c828
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=58f488994c7164271f71426c60782ac62b3db12c496263bc303c6f694be550ed
+source_snapshot_size=872452096
+last_promoted_seed=tsumiki_mikan.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kaga_(azur_lane)` | 4616 | published | `kaga_(azur_lane).json` | — |
+| `mari_(track)_(blue_archive)` | 4612 | published | `mari_(track)_(blue_archive).json` | — |
+| `st._louis_(azur_lane)` | 4608 | published | `st__louis_(azur_lane).json` | — |
+| `kasugano_sakura` | 4607 | published | `kasugano_sakura.json` | — |
+| `tsumiki_mikan` | 4605 | published | `tsumiki_mikan.json` | — |
+
+review_observations=129
+review_candidates=78
+final_observations=129
+final_candidates=78
+
+### Canonical close metrics
+
+canonical_db_size=872501248
+canonical_db_sha256=60f1e5c16b4177d066d8977b3f483a89b1b024f018a025a9b38edc650910e69f
+canonical_published_profiles=794
+canonical_published_features=7459
+canonical_all_evidence_links=12730
+canonical_published_evidence_links=12704
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `daisy_(mario)` — total=4600, danbooru=0, gelbooru=4600, e621=0
+2. `vodka_(umamusume)` — total=4596, danbooru=1864, gelbooru=2732, e621=0
+3. `anastasia_(fate)` — total=4590, danbooru=2095, gelbooru=2495, e621=0
+4. `bayonetta` — total=4587, danbooru=1198, gelbooru=3389, e621=0
+5. `takasaki_yu` — total=4579, danbooru=1636, gelbooru=2943, e621=0
+6. `akuma_homura` — total=4576, danbooru=1851, gelbooru=2725, e621=0
+7. `espeon` — total=4570, danbooru=1132, gelbooru=3438, e621=0
+8. `nakano_itsuki` — total=4569, danbooru=1740, gelbooru=2829, e621=0
+9. `blue_oak` — total=4568, danbooru=1176, gelbooru=3392, e621=0
+10. `oumae_kumiko` — total=4565, danbooru=1896, gelbooru=2669, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 145 (worker deterministic close)
+
+worker_run_id=ab96a24b9dc044b6a7267fc20fa0c2d1
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=60f1e5c16b4177d066d8977b3f483a89b1b024f018a025a9b38edc650910e69f
+source_snapshot_size=872501248
+last_promoted_seed=takasaki_yu.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `daisy_(mario)` | 4600 | published | `daisy_(mario).json` | — |
+| `vodka_(umamusume)` | 4596 | published | `vodka_(umamusume).json` | — |
+| `anastasia_(fate)` | 4590 | published | `anastasia_(fate).json` | — |
+| `bayonetta` | 4587 | published | `bayonetta.json` | — |
+| `takasaki_yu` | 4579 | published | `takasaki_yu.json` | — |
+
+review_observations=81
+review_candidates=36
+final_observations=81
+final_candidates=36
+
+### Canonical close metrics
+
+canonical_db_size=872525824
+canonical_db_sha256=f852ec38847b9541cfc8922f4c422b156c99da2a929005a9ffd9cc0cd838107b
+canonical_published_profiles=799
+canonical_published_features=7487
+canonical_all_evidence_links=12788
+canonical_published_evidence_links=12762
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `akuma_homura` — total=4576, danbooru=1851, gelbooru=2725, e621=0
+2. `espeon` — total=4570, danbooru=1132, gelbooru=3438, e621=0
+3. `nakano_itsuki` — total=4569, danbooru=1740, gelbooru=2829, e621=0
+4. `blue_oak` — total=4568, danbooru=1176, gelbooru=3392, e621=0
+5. `oumae_kumiko` — total=4565, danbooru=1896, gelbooru=2669, e621=0
+6. `seiun_sky_(umamusume)` — total=4564, danbooru=1787, gelbooru=2777, e621=0
+7. `hoshikawa_sara` — total=4560, danbooru=1943, gelbooru=2617, e621=0
+8. `nakano_ichika` — total=4557, danbooru=1775, gelbooru=2782, e621=0
+9. `ushiwakamaru_(fate)` — total=4555, danbooru=2047, gelbooru=2508, e621=0
+10. `kasane_teto_(utau)` — total=4552, danbooru=0, gelbooru=4552, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 146 (worker deterministic close)
+
+worker_run_id=d6afd0bcaf524073bf3510f00343a59e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=f852ec38847b9541cfc8922f4c422b156c99da2a929005a9ffd9cc0cd838107b
+source_snapshot_size=872525824
+last_promoted_seed=oumae_kumiko.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `akuma_homura` | 4576 | published | `akuma_homura.json` | — |
+| `espeon` | 4570 | published | `espeon.json` | — |
+| `nakano_itsuki` | 4569 | published | `nakano_itsuki.json` | — |
+| `blue_oak` | 4568 | published | `blue_oak.json` | — |
+| `oumae_kumiko` | 4565 | published | `oumae_kumiko.json` | — |
+
+review_observations=171
+review_candidates=72
+final_observations=171
+final_candidates=72
+
+### Canonical close metrics
+
+canonical_db_size=872562688
+canonical_db_sha256=aefb03cb0a9122c71e05da9dca3a4c40e20a3bbbf5b9e07c8650dd8ecb8b1064
+canonical_published_profiles=804
+canonical_published_features=7557
+canonical_all_evidence_links=12934
+canonical_published_evidence_links=12908
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `seiun_sky_(umamusume)` — total=4564, danbooru=1787, gelbooru=2777, e621=0
+2. `hoshikawa_sara` — total=4560, danbooru=1943, gelbooru=2617, e621=0
+3. `nakano_ichika` — total=4557, danbooru=1775, gelbooru=2782, e621=0
+4. `ushiwakamaru_(fate)` — total=4555, danbooru=2047, gelbooru=2508, e621=0
+5. `kasane_teto_(utau)` — total=4552, danbooru=0, gelbooru=4552, e621=0
+6. `shima_rin` — total=4549, danbooru=2028, gelbooru=2521, e621=0
+7. `amagi_yukiko` — total=4545, danbooru=1535, gelbooru=3010, e621=0
+8. `oda_nobunaga_(koha-ace)` — total=4540, danbooru=1759, gelbooru=2781, e621=0
+9. `anyoji_hime` — total=4535, danbooru=261, gelbooru=4274, e621=0
+10. `tharja_(fire_emblem)` — total=4528, danbooru=1309, gelbooru=3219, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 147 (worker deterministic close)
+
+worker_run_id=e114f8ae34264df7b3e35bb82cb3eadc
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=aefb03cb0a9122c71e05da9dca3a4c40e20a3bbbf5b9e07c8650dd8ecb8b1064
+source_snapshot_size=872562688
+last_promoted_seed=kasane_teto_(utau).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `seiun_sky_(umamusume)` | 4564 | published | `seiun_sky_(umamusume).json` | — |
+| `hoshikawa_sara` | 4560 | published | `hoshikawa_sara.json` | — |
+| `nakano_ichika` | 4557 | published | `nakano_ichika.json` | — |
+| `ushiwakamaru_(fate)` | 4555 | published | `ushiwakamaru_(fate).json` | — |
+| `kasane_teto_(utau)` | 4552 | published | `kasane_teto_(utau).json` | — |
+
+review_observations=228
+review_candidates=93
+final_observations=229
+final_candidates=93
+
+### Canonical close metrics
+
+canonical_db_size=872611840
+canonical_db_sha256=0a2a5ec964fab4d1aac00d661f63d810f7dea7b08780e648f35177983eb6ab55
+canonical_published_profiles=809
+canonical_published_features=7616
+canonical_all_evidence_links=13052
+canonical_published_evidence_links=13026
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `shima_rin` — total=4549, danbooru=2028, gelbooru=2521, e621=0
+2. `amagi_yukiko` — total=4545, danbooru=1535, gelbooru=3010, e621=0
+3. `oda_nobunaga_(koha-ace)` — total=4540, danbooru=1759, gelbooru=2781, e621=0
+4. `anyoji_hime` — total=4535, danbooru=261, gelbooru=4274, e621=0
+5. `tharja_(fire_emblem)` — total=4528, danbooru=1309, gelbooru=3219, e621=0
+6. `mitaka_asa` — total=4523, danbooru=1678, gelbooru=2845, e621=0
+7. `yi_sang_(project_moon)` — total=4522, danbooru=1295, gelbooru=3227, e621=0
+8. `tendou_aris` — total=4518, danbooru=0, gelbooru=4518, e621=0
+9. `mimikyu` — total=4512, danbooru=1409, gelbooru=3103, e621=0
+10. `angel_(kof)` — total=4511, danbooru=1188, gelbooru=3323, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 148 (worker deterministic close)
+
+worker_run_id=ddbd826145cc45f8b168130cb0bfb735
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=0a2a5ec964fab4d1aac00d661f63d810f7dea7b08780e648f35177983eb6ab55
+source_snapshot_size=872611840
+last_promoted_seed=tharja_(fire_emblem).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `shima_rin` | 4549 | deferred | `—` | No candidate features from wiki evidence. |
+| `amagi_yukiko` | 4545 | published | `amagi_yukiko.json` | — |
+| `oda_nobunaga_(koha-ace)` | 4540 | deferred | `—` | No candidate features from wiki evidence. |
+| `anyoji_hime` | 4535 | published | `anyoji_hime.json` | — |
+| `tharja_(fire_emblem)` | 4528 | published | `tharja_(fire_emblem).json` | — |
+
+review_observations=162
+review_candidates=55
+final_observations=162
+final_candidates=55
+
+### Canonical close metrics
+
+canonical_db_size=872628224
+canonical_db_sha256=b3bf8c152e339dad79bc92b52add8ba845009f2d930636130d14b17b9bd796ab
+canonical_published_profiles=812
+canonical_published_features=7654
+canonical_all_evidence_links=13130
+canonical_published_evidence_links=13104
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["oda_nobunaga_(koha-ace)", "shima_rin"]
+
+### Next ranked queue
+
+1. `mitaka_asa` — total=4523, danbooru=1678, gelbooru=2845, e621=0
+2. `yi_sang_(project_moon)` — total=4522, danbooru=1295, gelbooru=3227, e621=0
+3. `tendou_aris` — total=4518, danbooru=0, gelbooru=4518, e621=0
+4. `mimikyu` — total=4512, danbooru=1409, gelbooru=3103, e621=0
+5. `angel_(kof)` — total=4511, danbooru=1188, gelbooru=3323, e621=0
+6. `gertrud_barkhorn` — total=4507, danbooru=1746, gelbooru=2761, e621=0
+7. `takanashi_rikka` — total=4507, danbooru=1934, gelbooru=2573, e621=0
+8. `fou_(fate)` — total=4499, danbooru=2075, gelbooru=2424, e621=0
+9. `shiver_(splatoon)` — total=4492, danbooru=1457, gelbooru=3035, e621=0
+10. `hatsutori_hajime` — total=4489, danbooru=153, gelbooru=4336, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 149 (worker deterministic close)
+
+worker_run_id=3b5bcebe6f6244a9912df0c2178b580e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b3bf8c152e339dad79bc92b52add8ba845009f2d930636130d14b17b9bd796ab
+source_snapshot_size=872628224
+last_promoted_seed=angel_(kof).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `mitaka_asa` | 4523 | deferred | `—` | No candidate features from wiki evidence. |
+| `yi_sang_(project_moon)` | 4522 | published | `yi_sang_(project_moon).json` | — |
+| `tendou_aris` | 4518 | deferred | `—` | No candidate features from wiki evidence. |
+| `mimikyu` | 4512 | published | `mimikyu.json` | — |
+| `angel_(kof)` | 4511 | published | `angel_(kof).json` | — |
+
+review_observations=88
+review_candidates=28
+final_observations=88
+final_candidates=28
+
+### Canonical close metrics
+
+canonical_db_size=872648704
+canonical_db_sha256=2ca2e9909dbc27d80bb9de304c631e24f10a20380491435634d54a56744acebb
+canonical_published_profiles=815
+canonical_published_features=7682
+canonical_all_evidence_links=13192
+canonical_published_evidence_links=13166
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["mitaka_asa", "tendou_aris"]
+
+### Next ranked queue
+
+1. `gertrud_barkhorn` — total=4507, danbooru=1746, gelbooru=2761, e621=0
+2. `takanashi_rikka` — total=4507, danbooru=1934, gelbooru=2573, e621=0
+3. `fou_(fate)` — total=4499, danbooru=2075, gelbooru=2424, e621=0
+4. `shiver_(splatoon)` — total=4492, danbooru=1457, gelbooru=3035, e621=0
+5. `hatsutori_hajime` — total=4489, danbooru=153, gelbooru=4336, e621=0
+6. `jeanne_d&#039;arc_alter_(swimsuit_berserker)_(fate)` — total=4484, danbooru=0, gelbooru=4484, e621=0
+7. `sailor_mercury` — total=4479, danbooru=1165, gelbooru=3314, e621=0
+8. `n_(pokemon)` — total=4477, danbooru=1252, gelbooru=3225, e621=0
+9. `gentildonna_(umamusume)` — total=4475, danbooru=1574, gelbooru=2901, e621=0
+10. `himari_(blue_archive)` — total=4473, danbooru=1717, gelbooru=2756, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 150 (worker deterministic close)
+
+worker_run_id=7b0093247f884952877a4d093cdd3fa8
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2ca2e9909dbc27d80bb9de304c631e24f10a20380491435634d54a56744acebb
+source_snapshot_size=872648704
+last_promoted_seed=shiver_(splatoon).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `gertrud_barkhorn` | 4507 | published | `gertrud_barkhorn.json` | — |
+| `takanashi_rikka` | 4507 | published | `takanashi_rikka.json` | — |
+| `fou_(fate)` | 4499 | published | `fou_(fate).json` | — |
+| `shiver_(splatoon)` | 4492 | published | `shiver_(splatoon).json` | — |
+| `hatsutori_hajime` | 4489 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=104
+review_candidates=45
+final_observations=104
+final_candidates=45
+
+### Canonical close metrics
+
+canonical_db_size=872673280
+canonical_db_sha256=6dfa39a382a68f69801d4ac809208e7389d5fae0e18b2b1dbf801ba84ba2c3f0
+canonical_published_profiles=819
+canonical_published_features=7727
+canonical_all_evidence_links=13285
+canonical_published_evidence_links=13259
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hatsutori_hajime"]
+
+### Next ranked queue
+
+1. `jeanne_d&#039;arc_alter_(swimsuit_berserker)_(fate)` — total=4484, danbooru=0, gelbooru=4484, e621=0
+2. `sailor_mercury` — total=4479, danbooru=1165, gelbooru=3314, e621=0
+3. `n_(pokemon)` — total=4477, danbooru=1252, gelbooru=3225, e621=0
+4. `gentildonna_(umamusume)` — total=4475, danbooru=1574, gelbooru=2901, e621=0
+5. `himari_(blue_archive)` — total=4473, danbooru=1717, gelbooru=2756, e621=0
+6. `ia_(vocaloid)` — total=4469, danbooru=1785, gelbooru=2684, e621=0
+7. `ryougi_shiki` — total=4459, danbooru=1634, gelbooru=2825, e621=0
+8. `pyonta` — total=4455, danbooru=2063, gelbooru=2392, e621=0
+9. `uchiha_sarada` — total=4452, danbooru=586, gelbooru=3866, e621=0
+10. `kagerou_(kancolle)` — total=4445, danbooru=1895, gelbooru=2550, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 151 (worker deterministic close)
+
+worker_run_id=fa273614b750430798c2edb6e24a3f90
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=6dfa39a382a68f69801d4ac809208e7389d5fae0e18b2b1dbf801ba84ba2c3f0
+source_snapshot_size=872673280
+last_promoted_seed=gentildonna_(umamusume).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `jeanne_d&#039;arc_alter_(swimsuit_berserker)_(fate)` | 4484 | deferred | `—` | No candidate features from wiki evidence. |
+| `sailor_mercury` | 4479 | deferred | `—` | No candidate features from wiki evidence. |
+| `n_(pokemon)` | 4477 | published | `n_(pokemon).json` | — |
+| `gentildonna_(umamusume)` | 4475 | published | `gentildonna_(umamusume).json` | — |
+| `himari_(blue_archive)` | 4473 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=35
+review_candidates=7
+final_observations=35
+final_candidates=7
+
+### Canonical close metrics
+
+canonical_db_size=872673280
+canonical_db_sha256=62bfc841f50e037927cec8896d0977f878cb082ccac0f7850975e9920c30a9fb
+canonical_published_profiles=821
+canonical_published_features=7733
+canonical_all_evidence_links=13299
+canonical_published_evidence_links=13273
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["himari_(blue_archive)", "jeanne_d&#039;arc_alter_(swimsuit_berserker)_(fate)", "sailor_mercury"]
+
+### Next ranked queue
+
+1. `ia_(vocaloid)` — total=4469, danbooru=1785, gelbooru=2684, e621=0
+2. `ryougi_shiki` — total=4459, danbooru=1634, gelbooru=2825, e621=0
+3. `pyonta` — total=4455, danbooru=2063, gelbooru=2392, e621=0
+4. `uchiha_sarada` — total=4452, danbooru=586, gelbooru=3866, e621=0
+5. `kagerou_(kancolle)` — total=4445, danbooru=1895, gelbooru=2550, e621=0
+6. `izumi_koshiro` — total=4444, danbooru=184, gelbooru=4260, e621=0
+7. `charlotte_e._yeager` — total=4442, danbooru=1739, gelbooru=2703, e621=0
+8. `perrine_h._clostermann` — total=4440, danbooru=1682, gelbooru=2758, e621=0
+9. `ryu_(street_fighter)` — total=4438, danbooru=1293, gelbooru=3145, e621=0
+10. `koyanskaya_(fate)` — total=4436, danbooru=1866, gelbooru=2570, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 152 (worker deterministic close)
+
+worker_run_id=b6bf96838c3343a9a624dc423356c86b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=62bfc841f50e037927cec8896d0977f878cb082ccac0f7850975e9920c30a9fb
+source_snapshot_size=872673280
+last_promoted_seed=kagerou_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ia_(vocaloid)` | 4469 | published | `ia_(vocaloid).json` | — |
+| `ryougi_shiki` | 4459 | published | `ryougi_shiki.json` | — |
+| `pyonta` | 4455 | published | `pyonta.json` | — |
+| `uchiha_sarada` | 4452 | published | `uchiha_sarada.json` | — |
+| `kagerou_(kancolle)` | 4445 | published | `kagerou_(kancolle).json` | — |
+
+review_observations=127
+review_candidates=67
+final_observations=127
+final_candidates=67
+
+### Canonical close metrics
+
+canonical_db_size=872693760
+canonical_db_sha256=23003d66b66be00e6e066cbef84771a6aa02d5332af30f888a606f9c74197366
+canonical_published_profiles=826
+canonical_published_features=7785
+canonical_all_evidence_links=13403
+canonical_published_evidence_links=13377
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `izumi_koshiro` — total=4444, danbooru=184, gelbooru=4260, e621=0
+2. `charlotte_e._yeager` — total=4442, danbooru=1739, gelbooru=2703, e621=0
+3. `perrine_h._clostermann` — total=4440, danbooru=1682, gelbooru=2758, e621=0
+4. `ryu_(street_fighter)` — total=4438, danbooru=1293, gelbooru=3145, e621=0
+5. `koyanskaya_(fate)` — total=4436, danbooru=1866, gelbooru=2570, e621=0
+6. `nonna_(girls_und_panzer)` — total=4436, danbooru=1860, gelbooru=2576, e621=0
+7. `sirius_symboli_(umamusume)` — total=4432, danbooru=1901, gelbooru=2531, e621=0
+8. `elira_pendora` — total=4428, danbooru=1939, gelbooru=2489, e621=0
+9. `nikki_(nikki)` — total=4424, danbooru=262, gelbooru=4162, e621=0
+10. `marianne_von_edmund` — total=4419, danbooru=1676, gelbooru=2743, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 153 (worker deterministic close)
+
+worker_run_id=557e3dc757584ce0b72f19246d46a953
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=23003d66b66be00e6e066cbef84771a6aa02d5332af30f888a606f9c74197366
+source_snapshot_size=872693760
+last_promoted_seed=koyanskaya_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `izumi_koshiro` | 4444 | deferred | `—` | No candidate features from wiki evidence. |
+| `charlotte_e._yeager` | 4442 | published | `charlotte_e._yeager.json` | — |
+| `perrine_h._clostermann` | 4440 | published | `perrine_h._clostermann.json` | — |
+| `ryu_(street_fighter)` | 4438 | published | `ryu_(street_fighter).json` | — |
+| `koyanskaya_(fate)` | 4436 | published | `koyanskaya_(fate).json` | — |
+
+review_observations=114
+review_candidates=37
+final_observations=114
+final_candidates=37
+
+### Canonical close metrics
+
+canonical_db_size=872726528
+canonical_db_sha256=ae288e232af566d7d211b9146a136012bb8f9452589f800c11177b415802f558
+canonical_published_profiles=830
+canonical_published_features=7821
+canonical_all_evidence_links=13482
+canonical_published_evidence_links=13456
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["izumi_koshiro"]
+
+### Next ranked queue
+
+1. `nonna_(girls_und_panzer)` — total=4436, danbooru=1860, gelbooru=2576, e621=0
+2. `sirius_symboli_(umamusume)` — total=4432, danbooru=1901, gelbooru=2531, e621=0
+3. `elira_pendora` — total=4428, danbooru=1939, gelbooru=2489, e621=0
+4. `nikki_(nikki)` — total=4424, danbooru=262, gelbooru=4162, e621=0
+5. `marianne_von_edmund` — total=4419, danbooru=1676, gelbooru=2743, e621=0
+6. `mogami_(kancolle)` — total=4419, danbooru=1811, gelbooru=2608, e621=0
+7. `aubrey_(faraway)_(omori)` — total=4418, danbooru=947, gelbooru=3471, e621=0
+8. `akizuki_(kancolle)` — total=4417, danbooru=1950, gelbooru=2467, e621=0
+9. `shirase_sakuya` — total=4417, danbooru=1947, gelbooru=2470, e621=0
+10. `florian_(pokemon)` — total=4416, danbooru=1429, gelbooru=2987, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 154 (worker deterministic close)
+
+worker_run_id=9c746367c49e487caa022ba4732e403c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=ae288e232af566d7d211b9146a136012bb8f9452589f800c11177b415802f558
+source_snapshot_size=872726528
+last_promoted_seed=marianne_von_edmund.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `nonna_(girls_und_panzer)` | 4436 | deferred | `—` | No candidate features from wiki evidence. |
+| `sirius_symboli_(umamusume)` | 4432 | published | `sirius_symboli_(umamusume).json` | — |
+| `elira_pendora` | 4428 | published | `elira_pendora.json` | — |
+| `nikki_(nikki)` | 4424 | published | `nikki_(nikki).json` | — |
+| `marianne_von_edmund` | 4419 | published | `marianne_von_edmund.json` | — |
+
+review_observations=470
+review_candidates=179
+final_observations=470
+final_candidates=179
+
+### Canonical close metrics
+
+canonical_db_size=872742912
+canonical_db_sha256=ddebf22c64e0d1f5e53f27bb628b97ce00506eb3bba68bf986bea5405f0e8a30
+canonical_published_profiles=834
+canonical_published_features=7863
+canonical_all_evidence_links=13573
+canonical_published_evidence_links=13547
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["nonna_(girls_und_panzer)"]
+
+### Next ranked queue
+
+1. `mogami_(kancolle)` — total=4419, danbooru=1811, gelbooru=2608, e621=0
+2. `aubrey_(faraway)_(omori)` — total=4418, danbooru=947, gelbooru=3471, e621=0
+3. `akizuki_(kancolle)` — total=4417, danbooru=1950, gelbooru=2467, e621=0
+4. `shirase_sakuya` — total=4417, danbooru=1947, gelbooru=2470, e621=0
+5. `florian_(pokemon)` — total=4416, danbooru=1429, gelbooru=2987, e621=0
+6. `itadori_yuji` — total=4416, danbooru=0, gelbooru=4416, e621=0
+7. `takaishi_takeru` — total=4404, danbooru=235, gelbooru=4169, e621=0
+8. `ramlethal_valentine` — total=4403, danbooru=1766, gelbooru=2637, e621=0
+9. `makoto_nanaya` — total=4401, danbooru=1192, gelbooru=3209, e621=0
+10. `merlin_prismriver` — total=4398, danbooru=1654, gelbooru=2744, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 155 (worker deterministic close)
+
+worker_run_id=795f404c96f3468b9d1f44f2831634b0
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=ddebf22c64e0d1f5e53f27bb628b97ce00506eb3bba68bf986bea5405f0e8a30
+source_snapshot_size=872742912
+last_promoted_seed=florian_(pokemon).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `mogami_(kancolle)` | 4419 | published | `mogami_(kancolle).json` | — |
+| `aubrey_(faraway)_(omori)` | 4418 | published | `aubrey_(faraway)_(omori).json` | — |
+| `akizuki_(kancolle)` | 4417 | published | `akizuki_(kancolle).json` | — |
+| `shirase_sakuya` | 4417 | published | `shirase_sakuya.json` | — |
+| `florian_(pokemon)` | 4416 | published | `florian_(pokemon).json` | — |
+
+review_observations=166
+review_candidates=87
+final_observations=166
+final_candidates=87
+
+### Canonical close metrics
+
+canonical_db_size=872800256
+canonical_db_sha256=1cecb63853da843bdd8bbfe5756e3c7f738048dfb9155e0225b0e5ab11848220
+canonical_published_profiles=839
+canonical_published_features=7950
+canonical_all_evidence_links=13753
+canonical_published_evidence_links=13727
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `itadori_yuji` — total=4416, danbooru=0, gelbooru=4416, e621=0
+2. `takaishi_takeru` — total=4404, danbooru=235, gelbooru=4169, e621=0
+3. `ramlethal_valentine` — total=4403, danbooru=1766, gelbooru=2637, e621=0
+4. `makoto_nanaya` — total=4401, danbooru=1192, gelbooru=3209, e621=0
+5. `merlin_prismriver` — total=4398, danbooru=1654, gelbooru=2744, e621=0
+6. `kachimachi_kosuzu` — total=4397, danbooru=208, gelbooru=4189, e621=0
+7. `sinon` — total=4387, danbooru=1739, gelbooru=2648, e621=0
+8. `tenjouin_asuka` — total=4381, danbooru=1001, gelbooru=3380, e621=0
+9. `jintsuu_(kancolle)` — total=4377, danbooru=1915, gelbooru=2462, e621=0
+10. `lynette_bishop` — total=4375, danbooru=1628, gelbooru=2747, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 156 (worker deterministic close)
+
+worker_run_id=75077761969b4ab3a7301ca2cccd09c4
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=1cecb63853da843bdd8bbfe5756e3c7f738048dfb9155e0225b0e5ab11848220
+source_snapshot_size=872800256
+last_promoted_seed=merlin_prismriver.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `itadori_yuji` | 4416 | published | `itadori_yuji.json` | — |
+| `takaishi_takeru` | 4404 | deferred | `—` | No candidate features from wiki evidence. |
+| `ramlethal_valentine` | 4403 | published | `ramlethal_valentine.json` | — |
+| `makoto_nanaya` | 4401 | published | `makoto_nanaya.json` | — |
+| `merlin_prismriver` | 4398 | published | `merlin_prismriver.json` | — |
+
+review_observations=81
+review_candidates=42
+final_observations=81
+final_candidates=42
+
+### Canonical close metrics
+
+canonical_db_size=872833024
+canonical_db_sha256=b57ea7f3c1fdb6a91c54acdb12aac0fdbd0c06c7d4d97bb15fa4778c5462d826
+canonical_published_profiles=843
+canonical_published_features=7992
+canonical_all_evidence_links=13858
+canonical_published_evidence_links=13832
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["takaishi_takeru"]
+
+### Next ranked queue
+
+1. `kachimachi_kosuzu` — total=4397, danbooru=208, gelbooru=4189, e621=0
+2. `sinon` — total=4387, danbooru=1739, gelbooru=2648, e621=0
+3. `tenjouin_asuka` — total=4381, danbooru=1001, gelbooru=3380, e621=0
+4. `jintsuu_(kancolle)` — total=4377, danbooru=1915, gelbooru=2462, e621=0
+5. `lynette_bishop` — total=4375, danbooru=1628, gelbooru=2747, e621=0
+6. `toshinou_kyouko` — total=4373, danbooru=1462, gelbooru=2911, e621=0
+7. `fukumaru_koito` — total=4372, danbooru=1745, gelbooru=2627, e621=0
+8. `yae_sakura` — total=4371, danbooru=1828, gelbooru=2543, e621=0
+9. `nero_claudius_(swimsuit_caster)_(fate)` — total=4367, danbooru=2006, gelbooru=2361, e621=0
+10. `yuuki_setsuna_(love_live!)` — total=4363, danbooru=0, gelbooru=4363, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 157 (worker deterministic close)
+
+worker_run_id=dbbbcb707d18497da09f2da936d7c26c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b57ea7f3c1fdb6a91c54acdb12aac0fdbd0c06c7d4d97bb15fa4778c5462d826
+source_snapshot_size=872833024
+last_promoted_seed=lynette_bishop.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kachimachi_kosuzu` | 4397 | published | `kachimachi_kosuzu.json` | — |
+| `sinon` | 4387 | published | `sinon.json` | — |
+| `tenjouin_asuka` | 4381 | deferred | `—` | No candidate features from wiki evidence. |
+| `jintsuu_(kancolle)` | 4377 | published | `jintsuu_(kancolle).json` | — |
+| `lynette_bishop` | 4375 | published | `lynette_bishop.json` | — |
+
+review_observations=189
+review_candidates=55
+final_observations=189
+final_candidates=55
+
+### Canonical close metrics
+
+canonical_db_size=872857600
+canonical_db_sha256=14214fbc7b96f2342445f8b03c47f0546fae29599630e34c6a46fbe56bf1dc8d
+canonical_published_profiles=847
+canonical_published_features=8043
+canonical_all_evidence_links=13971
+canonical_published_evidence_links=13945
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["tenjouin_asuka"]
+
+### Next ranked queue
+
+1. `toshinou_kyouko` — total=4373, danbooru=1462, gelbooru=2911, e621=0
+2. `fukumaru_koito` — total=4372, danbooru=1745, gelbooru=2627, e621=0
+3. `yae_sakura` — total=4371, danbooru=1828, gelbooru=2543, e621=0
+4. `nero_claudius_(swimsuit_caster)_(fate)` — total=4367, danbooru=2006, gelbooru=2361, e621=0
+5. `yuuki_setsuna_(love_live!)` — total=4363, danbooru=0, gelbooru=4363, e621=0
+6. `igawa_asagi` — total=4362, danbooru=430, gelbooru=3932, e621=0
+7. `ump45_(girls&#039;_frontline)` — total=4362, danbooru=0, gelbooru=4362, e621=0
+8. `arch_bishop_(ragnarok_online)` — total=4361, danbooru=459, gelbooru=3902, e621=0
+9. `charlotte_(madoka_magica)` — total=4350, danbooru=1477, gelbooru=2873, e621=0
+10. `bulbasaur` — total=4345, danbooru=1100, gelbooru=3245, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 158 (worker deterministic close)
+
+worker_run_id=16c86cb8ad694fd3bbf4e7be8fdb8e0e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=14214fbc7b96f2342445f8b03c47f0546fae29599630e34c6a46fbe56bf1dc8d
+source_snapshot_size=872857600
+last_promoted_seed=nero_claudius_(swimsuit_caster)_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `toshinou_kyouko` | 4373 | deferred | `—` | No candidate features from wiki evidence. |
+| `fukumaru_koito` | 4372 | deferred | `—` | No candidate features from wiki evidence. |
+| `yae_sakura` | 4371 | published | `yae_sakura.json` | — |
+| `nero_claudius_(swimsuit_caster)_(fate)` | 4367 | published | `nero_claudius_(swimsuit_caster)_(fate).json` | — |
+| `yuuki_setsuna_(love_live!)` | 4363 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=113
+review_candidates=57
+final_observations=114
+final_candidates=57
+
+### Canonical close metrics
+
+canonical_db_size=872878080
+canonical_db_sha256=53fbd09e3de9a187ddd1a8fbe40a512a933b098af8f19b3dd1bb8215ebb8d75f
+canonical_published_profiles=849
+canonical_published_features=8063
+canonical_all_evidence_links=14025
+canonical_published_evidence_links=13999
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["fukumaru_koito", "toshinou_kyouko", "yuuki_setsuna_(love_live!)"]
+
+### Next ranked queue
+
+1. `igawa_asagi` — total=4362, danbooru=430, gelbooru=3932, e621=0
+2. `ump45_(girls&#039;_frontline)` — total=4362, danbooru=0, gelbooru=4362, e621=0
+3. `arch_bishop_(ragnarok_online)` — total=4361, danbooru=459, gelbooru=3902, e621=0
+4. `charlotte_(madoka_magica)` — total=4350, danbooru=1477, gelbooru=2873, e621=0
+5. `bulbasaur` — total=4345, danbooru=1100, gelbooru=3245, e621=0
+6. `usagiyama_rumi` — total=4342, danbooru=0, gelbooru=4342, e621=0
+7. `leonardo_da_vinci_(fate)` — total=4338, danbooru=1948, gelbooru=2390, e621=0
+8. `mei_(overwatch)` — total=4338, danbooru=1461, gelbooru=2877, e621=0
+9. `mysterious_heroine_xx_(fate)` — total=4338, danbooru=1914, gelbooru=2424, e621=0
+10. `p-head_producer` — total=4338, danbooru=1839, gelbooru=2499, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 159 (worker deterministic close)
+
+worker_run_id=68399a6082524c6790021e8e432691bc
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=53fbd09e3de9a187ddd1a8fbe40a512a933b098af8f19b3dd1bb8215ebb8d75f
+source_snapshot_size=872878080
+last_promoted_seed=bulbasaur.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `igawa_asagi` | 4362 | published | `igawa_asagi.json` | — |
+| `ump45_(girls&#039;_frontline)` | 4362 | deferred | `—` | No candidate features from wiki evidence. |
+| `arch_bishop_(ragnarok_online)` | 4361 | published | `arch_bishop_(ragnarok_online).json` | — |
+| `charlotte_(madoka_magica)` | 4350 | published | `charlotte_(madoka_magica).json` | — |
+| `bulbasaur` | 4345 | published | `bulbasaur.json` | — |
+
+review_observations=121
+review_candidates=44
+final_observations=121
+final_candidates=44
+
+### Canonical close metrics
+
+canonical_db_size=872898560
+canonical_db_sha256=74d70d79b51f4072ae8e6544899a24e29d9544203953f30a906deee524a57f05
+canonical_published_profiles=853
+canonical_published_features=8107
+canonical_all_evidence_links=14115
+canonical_published_evidence_links=14089
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["ump45_(girls&#039;_frontline)"]
+
+### Next ranked queue
+
+1. `usagiyama_rumi` — total=4342, danbooru=0, gelbooru=4342, e621=0
+2. `leonardo_da_vinci_(fate)` — total=4338, danbooru=1948, gelbooru=2390, e621=0
+3. `mei_(overwatch)` — total=4338, danbooru=1461, gelbooru=2877, e621=0
+4. `mysterious_heroine_xx_(fate)` — total=4338, danbooru=1914, gelbooru=2424, e621=0
+5. `p-head_producer` — total=4338, danbooru=1839, gelbooru=2499, e621=0
+6. `elphelt_valentine` — total=4337, danbooru=1654, gelbooru=2683, e621=0
+7. `yanfei_(genshin_impact)` — total=4335, danbooru=1972, gelbooru=2363, e621=0
+8. `natsume_kokoro` — total=4326, danbooru=0, gelbooru=4326, e621=0
+9. `ame-chan_(needy_girl_overdose)` — total=4324, danbooru=1648, gelbooru=2676, e621=0
+10. `yura_(kancolle)` — total=4323, danbooru=1909, gelbooru=2414, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 160 (worker deterministic close)
+
+worker_run_id=873330cec7eb4f579d9893c457ac903c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=74d70d79b51f4072ae8e6544899a24e29d9544203953f30a906deee524a57f05
+source_snapshot_size=872898560
+last_promoted_seed=mysterious_heroine_xx_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `usagiyama_rumi` | 4342 | deferred | `—` | No candidate features from wiki evidence. |
+| `leonardo_da_vinci_(fate)` | 4338 | published | `leonardo_da_vinci_(fate).json` | — |
+| `mei_(overwatch)` | 4338 | published | `mei_(overwatch).json` | — |
+| `mysterious_heroine_xx_(fate)` | 4338 | published | `mysterious_heroine_xx_(fate).json` | — |
+| `p-head_producer` | 4338 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=77
+review_candidates=33
+final_observations=77
+final_candidates=33
+
+### Canonical close metrics
+
+canonical_db_size=872923136
+canonical_db_sha256=8057487f193a7ce72ce8baea6d255f6a760329f37b31f88c4f4968caa3f3a5d3
+canonical_published_profiles=856
+canonical_published_features=8140
+canonical_all_evidence_links=14198
+canonical_published_evidence_links=14172
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["p-head_producer", "usagiyama_rumi"]
+
+### Next ranked queue
+
+1. `elphelt_valentine` — total=4337, danbooru=1654, gelbooru=2683, e621=0
+2. `yanfei_(genshin_impact)` — total=4335, danbooru=1972, gelbooru=2363, e621=0
+3. `natsume_kokoro` — total=4326, danbooru=0, gelbooru=4326, e621=0
+4. `ame-chan_(needy_girl_overdose)` — total=4324, danbooru=1648, gelbooru=2676, e621=0
+5. `yura_(kancolle)` — total=4323, danbooru=1909, gelbooru=2414, e621=0
+6. `ranni_the_witch` — total=4322, danbooru=1879, gelbooru=2443, e621=0
+7. `yumi_(senran_kagura)` — total=4319, danbooru=1139, gelbooru=3180, e621=0
+8. `etna_(disgaea)` — total=4309, danbooru=1537, gelbooru=2772, e621=0
+9. `kujou_sara` — total=4308, danbooru=2024, gelbooru=2284, e621=0
+10. `monokuma` — total=4304, danbooru=1290, gelbooru=3014, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 161 (worker deterministic close)
+
+worker_run_id=1762ce31720c4f0ab4d545ab55e1460f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=8057487f193a7ce72ce8baea6d255f6a760329f37b31f88c4f4968caa3f3a5d3
+source_snapshot_size=872923136
+last_promoted_seed=yura_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `elphelt_valentine` | 4337 | published | `elphelt_valentine.json` | — |
+| `yanfei_(genshin_impact)` | 4335 | published | `yanfei_(genshin_impact).json` | — |
+| `natsume_kokoro` | 4326 | deferred | `—` | No candidate features from wiki evidence. |
+| `ame-chan_(needy_girl_overdose)` | 4324 | deferred | `—` | No candidate features from wiki evidence. |
+| `yura_(kancolle)` | 4323 | published | `yura_(kancolle).json` | — |
+
+review_observations=97
+review_candidates=46
+final_observations=97
+final_candidates=46
+
+### Canonical close metrics
+
+canonical_db_size=872943616
+canonical_db_sha256=4cfa772f3b40078d09cc13e15478c7f092bf7841ae8ab6687c2468043f2323ca
+canonical_published_profiles=859
+canonical_published_features=8185
+canonical_all_evidence_links=14291
+canonical_published_evidence_links=14265
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["ame-chan_(needy_girl_overdose)", "natsume_kokoro"]
+
+### Next ranked queue
+
+1. `ranni_the_witch` — total=4322, danbooru=1879, gelbooru=2443, e621=0
+2. `yumi_(senran_kagura)` — total=4319, danbooru=1139, gelbooru=3180, e621=0
+3. `etna_(disgaea)` — total=4309, danbooru=1537, gelbooru=2772, e621=0
+4. `kujou_sara` — total=4308, danbooru=2024, gelbooru=2284, e621=0
+5. `monokuma` — total=4304, danbooru=1290, gelbooru=3014, e621=0
+6. `morikubo_nono` — total=4301, danbooru=1877, gelbooru=2424, e621=0
+7. `meltryllis_(swimsuit_lancer)_(fate)` — total=4299, danbooru=1976, gelbooru=2323, e621=0
+8. `goldenglow_(arknights)` — total=4297, danbooru=1906, gelbooru=2391, e621=0
+9. `tamamo_no_mae_(swimsuit_lancer)_(fate)` — total=4294, danbooru=1973, gelbooru=2321, e621=0
+10. `tachibana_hibiki_(symphogear)` — total=4293, danbooru=1608, gelbooru=2685, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 162 (worker deterministic close)
+
+worker_run_id=df50271e69e24214964e232c683f7fb9
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=4cfa772f3b40078d09cc13e15478c7f092bf7841ae8ab6687c2468043f2323ca
+source_snapshot_size=872943616
+last_promoted_seed=monokuma.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ranni_the_witch` | 4322 | published | `ranni_the_witch.json` | — |
+| `yumi_(senran_kagura)` | 4319 | published | `yumi_(senran_kagura).json` | — |
+| `etna_(disgaea)` | 4309 | published | `etna_(disgaea).json` | — |
+| `kujou_sara` | 4308 | deferred | `—` | No candidate features from wiki evidence. |
+| `monokuma` | 4304 | published | `monokuma.json` | — |
+
+review_observations=130
+review_candidates=33
+final_observations=130
+final_candidates=33
+
+### Canonical close metrics
+
+canonical_db_size=872968192
+canonical_db_sha256=fa2e810e27450fd5447a876771641d353e2c51d5927a7a6e79175e0a3b7a9d1b
+canonical_published_profiles=863
+canonical_published_features=8218
+canonical_all_evidence_links=14369
+canonical_published_evidence_links=14343
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kujou_sara"]
+
+### Next ranked queue
+
+1. `morikubo_nono` — total=4301, danbooru=1877, gelbooru=2424, e621=0
+2. `meltryllis_(swimsuit_lancer)_(fate)` — total=4299, danbooru=1976, gelbooru=2323, e621=0
+3. `goldenglow_(arknights)` — total=4297, danbooru=1906, gelbooru=2391, e621=0
+4. `tamamo_no_mae_(swimsuit_lancer)_(fate)` — total=4294, danbooru=1973, gelbooru=2321, e621=0
+5. `tachibana_hibiki_(symphogear)` — total=4293, danbooru=1608, gelbooru=2685, e621=0
+6. `t.m._opera_o_(umamusume)` — total=4288, danbooru=1277, gelbooru=3011, e621=0
+7. `kotomine_kirei` — total=4283, danbooru=834, gelbooru=3449, e621=0
+8. `perona` — total=4282, danbooru=878, gelbooru=3404, e621=0
+9. `rapi_(nikke)` — total=4282, danbooru=1109, gelbooru=3173, e621=0
+10. `braixen` — total=4280, danbooru=990, gelbooru=3290, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 163 (worker deterministic close)
+
+worker_run_id=fda04470c1414d9998a20e8eebf17e4d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=fa2e810e27450fd5447a876771641d353e2c51d5927a7a6e79175e0a3b7a9d1b
+source_snapshot_size=872968192
+last_promoted_seed=tachibana_hibiki_(symphogear).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `morikubo_nono` | 4301 | published | `morikubo_nono.json` | — |
+| `meltryllis_(swimsuit_lancer)_(fate)` | 4299 | deferred | `—` | No candidate features from wiki evidence. |
+| `goldenglow_(arknights)` | 4297 | published | `goldenglow_(arknights).json` | — |
+| `tamamo_no_mae_(swimsuit_lancer)_(fate)` | 4294 | published | `tamamo_no_mae_(swimsuit_lancer)_(fate).json` | — |
+| `tachibana_hibiki_(symphogear)` | 4293 | published | `tachibana_hibiki_(symphogear).json` | — |
+
+review_observations=82
+review_candidates=25
+final_observations=82
+final_candidates=25
+
+### Canonical close metrics
+
+canonical_db_size=872988672
+canonical_db_sha256=eb2ebaea6f379cfe5b99d6065eef4b451de2f40930717236e85c4c796dd1df5c
+canonical_published_profiles=867
+canonical_published_features=8243
+canonical_all_evidence_links=14419
+canonical_published_evidence_links=14393
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["meltryllis_(swimsuit_lancer)_(fate)"]
+
+### Next ranked queue
+
+1. `t.m._opera_o_(umamusume)` — total=4288, danbooru=1277, gelbooru=3011, e621=0
+2. `kotomine_kirei` — total=4283, danbooru=834, gelbooru=3449, e621=0
+3. `perona` — total=4282, danbooru=878, gelbooru=3404, e621=0
+4. `rapi_(nikke)` — total=4282, danbooru=1109, gelbooru=3173, e621=0
+5. `braixen` — total=4280, danbooru=990, gelbooru=3290, e621=0
+6. `heanna_sumire` — total=4278, danbooru=973, gelbooru=3305, e621=0
+7. `zero_(mega_man)` — total=4277, danbooru=1060, gelbooru=3217, e621=0
+8. `stark_(sousou_no_frieren)` — total=4275, danbooru=1641, gelbooru=2634, e621=0
+9. `dodoco_(genshin_impact)` — total=4274, danbooru=2112, gelbooru=2162, e621=0
+10. `michishio_(kancolle)` — total=4272, danbooru=1821, gelbooru=2451, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 164 (worker deterministic close)
+
+worker_run_id=e0220605f42d4fa3aef6e8d4ab009fda
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=eb2ebaea6f379cfe5b99d6065eef4b451de2f40930717236e85c4c796dd1df5c
+source_snapshot_size=872988672
+last_promoted_seed=braixen.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `t.m._opera_o_(umamusume)` | 4288 | published | `t.m._opera_o_(umamusume).json` | — |
+| `kotomine_kirei` | 4283 | published | `kotomine_kirei.json` | — |
+| `perona` | 4282 | published | `perona.json` | — |
+| `rapi_(nikke)` | 4282 | published | `rapi_(nikke).json` | — |
+| `braixen` | 4280 | published | `braixen.json` | — |
+
+review_observations=192
+review_candidates=87
+final_observations=192
+final_candidates=87
+
+### Canonical close metrics
+
+canonical_db_size=873025536
+canonical_db_sha256=534e9e1f496fd0713018c5d64f2a9bec116bb2a34a30d86358eb3eb5a9b89a52
+canonical_published_profiles=872
+canonical_published_features=8320
+canonical_all_evidence_links=14573
+canonical_published_evidence_links=14547
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `heanna_sumire` — total=4278, danbooru=973, gelbooru=3305, e621=0
+2. `zero_(mega_man)` — total=4277, danbooru=1060, gelbooru=3217, e621=0
+3. `stark_(sousou_no_frieren)` — total=4275, danbooru=1641, gelbooru=2634, e621=0
+4. `dodoco_(genshin_impact)` — total=4274, danbooru=2112, gelbooru=2162, e621=0
+5. `michishio_(kancolle)` — total=4272, danbooru=1821, gelbooru=2451, e621=0
+6. `jellymon` — total=4271, danbooru=0, gelbooru=4271, e621=0
+7. `godzilla` — total=4267, danbooru=1040, gelbooru=3227, e621=0
+8. `kris_(deltarune)` — total=4265, danbooru=491, gelbooru=3774, e621=0
+9. `irida_(pokemon)` — total=4262, danbooru=1678, gelbooru=2584, e621=0
+10. `isuzu_hana` — total=4259, danbooru=1706, gelbooru=2553, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 165 (worker deterministic close)
+
+worker_run_id=01553ced8616458baac8adb696e13a2a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=534e9e1f496fd0713018c5d64f2a9bec116bb2a34a30d86358eb3eb5a9b89a52
+source_snapshot_size=873025536
+last_promoted_seed=michishio_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `heanna_sumire` | 4278 | published | `heanna_sumire.json` | — |
+| `zero_(mega_man)` | 4277 | deferred | `—` | No candidate features from wiki evidence. |
+| `stark_(sousou_no_frieren)` | 4275 | published | `stark_(sousou_no_frieren).json` | — |
+| `dodoco_(genshin_impact)` | 4274 | deferred | `—` | No candidate features from wiki evidence. |
+| `michishio_(kancolle)` | 4272 | published | `michishio_(kancolle).json` | — |
+
+review_observations=122
+review_candidates=54
+final_observations=122
+final_candidates=54
+
+### Canonical close metrics
+
+canonical_db_size=873046016
+canonical_db_sha256=827b6dd2915cba6e666bcb8ac0b30ff49309c141cadf5cb78338b3d42ce44ddd
+canonical_published_profiles=875
+canonical_published_features=8371
+canonical_all_evidence_links=14675
+canonical_published_evidence_links=14649
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["dodoco_(genshin_impact)", "zero_(mega_man)"]
+
+### Next ranked queue
+
+1. `jellymon` — total=4271, danbooru=0, gelbooru=4271, e621=0
+2. `godzilla` — total=4267, danbooru=1040, gelbooru=3227, e621=0
+3. `kris_(deltarune)` — total=4265, danbooru=491, gelbooru=3774, e621=0
+4. `irida_(pokemon)` — total=4262, danbooru=1678, gelbooru=2584, e621=0
+5. `isuzu_hana` — total=4259, danbooru=1706, gelbooru=2553, e621=0
+6. `kuwayama_chiyuki` — total=4259, danbooru=1878, gelbooru=2381, e621=0
+7. `sailor_venus` — total=4257, danbooru=1104, gelbooru=3153, e621=0
+8. `morino_rinze` — total=4256, danbooru=1915, gelbooru=2341, e621=0
+9. `yoisaki_kanade` — total=4255, danbooru=1535, gelbooru=2720, e621=0
+10. `dante_(devil_may_cry)` — total=4249, danbooru=1162, gelbooru=3087, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 166 (worker deterministic close)
+
+worker_run_id=be19596b751347b98312886a54c231de
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=827b6dd2915cba6e666bcb8ac0b30ff49309c141cadf5cb78338b3d42ce44ddd
+source_snapshot_size=873046016
+last_promoted_seed=isuzu_hana.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `jellymon` | 4271 | published | `jellymon.json` | — |
+| `godzilla` | 4267 | published | `godzilla.json` | — |
+| `kris_(deltarune)` | 4265 | published | `kris_(deltarune).json` | — |
+| `irida_(pokemon)` | 4262 | deferred | `—` | No candidate features from wiki evidence. |
+| `isuzu_hana` | 4259 | published | `isuzu_hana.json` | — |
+
+review_observations=65
+review_candidates=23
+final_observations=65
+final_candidates=23
+
+### Canonical close metrics
+
+canonical_db_size=873058304
+canonical_db_sha256=fd541018961ffbf78ff82d71b7e44053cc37143fa1754880b7170deda914b800
+canonical_published_profiles=879
+canonical_published_features=8385
+canonical_all_evidence_links=14705
+canonical_published_evidence_links=14679
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["irida_(pokemon)"]
+
+### Next ranked queue
+
+1. `kuwayama_chiyuki` — total=4259, danbooru=1878, gelbooru=2381, e621=0
+2. `sailor_venus` — total=4257, danbooru=1104, gelbooru=3153, e621=0
+3. `morino_rinze` — total=4256, danbooru=1915, gelbooru=2341, e621=0
+4. `yoisaki_kanade` — total=4255, danbooru=1535, gelbooru=2720, e621=0
+5. `dante_(devil_may_cry)` — total=4249, danbooru=1162, gelbooru=3087, e621=0
+6. `lyrica_prismriver` — total=4248, danbooru=1526, gelbooru=2722, e621=0
+7. `nemona_(pokemon)` — total=4246, danbooru=1561, gelbooru=2685, e621=0
+8. `gotland_(kancolle)` — total=4245, danbooru=2015, gelbooru=2230, e621=0
+9. `osaki_amana` — total=4243, danbooru=1883, gelbooru=2360, e621=0
+10. `raphtalia` — total=4243, danbooru=1176, gelbooru=3067, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 167 (worker deterministic close)
+
+worker_run_id=e3e1448666214080859394b2101948f3
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=fd541018961ffbf78ff82d71b7e44053cc37143fa1754880b7170deda914b800
+source_snapshot_size=873058304
+last_promoted_seed=dante_(devil_may_cry).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kuwayama_chiyuki` | 4259 | published | `kuwayama_chiyuki.json` | — |
+| `sailor_venus` | 4257 | deferred | `—` | No candidate features from wiki evidence. |
+| `morino_rinze` | 4256 | published | `morino_rinze.json` | — |
+| `yoisaki_kanade` | 4255 | published | `yoisaki_kanade.json` | — |
+| `dante_(devil_may_cry)` | 4249 | published | `dante_(devil_may_cry).json` | — |
+
+review_observations=53
+review_candidates=17
+final_observations=53
+final_candidates=17
+
+### Canonical close metrics
+
+canonical_db_size=873074688
+canonical_db_sha256=538bce8470f2aa40a24ef54a9e8b1579a62eddbc780ced78f671462ba99ed083
+canonical_published_profiles=883
+canonical_published_features=8402
+canonical_all_evidence_links=14739
+canonical_published_evidence_links=14713
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["sailor_venus"]
+
+### Next ranked queue
+
+1. `lyrica_prismriver` — total=4248, danbooru=1526, gelbooru=2722, e621=0
+2. `nemona_(pokemon)` — total=4246, danbooru=1561, gelbooru=2685, e621=0
+3. `gotland_(kancolle)` — total=4245, danbooru=2015, gelbooru=2230, e621=0
+4. `osaki_amana` — total=4243, danbooru=1883, gelbooru=2360, e621=0
+5. `raphtalia` — total=4243, danbooru=1176, gelbooru=3067, e621=0
+6. `akatsuki_kirika` — total=4232, danbooru=1834, gelbooru=2398, e621=0
+7. `higuchi_kaede` — total=4222, danbooru=1520, gelbooru=2702, e621=0
+8. `shiomi_kotone` — total=4221, danbooru=1395, gelbooru=2826, e621=0
+9. `mutsuki_(kancolle)` — total=4220, danbooru=1809, gelbooru=2411, e621=0
+10. `sua_(alien_stage)` — total=4219, danbooru=474, gelbooru=3745, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 168 (worker deterministic close)
+
+worker_run_id=4834ff82ecc8491d8f622333478e8e8e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=538bce8470f2aa40a24ef54a9e8b1579a62eddbc780ced78f671462ba99ed083
+source_snapshot_size=873074688
+last_promoted_seed=raphtalia.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `lyrica_prismriver` | 4248 | published | `lyrica_prismriver.json` | — |
+| `nemona_(pokemon)` | 4246 | published | `nemona_(pokemon).json` | — |
+| `gotland_(kancolle)` | 4245 | published | `gotland_(kancolle).json` | — |
+| `osaki_amana` | 4243 | published | `osaki_amana.json` | — |
+| `raphtalia` | 4243 | published | `raphtalia.json` | — |
+
+review_observations=195
+review_candidates=69
+final_observations=195
+final_candidates=69
+
+### Canonical close metrics
+
+canonical_db_size=873119744
+canonical_db_sha256=924bee6dd0d144ee85956667d61ae8fde57a8c02317474caeb945d3b39f5f962
+canonical_published_profiles=888
+canonical_published_features=8457
+canonical_all_evidence_links=14877
+canonical_published_evidence_links=14851
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `akatsuki_kirika` — total=4232, danbooru=1834, gelbooru=2398, e621=0
+2. `higuchi_kaede` — total=4222, danbooru=1520, gelbooru=2702, e621=0
+3. `shiomi_kotone` — total=4221, danbooru=1395, gelbooru=2826, e621=0
+4. `mutsuki_(kancolle)` — total=4220, danbooru=1809, gelbooru=2411, e621=0
+5. `sua_(alien_stage)` — total=4219, danbooru=474, gelbooru=3745, e621=0
+6. `hoshino_ai` — total=4218, danbooru=1858, gelbooru=2360, e621=0
+7. `ryoumen_sukuna_(jujutsu_kaisen)` — total=4217, danbooru=1093, gelbooru=3124, e621=0
+8. `futami_ami` — total=4213, danbooru=1395, gelbooru=2818, e621=0
+9. `tang_keke` — total=4213, danbooru=885, gelbooru=3328, e621=0
+10. `artoria_pendragon_(lancer_alter)_(fate)` — total=4211, danbooru=1805, gelbooru=2406, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 169 (worker deterministic close)
+
+worker_run_id=ef237f7a69da4712a50b55f4678ae1e6
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=924bee6dd0d144ee85956667d61ae8fde57a8c02317474caeb945d3b39f5f962
+source_snapshot_size=873119744
+last_promoted_seed=mutsuki_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `akatsuki_kirika` | 4232 | deferred | `—` | Wiki evidence contains only physical stats; no visual appearance description. |
+| `higuchi_kaede` | 4222 | published | `higuchi_kaede.json` | Wiki describes hair, mole, school uniform with open jacket and cardigan vest. |
+| `shiomi_kotone` | 4221 | deferred | `—` | Wiki evidence lacks visual appearance description; no reliable feature candidates. |
+| `mutsuki_(kancolle)` | 4220 | published | `mutsuki_(kancolle).json` | Wiki describes short brown/red gradient hair, red eyes, white serafuku, green collar/skirt, black pantyhose. |
+| `sua_(alien_stage)` | 4219 | deferred | `—` | No appearance description in wiki evidence; danbooru wiki body empty. |
+
+review_observations=504
+review_candidates=195
+final_observations=504
+final_candidates=195
+
+### Canonical close metrics
+
+canonical_db_size=873127936
+canonical_db_sha256=d97b05e46abb8b3e60d2aded78dc3864869ad728e9fde1ddfeab286c6682ec82
+canonical_published_profiles=890
+canonical_published_features=8482
+canonical_all_evidence_links=14927
+canonical_published_evidence_links=14901
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["akatsuki_kirika", "shiomi_kotone", "sua_(alien_stage)"]
+
+### Next ranked queue
+
+1. `hoshino_ai` — total=4218, danbooru=1858, gelbooru=2360, e621=0
+2. `ryoumen_sukuna_(jujutsu_kaisen)` — total=4217, danbooru=1093, gelbooru=3124, e621=0
+3. `futami_ami` — total=4213, danbooru=1395, gelbooru=2818, e621=0
+4. `tang_keke` — total=4213, danbooru=885, gelbooru=3328, e621=0
+5. `artoria_pendragon_(lancer_alter)_(fate)` — total=4211, danbooru=1805, gelbooru=2406, e621=0
+6. `kaveh_(genshin_impact)` — total=4211, danbooru=1679, gelbooru=2532, e621=0
+7. `irene_(arknights)` — total=4203, danbooru=1897, gelbooru=2306, e621=0
+8. `kakyoin_noriaki` — total=4198, danbooru=330, gelbooru=3868, e621=0
+9. `kirijou_mitsuru` — total=4197, danbooru=1388, gelbooru=2809, e621=0
+10. `kise_yayoi` — total=4191, danbooru=1133, gelbooru=3058, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 170 (worker deterministic close)
+
+worker_run_id=64780a7a996943f596d380b749fec0c7
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d97b05e46abb8b3e60d2aded78dc3864869ad728e9fde1ddfeab286c6682ec82
+source_snapshot_size=873127936
+last_promoted_seed=tang_keke.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `hoshino_ai` | 4218 | published | `hoshino_ai.json` | Wiki describes purple eyes, long purple hair, rabbit ornament, sleeveless frilled pink dress, gloves, thigh boots. |
+| `ryoumen_sukuna_(jujutsu_kaisen)` | 4217 | deferred | `—` | Wiki evidence contains no visual appearance description; no candidate features. |
+| `futami_ami` | 4213 | published | `futami_ami.json` | Wiki describes right-facing side ponytail and shorter hair. |
+| `tang_keke` | 4213 | published | `tang_keke.json` | Wiki describes short brown/grey hair with parted bangs and blue eyes. |
+| `artoria_pendragon_(lancer_alter)_(fate)` | 4211 | deferred | `—` | Wiki describes only lore, spear and physique; base outfit not described (only costume links). |
+
+review_observations=92
+review_candidates=35
+final_observations=92
+final_candidates=35
+
+### Canonical close metrics
+
+canonical_db_size=873152512
+canonical_db_sha256=85a07021802db236caf2968751c5eb30a20fb78bef8e55839beb060e1e0fc5ec
+canonical_published_profiles=893
+canonical_published_features=8513
+canonical_all_evidence_links=14983
+canonical_published_evidence_links=14957
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["artoria_pendragon_(lancer_alter)_(fate)", "ryoumen_sukuna_(jujutsu_kaisen)"]
+
+### Next ranked queue
+
+1. `kaveh_(genshin_impact)` — total=4211, danbooru=1679, gelbooru=2532, e621=0
+2. `irene_(arknights)` — total=4203, danbooru=1897, gelbooru=2306, e621=0
+3. `kakyoin_noriaki` — total=4198, danbooru=330, gelbooru=3868, e621=0
+4. `kirijou_mitsuru` — total=4197, danbooru=1388, gelbooru=2809, e621=0
+5. `kise_yayoi` — total=4191, danbooru=1133, gelbooru=3058, e621=0
+6. `akane_(blue_archive)` — total=4189, danbooru=1701, gelbooru=2488, e621=0
+7. `ubel_(sousou_no_frieren)` — total=4184, danbooru=1666, gelbooru=2518, e621=0
+8. `aegis_(persona)` — total=4175, danbooru=1535, gelbooru=2640, e621=0
+9. `saria_(arknights)` — total=4174, danbooru=1930, gelbooru=2244, e621=0
+10. `jonathan_joestar` — total=4172, danbooru=442, gelbooru=3730, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 171 (worker deterministic close)
+
+worker_run_id=02b6ecf8581b4c469aec1c038e084a2e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=85a07021802db236caf2968751c5eb30a20fb78bef8e55839beb060e1e0fc5ec
+source_snapshot_size=873152512
+last_promoted_seed=kise_yayoi.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kaveh_(genshin_impact)` | 4211 | published | `kaveh_(genshin_impact).json` | Wiki describes long blonde hair, double-parted bangs, single braid, red eyes, white shirt with long sleeves, red cape, black partially fingerless gloves, black pants, white shoes, blue feather hair ornament and gold jewelry. |
+| `irene_(arknights)` | 4203 | deferred | `—` | No candidate features from wiki evidence. |
+| `kakyoin_noriaki` | 4198 | published | `kakyoin_noriaki.json` | Wiki describes long pink or red hair and long green gakuran. |
+| `kirijou_mitsuru` | 4197 | published | `kirijou_mitsuru.json` | Wiki appearance section lists Gekkoukan High school uniform and S.E.E.S uniform. |
+| `kise_yayoi` | 4191 | published | `kise_yayoi.json` | Wiki describes her as the blonde-haired girl in Smile Precure!. |
+
+review_observations=72
+review_candidates=33
+final_observations=72
+final_candidates=33
+
+### Canonical close metrics
+
+canonical_db_size=873168896
+canonical_db_sha256=0c162bfaab8ce821c6fad137f6a9d0e16a0adacbf2601b69fce0e83ed9723a88
+canonical_published_profiles=897
+canonical_published_features=8544
+canonical_all_evidence_links=15018
+canonical_published_evidence_links=14992
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["irene_(arknights)"]
+
+### Next ranked queue
+
+1. `akane_(blue_archive)` — total=4189, danbooru=1701, gelbooru=2488, e621=0
+2. `ubel_(sousou_no_frieren)` — total=4184, danbooru=1666, gelbooru=2518, e621=0
+3. `aegis_(persona)` — total=4175, danbooru=1535, gelbooru=2640, e621=0
+4. `saria_(arknights)` — total=4174, danbooru=1930, gelbooru=2244, e621=0
+5. `jonathan_joestar` — total=4172, danbooru=442, gelbooru=3730, e621=0
+6. `todoroki_shoto` — total=4164, danbooru=0, gelbooru=4164, e621=0
+7. `haro` — total=4163, danbooru=1306, gelbooru=2857, e621=0
+8. `tomioka_giyuu` — total=4163, danbooru=606, gelbooru=3557, e621=0
+9. `kamikaze_(kancolle)` — total=4160, danbooru=1882, gelbooru=2278, e621=0
+10. `tedeza_rize` — total=4156, danbooru=1702, gelbooru=2454, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 172 (worker deterministic close)
+
+worker_run_id=f1eecfdce54947de9811e6300e0640ac
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=0c162bfaab8ce821c6fad137f6a9d0e16a0adacbf2601b69fce0e83ed9723a88
+source_snapshot_size=873168896
+last_promoted_seed=akane_(blue_archive).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `akane_(blue_archive)` | 4189 | published | `akane_(blue_archive).json` | Wiki describes long light brown hair with one large strand between the eyes, light brown eyes and glasses, long skirt maid uniform and large brown shawl. |
+| `ubel_(sousou_no_frieren)` | 4184 | deferred | `—` | No candidate features from wiki evidence. |
+| `aegis_(persona)` | 4175 | deferred | `—` | No candidate features from wiki evidence. |
+| `saria_(arknights)` | 4174 | deferred | `—` | No candidate features from wiki evidence. |
+| `jonathan_joestar` | 4172 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=46
+review_candidates=17
+final_observations=46
+final_candidates=17
+
+### Canonical close metrics
+
+canonical_db_size=873177088
+canonical_db_sha256=71107429edd37946e012952d8fb5988c09bddc2b8501cb01eaf8e2a3253f3706
+canonical_published_profiles=898
+canonical_published_features=8555
+canonical_all_evidence_links=15029
+canonical_published_evidence_links=15003
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["aegis_(persona)", "jonathan_joestar", "saria_(arknights)", "ubel_(sousou_no_frieren)"]
+
+### Next ranked queue
+
+1. `todoroki_shoto` — total=4164, danbooru=0, gelbooru=4164, e621=0
+2. `haro` — total=4163, danbooru=1306, gelbooru=2857, e621=0
+3. `tomioka_giyuu` — total=4163, danbooru=606, gelbooru=3557, e621=0
+4. `kamikaze_(kancolle)` — total=4160, danbooru=1882, gelbooru=2278, e621=0
+5. `tedeza_rize` — total=4156, danbooru=1702, gelbooru=2454, e621=0
+6. `jakuzure_nonon` — total=4149, danbooru=1490, gelbooru=2659, e621=0
+7. `akitsu_maru_(kancolle)` — total=4148, danbooru=1730, gelbooru=2418, e621=0
+8. `saber_of_red` — total=4145, danbooru=0, gelbooru=4145, e621=0
+9. `hatsuyuki_(kancolle)` — total=4143, danbooru=1771, gelbooru=2372, e621=0
+10. `mizuki_yukikaze` — total=4143, danbooru=580, gelbooru=3563, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 173 (worker deterministic close)
+
+worker_run_id=4ced073951a745599e6bef707fb70f4a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=71107429edd37946e012952d8fb5988c09bddc2b8501cb01eaf8e2a3253f3706
+source_snapshot_size=873177088
+last_promoted_seed=kamikaze_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `todoroki_shoto` | 4164 | published | `todoroki_shoto.json` | — |
+| `haro` | 4163 | deferred | `—` | No candidate features from wiki evidence. |
+| `tomioka_giyuu` | 4163 | published | `tomioka_giyuu.json` | — |
+| `kamikaze_(kancolle)` | 4160 | published | `kamikaze_(kancolle).json` | — |
+| `tedeza_rize` | 4156 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=113
+review_candidates=44
+final_observations=113
+final_candidates=44
+
+### Canonical close metrics
+
+canonical_db_size=873197568
+canonical_db_sha256=663c2aec31e088ffbc390d355c40cf1472ac735ea2837da9086127e460b9c7b7
+canonical_published_profiles=901
+canonical_published_features=8594
+canonical_all_evidence_links=15107
+canonical_published_evidence_links=15081
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["haro", "tedeza_rize"]
+
+### Next ranked queue
+
+1. `jakuzure_nonon` — total=4149, danbooru=1490, gelbooru=2659, e621=0
+2. `akitsu_maru_(kancolle)` — total=4148, danbooru=1730, gelbooru=2418, e621=0
+3. `saber_of_red` — total=4145, danbooru=0, gelbooru=4145, e621=0
+4. `hatsuyuki_(kancolle)` — total=4143, danbooru=1771, gelbooru=2372, e621=0
+5. `mizuki_yukikaze` — total=4143, danbooru=580, gelbooru=3563, e621=0
+6. `purple_heart_(neptunia)` — total=4142, danbooru=1450, gelbooru=2692, e621=0
+7. `elegg_(nikke)` — total=4138, danbooru=958, gelbooru=3180, e621=0
+8. `uravity_(boku_no_hero_academia)` — total=4131, danbooru=0, gelbooru=4131, e621=0
+9. `blaze_the_cat` — total=4129, danbooru=1309, gelbooru=2820, e621=0
+10. `takamaki_ann` — total=4126, danbooru=0, gelbooru=4126, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 174 (worker deterministic close)
+
+worker_run_id=62df285c67f24244b0285272940f27ac
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=663c2aec31e088ffbc390d355c40cf1472ac735ea2837da9086127e460b9c7b7
+source_snapshot_size=873197568
+last_promoted_seed=mizuki_yukikaze.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `jakuzure_nonon` | 4149 | published | `jakuzure_nonon.json` | — |
+| `akitsu_maru_(kancolle)` | 4148 | published | `akitsu_maru_(kancolle).json` | — |
+| `saber_of_red` | 4145 | deferred | `—` | No candidate features from wiki evidence. |
+| `hatsuyuki_(kancolle)` | 4143 | published | `hatsuyuki_(kancolle).json` | — |
+| `mizuki_yukikaze` | 4143 | published | `mizuki_yukikaze.json` | — |
+
+review_observations=107
+review_candidates=41
+final_observations=107
+final_candidates=41
+
+### Canonical close metrics
+
+canonical_db_size=873218048
+canonical_db_sha256=7e2c8076e1594b037c9575f2afbb67883c513f9a4d327102612ccb8d706c3af2
+canonical_published_profiles=905
+canonical_published_features=8630
+canonical_all_evidence_links=15179
+canonical_published_evidence_links=15153
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["saber_of_red"]
+
+### Next ranked queue
+
+1. `purple_heart_(neptunia)` — total=4142, danbooru=1450, gelbooru=2692, e621=0
+2. `elegg_(nikke)` — total=4138, danbooru=958, gelbooru=3180, e621=0
+3. `uravity_(boku_no_hero_academia)` — total=4131, danbooru=0, gelbooru=4131, e621=0
+4. `blaze_the_cat` — total=4129, danbooru=1309, gelbooru=2820, e621=0
+5. `takamaki_ann` — total=4126, danbooru=0, gelbooru=4126, e621=0
+6. `haguro_(kancolle)` — total=4125, danbooru=1766, gelbooru=2359, e621=0
+7. `lio_fotia` — total=4124, danbooru=1565, gelbooru=2559, e621=0
+8. `suzutsuki_(kancolle)` — total=4124, danbooru=1952, gelbooru=2172, e621=0
+9. `ikamusume` — total=4120, danbooru=1455, gelbooru=2665, e621=0
+10. `agnes_tachyon_(tach-nology)_(umamusume)` — total=4118, danbooru=0, gelbooru=4118, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 175 (worker deterministic close)
+
+worker_run_id=1ea56460bdbf4d00aef95d32017c4b4b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=7e2c8076e1594b037c9575f2afbb67883c513f9a4d327102612ccb8d706c3af2
+source_snapshot_size=873218048
+last_promoted_seed=elegg_(nikke).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `purple_heart_(neptunia)` | 4142 | published | `purple_heart_(neptunia).json` | — |
+| `elegg_(nikke)` | 4138 | published | `elegg_(nikke).json` | — |
+| `uravity_(boku_no_hero_academia)` | 4131 | deferred | `—` | No candidate features from wiki evidence. |
+| `blaze_the_cat` | 4129 | deferred | `—` | No candidate features from wiki evidence. |
+| `takamaki_ann` | 4126 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=246
+review_candidates=111
+final_observations=246
+final_candidates=111
+
+### Canonical close metrics
+
+canonical_db_size=873222144
+canonical_db_sha256=85b888360da3285bd62caee4289af275787a55b26e70d8f405c86dfef2ae844a
+canonical_published_profiles=907
+canonical_published_features=8646
+canonical_all_evidence_links=15211
+canonical_published_evidence_links=15185
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["blaze_the_cat", "takamaki_ann", "uravity_(boku_no_hero_academia)"]
+
+### Next ranked queue
+
+1. `haguro_(kancolle)` — total=4125, danbooru=1766, gelbooru=2359, e621=0
+2. `lio_fotia` — total=4124, danbooru=1565, gelbooru=2559, e621=0
+3. `suzutsuki_(kancolle)` — total=4124, danbooru=1952, gelbooru=2172, e621=0
+4. `ikamusume` — total=4120, danbooru=1455, gelbooru=2665, e621=0
+5. `agnes_tachyon_(tach-nology)_(umamusume)` — total=4118, danbooru=0, gelbooru=4118, e621=0
+6. `lynette_(genshin_impact)` — total=4118, danbooru=1891, gelbooru=2227, e621=0
+7. `sabrina_(pokemon)` — total=4110, danbooru=1334, gelbooru=2776, e621=0
+8. `waver_velvet` — total=4109, danbooru=980, gelbooru=3129, e621=0
+9. `u-511_(kancolle)` — total=4107, danbooru=1867, gelbooru=2240, e621=0
+10. `yukinoshita_yukino` — total=4106, danbooru=1543, gelbooru=2563, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 176 (worker deterministic close)
+
+worker_run_id=8c9925abeb134cfe9a22a23ce113d75f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=85b888360da3285bd62caee4289af275787a55b26e70d8f405c86dfef2ae844a
+source_snapshot_size=873222144
+last_promoted_seed=ikamusume.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `haguro_(kancolle)` | 4125 | published | `haguro_(kancolle).json` | — |
+| `lio_fotia` | 4124 | published | `lio_fotia.json` | — |
+| `suzutsuki_(kancolle)` | 4124 | published | `suzutsuki_(kancolle).json` | — |
+| `ikamusume` | 4120 | published | `ikamusume.json` | — |
+| `agnes_tachyon_(tach-nology)_(umamusume)` | 4118 | deferred | `—` | No candidate features from wiki evidence. |
+
+review_observations=110
+review_candidates=52
+final_observations=110
+final_candidates=52
+
+### Canonical close metrics
+
+canonical_db_size=873254912
+canonical_db_sha256=3617893547b574bc8020d7ab61be7d855a58b4f6e6f1bc1079b4beda1e54fa06
+canonical_published_profiles=911
+canonical_published_features=8698
+canonical_all_evidence_links=15315
+canonical_published_evidence_links=15289
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["agnes_tachyon_(tach-nology)_(umamusume)"]
+
+### Next ranked queue
+
+1. `lynette_(genshin_impact)` — total=4118, danbooru=1891, gelbooru=2227, e621=0
+2. `sabrina_(pokemon)` — total=4110, danbooru=1334, gelbooru=2776, e621=0
+3. `waver_velvet` — total=4109, danbooru=980, gelbooru=3129, e621=0
+4. `u-511_(kancolle)` — total=4107, danbooru=1867, gelbooru=2240, e621=0
+5. `yukinoshita_yukino` — total=4106, danbooru=1543, gelbooru=2563, e621=0
+6. `sunday_(honkai:_star_rail)` — total=4105, danbooru=1512, gelbooru=2593, e621=0
+7. `kotonoha_akane` — total=4103, danbooru=1444, gelbooru=2659, e621=0
+8. `houshou_marine_(summer)` — total=4102, danbooru=1946, gelbooru=2156, e621=0
+9. `awa_subaru` — total=4101, danbooru=1256, gelbooru=2845, e621=0
+10. `mysterious_heroine_x_(fate)` — total=4101, danbooru=807, gelbooru=3294, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 177 (worker deterministic close)
+
+worker_run_id=1fc2454f339240b482849fdd334eb561
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3617893547b574bc8020d7ab61be7d855a58b4f6e6f1bc1079b4beda1e54fa06
+source_snapshot_size=873254912
+last_promoted_seed=yukinoshita_yukino.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `lynette_(genshin_impact)` | 4118 | deferred | `—` | No candidate features from wiki evidence. |
+| `sabrina_(pokemon)` | 4110 | deferred | `—` | No candidate features from wiki evidence. |
+| `waver_velvet` | 4109 | deferred | `—` | No candidate features from wiki evidence. |
+| `u-511_(kancolle)` | 4107 | deferred | `—` | No candidate features from wiki evidence. |
+| `yukinoshita_yukino` | 4106 | published | `yukinoshita_yukino.json` | — |
+
+review_observations=133
+review_candidates=66
+final_observations=133
+final_candidates=66
+
+### Canonical close metrics
+
+canonical_db_size=873279488
+canonical_db_sha256=a522541aef4506e8538a4c6be949be36c760d7a7661d2f190119fdc15cea46e4
+canonical_published_profiles=912
+canonical_published_features=8723
+canonical_all_evidence_links=15365
+canonical_published_evidence_links=15339
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["lynette_(genshin_impact)", "sabrina_(pokemon)", "u-511_(kancolle)", "waver_velvet"]
+
+### Next ranked queue
+
+1. `sunday_(honkai:_star_rail)` — total=4105, danbooru=1512, gelbooru=2593, e621=0
+2. `kotonoha_akane` — total=4103, danbooru=1444, gelbooru=2659, e621=0
+3. `houshou_marine_(summer)` — total=4102, danbooru=1946, gelbooru=2156, e621=0
+4. `awa_subaru` — total=4101, danbooru=1256, gelbooru=2845, e621=0
+5. `mysterious_heroine_x_(fate)` — total=4101, danbooru=807, gelbooru=3294, e621=0
+6. `shiina_yuika` — total=4100, danbooru=1558, gelbooru=2542, e621=0
+7. `slime_(genshin_impact)` — total=4098, danbooru=2031, gelbooru=2067, e621=0
+8. `kuma_(kancolle)` — total=4096, danbooru=1592, gelbooru=2504, e621=0
+9. `shikinami_(kancolle)` — total=4092, danbooru=1792, gelbooru=2300, e621=0
+10. `cyno_(genshin_impact)` — total=4091, danbooru=1808, gelbooru=2283, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 178 (worker deterministic close)
+
+worker_run_id=7c4c1ddcdd67430a9f97c0ad9144eb7f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a522541aef4506e8538a4c6be949be36c760d7a7661d2f190119fdc15cea46e4
+source_snapshot_size=873279488
+last_promoted_seed=mysterious_heroine_x_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sunday_(honkai:_star_rail)` | 4105 | published | `sunday_(honkai:_star_rail).json` | — |
+| `kotonoha_akane` | 4103 | published | `kotonoha_akane.json` | — |
+| `houshou_marine_(summer)` | 4102 | published | `houshou_marine_(summer).json` | — |
+| `awa_subaru` | 4101 | published | `awa_subaru.json` | — |
+| `mysterious_heroine_x_(fate)` | 4101 | published | `mysterious_heroine_x_(fate).json` | — |
+
+review_observations=192
+review_candidates=86
+final_observations=192
+final_candidates=86
+
+### Canonical close metrics
+
+canonical_db_size=873340928
+canonical_db_sha256=55c881cdb1243f90e2303fed76a43b1614cc657f795478b5d234962b349ab12b
+canonical_published_profiles=917
+canonical_published_features=8809
+canonical_all_evidence_links=15537
+canonical_published_evidence_links=15511
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `shiina_yuika` — total=4100, danbooru=1558, gelbooru=2542, e621=0
+2. `slime_(genshin_impact)` — total=4098, danbooru=2031, gelbooru=2067, e621=0
+3. `kuma_(kancolle)` — total=4096, danbooru=1592, gelbooru=2504, e621=0
+4. `shikinami_(kancolle)` — total=4092, danbooru=1792, gelbooru=2300, e621=0
+5. `cyno_(genshin_impact)` — total=4091, danbooru=1808, gelbooru=2283, e621=0
+6. `konjiki_no_yami` — total=4091, danbooru=1358, gelbooru=2733, e621=0
+7. `javelin_(azur_lane)` — total=4088, danbooru=1857, gelbooru=2231, e621=0
+8. `kamijou_touma` — total=4088, danbooru=1210, gelbooru=2878, e621=0
+9. `kaguya_(cho_kaguya-hime!)` — total=4086, danbooru=0, gelbooru=4086, e621=0
+10. `biboo` — total=4085, danbooru=0, gelbooru=4085, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 179 (worker deterministic close)
+
+worker_run_id=570695bb95694ac088af079412dfe7d0
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=55c881cdb1243f90e2303fed76a43b1614cc657f795478b5d234962b349ab12b
+source_snapshot_size=873340928
+last_promoted_seed=cyno_(genshin_impact).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `shiina_yuika` | 4100 | published | `shiina_yuika.json` | — |
+| `slime_(genshin_impact)` | 4098 | deferred | `—` | No candidate features from wiki evidence. |
+| `kuma_(kancolle)` | 4096 | published | `kuma_(kancolle).json` | — |
+| `shikinami_(kancolle)` | 4092 | published | `shikinami_(kancolle).json` | — |
+| `cyno_(genshin_impact)` | 4091 | published | `cyno_(genshin_impact).json` | — |
+
+review_observations=293
+review_candidates=108
+final_observations=293
+final_candidates=108
+
+### Canonical close metrics
+
+canonical_db_size=873385984
+canonical_db_sha256=95a08c07c901e7122fad2d54bc7337e971e999901341a3a3a2fc9920cce9034a
+canonical_published_profiles=921
+canonical_published_features=8893
+canonical_all_evidence_links=15705
+canonical_published_evidence_links=15679
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["slime_(genshin_impact)"]
+
+### Next ranked queue
+
+1. `konjiki_no_yami` — total=4091, danbooru=1358, gelbooru=2733, e621=0
+2. `javelin_(azur_lane)` — total=4088, danbooru=1857, gelbooru=2231, e621=0
+3. `kamijou_touma` — total=4088, danbooru=1210, gelbooru=2878, e621=0
+4. `kaguya_(cho_kaguya-hime!)` — total=4086, danbooru=0, gelbooru=4086, e621=0
+5. `biboo` — total=4085, danbooru=0, gelbooru=4085, e621=0
+6. `daidouji_tomoyo` — total=4085, danbooru=1284, gelbooru=2801, e621=0
+7. `evelyn_chevalier` — total=4071, danbooru=0, gelbooru=4071, e621=0
+8. `uzumaki_boruto` — total=4071, danbooru=353, gelbooru=3718, e621=0
+9. `artoria_pendragon_(swimsuit_ruler)_(fate)` — total=4070, danbooru=1668, gelbooru=2402, e621=0
+10. `natori_sana` — total=4065, danbooru=1426, gelbooru=2639, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 180 (worker deterministic close)
+
+worker_run_id=0e3058da29fc43c6bfb8c0a753f9a0ed
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=95a08c07c901e7122fad2d54bc7337e971e999901341a3a3a2fc9920cce9034a
+source_snapshot_size=873385984
+last_promoted_seed=biboo.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `konjiki_no_yami` | 4091 | deferred | `—` | No base appearance description in wiki; weapon tag is lore-derived (weaponized body), not a concrete appearance feature. Variants (pajamas, darkness_mode) have more evidence but are not base default. |
+| `javelin_(azur_lane)` | 4088 | published | `javelin_(azur_lane).json` | Azur Lane Royal Navy destroyer. Rich base appearance from danbooru/gelbooru wiki: purple medium hair in wide ponytail with purple ribbon, green eyes, small crown, blue hood with bear ears, white blouse, plaid pleated purple skirt, black socks, blue boots. Rigging/props excluded. |
+| `kamijou_touma` | 4088 | deferred | `—` | Male protagonist; no appearance description in wiki (only post references). Hat candidate is tagging-derived, not wiki-described. |
+| `kaguya_(cho_kaguya-hime!)` | 4086 | deferred | `—` | No observations or candidates from wiki evidence; wiki only contains post references, no appearance description. |
+| `biboo` | 4085 | published | `biboo.json` | MegaMan NT Warrior robot. Gelbooru wiki describes small spherical robot with smiling face and bib/apron-like design on front. Base identity only; minimal appearance evidence. |
+
+review_observations=91
+review_candidates=30
+final_observations=91
+final_candidates=30
+
+### Canonical close metrics
+
+canonical_db_size=873398272
+canonical_db_sha256=2e362cf00651c9ab05519b23280b69061f926cccddd6e63f48e2b141368d5e49
+canonical_published_profiles=923
+canonical_published_features=8911
+canonical_all_evidence_links=15740
+canonical_published_evidence_links=15714
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kaguya_(cho_kaguya-hime!)", "kamijou_touma", "konjiki_no_yami"]
+
+### Next ranked queue
+
+1. `daidouji_tomoyo` — total=4085, danbooru=1284, gelbooru=2801, e621=0
+2. `evelyn_chevalier` — total=4071, danbooru=0, gelbooru=4071, e621=0
+3. `uzumaki_boruto` — total=4071, danbooru=353, gelbooru=3718, e621=0
+4. `artoria_pendragon_(swimsuit_ruler)_(fate)` — total=4070, danbooru=1668, gelbooru=2402, e621=0
+5. `natori_sana` — total=4065, danbooru=1426, gelbooru=2639, e621=0
+6. `pola_(kancolle)` — total=4061, danbooru=1838, gelbooru=2223, e621=0
+7. `kisaragi_(kancolle)` — total=4059, danbooru=1750, gelbooru=2309, e621=0
+8. `isekaijoucho` — total=4057, danbooru=1389, gelbooru=2668, e621=0
+9. `hassan_of_serenity_(fate)` — total=4056, danbooru=1917, gelbooru=2139, e621=0
+10. `noelle_(genshin_impact)` — total=4051, danbooru=1726, gelbooru=2325, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 181 (worker deterministic close)
+
+worker_run_id=e798f7d853ad4cb5ab2bacd00b461737
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2e362cf00651c9ab05519b23280b69061f926cccddd6e63f48e2b141368d5e49
+source_snapshot_size=873398272
+last_promoted_seed=natori_sana.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `daidouji_tomoyo` | 4085 | deferred | `—` | No base appearance description in wiki (only short bio). All candidates are from costume variants (chef, fruits candy, blue china dress). Default variant has no candidates. |
+| `evelyn_chevalier` | 4071 | published | `evelyn_chevalier.json` | Zenless Zone Zero. Rich base appearance from danbooru/gelbooru wiki: blonde hair in single bun with braided base, parted bangs, hair intakes, purple eyes, mole under right eye, collared white sleeveless shirt, gold necktie, two-sided black jacket, tight black latex pants, uneven gloves, o-ring thigh strap, black high-heel boots. Props (knife) excluded. |
+| `uzumaki_boruto` | 4071 | deferred | `—` | No appearance description in wiki; 0 candidates from wiki evidence. Male protagonist, no appearance data. |
+| `artoria_pendragon_(swimsuit_ruler)_(fate)` | 4070 | published | `artoria_pendragon_(swimsuit_ruler)_(fate).json` | Fate/Grand Order. Ruler-class Artoria swimsuit. Based on Lancer version, playboy bunny outfit. Green eyes, ring, playboy bunny species. Props and ascension costumes excluded. |
+| `natori_sana` | 4065 | published | `natori_sana.json` | Indie VTuber nurse (Sana Channel). Red eyes, long light brown/blonde hair with two side up. Main outfit: pink nurse cap, rabbit hair ornament, white collared dress with center frills and puffy short sleeves, pink apron with pocket and heart print, white thighhighs, pink slippers. Bandaged wrists, pink/red nails. |
+
+review_observations=333
+review_candidates=125
+final_observations=335
+final_candidates=126
+
+### Canonical close metrics
+
+canonical_db_size=873443328
+canonical_db_sha256=6d4b93008d71b35b2ff55296c40f41f7b4ecfd77bed023746dcbdf7f95ff1ee9
+canonical_published_profiles=926
+canonical_published_features=8979
+canonical_all_evidence_links=15876
+canonical_published_evidence_links=15850
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["daidouji_tomoyo", "uzumaki_boruto"]
+
+### Next ranked queue
+
+1. `pola_(kancolle)` — total=4061, danbooru=1838, gelbooru=2223, e621=0
+2. `kisaragi_(kancolle)` — total=4059, danbooru=1750, gelbooru=2309, e621=0
+3. `isekaijoucho` — total=4057, danbooru=1389, gelbooru=2668, e621=0
+4. `hassan_of_serenity_(fate)` — total=4056, danbooru=1917, gelbooru=2139, e621=0
+5. `noelle_(genshin_impact)` — total=4051, danbooru=1726, gelbooru=2325, e621=0
+6. `sussurro_(arknights)` — total=4047, danbooru=1687, gelbooru=2360, e621=0
+7. `higashikata_josuke` — total=4046, danbooru=521, gelbooru=3525, e621=0
+8. `sora_(genshin_impact)` — total=4044, danbooru=0, gelbooru=4044, e621=0
+9. `kong_(genshin_impact)` — total=4038, danbooru=0, gelbooru=4038, e621=0
+10. `seiran_(touhou)` — total=4038, danbooru=1744, gelbooru=2294, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 182 (worker deterministic close)
+
+worker_run_id=398f9168b709416fbade5c1b72da7029
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=6d4b93008d71b35b2ff55296c40f41f7b4ecfd77bed023746dcbdf7f95ff1ee9
+source_snapshot_size=873443328
+last_promoted_seed=noelle_(genshin_impact).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `pola_(kancolle)` | 4061 | published | `pola_(kancolle).json` | Published with wiki-reviewed appearance features. |
+| `kisaragi_(kancolle)` | 4059 | published | `kisaragi_(kancolle).json` | Published with wiki-reviewed appearance features. |
+| `isekaijoucho` | 4057 | published | `isekaijoucho.json` | Published with wiki-reviewed appearance features. |
+| `hassan_of_serenity_(fate)` | 4056 | published | `hassan_of_serenity_(fate).json` | Published with wiki-reviewed appearance features. |
+| `noelle_(genshin_impact)` | 4051 | published | `noelle_(genshin_impact).json` | Published with wiki-reviewed appearance features. |
+
+review_observations=182
+review_candidates=83
+final_observations=182
+final_candidates=83
+
+### Canonical close metrics
+
+canonical_db_size=873496576
+canonical_db_sha256=acb713d753f6f514ec9f72d9beb7b58e2f36740032dd998d83bd05bbf8a91615
+canonical_published_profiles=931
+canonical_published_features=9062
+canonical_all_evidence_links=16042
+canonical_published_evidence_links=16016
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `sussurro_(arknights)` — total=4047, danbooru=1687, gelbooru=2360, e621=0
+2. `higashikata_josuke` — total=4046, danbooru=521, gelbooru=3525, e621=0
+3. `sora_(genshin_impact)` — total=4044, danbooru=0, gelbooru=4044, e621=0
+4. `kong_(genshin_impact)` — total=4038, danbooru=0, gelbooru=4038, e621=0
+5. `seiran_(touhou)` — total=4038, danbooru=1744, gelbooru=2294, e621=0
+6. `kal'tsit_(arknights)` — total=4037, danbooru=4037, gelbooru=0, e621=0
+7. `leafeon` — total=4035, danbooru=1063, gelbooru=2972, e621=0
+8. `castorice_(honkai:_star_rail)` — total=4029, danbooru=0, gelbooru=4029, e621=0
+9. `shoebill_(kemono_friends)` — total=4025, danbooru=1830, gelbooru=2195, e621=0
+10. `miyamoto_frederica` — total=4022, danbooru=1790, gelbooru=2232, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 183 (worker deterministic close)
+
+worker_run_id=f1b75fe9fffc4f9794d7d8f957687029
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=acb713d753f6f514ec9f72d9beb7b58e2f36740032dd998d83bd05bbf8a91615
+source_snapshot_size=873496576
+last_promoted_seed=seiran_(touhou).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sussurro_(arknights)` | 4047 | deferred | `—` | No appearance description in wiki (only profile with race/height). 1 candidate from tagging, no wiki evidence. |
+| `higashikata_josuke` | 4046 | published | `higashikata_josuke.json` | JoJo Part 4. Pompadour hairstyle, gakuran with brooches (anchor, heart, peace). Props excluded. |
+| `sora_(genshin_impact)` | 4044 | deferred | `—` | No appearance description; 0 candidates. Traveler (Aether/Lumine) generic protagonist. |
+| `kong_(genshin_impact)` | 4038 | deferred | `—` | No appearance description; 0 candidates. Anthropomorphic gorilla, no wiki appearance data. |
+| `seiran_(touhou)` | 4038 | published | `seiran_(touhou).json` | Touhou. Moon rabbit. Red eyes, dark-blue hair, rabbit ears with earclip, blue dress, vest. Props excluded. |
+
+review_observations=56
+review_candidates=15
+final_observations=56
+final_candidates=15
+
+### Canonical close metrics
+
+canonical_db_size=873496576
+canonical_db_sha256=013ac46597294ddc4292b048147bb8b4c046e9d46b46e3899d2bc7e95edde4c5
+canonical_published_profiles=933
+canonical_published_features=9071
+canonical_all_evidence_links=16060
+canonical_published_evidence_links=16034
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kong_(genshin_impact)", "sora_(genshin_impact)", "sussurro_(arknights)"]
+
+### Next ranked queue
+
+1. `kal'tsit_(arknights)` — total=4037, danbooru=4037, gelbooru=0, e621=0
+2. `leafeon` — total=4035, danbooru=1063, gelbooru=2972, e621=0
+3. `castorice_(honkai:_star_rail)` — total=4029, danbooru=0, gelbooru=4029, e621=0
+4. `shoebill_(kemono_friends)` — total=4025, danbooru=1830, gelbooru=2195, e621=0
+5. `miyamoto_frederica` — total=4022, danbooru=1790, gelbooru=2232, e621=0
+6. `unzan` — total=4018, danbooru=1536, gelbooru=2482, e621=0
+7. `chara_(undertale)` — total=4016, danbooru=1029, gelbooru=2987, e621=0
+8. `iskandar_(fate)` — total=4016, danbooru=898, gelbooru=3118, e621=0
+9. `videl` — total=4014, danbooru=657, gelbooru=3357, e621=0
+10. `zack_fair` — total=4012, danbooru=664, gelbooru=3348, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 184 (worker deterministic close)
+
+worker_run_id=c5547c0e0ffb47478ec5e077671a172c
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=013ac46597294ddc4292b048147bb8b4c046e9d46b46e3899d2bc7e95edde4c5
+source_snapshot_size=873496576
+last_promoted_seed=miyamoto_frederica.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kal'tsit_(arknights)` | 4037 | deferred | `—` | No appearance description in wiki (only post references). 1 candidate from tagging, no wiki evidence. |
+| `leafeon` | 4035 | published | `leafeon.json` | Pokemon #470. Grass-type Eevee evolution. Tan body with leafy accents. |
+| `castorice_(honkai:_star_rail)` | 4029 | published | `castorice_(honkai:_star_rail).json` | Honkai: Star Rail. Chrysos Heir. Long grey-purple twintails, purple eyes, pointy ears. |
+| `shoebill_(kemono_friends)` | 4025 | published | `shoebill_(kemono_friends).json` | Kemono Friends. Prairie Region. Multicolored hair, feathered head wings, bird tail, grey shirt with shorts. |
+| `miyamoto_frederica` | 4022 | published | `miyamoto_frederica.json` | Idolmaster Cinderella Girls. Short blonde hair, green eyes, sanpaku. |
+
+review_observations=163
+review_candidates=74
+final_observations=163
+final_candidates=74
+
+### Canonical close metrics
+
+canonical_db_size=873545728
+canonical_db_sha256=a47dc8ae295187b5ef01676bffc17f9e5a14e4ce8d6a3dcdee41816bbc0aa123
+canonical_published_profiles=937
+canonical_published_features=9140
+canonical_all_evidence_links=16198
+canonical_published_evidence_links=16172
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kal'tsit_(arknights)"]
+
+### Next ranked queue
+
+1. `unzan` — total=4018, danbooru=1536, gelbooru=2482, e621=0
+2. `chara_(undertale)` — total=4016, danbooru=1029, gelbooru=2987, e621=0
+3. `iskandar_(fate)` — total=4016, danbooru=898, gelbooru=3118, e621=0
+4. `videl` — total=4014, danbooru=657, gelbooru=3357, e621=0
+5. `zack_fair` — total=4012, danbooru=664, gelbooru=3348, e621=0
+6. `kinugasa_(kancolle)` — total=4009, danbooru=1760, gelbooru=2249, e621=0
+7. `grass_wonder_(umamusume)` — total=4007, danbooru=1616, gelbooru=2391, e621=0
+8. `honda_mio` — total=4007, danbooru=1653, gelbooru=2354, e621=0
+9. `himejima_akeno` — total=4003, danbooru=958, gelbooru=3045, e621=0
+10. `beidou_(genshin_impact)` — total=4000, danbooru=1792, gelbooru=2208, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 185 (worker deterministic close)
+
+worker_run_id=114437358dcd4f84980b193e0a8f3c08
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=a47dc8ae295187b5ef01676bffc17f9e5a14e4ce8d6a3dcdee41816bbc0aa123
+source_snapshot_size=873545728
+last_promoted_seed=iskandar_(fate).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `unzan` | 4018 | deferred | `—` | Cloud creature (nyuudou), non-humanoid. Candidates (miko, hat, ring) don't match character. |
+| `chara_(undertale)` | 4016 | deferred | `—` | No appearance description (spoiler-heavy plot only). 38 candidates from tagging, no wiki evidence. |
+| `iskandar_(fate)` | 4016 | published | `iskandar_(fate).json` | Fate/Zero. Rider-class servant. Hulking muscular bearded man, red hair, red eyes, leather armor, fur-trimmed red cape. |
+| `videl` | 4014 | deferred | `—` | No appearance description (only bio). 1 candidate from tagging. |
+| `zack_fair` | 4012 | deferred | `—` | No appearance description (only bio). 38 candidates from tagging. |
+
+review_observations=203
+review_candidates=89
+final_observations=203
+final_candidates=89
+
+### Canonical close metrics
+
+canonical_db_size=873566208
+canonical_db_sha256=2c9c3e3d7dc1791898bfefb2b1a19f0c1ffc7398fd6cde6d26cdd9e6bc7cdaea
+canonical_published_profiles=938
+canonical_published_features=9149
+canonical_all_evidence_links=16216
+canonical_published_evidence_links=16190
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["chara_(undertale)", "unzan", "videl", "zack_fair"]
+
+### Next ranked queue
+
+1. `kinugasa_(kancolle)` — total=4009, danbooru=1760, gelbooru=2249, e621=0
+2. `grass_wonder_(umamusume)` — total=4007, danbooru=1616, gelbooru=2391, e621=0
+3. `honda_mio` — total=4007, danbooru=1653, gelbooru=2354, e621=0
+4. `himejima_akeno` — total=4003, danbooru=958, gelbooru=3045, e621=0
+5. `beidou_(genshin_impact)` — total=4000, danbooru=1792, gelbooru=2208, e621=0
+6. `meowscarada` — total=3998, danbooru=1327, gelbooru=2671, e621=0
+7. `mr._c.b._(umamusume)` — total=3997, danbooru=1809, gelbooru=2188, e621=0
+8. `gambier_bay_(kancolle)` — total=3993, danbooru=1888, gelbooru=2105, e621=0
+9. `midorikawa_nao` — total=3990, danbooru=1098, gelbooru=2892, e621=0
+10. `ilulu_(maidragon)` — total=3978, danbooru=1065, gelbooru=2913, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 186 (worker deterministic close)
+
+worker_run_id=40d42225fa0b4f54b8f73b4e239e8c61
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2c9c3e3d7dc1791898bfefb2b1a19f0c1ffc7398fd6cde6d26cdd9e6bc7cdaea
+source_snapshot_size=873566208
+last_promoted_seed=himejima_akeno.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kinugasa_(kancolle)` | 4009 | published | `kinugasa_(kancolle).json` | Kantai Collection. Aoba-class cruiser. Grey-pink twintails, green tsurime eyes, serafuku, yellow necktie, thighhighs. |
+| `grass_wonder_(umamusume)` | 4007 | deferred | `—` | No appearance description (only post references). 4 candidates from tagging. |
+| `honda_mio` | 4007 | deferred | `—` | No appearance description (only bio). 1 candidate from tagging. |
+| `himejima_akeno` | 4003 | published | `himejima_akeno.json` | High School DxD. Queen. Purple eyes, large breasts, very long black hair, high ponytail, orange ribbon, school uniform, miko outfit. |
+| `beidou_(genshin_impact)` | 4000 | deferred | `—` | No appearance description (only bio). 1 candidate from tagging. |
+
+review_observations=107
+review_candidates=42
+final_observations=107
+final_candidates=42
+
+### Canonical close metrics
+
+canonical_db_size=873578496
+canonical_db_sha256=eb7e83314118b06ed854333e5cbc8a337d6a4096de4e29ae0ea381b5c12f52a3
+canonical_published_profiles=940
+canonical_published_features=9185
+canonical_all_evidence_links=16288
+canonical_published_evidence_links=16262
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["beidou_(genshin_impact)", "grass_wonder_(umamusume)", "honda_mio"]
+
+### Next ranked queue
+
+1. `meowscarada` — total=3998, danbooru=1327, gelbooru=2671, e621=0
+2. `mr._c.b._(umamusume)` — total=3997, danbooru=1809, gelbooru=2188, e621=0
+3. `gambier_bay_(kancolle)` — total=3993, danbooru=1888, gelbooru=2105, e621=0
+4. `midorikawa_nao` — total=3990, danbooru=1098, gelbooru=2892, e621=0
+5. `ilulu_(maidragon)` — total=3978, danbooru=1065, gelbooru=2913, e621=0
+6. `aile_(mega_man_zx)` — total=3975, danbooru=1259, gelbooru=2716, e621=0
+7. `pearl_(splatoon)` — total=3975, danbooru=1286, gelbooru=2689, e621=0
+8. `pochita_(chainsaw_man)` — total=3974, danbooru=1506, gelbooru=2468, e621=0
+9. `akaza_akari` — total=3967, danbooru=1458, gelbooru=2509, e621=0
+10. `selen_tatsuki` — total=3959, danbooru=1858, gelbooru=2101, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 187 (worker deterministic close)
+
+worker_run_id=eaa3e0468cb64e8390f165baeeeacfba
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=eb7e83314118b06ed854333e5cbc8a337d6a4096de4e29ae0ea381b5c12f52a3
+source_snapshot_size=873578496
+last_promoted_seed=gambier_bay_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `meowscarada` | 3998 | deferred | `—` | No appearance description (only basic info + official art ref). 5 candidates from tagging. |
+| `mr._c.b._(umamusume)` | 3997 | deferred | `—` | No appearance description (only post references). 3 candidates from tagging. |
+| `gambier_bay_(kancolle)` | 3993 | published | `gambier_bay_(kancolle).json` | Kantai Collection. Casablanca-class escort carrier. Blue eyes, blonde twintails, hairband, blue shirt, shorts, thighhighs, gloves. |
+| `midorikawa_nao` | 3990 | deferred | `—` | No appearance description (only bio). 1 candidate from tagging. |
+| `ilulu_(maidragon)` | 3978 | deferred | `—` | No appearance description (only bio). 20 candidates from tagging, no wiki evidence. |
+
+review_observations=114
+review_candidates=52
+final_observations=114
+final_candidates=52
+
+### Canonical close metrics
+
+canonical_db_size=873594880
+canonical_db_sha256=3cab20e168f15cd8c006a87567eadf7d9000b1bd0225c99058db7586d9b8f6c1
+canonical_published_profiles=941
+canonical_published_features=9208
+canonical_all_evidence_links=16334
+canonical_published_evidence_links=16308
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["ilulu_(maidragon)", "meowscarada", "midorikawa_nao", "mr._c.b._(umamusume)"]
+
+### Next ranked queue
+
+1. `aile_(mega_man_zx)` — total=3975, danbooru=1259, gelbooru=2716, e621=0
+2. `pearl_(splatoon)` — total=3975, danbooru=1286, gelbooru=2689, e621=0
+3. `pochita_(chainsaw_man)` — total=3974, danbooru=1506, gelbooru=2468, e621=0
+4. `akaza_akari` — total=3967, danbooru=1458, gelbooru=2509, e621=0
+5. `selen_tatsuki` — total=3959, danbooru=1858, gelbooru=2101, e621=0
+6. `nanasaki_ai` — total=3943, danbooru=1719, gelbooru=2224, e621=0
+7. `raven_(dc)` — total=3943, danbooru=1031, gelbooru=2912, e621=0
+8. `yoshimi_(blue_archive)` — total=3935, danbooru=1703, gelbooru=2232, e621=0
+9. `hanami_ume` — total=3912, danbooru=1272, gelbooru=2640, e621=0
+10. `misumi_nagisa` — total=3910, danbooru=1126, gelbooru=2784, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 188 (worker deterministic close)
+
+worker_run_id=7fb966866103423ead5d69e84d203291
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=3cab20e168f15cd8c006a87567eadf7d9000b1bd0225c99058db7586d9b8f6c1
+source_snapshot_size=873594880
+last_promoted_seed=selen_tatsuki.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `aile_(mega_man_zx)` | 3975 | deferred | `—` | No appearance description (only bio). 0 candidates. |
+| `pearl_(splatoon)` | 3975 | published | `pearl_(splatoon).json` | Splatoon 2. Inkling. White dress, pink pantyhose, fingerless gloves, crown, star-shaped pupils, two-tone gradient hair. |
+| `pochita_(chainsaw_man)` | 3974 | deferred | `—` | Creature (small orange dog-like), not humanoid. 1 candidate from tagging. |
+| `akaza_akari` | 3967 | published | `akaza_akari.json` | YuruYuri. Red haired teen girl with double bun hairstyle. |
+| `selen_tatsuki` | 3959 | published | `selen_tatsuki.json` | Nijisanji EN VTuber. Purple twin braids, heterochromia, pointy ears, purple head wings, dragon girl. |
+
+review_observations=428
+review_candidates=171
+final_observations=428
+final_candidates=171
+
+### Canonical close metrics
+
+canonical_db_size=873627648
+canonical_db_sha256=b022e6e36fea71c7a063fa8808f92695f6f8434d3079000350defd616df718cc
+canonical_published_profiles=944
+canonical_published_features=9245
+canonical_all_evidence_links=16408
+canonical_published_evidence_links=16382
+canonical_retired_evidence_links=26
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["aile_(mega_man_zx)", "pochita_(chainsaw_man)"]
+
+### Next ranked queue
+
+1. `nanasaki_ai` — total=3943, danbooru=1719, gelbooru=2224, e621=0
+2. `raven_(dc)` — total=3943, danbooru=1031, gelbooru=2912, e621=0
+3. `yoshimi_(blue_archive)` — total=3935, danbooru=1703, gelbooru=2232, e621=0
+4. `hanami_ume` — total=3912, danbooru=1272, gelbooru=2640, e621=0
+5. `misumi_nagisa` — total=3910, danbooru=1126, gelbooru=2784, e621=0
+6. `gregor_(project_moon)` — total=3902, danbooru=654, gelbooru=3248, e621=0
+7. `hibiki_(cheer_squad)_(blue_archive)` — total=3888, danbooru=1748, gelbooru=2140, e621=0
+8. `dante_(limbus_company)` — total=3884, danbooru=1131, gelbooru=2753, e621=0
+9. `sprigatito` — total=3878, danbooru=1227, gelbooru=2651, e621=0
+10. `mizi_(alien_stage)` — total=3876, danbooru=420, gelbooru=3456, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 189 (worker deterministic close)
+
+worker_run_id=0eba956884554e549d7a9e9a5f05b43e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b022e6e36fea71c7a063fa8808f92695f6f8434d3079000350defd616df718cc
+source_snapshot_size=873627648
+last_promoted_seed=hanami_ume.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `nanasaki_ai` | 3943 | published | `nanasaki_ai.json` | Amagami. Brown eyes, medium breasts, short black hair with bangs. Kibito High School Uniform, swimming swimsuit. |
+| `raven_(dc)` | 3943 | deferred | `—` | No appearance description (only bio). 0 candidates. |
+| `yoshimi_(blue_archive)` | 3935 | deferred | `—` | No appearance description (only post references). 1 candidate from tagging. |
+| `hanami_ume` | 3912 | published | `hanami_ume.json` | Gakuen Idolmaster. Brown eyes, medium brown hair with ahoge. Hatsuboshi Gakuen uniform with pink cardigan. |
+| `misumi_nagisa` | 3910 | deferred | `—` | No appearance description (only bio). 0 candidates. |
+
+review_observations=77
+review_candidates=35
+final_observations=77
+final_candidates=35
+
+### Canonical close metrics
+
+canonical_db_size=873783296
+canonical_db_sha256=45a2f9dafded10e6ddb3919bbdcc0a3ef91db7773e9d5db0383757626a69e4ff
+canonical_published_profiles=960
+canonical_published_features=9424
+canonical_all_evidence_links=16666
+canonical_published_evidence_links=16599
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["misumi_nagisa", "raven_(dc)", "yoshimi_(blue_archive)"]
+
+### Next ranked queue
+
+1. `gregor_(project_moon)` — total=3902, danbooru=654, gelbooru=3248, e621=0
+2. `hibiki_(cheer_squad)_(blue_archive)` — total=3888, danbooru=1748, gelbooru=2140, e621=0
+3. `dante_(limbus_company)` — total=3884, danbooru=1131, gelbooru=2753, e621=0
+4. `sprigatito` — total=3878, danbooru=1227, gelbooru=2651, e621=0
+5. `mizi_(alien_stage)` — total=3876, danbooru=420, gelbooru=3456, e621=0
+6. `yoo_joonghyuk` — total=3876, danbooru=203, gelbooru=3673, e621=0
+7. `leona_heidern` — total=3874, danbooru=1191, gelbooru=2683, e621=0
+8. `saotome_ranma_(female)` — total=3874, danbooru=0, gelbooru=3874, e621=0
+9. `agumon` — total=3872, danbooru=277, gelbooru=3595, e621=0
+10. `blanc_(neptunia)` — total=3871, danbooru=1137, gelbooru=2734, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 190 (worker deterministic close)
+
+worker_run_id=dc0574afe5a541dcbb28cec8c1a580b6
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=45a2f9dafded10e6ddb3919bbdcc0a3ef91db7773e9d5db0383757626a69e4ff
+source_snapshot_size=873783296
+last_promoted_seed=sprigatito.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `gregor_(project_moon)` | 3902 | published | `gregor_(project_moon).json` | Limbus Company Sinner 13; short brown hair low ponytail, white collared shirt red necktie black vest pants uniform. |
+| `hibiki_(cheer_squad)_(blue_archive)` | 3888 | deferred | `—` | Only cheerleader outfit note; 0 deterministic visual candidates; no appearance description. |
+| `dante_(limbus_company)` | 3884 | published | `dante_(limbus_company).json` | Limbus Company manager; 1other, red coat black collared shirt red necktie black pants black gloves uniform. |
+| `sprigatito` | 3878 | published | `sprigatito.json` | Pokemon 0906; pink eyes and tail supported by danbooru wiki. |
+| `mizi_(alien_stage)` | 3876 | deferred | `—` | Only bio notes; 0 deterministic visual candidates; no appearance description. |
+
+review_observations=115
+review_candidates=38
+final_observations=115
+final_candidates=38
+
+### Canonical close metrics
+
+canonical_db_size=873791488
+canonical_db_sha256=d01d57b03d04557c71143e2f741435f99080802232d80659c29d64013f226212
+canonical_published_profiles=963
+canonical_published_features=9454
+canonical_all_evidence_links=16696
+canonical_published_evidence_links=16629
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hibiki_(cheer_squad)_(blue_archive)", "mizi_(alien_stage)"]
+
+### Next ranked queue
+
+1. `yoo_joonghyuk` — total=3876, danbooru=203, gelbooru=3673, e621=0
+2. `leona_heidern` — total=3874, danbooru=1191, gelbooru=2683, e621=0
+3. `saotome_ranma_(female)` — total=3874, danbooru=0, gelbooru=3874, e621=0
+4. `agumon` — total=3872, danbooru=277, gelbooru=3595, e621=0
+5. `blanc_(neptunia)` — total=3871, danbooru=1137, gelbooru=2734, e621=0
+6. `spider-man` — total=3871, danbooru=1024, gelbooru=2847, e621=0
+7. `marie_antoinette_(fate)` — total=3870, danbooru=1737, gelbooru=2133, e621=0
+8. `serizawa_asahi` — total=3870, danbooru=1687, gelbooru=2183, e621=0
+9. `hoshiguma_(arknights)` — total=3866, danbooru=1703, gelbooru=2163, e621=0
+10. `vertin_(reverse:1999)` — total=3864, danbooru=1301, gelbooru=2563, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 191 (worker deterministic close)
+
+worker_run_id=9551ba1c8f4547068562dcb3be0baae9
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d01d57b03d04557c71143e2f741435f99080802232d80659c29d64013f226212
+source_snapshot_size=873791488
+last_promoted_seed=blanc_(neptunia).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `yoo_joonghyuk` | 3876 | published | `yoo_joonghyuk.json` | ORV protagonist; black curtained hair, black coat, high collar, combat boots. |
+| `leona_heidern` | 3874 | published | `leona_heidern.json` | KOF96 classic; long blue ponytail, blue eyes, cropped green jacket, green shorts/boots, black socks/gloves. |
+| `saotome_ranma_(female)` | 3874 | published | `saotome_ranma_(female).json` | Ranma female form; red hair vs male black hair per danbooru wiki. |
+| `agumon` | 3872 | published | `agumon.json` | Agumon base; green eyes and tail per e621 wiki. |
+| `blanc_(neptunia)` | 3871 | published | `blanc_(neptunia).json` | Neptunia Blanc; white cap, short sandy-brown hair, blue eyes, white dress and jacket, small breasts. |
+
+review_observations=113
+review_candidates=60
+final_observations=113
+final_candidates=60
+
+### Canonical close metrics
+
+canonical_db_size=873807872
+canonical_db_sha256=d639f53b4b97c320c50959f6ddfe544904c8417cbdae0c2e149380b074370258
+canonical_published_profiles=968
+canonical_published_features=9491
+canonical_all_evidence_links=16733
+canonical_published_evidence_links=16666
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=[]
+
+### Next ranked queue
+
+1. `spider-man` — total=3871, danbooru=1024, gelbooru=2847, e621=0
+2. `marie_antoinette_(fate)` — total=3870, danbooru=1737, gelbooru=2133, e621=0
+3. `serizawa_asahi` — total=3870, danbooru=1687, gelbooru=2183, e621=0
+4. `hoshiguma_(arknights)` — total=3866, danbooru=1703, gelbooru=2163, e621=0
+5. `vertin_(reverse:1999)` — total=3864, danbooru=1301, gelbooru=2563, e621=0
+6. `hina_(swimsuit)_(blue_archive)` — total=3863, danbooru=1717, gelbooru=2146, e621=0
+7. `sonozaki_mion` — total=3863, danbooru=1255, gelbooru=2608, e621=0
+8. `trunks_(dragon_ball)` — total=3862, danbooru=765, gelbooru=3097, e621=0
+9. `toutetsu_yuuma` — total=3861, danbooru=1700, gelbooru=2161, e621=0
+10. `mavuika_(genshin_impact)` — total=3859, danbooru=1581, gelbooru=2278, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 192 (worker deterministic close)
+
+worker_run_id=cdf5d315814f4fc5b20f185f47b2a4b9
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d639f53b4b97c320c50959f6ddfe544904c8417cbdae0c2e149380b074370258
+source_snapshot_size=873807872
+last_promoted_seed=vertin_(reverse:1999).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `spider-man` | 3871 | deferred | `—` | Origin/bio only; 0 candidates; no visual appearance description in wiki. |
+| `marie_antoinette_(fate)` | 3870 | deferred | `—` | Wiki has no visual description; only generic dress/uniform candidates; insufficient evidence. |
+| `serizawa_asahi` | 3870 | deferred | `—` | Personality/bio only; 0 candidates; no appearance description. |
+| `hoshiguma_(arknights)` | 3866 | deferred | `—` | Profile table only (Oni, 184cm); 0 candidates; no visual description in snapshot. |
+| `vertin_(reverse:1999)` | 3864 | published | `vertin_(reverse:1999).json` | Reverse:1999 Timekeeper; grey hair/eyes, boater hat, black footwear per danbooru wiki. |
+
+review_observations=29
+review_candidates=9
+final_observations=29
+final_candidates=9
+
+### Canonical close metrics
+
+canonical_db_size=873807872
+canonical_db_sha256=d33a4cea1e68492441493bfd443bf44366d4d32b2e29005c92ef2c39bdc50ab2
+canonical_published_profiles=969
+canonical_published_features=9497
+canonical_all_evidence_links=16739
+canonical_published_evidence_links=16672
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hoshiguma_(arknights)", "marie_antoinette_(fate)", "serizawa_asahi", "spider-man"]
+
+### Next ranked queue
+
+1. `hina_(swimsuit)_(blue_archive)` — total=3863, danbooru=1717, gelbooru=2146, e621=0
+2. `sonozaki_mion` — total=3863, danbooru=1255, gelbooru=2608, e621=0
+3. `trunks_(dragon_ball)` — total=3862, danbooru=765, gelbooru=3097, e621=0
+4. `toutetsu_yuuma` — total=3861, danbooru=1700, gelbooru=2161, e621=0
+5. `mavuika_(genshin_impact)` — total=3859, danbooru=1581, gelbooru=2278, e621=0
+6. `brazilian_miku` — total=3857, danbooru=1354, gelbooru=2503, e621=0
+7. `komiya_kaho` — total=3852, danbooru=1584, gelbooru=2268, e621=0
+8. `sailor_mars` — total=3852, danbooru=1056, gelbooru=2796, e621=0
+9. `usopp` — total=3850, danbooru=751, gelbooru=3099, e621=0
+10. `yelan_(genshin_impact)` — total=3849, danbooru=3849, gelbooru=0, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 193 (worker deterministic close)
+
+worker_run_id=97af9412d3564eb68206e673524ccf8d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d33a4cea1e68492441493bfd443bf44366d4d32b2e29005c92ef2c39bdc50ab2
+source_snapshot_size=873807872
+last_promoted_seed=toutetsu_yuuma.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `hina_(swimsuit)_(blue_archive)` | 3863 | published | `hina_(swimsuit)_(blue_archive).json` | Blue Archive Hina swimsuit; side ponytail, sandals per danbooru wiki. |
+| `sonozaki_mion` | 3863 | published | `sonozaki_mion.json` | Higurashi Mion school attire; green eyes/hair, parted bangs high ponytail, yellow vest red tie pleated skirt. |
+| `trunks_(dragon_ball)` | 3862 | deferred | `—` | Wiki lists era variants only; candidates are bow/bowl/geta noise; no single base description. |
+| `toutetsu_yuuma` | 3861 | published | `toutetsu_yuuma.json` | Touhou Yuuma; white curly hair, red eyes, sheep horns, blue dress detached sleeves. |
+| `mavuika_(genshin_impact)` | 3859 | deferred | `—` | Wiki describes role/lore only; no visual appearance description; candidates do not match canon. |
+
+review_observations=154
+review_candidates=81
+final_observations=154
+final_candidates=81
+
+### Canonical close metrics
+
+canonical_db_size=873836544
+canonical_db_sha256=86e39a44d098b44af01b15c0e23cad68d09bd773b7992447511b3603642bfebc
+canonical_published_profiles=972
+canonical_published_features=9538
+canonical_all_evidence_links=16780
+canonical_published_evidence_links=16713
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["mavuika_(genshin_impact)", "trunks_(dragon_ball)"]
+
+### Next ranked queue
+
+1. `brazilian_miku` — total=3857, danbooru=1354, gelbooru=2503, e621=0
+2. `komiya_kaho` — total=3852, danbooru=1584, gelbooru=2268, e621=0
+3. `sailor_mars` — total=3852, danbooru=1056, gelbooru=2796, e621=0
+4. `usopp` — total=3850, danbooru=751, gelbooru=3099, e621=0
+5. `yelan_(genshin_impact)` — total=3849, danbooru=3849, gelbooru=0, e621=0
+6. `chando_(ado)` — total=3845, danbooru=888, gelbooru=2957, e621=0
+7. `i-8_(kancolle)` — total=3844, danbooru=1633, gelbooru=2211, e621=0
+8. `lucifer_(helltaker)` — total=3844, danbooru=1639, gelbooru=2205, e621=0
+9. `kayoko_(dress)_(blue_archive)` — total=3843, danbooru=1557, gelbooru=2286, e621=0
+10. `vivian_banshee` — total=3841, danbooru=0, gelbooru=3841, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 194 (worker deterministic close)
+
+worker_run_id=a0decb115fa0419ebaa2baed8661c27f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=86e39a44d098b44af01b15c0e23cad68d09bd773b7992447511b3603642bfebc
+source_snapshot_size=873836544
+last_promoted_seed=yelan_(genshin_impact).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `brazilian_miku` | 3857 | published | `brazilian_miku.json` | Brazilian Miku fan design; yellow crop top, bikini, denim shorts, cross necklace, big wavy pigtails flower per e621. |
+| `komiya_kaho` | 3852 | published | `komiya_kaho.json` | Shiny Colors Kaho; long pink/red hair pink eyes ahoge; orange jacket around waist, bear print, shorts. |
+| `sailor_mars` | 3852 | deferred | `—` | Wiki has no visual description; only hat candidate; insufficient evidence. |
+| `usopp` | 3850 | deferred | `—` | Only slingshot/weapon and hat candidates; no hair/face/outfit description; insufficient evidence. |
+| `yelan_(genshin_impact)` | 3849 | published | `yelan_(genshin_impact).json` | Genshin Yelan default; green eyes, short black-blue gradient hair, backless blue dress, single glove, white fur jacket. |
+
+review_observations=98
+review_candidates=48
+final_observations=98
+final_candidates=48
+
+### Canonical close metrics
+
+canonical_db_size=873848832
+canonical_db_sha256=d37da902a1be50c4a3f65b75f7a4e91e893bfdbdc71725646ff8b3531642794e
+canonical_published_profiles=975
+canonical_published_features=9576
+canonical_all_evidence_links=16818
+canonical_published_evidence_links=16751
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["sailor_mars", "usopp"]
+
+### Next ranked queue
+
+1. `chando_(ado)` — total=3845, danbooru=888, gelbooru=2957, e621=0
+2. `i-8_(kancolle)` — total=3844, danbooru=1633, gelbooru=2211, e621=0
+3. `lucifer_(helltaker)` — total=3844, danbooru=1639, gelbooru=2205, e621=0
+4. `kayoko_(dress)_(blue_archive)` — total=3843, danbooru=1557, gelbooru=2286, e621=0
+5. `vivian_banshee` — total=3841, danbooru=0, gelbooru=3841, e621=0
+6. `sandrone_(genshin_impact)` — total=3839, danbooru=132, gelbooru=3707, e621=0
+7. `eimi_(blue_archive)` — total=3838, danbooru=1554, gelbooru=2284, e621=0
+8. `uzaki_hana` — total=3838, danbooru=1183, gelbooru=2655, e621=0
+9. `eustiana_von_astraea` — total=3834, danbooru=0, gelbooru=3834, e621=0
+10. `higashimitarai_kiyoshiro` — total=3830, danbooru=0, gelbooru=3830, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 195 (worker deterministic close)
+
+worker_run_id=ce6f9b9b97b542c49bdeece77f9da308
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=d37da902a1be50c4a3f65b75f7a4e91e893bfdbdc71725646ff8b3531642794e
+source_snapshot_size=873848832
+last_promoted_seed=chando_(ado).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `chando_(ado)` | 3845 | published | `chando_(ado).json` | Ado Chando avatar; long black hair blue inner, blue eyes, black suit coat, mole under eye. |
+| `i-8_(kancolle)` | 3844 | deferred | `—` | Wiki rich but 0 deterministic candidates in snapshot; cannot publish without candidate evidence. |
+| `lucifer_(helltaker)` | 3844 | deferred | `—` | Only species/hat candidates; wiki gives no base visual description; insufficient evidence. |
+| `kayoko_(dress)_(blue_archive)` | 3843 | deferred | `—` | Only generic dress/gown candidates; wiki names evening gown without visual detail; insufficient evidence. |
+| `vivian_banshee` | 3841 | deferred | `—` | Only hat candidate; wiki has no appearance description; insufficient evidence. |
+
+review_observations=50
+review_candidates=17
+final_observations=50
+final_candidates=17
+
+### Canonical close metrics
+
+canonical_db_size=873861120
+canonical_db_sha256=1045f2a02bd49846826f5266d548067d8b3fdd49ecee4077178e480d0ef6e3b8
+canonical_published_profiles=976
+canonical_published_features=9587
+canonical_all_evidence_links=16829
+canonical_published_evidence_links=16762
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["i-8_(kancolle)", "kayoko_(dress)_(blue_archive)", "lucifer_(helltaker)", "vivian_banshee"]
+
+### Next ranked queue
+
+1. `sandrone_(genshin_impact)` — total=3839, danbooru=132, gelbooru=3707, e621=0
+2. `eimi_(blue_archive)` — total=3838, danbooru=1554, gelbooru=2284, e621=0
+3. `uzaki_hana` — total=3838, danbooru=1183, gelbooru=2655, e621=0
+4. `eustiana_von_astraea` — total=3834, danbooru=0, gelbooru=3834, e621=0
+5. `higashimitarai_kiyoshiro` — total=3830, danbooru=0, gelbooru=3830, e621=0
+6. `ujimatsu_chiya` — total=3828, danbooru=1558, gelbooru=2270, e621=0
+7. `liko_(pokemon)` — total=3827, danbooru=1149, gelbooru=2678, e621=0
+8. `pit_(kid_icarus)` — total=3824, danbooru=730, gelbooru=3094, e621=0
+9. `runami_yachiyo` — total=3824, danbooru=0, gelbooru=3824, e621=0
+10. `saren_(princess_connect!)` — total=3817, danbooru=1656, gelbooru=2161, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 196 (worker deterministic close)
+
+worker_run_id=43d96d27065147ed8f0d5f11c19819a7
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=1045f2a02bd49846826f5266d548067d8b3fdd49ecee4077178e480d0ef6e3b8
+source_snapshot_size=873861120
+last_promoted_seed=uzaki_hana.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sandrone_(genshin_impact)` | 3839 | deferred | `—` | Wiki has no visual appearance description; only ring/scar candidates; insufficient evidence. |
+| `eimi_(blue_archive)` | 3838 | published | `eimi_(blue_archive).json` | Blue Archive Eimi; pink hair and SPAS-12 shotgun per gelbooru/danbooru. |
+| `uzaki_hana` | 3838 | published | `uzaki_hana.json` | Uzaki Hana; raglan SUGOI DEKAI shirt per danbooru wiki. |
+| `eustiana_von_astraea` | 3834 | deferred | `—` | One-line gelbooru mention only (blonde blue-eyed); 0 candidates; no canonical-tag evidence in snapshot. |
+| `higashimitarai_kiyoshiro` | 3830 | deferred | `—` | Vague one-line description only; 0 candidates; insufficient evidence. |
+
+review_observations=24
+review_candidates=8
+final_observations=24
+final_candidates=8
+
+### Canonical close metrics
+
+canonical_db_size=873861120
+canonical_db_sha256=e82818992794f1b806c74161f2f1a16e920bbca2d400d5f5d893d006187dcc1f
+canonical_published_profiles=978
+canonical_published_features=9591
+canonical_all_evidence_links=16833
+canonical_published_evidence_links=16766
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["eustiana_von_astraea", "higashimitarai_kiyoshiro", "sandrone_(genshin_impact)"]
+
+### Next ranked queue
+
+1. `ujimatsu_chiya` — total=3828, danbooru=1558, gelbooru=2270, e621=0
+2. `liko_(pokemon)` — total=3827, danbooru=1149, gelbooru=2678, e621=0
+3. `pit_(kid_icarus)` — total=3824, danbooru=730, gelbooru=3094, e621=0
+4. `runami_yachiyo` — total=3824, danbooru=0, gelbooru=3824, e621=0
+5. `saren_(princess_connect!)` — total=3817, danbooru=1656, gelbooru=2161, e621=0
+6. `saitama_(one-punch_man)` — total=3815, danbooru=1202, gelbooru=2613, e621=0
+7. `marie_rose` — total=3812, danbooru=947, gelbooru=2865, e621=0
+8. `kanna_(swimsuit)_(blue_archive)` — total=3806, danbooru=1677, gelbooru=2129, e621=0
+9. `ruan_mei_(honkai:_star_rail)` — total=3802, danbooru=1496, gelbooru=2306, e621=0
+10. `sailor_jupiter` — total=3801, danbooru=925, gelbooru=2876, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 197 (worker deterministic close)
+
+worker_run_id=0cba15c8a5a44753b9a7644626ed77fc
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=e82818992794f1b806c74161f2f1a16e920bbca2d400d5f5d893d006187dcc1f
+source_snapshot_size=873861120
+last_promoted_seed=saren_(princess_connect!).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ujimatsu_chiya` | 3828 | published | `ujimatsu_chiya.json` | Gochuumon Chiya; green eyes, long brown hair blunt bangs, hair flower. |
+| `liko_(pokemon)` | 3827 | deferred | `—` | Only pendant candidate; wiki has no visual description; insufficient evidence. |
+| `pit_(kid_icarus)` | 3824 | deferred | `—` | Only ring candidate; wiki has no visual description; insufficient evidence. |
+| `runami_yachiyo` | 3824 | deferred | `—` | Wiki has no visual description; candidates do not match canon; insufficient evidence. |
+| `saren_(princess_connect!)` | 3817 | published | `saren_(princess_connect!).json` | Princess Connect Saren elf; long blonde hair blunt bangs blue eyes; black bows, frilled two-tone dress, cape, gloves, thighhighs. |
+
+review_observations=93
+review_candidates=41
+final_observations=93
+final_candidates=41
+
+### Canonical close metrics
+
+canonical_db_size=873877504
+canonical_db_sha256=264a981b7db87e0e1579d145ed1ca2aa0680d163d64f5b83fdfe2bab45165183
+canonical_published_profiles=980
+canonical_published_features=9621
+canonical_all_evidence_links=16863
+canonical_published_evidence_links=16796
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["liko_(pokemon)", "pit_(kid_icarus)", "runami_yachiyo"]
+
+### Next ranked queue
+
+1. `saitama_(one-punch_man)` — total=3815, danbooru=1202, gelbooru=2613, e621=0
+2. `marie_rose` — total=3812, danbooru=947, gelbooru=2865, e621=0
+3. `kanna_(swimsuit)_(blue_archive)` — total=3806, danbooru=1677, gelbooru=2129, e621=0
+4. `ruan_mei_(honkai:_star_rail)` — total=3802, danbooru=1496, gelbooru=2306, e621=0
+5. `sailor_jupiter` — total=3801, danbooru=925, gelbooru=2876, e621=0
+6. `shiomi_syuko` — total=3797, danbooru=1742, gelbooru=2055, e621=0
+7. `morpeko_(full)` — total=3795, danbooru=1703, gelbooru=2092, e621=0
+8. `filia_(skullgirls)` — total=3794, danbooru=654, gelbooru=3140, e621=0
+9. `phosphophyllite` — total=3794, danbooru=1229, gelbooru=2565, e621=0
+10. `kasumi_kai_ni_(kancolle)` — total=3792, danbooru=1978, gelbooru=1814, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 198 (worker deterministic close)
+
+worker_run_id=10f2a0cd222641e2960098a2921f695e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=264a981b7db87e0e1579d145ed1ca2aa0680d163d64f5b83fdfe2bab45165183
+source_snapshot_size=873877504
+last_promoted_seed=ruan_mei_(honkai:_star_rail).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `saitama_(one-punch_man)` | 3815 | deferred | `—` | Wiki names bald superhero only; 0 candidates; no candidate-tag evidence in snapshot. |
+| `marie_rose` | 3812 | published | `marie_rose.json` | DOA Marie Rose; blue eyes small breasts long blonde twintails X ornament black sleeveless frilled dress detached sleeves black fingerless gloves boots. |
+| `kanna_(swimsuit)_(blue_archive)` | 3806 | published | `kanna_(swimsuit)_(blue_archive).json` | Blue Archive Kanna swimsuit; ponytail crossed bangs, blue Valkyrie jacket, sports sandals. |
+| `ruan_mei_(honkai:_star_rail)` | 3802 | published | `ruan_mei_(honkai:_star_rail).json` | HSR Ruan Mei; long black hair intakes, blue eyes, blue dress/gloves/heels, pearl necklace. |
+| `sailor_jupiter` | 3801 | deferred | `—` | Wiki has no visual description; only hat candidate; insufficient evidence. |
+
+review_observations=117
+review_candidates=61
+final_observations=117
+final_candidates=61
+
+### Canonical close metrics
+
+canonical_db_size=873897984
+canonical_db_sha256=17fd3205d670e6bca740dc3b5c717d86e088f6ba08bfb476103409ee8237836b
+canonical_published_profiles=983
+canonical_published_features=9665
+canonical_all_evidence_links=16907
+canonical_published_evidence_links=16840
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["sailor_jupiter", "saitama_(one-punch_man)"]
+
+### Next ranked queue
+
+1. `shiomi_syuko` — total=3797, danbooru=1742, gelbooru=2055, e621=0
+2. `morpeko_(full)` — total=3795, danbooru=1703, gelbooru=2092, e621=0
+3. `filia_(skullgirls)` — total=3794, danbooru=654, gelbooru=3140, e621=0
+4. `phosphophyllite` — total=3794, danbooru=1229, gelbooru=2565, e621=0
+5. `kasumi_kai_ni_(kancolle)` — total=3792, danbooru=1978, gelbooru=1814, e621=0
+6. `atsuko_(blue_archive)` — total=3788, danbooru=1566, gelbooru=2222, e621=0
+7. `ada_wong` — total=3781, danbooru=650, gelbooru=3131, e621=0
+8. `kotonoha_aoi` — total=3781, danbooru=1328, gelbooru=2453, e621=0
+9. `tracer_(overwatch)` — total=3775, danbooru=1501, gelbooru=2274, e621=0
+10. `ike_(fire_emblem)` — total=3773, danbooru=769, gelbooru=3004, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 199 (worker deterministic close)
+
+worker_run_id=219ba9f3df0145a7b2789b7d24f16191
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=17fd3205d670e6bca740dc3b5c717d86e088f6ba08bfb476103409ee8237836b
+source_snapshot_size=873897984
+last_promoted_seed=kasumi_kai_ni_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `shiomi_syuko` | 3797 | deferred | `—` | Bio/pale-skin note only; candidates hat/ring/species are noise; no visual description. |
+| `morpeko_(full)` | 3795 | deferred | `—` | One-line yellow happy form note only; 0 candidates; insufficient evidence. |
+| `filia_(skullgirls)` | 3794 | deferred | `—` | Only generic hair candidate; biography has no base visual description; insufficient evidence. |
+| `phosphophyllite` | 3794 | deferred | `—` | Species/mineral description only; bodysuit/hat/ring candidates do not match canon; insufficient evidence. |
+| `kasumi_kai_ni_(kancolle)` | 3792 | published | `kasumi_kai_ni_(kancolle).json` | KanColle Kasumi Kai Ni; black pinafore dress over white long-sleeve shirt, red neck ribbon, belt, black kneehighs, black hair ribbon. |
+
+review_observations=62
+review_candidates=29
+final_observations=62
+final_candidates=29
+
+### Canonical close metrics
+
+canonical_db_size=873906176
+canonical_db_sha256=fd234ee3404a32817f90fb38f44dbea233d2f9ca7280928fb195b51f8edc6ffc
+canonical_published_profiles=984
+canonical_published_features=9682
+canonical_all_evidence_links=16924
+canonical_published_evidence_links=16857
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["filia_(skullgirls)", "morpeko_(full)", "phosphophyllite", "shiomi_syuko"]
+
+### Next ranked queue
+
+1. `atsuko_(blue_archive)` — total=3788, danbooru=1566, gelbooru=2222, e621=0
+2. `ada_wong` — total=3781, danbooru=650, gelbooru=3131, e621=0
+3. `kotonoha_aoi` — total=3781, danbooru=1328, gelbooru=2453, e621=0
+4. `tracer_(overwatch)` — total=3775, danbooru=1501, gelbooru=2274, e621=0
+5. `ike_(fire_emblem)` — total=3773, danbooru=769, gelbooru=3004, e621=0
+6. `super_creek_(umamusume)` — total=3773, danbooru=1248, gelbooru=2525, e621=0
+7. `hero_(omori)` — total=3761, danbooru=589, gelbooru=3172, e621=0
+8. `himeno_(chainsaw_man)` — total=3761, danbooru=1487, gelbooru=2274, e621=0
+9. `zoro_(one_piece)` — total=3760, danbooru=0, gelbooru=3760, e621=0
+10. `komano_aunn` — total=3755, danbooru=1654, gelbooru=2101, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 200 (worker deterministic close)
+
+worker_run_id=d2c5f09c76e44c47b241e42e2011bb49
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=fd234ee3404a32817f90fb38f44dbea233d2f9ca7280928fb195b51f8edc6ffc
+source_snapshot_size=873906176
+last_promoted_seed=kotonoha_aoi.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `atsuko_(blue_archive)` | 3788 | deferred | `—` | Wiki has no visual description; 0 candidates; insufficient evidence. |
+| `ada_wong` | 3781 | published | `ada_wong.json` | Resident Evil Ada base; brown eyes short black bob, red dress, black choker pantyhose bracelet heels. |
+| `kotonoha_aoi` | 3781 | published | `kotonoha_aoi.json` | VOICEROID Aoi; blue hair per danbooru wiki. |
+| `tracer_(overwatch)` | 3775 | deferred | `—` | Wiki has no visual description; mole/hat/ring/tail candidates are noise; insufficient evidence. |
+| `ike_(fire_emblem)` | 3773 | deferred | `—` | Wiki lists outfits only; 0 candidates; no visual description in snapshot. |
+
+review_observations=64
+review_candidates=27
+final_observations=64
+final_candidates=27
+
+### Canonical close metrics
+
+canonical_db_size=873914368
+canonical_db_sha256=62df5e891b121259968ace296a10dd9942fce2bebe2c016f8c971aa3014711d0
+canonical_published_profiles=986
+canonical_published_features=9696
+canonical_all_evidence_links=16938
+canonical_published_evidence_links=16871
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["atsuko_(blue_archive)", "ike_(fire_emblem)", "tracer_(overwatch)"]
+
+### Next ranked queue
+
+1. `super_creek_(umamusume)` — total=3773, danbooru=1248, gelbooru=2525, e621=0
+2. `hero_(omori)` — total=3761, danbooru=589, gelbooru=3172, e621=0
+3. `himeno_(chainsaw_man)` — total=3761, danbooru=1487, gelbooru=2274, e621=0
+4. `zoro_(one_piece)` — total=3760, danbooru=0, gelbooru=3760, e621=0
+5. `komano_aunn` — total=3755, danbooru=1654, gelbooru=2101, e621=0
+6. `narita_brian_(umamusume)` — total=3750, danbooru=1659, gelbooru=2091, e621=0
+7. `jigglypuff` — total=3749, danbooru=1175, gelbooru=2574, e621=0
+8. `kuroneko_(oreimo)` — total=3741, danbooru=0, gelbooru=3741, e621=0
+9. `teruzuki_(kancolle)` — total=3737, danbooru=1696, gelbooru=2041, e621=0
+10. `ahri` — total=3733, danbooru=0, gelbooru=3733, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 201 (worker deterministic close)
+
+worker_run_id=8515aa19c568483bb6ee5e4348344e52
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=62df5e891b121259968ace296a10dd9942fce2bebe2c016f8c971aa3014711d0
+source_snapshot_size=873914368
+last_promoted_seed=komano_aunn.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `super_creek_(umamusume)` | 3773 | published | `super_creek_(umamusume).json` | Umamusume Super Creek; blue eyes very long brown hair white streaks low-tied braided ponytail braided bangs Tracen uniform. |
+| `hero_(omori)` | 3761 | deferred | `—` | Two conflicting bases (FARAWAY brown/blue vs HEADSPACE purple/striped); single profile would conflate; defer for variant split. |
+| `himeno_(chainsaw_man)` | 3761 | deferred | `—` | Wiki has no visual description; 0 candidates; insufficient evidence. |
+| `zoro_(one_piece)` | 3760 | deferred | `—` | Wiki has no visual description; 0 candidates; insufficient evidence. |
+| `komano_aunn` | 3755 | published | `komano_aunn.json` | Touhou Aunn komainu; long aqua curly hair green eyes single horn cloud-print red kariyushi white shorts geta. |
+
+review_observations=92
+review_candidates=48
+final_observations=92
+final_candidates=48
+
+### Canonical close metrics
+
+canonical_db_size=873930752
+canonical_db_sha256=708b197bd904761cce317212df8891941706cd6a104a026f9228e3636d4eaa77
+canonical_published_profiles=988
+canonical_published_features=9726
+canonical_all_evidence_links=16968
+canonical_published_evidence_links=16901
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["hero_(omori)", "himeno_(chainsaw_man)", "zoro_(one_piece)"]
+
+### Next ranked queue
+
+1. `narita_brian_(umamusume)` — total=3750, danbooru=1659, gelbooru=2091, e621=0
+2. `jigglypuff` — total=3749, danbooru=1175, gelbooru=2574, e621=0
+3. `kuroneko_(oreimo)` — total=3741, danbooru=0, gelbooru=3741, e621=0
+4. `teruzuki_(kancolle)` — total=3737, danbooru=1696, gelbooru=2041, e621=0
+5. `ahri` — total=3733, danbooru=0, gelbooru=3733, e621=0
+6. `kuririn` — total=3733, danbooru=560, gelbooru=3173, e621=0
+7. `sunazuka_akira` — total=3729, danbooru=1667, gelbooru=2062, e621=0
+8. `aoki_reika` — total=3725, danbooru=1059, gelbooru=2666, e621=0
+9. `cu_chulainn_(lancer)_(fate)` — total=3724, danbooru=0, gelbooru=3724, e621=0
+10. `i-168_(kancolle)` — total=3722, danbooru=1547, gelbooru=2175, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 202 (worker deterministic close)
+
+worker_run_id=772251bbb56f4d61843697e37000c35d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=708b197bd904761cce317212df8891941706cd6a104a026f9228e3636d4eaa77
+source_snapshot_size=873930752
+last_promoted_seed=teruzuki_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `narita_brian_(umamusume)` | 3750 | deferred | `—` | Wiki lists outfits only (Tracen uniform/Maverick); ring candidate is noise; no base visual description. |
+| `jigglypuff` | 3749 | deferred | `—` | e621 describes round pink body but only tail candidate in projection; no canonical-tag evidence for body colors; insufficient evidence. |
+| `kuroneko_(oreimo)` | 3741 | deferred | `—` | Tag refers to Kyousuke's black cat ambiguous stub; only ring candidate; no base human appearance evidence. |
+| `teruzuki_(kancolle)` | 3737 | published | `teruzuki_(kancolle).json` | KanColle Teruzuki; long light brown twin braids propeller ornaments grey eyes, white sailor shirt black collar sleeveless bodysuit pleated miniskirt red rudder boots. |
+| `ahri` | 3733 | deferred | `—` | Gelbooru stub only (fox spirit, outfits); hat/ring/species candidates are noise; no base visual description in snapshot. |
+
+review_observations=80
+review_candidates=33
+final_observations=80
+final_candidates=33
+
+### Canonical close metrics
+
+canonical_db_size=873938944
+canonical_db_sha256=f359922544e330acc5144c49faa2e291315eaa471bbab0ed3c475a2af954a4a0
+canonical_published_profiles=989
+canonical_published_features=9748
+canonical_all_evidence_links=16990
+canonical_published_evidence_links=16923
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["ahri", "jigglypuff", "kuroneko_(oreimo)", "narita_brian_(umamusume)"]
+
+### Next ranked queue
+
+1. `kuririn` — total=3733, danbooru=560, gelbooru=3173, e621=0
+2. `sunazuka_akira` — total=3729, danbooru=1667, gelbooru=2062, e621=0
+3. `aoki_reika` — total=3725, danbooru=1059, gelbooru=2666, e621=0
+4. `cu_chulainn_(lancer)_(fate)` — total=3724, danbooru=0, gelbooru=3724, e621=0
+5. `i-168_(kancolle)` — total=3722, danbooru=1547, gelbooru=2175, e621=0
+6. `corrin_(fire_emblem)` — total=3716, danbooru=3716, gelbooru=0, e621=0
+7. `kusanagi_motoko` — total=3711, danbooru=1145, gelbooru=2566, e621=0
+8. `sonoda_chiyoko` — total=3707, danbooru=1612, gelbooru=2095, e621=0
+9. `justice_task_force_member_(blue_archive)` — total=3706, danbooru=1684, gelbooru=2022, e621=0
+10. `shinki_(touhou)` — total=3704, danbooru=1520, gelbooru=2184, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->

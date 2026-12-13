@@ -139,7 +139,7 @@ promote_appearance.py
     ↓
 tag_library.db (reviewed/published canonical rows)
     ↓
-appearance_runtime.py → get_character_appearance()
+appearance_runtime.py → get_character()
 ```
 
 ### Step 1 — Rank and select a small batch

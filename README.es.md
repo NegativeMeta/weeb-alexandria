@@ -25,6 +25,8 @@ El snapshot actual de `tag_library.db` contiene aproximadamente:
 
 Tamaño de la base: aproximadamente **866 MB**.
 
+Perfiles de apariencia publicados: **989** (base + variantes). Lista completa: [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md).
+
 Fecha del snapshot: **2026-08-25**.
 
 Estas cifras corresponden al snapshot publicado y pueden cambiar entre versiones.
@@ -187,6 +189,8 @@ Un prompt escrito se trata igual: la consulta se corta por puntuación y en vent
 Las tags conocidas de varias palabras, como `red face` y `closed mouth`, permanecen intactas. Las consultas contextuales de personajes o franquicias, como `Fuwawa Hololive` y `Mococo Hololive`, se conservan sin dividirse.
 
 ## Cards de apariencia y vestimenta
+
+Lista completa de los **989 perfiles de apariencia publicados** (base + variantes): [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md).
 
 La apariencia se divide entre un perfil base y perfiles separados para cada outfit o variante. Las filas canónicas viven en `tag_library.db`:
 

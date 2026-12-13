@@ -189,7 +189,10 @@ promotion, rebuilds all derived indexes, probes the read-only appearance
 the report close, runs the final preflight before releasing the manifest, and
 archives the run's published seeds only after that final preflight succeeds.
 Use `--status` for inspection. An interrupted run is resumed by the next gate;
-only an explicitly aborted run may be cleared.
+only an explicitly aborted run may be cleared. A closed manifest is released only
+when its report section and deferred-exclusion ledger are both verified; if either
+artifact is missing, the gate repairs them idempotently and keeps the lease. After
+release, the gate returns without reserving another batch in the same invocation.
 
 ## Automatic continuation and reconciliation
 

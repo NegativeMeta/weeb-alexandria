@@ -234,7 +234,7 @@ run.bat
 Available tools:
 
 - `search_knowledge`
-- `get_tag_knowledge`
+- `get_knowledge`
 - `search_characters`
 - `get_character`
 - `get_sources_status`

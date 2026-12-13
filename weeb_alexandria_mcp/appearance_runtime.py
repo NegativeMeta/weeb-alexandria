@@ -35,7 +35,7 @@ def _feature_dict(row: sqlite3.Row) -> dict[str, Any]:
 
 
 def _appearance_profile(con: sqlite3.Connection, profile: sqlite3.Row,
-                        include_evidence: bool, limit: int) -> dict[str, Any]:
+                        include_evidence: bool, evidence_limit: int) -> dict[str, Any]:
     feature_rows = con.execute(
         """SELECT f.feature_id,
                   COALESCE(fc.facet_key, f.facet) AS facet,
@@ -51,7 +51,7 @@ def _appearance_profile(con: sqlite3.Connection, profile: sqlite3.Row,
            WHERE f.appearance_key=? AND f.status IN (?, ?)
            ORDER BY f.facet, f.display_order, c.canonical_tag, f.canonical_tag
            LIMIT ?""",
-        (profile["appearance_key"], *PUBLISHED_STATUSES, limit),
+        (profile["appearance_key"], *PUBLISHED_STATUSES, evidence_limit),
     ).fetchall()
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     facet_metadata: dict[str, dict[str, Any]] = {}
@@ -125,15 +125,15 @@ def _appearance_profile(con: sqlite3.Connection, profile: sqlite3.Row,
 
 def get_appearance_payload(con: sqlite3.Connection, character_tag: str,
                            variant: Optional[str] = None,
-                           include_evidence: bool = True,
-                           limit: int = 100) -> dict[str, Any]:
+                           include_evidence: bool = False,
+                           evidence_limit: int = 100) -> dict[str, Any]:
     """Return canonical appearance profiles for one resolved character tag."""
     character_tag = normalize_tag(character_tag)
     requested_variant = normalize_tag(variant) if variant else None
     try:
-        limit = max(1, min(500, int(limit)))
+        evidence_limit = max(1, min(500, int(evidence_limit)))
     except (TypeError, ValueError):
-        limit = 100
+        evidence_limit = 100
     conditions = ["character_tag=?", "status IN (?, ?)"]
     params: list[Any] = [character_tag, *PUBLISHED_STATUSES]
     if requested_variant:
@@ -173,7 +173,7 @@ def get_appearance_payload(con: sqlite3.Connection, character_tag: str,
         "character_tag": character_tag,
         "variant": requested_variant,
         "profiles": [
-            _appearance_profile(con, profile, bool(include_evidence), limit)
+            _appearance_profile(con, profile, bool(include_evidence), evidence_limit)
             for profile in profiles
         ],
         "profile_count": len(profiles),

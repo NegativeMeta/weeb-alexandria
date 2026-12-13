@@ -25,6 +25,8 @@ Weeb Alexandria は、アニメ、オタク、Weeb、NSFW、SFW に関する知�
 
 データベースサイズ：約 **866 MB**。
 
+公開済み外見プロフィール：**989** 件（基礎 + 衣装バリエーション）。全一覧：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
+
 スナップショットの日付：**2026-08-25**。
 
 これらの数値は公開済みデータベースのスナップショットに基づいており、リリースごとに変わる可能性があります。
@@ -187,6 +189,8 @@ Inugami Korone がどのようなキャラクターか教えてください。We
 `red face` や `closed mouth` のように既知の複数語タグは分割せず、そのまま扱います。`Fuwawa Hololive` や `Mococo Hololive` のようなキャラクター／作品コンテキストのクエリも分割せず保持します。
 
 ## 外見・衣装カード
+
+公開済み外見プロフィール **989** 件（基礎 + 衣装バリエーション）の全一覧：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
 
 外見データは、基礎外見と衣装／バリエーションごとの独立したプロフィールに分けています。正規化されたデータは `tag_library.db` に保存されます。
 
