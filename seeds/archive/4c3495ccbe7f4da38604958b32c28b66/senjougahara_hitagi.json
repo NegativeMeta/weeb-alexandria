@@ -1,0 +1,122 @@
+{
+  "character_tag": "senjougahara_hitagi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:senjougahara_hitagi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "senjougahara_hitagi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/senjougahara_hitagi.json",
+      "source_tier": 1,
+      "title": "Senjougahara Hitagi",
+      "excerpt": "She has long [[purple hair]] and is usually seen with [[stationery]], and often wears a [[Naoetsu High School Uniform|Naoetsu High School]] [[school uniform|uniform]] with a [[pink shirt|pink]] [[shirt]] with [[juliet sleeves]], a [[purple bowtie]] or [[necktie]], a [[purple skirt|purple]] [[pleated skirt|pleated]] [[skirt]], [[black thighhighs]] and [[brown footwear|brown]] [[loafers]]",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:senjougahara_hitagi",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "senjougahara_hitagi",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=senjougahara_hitagi",
+      "source_tier": 1,
+      "title": "Senjougahara Hitagi",
+      "excerpt": "She has long [[purple hair]] and is usually seen with [[stationery]], and often wears a [[Naoetsu High School Uniform|Naoetsu High School]] [[school uniform|uniform]] with a [[pink shirt|pink]] [[shirt]] with [[juliet sleeves]], a [[purple bowtie]] or [[necktie]], a [[purple skirt|purple]] [[pleated skirt|pleated]] [[skirt]], [[black thighhighs]] and [[brown footwear|brown]] [[loafers]]",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "senjougahara_hitagi::default",
+      "variant_tag": "senjougahara_hitagi",
+      "display_name": "Naoetsu High School uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe this school-uniform look. The text gives her neckwear as a purple bowtie or a necktie, so that wording is retained as an ambiguity.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Long purple hair",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "naoetsu_high_school_uniform",
+          "value": "Naoetsu High School uniform",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "pink_shirt",
+          "value": "Pink shirt",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "juliet_sleeves",
+          "value": "Juliet sleeves",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "purple_bowtie",
+          "value": "Purple bowtie or necktie",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "purple_skirt",
+          "value": "Purple skirt",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "Black thigh-highs",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi",
+            "gelbooru:wiki:senjougahara_hitagi"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "Brown loafers",
+          "source_refs": [
+            "danbooru:wiki:senjougahara_hitagi"
+          ]
+        }
+      ]
+    }
+  ]
+}

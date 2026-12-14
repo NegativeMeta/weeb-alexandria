@@ -1,0 +1,222 @@
+{
+  "character_tag": "hong_lu_(project_moon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hong_lu_(project_moon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hong_lu_(project_moon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hong_lu_(project_moon).json",
+      "source_tier": 1,
+      "title": "hong_lu_(project_moon)",
+      "excerpt": "Average height and build with pale skin and a feminine appearance. He has [[",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:hong_lu_(project_moon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hong_lu_(project_moon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hong_lu_(project_moon)",
+      "source_tier": 1,
+      "title": "hong_lu_(project_moon)",
+      "excerpt": "Average height and build with pale skin and a feminine appearance. He has [[long",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hong_lu_(project_moon)::default",
+      "variant_tag": "hong_lu_(project_moon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Black Eyes",
+          "canonical_tag": "black_eyes",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "High Ponytail",
+          "canonical_tag": "high_ponytail",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Coat",
+          "canonical_tag": "black_coat",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Vest",
+          "canonical_tag": "black_vest",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Vest",
+          "canonical_tag": "vest",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Black Pants",
+          "canonical_tag": "black_pants",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Necktie",
+          "canonical_tag": "necktie",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Red Necktie",
+          "canonical_tag": "red_necktie",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:hong_lu_(project_moon)",
+            "gelbooru:wiki:hong_lu_(project_moon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

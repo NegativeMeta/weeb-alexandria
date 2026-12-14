@@ -1,0 +1,177 @@
+{
+  "character_tag": "elesa_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:elesa_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "elesa_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/elesa_(pokemon).json",
+      "source_tier": 1,
+      "title": "elesa_(pokemon)",
+      "excerpt": "In [[pokemon black 2 and white 2|BW2]], she has [[",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:elesa_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "elesa_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=elesa_(pokemon)",
+      "source_tier": 1,
+      "title": "elesa_(pokemon)",
+      "excerpt": "In [[pokemon bw2|BW2]], she has [[blue eyes]] and [[short hai",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "elesa_(pokemon)::default",
+      "variant_tag": "elesa_(pokemon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "context",
+          "value": "Miko",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Purple Hair",
+          "canonical_tag": "purple_hair",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Streaked Hair",
+          "canonical_tag": "streaked_hair",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "White Hair",
+          "canonical_tag": "white_hair",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Blunt Bangs",
+          "canonical_tag": "blunt_bangs",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Short Hair With Long Locks",
+          "canonical_tag": "short_hair_with_long_locks",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Fur Jacket",
+          "canonical_tag": "fur_jacket",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Yellow Jacket",
+          "canonical_tag": "yellow_jacket",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Bike Shorts",
+          "canonical_tag": "bike_shorts",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Long Sleeves",
+          "canonical_tag": "long_sleeves",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Crop Top",
+          "canonical_tag": "crop_top",
+          "source_refs": [
+            "danbooru:wiki:elesa_(pokemon)",
+            "gelbooru:wiki:elesa_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

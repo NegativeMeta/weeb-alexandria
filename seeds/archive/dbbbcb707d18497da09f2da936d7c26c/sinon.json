@@ -1,0 +1,51 @@
+{
+  "character_tag": "sinon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sinon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sinon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sinon.json",
+      "source_tier": 1,
+      "title": "sinon",
+      "excerpt": "The Gun Gale Online avatar of [[Asada Shino]], from the [[Sword Art Online]] series, who first appears in volume 5 of the light novels as a main character. \r\n\r\nHer weapon is the PGM Ultima Ratio Hécate II [[anti-materiel rifle]]. It is likely a combination of ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:sinon",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "sinon",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=sinon",
+      "source_tier": 1,
+      "title": "sinon",
+      "excerpt": "The Gun Gale Online avatar of [[Asada Shino]], from the [[Sword Art Online]] series, who first appears in volume 5 of the light novels as a main character. \r\n\r\nHer weapon is the PGM Ultima Ratio Hécate II [[anti-materiel rifle]]. It is likely a combination of ",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sinon::default",
+      "variant_tag": "sinon",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:sinon",
+            "gelbooru:wiki:sinon"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "character_tag": "angel_(kof)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:angel_(kof)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "angel_(kof)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/angel_(kof).json",
+      "source_tier": 1,
+      "title": "angel_(kof)",
+      "excerpt": "Pronounced \"An-hell\" (as per the Spanish pronunciation of the word, therefore properly written as Ángel), a [[The King of Fighters|King of Fighters]] character who is well known for her striptease and killer physique, notably her [[large breasts|big breasts]] ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:angel_(kof)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "angel_(kof)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=angel_(kof)",
+      "source_tier": 1,
+      "title": "angel_(kof)",
+      "excerpt": "A busty white haired Mexican woman who wears a black jacket. Her name is pronounced Ahn-hehl. She was introduced in King of Fighters 2001 and appeared in King of Fighters 2002. She was absent from the series for a long time, but finally returned in 3D in King ",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "angel_(kof)::default",
+      "variant_tag": "angel_(kof)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:angel_(kof)",
+            "gelbooru:wiki:angel_(kof)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:angel_(kof)",
+            "gelbooru:wiki:angel_(kof)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:angel_(kof)",
+            "gelbooru:wiki:angel_(kof)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:angel_(kof)",
+            "gelbooru:wiki:angel_(kof)"
+          ]
+        }
+      ]
+    }
+  ]
+}

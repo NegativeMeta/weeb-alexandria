@@ -1,0 +1,260 @@
+{
+  "character_tag": "natori_sana",
+  "sources": [
+    {
+      "id": "danbooru:wiki:natori_sana",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "natori_sana",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/natori_sana",
+      "source_tier": 1,
+      "title": "natori_sana",
+      "excerpt": "A Japanese-speaking indie [[virtual youtuber|VTuber]] nurse of [[Sana Channel]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "b419b2659c3cfd0efafbacb6cd288410dc59a7fa144a1fa2593deea803f0daf1"
+    },
+    {
+      "id": "gelbooru:wiki:natori_sana",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "natori_sana",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=natori_sana",
+      "source_tier": 1,
+      "title": "natori_sana",
+      "excerpt": "Sana has [[red eyes]] and [[long hair|long]] [[light brown hair|light brown]]/[[blonde hair]] with [[two side up]]. Her main outfit includes a [[pink headwear|pink]] [[nurse cap]], [[rabbit hair ornament]] with [[>_<|crossed eyes]] drawn on them, a [[white dress|white]] [[collared dress]] with [[center frills]], [[puffy short sleeves]] and a [[safety pin]] attached to a [[red armband]], a [[pink apron]] with [[pocket]]s and a [[heart]] [[heart print|in the center]], [[white thighhighs]] and [[pink footwear|pink]] [[slippers]]. She also has [[bandaged wrist|bandages on her wrists]] and [[pink nails|pink]]/[[red nails|red]] [[nail polish|nails]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "79895f9455d90662b456a218b99ace55b637d3fa8c2aec136638aaf49e9855d9"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "natori_sana::default",
+      "variant_tag": "natori_sana",
+      "display_name": "natori_sana default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Indie VTuber nurse (Sana Channel). Red eyes, long light brown/blonde hair with two side up. Main outfit: pink nurse cap, rabbit hair ornament, white collared dress with center frills and puffy short sleeves, pink apron with pocket and heart print, white thighhighs, pink slippers. Bandaged wrists, pink/red nails. Context tags (detective, miko) included as context facet.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "apron",
+          "value": "Apron",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "heart_print",
+          "value": "Heart Print",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "pink_apron",
+          "value": "Pink Apron",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "pocket",
+          "value": "Pocket",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "context",
+          "canonical_tag": "detective",
+          "value": "Detective",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "context",
+          "canonical_tag": "miko",
+          "value": "Miko",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "gown",
+          "value": "Gown",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White Dress",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red Eyes",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "slippers",
+          "value": "Slippers",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde Hair",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown Hair",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long Hair",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "rabbit_hair_ornament",
+          "value": "Rabbit Hair Ornament",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "two_side_up",
+          "value": "Two Side Up",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "nurse_cap",
+          "value": "Nurse Cap",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "White Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Collar",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collared_dress",
+          "value": "Collared Dress",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "puffy_short_sleeves",
+          "value": "Puffy Short Sleeves",
+          "source_refs": [
+            "danbooru:wiki:natori_sana",
+            "gelbooru:wiki:natori_sana"
+          ]
+        }
+      ]
+    }
+  ]
+}

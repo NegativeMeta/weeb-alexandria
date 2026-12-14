@@ -1,0 +1,153 @@
+{
+  "character_tag": "ranni_the_witch",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ranni_the_witch",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ranni_the_witch",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ranni_the_witch.json",
+      "source_tier": 1,
+      "title": "ranni_the_witch",
+      "excerpt": "[b]Ranni the Witch[/b] is a character in [[Elden Ring]]. She is a mysterious figure who first introduces herself as Renna. Upon meeting her again, she reveals her true name and recruits the [[Tarnished (elden ring)|]] in servitude, setting them off in search o",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:ranni_the_witch",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ranni_the_witch",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ranni_the_witch",
+      "source_tier": 1,
+      "title": "ranni_the_witch",
+      "excerpt": "[b]Ranni the Witch[/b] is a character in [[Elden Ring]]. She is a mysterious figure who first introduces herself as Renna. Upon meeting her again, she reveals her true name and recruits the [[Tarnished (elden ring)|]] in servitude, setting them off in search o",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:ranni_the_witch",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "ranni_the_witch",
+      "source_url": "https://e621.net/wiki_pages/ranni_the_witch.json",
+      "source_tier": 1,
+      "title": "ranni_the_witch",
+      "excerpt": "thumb #5855412\n[i](Ranni with [[blaidd_(elden_ring)|Blaidd]])[/i]\n\nRanni the Witch is a friendly NPC found within [[FromSoftware]]'s RPG [i][[Elden Ring]][/i]. She was originally a [[deity|demigod]] who killed her original body and placed her soul in a humanoi",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ranni_the_witch::default",
+      "variant_tag": "ranni_the_witch",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Robe",
+          "canonical_tag": "robe",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Extra Faces",
+          "canonical_tag": "extra_faces",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Fur Cape",
+          "canonical_tag": "fur_cape",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat Ornament",
+          "canonical_tag": "hat_ornament",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Large Hat",
+          "canonical_tag": "large_hat",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Witch Hat",
+          "canonical_tag": "witch_hat",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:ranni_the_witch",
+            "gelbooru:wiki:ranni_the_witch",
+            "e621:wiki:ranni_the_witch"
+          ]
+        }
+      ]
+    }
+  ]
+}

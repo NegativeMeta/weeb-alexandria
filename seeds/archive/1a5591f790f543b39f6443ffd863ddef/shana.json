@@ -1,0 +1,123 @@
+{
+  "character_tag": "shana",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shana",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shana",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shana.json",
+      "source_tier": 1,
+      "title": "shana",
+      "excerpt": "Shana is the main heroine of the [[Shakugan no Shana]] media franchise.\r\n\r\nShe is the Flame Haze bound as contractor to the Crimson God [[Alastor (Shakugan no Shana)|Alastor]]; their job is to stop other Crimson Denizens from running amok. The series begins wh",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:shana",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shana",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shana",
+      "source_tier": 1,
+      "title": "shana",
+      "excerpt": "The female lead of Shakugan_no_Shana . She is a small flat chested teen girl. Outside of combat, she has black hair, but when fighting her long hair becomes fiery red and fiery embers even come out of her. She often wears a longcoat along with her school unifo",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shana::default",
+      "variant_tag": "shana",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "body",
+          "value": "Petite",
+          "canonical_tag": "petite",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Red Hair",
+          "canonical_tag": "red_hair",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Pendant",
+          "canonical_tag": "pendant",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:shana",
+            "gelbooru:wiki:shana"
+          ]
+        }
+      ]
+    }
+  ]
+}

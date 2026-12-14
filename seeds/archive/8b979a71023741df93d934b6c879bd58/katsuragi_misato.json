@@ -1,0 +1,127 @@
+{
+  "character_tag": "katsuragi_misato",
+  "sources": [
+    {
+      "id": "danbooru:wiki:katsuragi_misato",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "katsuragi_misato",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/katsuragi_misato.json",
+      "source_tier": 1,
+      "title": "Katsuragi Misato",
+      "excerpt": "She has [[long hair|long]] [[wavy hair|wavy]] [[purple hair]] with [[parted bangs]] (sometimes, it is tied in a [[ponytail]] with [[sidelocks]]), and dark [[brown eyes]]. She is usually seen wearing a [[black dress]], a [[cropped jacket|cropped]] [[red jacket]], and [[black shoes]] with [[green socks]], also sometimes wears a [[red hat|red]] [[beret]]. Her casual [[official alternate costume|attire]] consists of a [[shirt tucked in|tucked in]] [[yellow tank top]] (which is sometimes [[adapted costume|depicted]] as [[crop top|cropped]]), and [[denim shorts|denim]] [[short shorts]].",
+      "captured_at": "2026-10-06"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "katsuragi_misato::default",
+      "variant_tag": "katsuragi_misato",
+      "display_name": "Katsuragi Misato's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Solo Danbooru describe su apariencia; Gelbooru cubre la ficha sin rasgos visuales. Se publica el atuendo principal (vestido negro, chaqueta roja corta, zapatos negros con calcetines verdes y boina roja opcional). La ropa casual de la pagina se declara 'official alternate costume' y se deja fuera del perfil base. Se descartan falsos positivos: tail (de 'ponytail') y ring (de 'wearing').",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "wavy_hair",
+          "value": "Wavy hair",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple hair",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "parted_bangs",
+          "value": "Parted bangs",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Sometimes tied in a ponytail",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Dark brown eyes",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_dress",
+          "value": "Black dress",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "red_jacket",
+          "value": "Cropped red jacket",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "green_socks",
+          "value": "Green socks",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_shoes",
+          "value": "Black shoes",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "beret",
+          "value": "Sometimes wears a red beret",
+          "source_refs": [
+            "danbooru:wiki:katsuragi_misato"
+          ]
+        }
+      ]
+    }
+  ]
+}

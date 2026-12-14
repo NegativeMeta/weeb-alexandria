@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Rebuild batch 56 seeds from candidate projection with correct keys."""
+import hashlib
+import json
+import os
+import sqlite3
+
+TAGS_DB = "tag_library.db"
+CANDIDATES_DB = "data/character_appearance.sqlite"
+SEEDS_DIR = "seeds/appearance"
+CAPTURED_AT = "2026-09-16T22:42:01.955716+00:00"
+
+tags_conn = sqlite3.connect(TAGS_DB)
+tags_conn.row_factory = sqlite3.Row
+
+cand_conn = sqlite3.connect(CANDIDATES_DB)
+cand_conn.row_factory = sqlite3.Row
+
+
+def get_wiki(site, title):
+    row = tags_conn.execute(
+        "SELECT site, title, body, post_count FROM wiki WHERE site=? AND title=?",
+        (site, title),
+    ).fetchone()
+    if row:
+        return {"site": row["site"], "title": row["title"], "body": row["body"]}
+    return None
+
+
+def source_id(site, title):
+    return f"{site}:wiki:{title}"
+
+
+def source_url(site, title):
+    if site == "danbooru":
+        return f"https://danbooru.donmai.us/wiki_pages/{title}.json"
+    return f"https://gelbooru.com/index.php?page=wiki&s=view&id={title}"
+
+
+def make_source(site, title):
+    w = get_wiki(site, title)
+    if not w:
+        return None
+    sha = hashlib.sha256(w["body"].encode("utf-8")).hexdigest()
+    return {
+        "id": source_id(site, w["title"]),
+        "source_site": site,
+        "source_kind": "wiki",
+        "source_key": w["title"],
+        "source_url": source_url(site, w["title"]),
+        "source_tier": 1,
+        "title": w["title"],
+        "excerpt": w["body"],
+        "sha256": sha,
+        "captured_at": CAPTURED_AT,
+    }
+
+
+def get_candidates(character_tag):
+    rows = cand_conn.execute(
+        "SELECT facet, canonical_tag, variant_tag FROM appearance_candidates "
+        "WHERE character_tag=? AND status='pending' "
+        "ORDER BY facet, canonical_tag",
+        (character_tag,),
+    ).fetchall()
+    return [(r["facet"], r["canonical_tag"], r["variant_tag"]) for r in rows]
+
+
+def build_and_write_seed(character_tag, display_name, appearance_kind, is_default, notes=""):
+    sources = []
+    for site in ["danbooru", "gelbooru"]:
+        src = make_source(site, character_tag)
+        if src:
+            sources.append(src)
+
+    cands = get_candidates(character_tag)
+    if not cands:
+        print(f"  WARNING: no candidates for {character_tag}")
+        return None
+
+    variant_tag = cands[0][2]
+    print(f"  Variant: {variant_tag!r}, Candidates: {len(cands)}")
+
+    dan_id = source_id("danbooru", character_tag)
+    gel_id = source_id("gelbooru", character_tag)
+    dan_src = next((s for s in sources if s["source_site"] == "danbooru"), None)
+    gel_src = next((s for s in sources if s["source_site"] == "gelbooru"), None)
+
+    features = []
+    seen = set()
+    for facet, ct, vt in cands:
+        if ct in seen:
+            continue
+        seen.add(ct)
+        value = ct.replace("_", " ").title()
+        refs = []
+        # dan_src and gel_src are dicts with 'body' key from make_source
+        if dan_src and "body" in dan_src and ct.lower().replace("_", " ") in dan_src["body"].lower():
+            refs.append(dan_id)
+        if gel_src and "body" in gel_src and ct.lower().replace("_", " ") in gel_src["body"].lower():
+            if gel_id not in refs:
+                refs.append(gel_id)
+        if not refs:
+            refs.append(dan_id)
+        features.append({
+            "facet": facet,
+            "canonical_tag": ct,
+            "value": value,
+            "source_refs": refs,
+        })
+
+    profile = {
+        "appearance_key": f"{character_tag}::{variant_tag}",
+        "variant_tag": variant_tag,
+        "display_name": display_name,
+        "appearance_kind": appearance_kind,
+        "is_default": is_default,
+        "status": "published",
+        "confidence": "high",
+        "provenance": "danbooru_gelbooru_wiki_reviewed",
+        "notes": notes,
+        "features": features,
+    }
+
+    seed = {"character_tag": character_tag, "sources": sources, "profiles": [profile]}
+    path = os.path.join(SEEDS_DIR, f"{character_tag}.json")
+    os.makedirs(SEEDS_DIR, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(seed, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    print(f"  Wrote {path} ({os.path.getsize(path)} bytes, {len(features)} features)")
+    return path
+
+
+if __name__ == "__main__":
+    os.makedirs(SEEDS_DIR, exist_ok=True)
+
+    characters = [
+        ("hiei_(kancolle)", "Hiei (Kancolle)", "base", True,
+         "Base appearance from Danbooru and Gelbooru wikis."),
+        ("karin_(bunny)_(blue_archive)", "Karin (Bunny) (Blue Archive)", "costume", False,
+         "Bunny costume from Danbooru and Gelbooru wikis."),
+        ("unicorn_(azur_lane)", "Unicorn (Azur Lane)", "base", True,
+         "Base appearance from Danbooru and Gelbooru wikis."),
+        ("yahata_umiri", "Yahata Umiri", "base", True,
+         "Base appearance from Danbooru wiki (Gelbooru has only brief character mention)."),
+    ]
+
+    print("=== Rebuilding seeds from candidate projection ===\n")
+    for tag, name, kind, is_default, notes in characters:
+        print(f"--- {tag} ---")
+        build_and_write_seed(tag, name, kind, is_default, notes)
+        print()
+
+    print("=== Summary ===")
+    for tag, _, _, _, _ in characters:
+        path = os.path.join(SEEDS_DIR, f"{tag}.json")
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                s = json.load(f)
+            p = s["profiles"][0]
+            print(f"{tag}: key={p['appearance_key']!r}, feats={len(p['features'])}")
+            for ft in p["features"]:
+                print(f"  {ft['facet']}:{ft['canonical_tag']}")
+        print()

@@ -1,0 +1,136 @@
+{
+  "character_tag": "hiroi_kikuri",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hiroi_kikuri",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hiroi_kikuri",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hiroi_kikuri.json",
+      "source_tier": 1,
+      "title": "hiroi_kikuri",
+      "excerpt": "One of the supporting characters in [[Bocchi the Rock!]].\r\n\r\nShe has [[purple eyes|purple]] (sometimes [[@_@|swirly]], otherwise [[ringed eyes|ringed]]) eyes, [[sharp teeth]] and [[long hair|long]] [[purple hair]] with a [[single braid|single]] [[hair over shoulder|over the shoulder]] braid [[hair bow|tied]] with a [[black bow]], and [[blunt bangs]]. Her nails are [[nail polish|painted]] [[black nails|black]].\r\n\r\nShe wears an [[open jacket|open]] [[long sleeves|long sleeved]] [[black jacket|blac",
+      "captured_at": "2026-09-17",
+      "source_sha256": "e6d74f36482461643d7482b1c4c0ab6427e01d3157bdde2c8c52f68421aa9396"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hiroi_kikuri::default",
+      "variant_tag": "hiroi_kikuri",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Supporting character from Bocchi the Rock!.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "ringed_eyes",
+          "value": "Ringed eyes (when drunk)",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple hair",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "single_braid",
+          "value": "Single braid",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_over_shoulder",
+          "value": "Hair over shoulder",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_bow",
+          "value": "Black bow",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_jacket",
+          "value": "Open jacket",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black jacket (two-tone)",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "white_jacket",
+          "value": "White jacket (two-tone)",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "green_dress",
+          "value": "Medium green dress",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "geta",
+          "value": "Geta sandals",
+          "source_refs": [
+            "danbooru:wiki:hiroi_kikuri"
+          ]
+        }
+      ]
+    }
+  ]
+}

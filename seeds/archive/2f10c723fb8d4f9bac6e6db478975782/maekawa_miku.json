@@ -1,0 +1,60 @@
+{
+  "character_tag": "maekawa_miku",
+  "sources": [
+    {
+      "id": "danbooru:wiki:maekawa_miku",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "maekawa_miku",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/maekawa_miku.json",
+      "source_tier": 1,
+      "title": "Maekawa Miku",
+      "excerpt": "She is obsessed with cats, she likes wearing [[cat ears]] and a [[cat tail|tail]] with her costume,",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:maekawa_miku",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "maekawa_miku",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=maekawa_miku",
+      "source_tier": 1,
+      "title": "Maekawa Miku",
+      "excerpt": "She is obsessed with cats, she likes wearing [[cat ears]] and a [[cat tail|tail]] with her costume,",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "maekawa_miku::default",
+      "variant_tag": "maekawa_miku",
+      "display_name": "Cat-themed costume appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local wikis say Miku likes wearing cat ears and a cat tail with her costume. Other unit and idol costumes remain separate; only these accepted cat traits are represented here.",
+      "features": [
+        {
+          "facet": "ears",
+          "canonical_tag": "cat_ears",
+          "value": "Cat ears worn with her costume",
+          "source_refs": [
+            "danbooru:wiki:maekawa_miku",
+            "gelbooru:wiki:maekawa_miku"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "cat_tail",
+          "value": "Cat tail worn with her costume",
+          "source_refs": [
+            "danbooru:wiki:maekawa_miku",
+            "gelbooru:wiki:maekawa_miku"
+          ]
+        }
+      ]
+    }
+  ]
+}

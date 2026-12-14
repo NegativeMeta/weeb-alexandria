@@ -1,0 +1,69 @@
+{
+  "character_tag": "sessyoin_kiara",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sessyoin_kiara",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sessyoin_kiara",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sessyoin_kiara.json",
+      "source_tier": 1,
+      "title": "sessyoin_kiara",
+      "excerpt": "Wizard and master of [[Hans Christian Andersen (fate)|Caster]] in [[Fate/EXTRA CCC]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:sessyoin_kiara",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "sessyoin_kiara",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=sessyoin_kiara",
+      "source_tier": 1,
+      "title": "sessyoin_kiara",
+      "excerpt": "Wizard and master of [[Hans Christian Andersen (fate)|Caster]] in [[Fate/EXTRA CCC]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sessyoin_kiara::default",
+      "variant_tag": "sessyoin_kiara",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:sessyoin_kiara",
+            "gelbooru:wiki:sessyoin_kiara"
+          ]
+        },
+        {
+          "facet": "horns",
+          "value": "Horns",
+          "canonical_tag": "horns",
+          "source_refs": [
+            "danbooru:wiki:sessyoin_kiara",
+            "gelbooru:wiki:sessyoin_kiara"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:sessyoin_kiara",
+            "gelbooru:wiki:sessyoin_kiara"
+          ]
+        }
+      ]
+    }
+  ]
+}

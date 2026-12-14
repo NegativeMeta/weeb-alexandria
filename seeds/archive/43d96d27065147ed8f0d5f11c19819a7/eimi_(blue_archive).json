@@ -1,0 +1,47 @@
+{
+  "character_tag": "eimi_(blue_archive)",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:eimi_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "eimi_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/eimi_(blue_archive).json",
+      "source_tier": 1,
+      "title": "eimi_(blue_archive)",
+      "excerpt": "pink_hair",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "eimi_(blue_archive)::default",
+      "variant_tag": "eimi_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Blue Archive Eimi; pink hair, Franchi SPAS-12 shotgun. Hat candidate excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "gelbooru:wiki:eimi_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "weapon",
+          "source_refs": [
+            "gelbooru:wiki:eimi_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

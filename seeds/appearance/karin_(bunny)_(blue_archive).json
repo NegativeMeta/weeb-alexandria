@@ -1,0 +1,212 @@
+{
+  "character_tag": "karin_(bunny)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:karin_(bunny)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "karin_(bunny)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/karin_(bunny)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "karin_(bunny)_(blue_archive)",
+      "excerpt": "A [[playboy bunny]] [[official alternate costume|costume]] for [[Karin (blue archive)|]]. Original artist: [[mx2j]].\r\n\r\nIn this costume, she wears [[fake animal ears|fake]] [[rabbit ears]] and a [[fake tail|fake]] [[rabbit tail]], worn with a [[black leotard|black]] [[strapless leotard|strapless]] [[highleg leotard]], a [[white collar|white]] [[detached collar|detached]] [[wing collar]] with a [[blue bowtie]], [[white wrist cuffs]], [[fishnet pantyhose]] and [[black footwear|black]] [[pumps]].\r\n\r\nHer [[official alternate hairstyle|hairstyle]] with this outfit is [[very long hair]] in a [[ponytail]] with [[hair intakes]] and [[sidelocks]]. It's also revealed that she has [[shoulder tattoo]] with [[number tattoo|her callsign]].\r\n\r\nh4. Appearance\r\n\r\n* !post #5307942: Profile\r\n\r\nh4. External links\r\n\r\n* \"Karin (Bunny Girl) - Blue Archive Wiki\":[https://bluearchive.wiki/wiki/Karin_(Bunny_Girl)]",
+      "sha256": "33696fdc9e7f298b72c38eb57b372da786164d02c8374c6152dc1eb75113e775",
+      "captured_at": "2026-09-16T22:42:01.955716+00:00"
+    },
+    {
+      "id": "gelbooru:wiki:karin_(bunny)_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "karin_(bunny)_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=karin_(bunny)_(blue_archive)",
+      "source_tier": 1,
+      "title": "karin_(bunny)_(blue_archive)",
+      "excerpt": "A [[playboy bunny]] [[official alternate costume|costume]] for [[Karin (blue archive)|]]. Original artist: [[mx2j]].\r\n\r\nIn this costume, she wears [[fake animal ears|fake]] [[rabbit ears]] and a [[fake tail|fake]] [[rabbit tail]], worn with a [[black leotard|black]] [[strapless leotard|strapless]] [[highleg leotard]], a [[white collar|white]] [[detached collar|detached]] [[wing collar]] with a [[blue bowtie]], [[white wrist cuffs]], [[fishnet pantyhose]] and [[black footwear|black]] [[pumps]].\r\n\r\nHer [[official alternate hairstyle|hairstyle]] with this outfit is [[very long hair]] in a [[ponytail]] with [[hair intakes]] and [[sidelocks]]. It's also revealed that she has [[shoulder tattoo]] with [[number tattoo|her callsign]].\r\n\r\nh4. Appearance\r\n\r\n* !post #5307942: Profile\r\n\r\nh4. External links\r\n\r\n* \"Karin (Bunny Girl) - Blue Archive Wiki\":[https://bluearchive.wiki/wiki/Karin_(Bunny_Girl)]",
+      "sha256": "33696fdc9e7f298b72c38eb57b372da786164d02c8374c6152dc1eb75113e775",
+      "captured_at": "2026-09-16T22:42:01.955716+00:00"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "karin_(bunny)_(blue_archive)::default",
+      "variant_tag": "default",
+      "display_name": "Karin (Bunny) (Blue Archive)",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Bunny costume from Danbooru and Gelbooru wikis.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Bow",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_leotard",
+          "value": "Black Leotard",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "fake_animal_ears",
+          "value": "Fake Animal Ears",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "rabbit_ears",
+          "value": "Rabbit Ears",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "Black Footwear",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very Long Hair",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_intakes",
+          "value": "Hair Intakes",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "official_alternate_hairstyle",
+          "value": "Official Alternate Hairstyle",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "fishnet_pantyhose",
+          "value": "Fishnet Pantyhose",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "Pantyhose",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "blue_bowtie",
+          "value": "Blue Bowtie",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Collar",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "detached_collar",
+          "value": "Detached Collar",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "white_collar",
+          "value": "White Collar",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "wing_collar",
+          "value": "Wing Collar",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "playboy_bunny",
+          "value": "Playboy Bunny",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "fake_tail",
+          "value": "Fake Tail",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "rabbit_tail",
+          "value": "Rabbit Tail",
+          "source_refs": [
+            "danbooru:wiki:karin_(bunny)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

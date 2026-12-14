@@ -1,0 +1,85 @@
+{
+  "character_tag": "erza_scarlet",
+  "sources": [
+    {
+      "id": "danbooru:wiki:erza_scarlet",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "erza_scarlet",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/erza_scarlet.json",
+      "source_tier": 1,
+      "title": "Erza Scarlet",
+      "excerpt": "Known for her scarlet [[red hair]] and [[brown eyes]], she is widely regarded as a powerful mage from the Fairy Tail guild. Often fights with a [[sword]] and wears many styles of [[armor]]. Sports an [[arm tattoo]] of the guild symbol, and has [[large breasts]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:erza_scarlet",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "erza_scarlet",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=erza_scarlet",
+      "source_tier": 1,
+      "title": "Erza Scarlet",
+      "excerpt": "Her standard outfit is some knight armor covering her torso and a miniskirt. She favors swords in combat and is skilled at using more than one type of sword.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "erza_scarlet::default",
+      "variant_tag": "erza_scarlet",
+      "display_name": "Erza Scarlet's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Danbooru and Gelbooru support her red hair and armor; Gelbooru names the standard knight armor and miniskirt and her preference for swords. The candidate scar is a substring match from the surname Scarlet, not her guild tattoo, which lacks an accepted candidate row.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:erza_scarlet"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:erza_scarlet",
+            "gelbooru:wiki:erza_scarlet"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "Miniskirt",
+          "source_refs": [
+            "gelbooru:wiki:erza_scarlet"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Swords",
+          "source_refs": [
+            "danbooru:wiki:erza_scarlet",
+            "gelbooru:wiki:erza_scarlet"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armor",
+          "value": "Knight armor covering the torso",
+          "source_refs": [
+            "danbooru:wiki:erza_scarlet",
+            "gelbooru:wiki:erza_scarlet"
+          ]
+        }
+      ]
+    }
+  ]
+}

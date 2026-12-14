@@ -1,0 +1,105 @@
+{
+  "character_tag": "kim_dokja",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kim_dokja",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kim_dokja",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kim_dokja.json",
+      "source_tier": 1,
+      "title": "kim_dokja",
+      "excerpt": "Dokja has short [[black hair]] and frequently wears a [[white coat]] (Infinite Space Dimension Coat) on top of a collared black shirt.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kim_dokja",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kim_dokja",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kim_dokja",
+      "source_tier": 1,
+      "title": "kim_dokja",
+      "excerpt": "The main protagonist of [[Omniscient Reader's Viewpoint]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kim_dokja::default",
+      "variant_tag": "kim_dokja",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Crossed Bangs",
+          "canonical_tag": "crossed_bangs",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "White Coat",
+          "canonical_tag": "white_coat",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kim_dokja",
+            "gelbooru:wiki:kim_dokja"
+          ]
+        }
+      ]
+    }
+  ]
+}

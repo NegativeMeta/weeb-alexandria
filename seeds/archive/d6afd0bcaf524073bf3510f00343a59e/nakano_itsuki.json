@@ -1,0 +1,249 @@
+{
+  "character_tag": "nakano_itsuki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nakano_itsuki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nakano_itsuki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nakano_itsuki.json",
+      "source_tier": 1,
+      "title": "nakano_itsuki",
+      "excerpt": "A character in [[Go-toubun no Hanayome]]. The fifth and youngest of the Nakano [[quintuplets|Quintuplet]] sisters. Itsuki has a two-faced personality; she's always friendly with acquaintances and classmates but when around [[Uesugi Fuutarou]] she goes into an ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nakano_itsuki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nakano_itsuki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nakano_itsuki",
+      "source_tier": 1,
+      "title": "nakano_itsuki",
+      "excerpt": "A character in [[Go-toubun no Hanayome]]. The fifth and youngest of the Nakano [[quintuplets|Quintuplet]] sisters. Itsuki has a two-faced personality; she's always friendly with acquaintances and classmates but when around [[uesugi_fuutarou|Fuutarou]] she goes",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nakano_itsuki::default",
+      "variant_tag": "nakano_itsuki",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Red Hair",
+          "canonical_tag": "red_hair",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Star Hair Ornament",
+          "canonical_tag": "star_hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Jacket",
+          "canonical_tag": "black_jacket",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Open Jacket",
+          "canonical_tag": "open_jacket",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Red Sweater Vest",
+          "canonical_tag": "red_sweater_vest",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Vest",
+          "canonical_tag": "vest",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Green Skirt",
+          "canonical_tag": "green_skirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Red Sweater",
+          "canonical_tag": "red_sweater",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sweater",
+          "canonical_tag": "sweater",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_itsuki",
+            "gelbooru:wiki:nakano_itsuki"
+          ]
+        }
+      ]
+    }
+  ]
+}

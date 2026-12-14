@@ -1,0 +1,103 @@
+{
+  "character_tag": "kirigaya_suguha",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kirigaya_suguha",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kirigaya_suguha",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kirigaya_suguha.json",
+      "source_tier": 1,
+      "title": "kirigaya_suguha",
+      "excerpt": "A female character from [[Sword Art Online]].  She is initially mentioned as [[Kirito]]'s real life younger sister, but when Kirito is asked to give further details about her, he explains that she is actually his younger cousin who has been raised as his sibli",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kirigaya_suguha",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kirigaya_suguha",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kirigaya_suguha",
+      "source_tier": 1,
+      "title": "kirigaya_suguha",
+      "excerpt": "A female character from [[Sword Art Online]].  She is initially mentioned as [[Kirito]]'s real life younger sister, but when Kirito is asked to give further details about her, he explains that she is actually his younger cousin who has been raised as his sibli",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:kirigaya_suguha",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "kirigaya_suguha",
+      "source_url": "https://e621.net/wiki_pages/kirigaya_suguha.json",
+      "source_tier": 1,
+      "title": "kirigaya_suguha",
+      "excerpt": "h3.Suguha Kirigaya, 桐ヶ谷直葉, Leafa\r\n\r\nCharacter from the mixed media series [i]Sword Art Online[/i].  Suguha is the cousin (by blood) and sister (by adoption) of Kiragay Kazuto.  Suguha is an upbeat and outgoing girl who is greatly respected for her skills in ke",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kirigaya_suguha::default",
+      "variant_tag": "kirigaya_suguha",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:kirigaya_suguha",
+            "gelbooru:wiki:kirigaya_suguha",
+            "e621:wiki:kirigaya_suguha"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Vest",
+          "canonical_tag": "vest",
+          "source_refs": [
+            "danbooru:wiki:kirigaya_suguha",
+            "gelbooru:wiki:kirigaya_suguha",
+            "e621:wiki:kirigaya_suguha"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:kirigaya_suguha",
+            "gelbooru:wiki:kirigaya_suguha",
+            "e621:wiki:kirigaya_suguha"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:kirigaya_suguha",
+            "gelbooru:wiki:kirigaya_suguha",
+            "e621:wiki:kirigaya_suguha"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:kirigaya_suguha",
+            "gelbooru:wiki:kirigaya_suguha",
+            "e621:wiki:kirigaya_suguha"
+          ]
+        }
+      ]
+    }
+  ]
+}

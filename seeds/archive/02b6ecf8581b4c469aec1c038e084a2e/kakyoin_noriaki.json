@@ -1,0 +1,71 @@
+{
+  "character_tag": "kakyoin_noriaki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kakyoin_noriaki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kakyoin_noriaki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kakyoin_noriaki.json",
+      "source_tier": 1,
+      "title": "Kakyoin Noriaki",
+      "excerpt": "Typically depicted with long [[pink hair|pink]] or [[red hair]] and wearing a long green [[gakuran]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "a52e5d4aa81085e3563bd614e7167d1d59bd1f05c9eaea8028f5bd77c14ffc90"
+    },
+    {
+      "id": "gelbooru:wiki:kakyoin_noriaki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kakyoin_noriaki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kakyoin_noriaki",
+      "source_tier": 1,
+      "title": "Kakyoin Noriaki",
+      "excerpt": "Typically depicted with long [[pink hair|pink]] or [[red hair]] and wearing a long green [[gakuran]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "a52e5d4aa81085e3563bd614e7167d1d59bd1f05c9eaea8028f5bd77c14ffc90"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kakyoin_noriaki::default",
+      "variant_tag": "kakyoin_noriaki",
+      "display_name": "Kakyoin Noriaki default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "JoJo Part 3 protagonist. Typically depicted with long pink or red hair, wearing a long green gakuran.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink hair",
+          "source_refs": [
+            "danbooru:wiki:kakyoin_noriaki",
+            "gelbooru:wiki:kakyoin_noriaki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:kakyoin_noriaki",
+            "gelbooru:wiki:kakyoin_noriaki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:kakyoin_noriaki",
+            "gelbooru:wiki:kakyoin_noriaki"
+          ]
+        }
+      ]
+    }
+  ]
+}

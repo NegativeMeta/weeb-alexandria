@@ -1,0 +1,132 @@
+{
+  "character_tag": "shirase_sakuya",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shirase_sakuya",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shirase_sakuya",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shirase_sakuya.json",
+      "source_tier": 1,
+      "title": "shirase_sakuya",
+      "excerpt": "A tall, attractive girl from [[Idolmaster Shiny Colors]]. She is a member of the unit [[L'Antica (idolmaster)|]].\r\n\r\nShe is a third-year high school student who attends a girls-only school, is good at sports, excellent at schoolwork, and is a beautiful model-l",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:shirase_sakuya",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shirase_sakuya",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shirase_sakuya",
+      "source_tier": 1,
+      "title": "shirase_sakuya",
+      "excerpt": "白瀬咲耶 A tall, attractive girl from Idolmaster_Shiny_Colors . She is a member of the unit L'Antica. Official Profile: * Age: 18 * Height: 175cm * Weight: 60kg * Place of Origin: Kochi Prefecture * Three sizes: 91-58-87 * Birthday: June 27 * Zodiac: Cancer * Bloo",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shirase_sakuya::default",
+      "variant_tag": "shirase_sakuya",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Yellow Eyes",
+          "canonical_tag": "yellow_eyes",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Miniskirt",
+          "canonical_tag": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Plaid Skirt",
+          "canonical_tag": "plaid_skirt",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Necktie",
+          "canonical_tag": "necktie",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:shirase_sakuya",
+            "gelbooru:wiki:shirase_sakuya"
+          ]
+        }
+      ]
+    }
+  ]
+}

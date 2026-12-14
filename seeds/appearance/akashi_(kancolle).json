@@ -1,0 +1,58 @@
+{
+  "character_tag": "akashi_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akashi_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akashi_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akashi_(kancolle).json",
+      "source_tier": 1,
+      "title": "Akashi",
+      "excerpt": "She has [[long_hair|long]] [[pink hair]] with [[blunt tresses|freshly cut strands]] held by [[tress_ribbon|red tress ribbons]], as well as [[green eyes]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "933b57ff2a4d3b360c7c4ec2282c6c8fac88a41529f12905fbfc05f389d74b99"
+    },
+    {
+      "id": "gelbooru:wiki:akashi_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akashi_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akashi_(kancolle)",
+      "source_tier": 1,
+      "title": "Akashi",
+      "excerpt": "She has [[long_hair|long]] [[pink hair]] with [[blunt tresses|freshly cut strands]] held by [[tress_ribbon|red tress ribbons]], as well as [[green eyes]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "4cfdd35c522d73f39815117c99b2749d597cbdb9985036dc64690b98856fb7a2"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akashi_(kancolle)::default",
+      "variant_tag": "akashi_(kancolle)",
+      "display_name": "Akashi default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection repair ship. Base serafuku outfit; playable/NPC versions share base outfit.",
+      "features": [
+        {"facet": "hair", "canonical_tag": "long_hair", "value": "Long hair", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "hair", "canonical_tag": "pink_hair", "value": "Pink hair", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "hair", "canonical_tag": "hair", "value": "Hair", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "eyes", "canonical_tag": "green_eyes", "value": "Green eyes", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "dress", "canonical_tag": "serafuku", "value": "Serafuku", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "sleeves", "canonical_tag": "long_sleeves", "value": "Long sleeves", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "lower_body", "canonical_tag": "blue_skirt", "value": "Blue skirt", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "lower_body", "canonical_tag": "pleated_skirt", "value": "Pleated skirt", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "lower_body", "canonical_tag": "skirt", "value": "Skirt", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "legwear", "canonical_tag": "thighhighs", "value": "Thighhighs", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "upper_body", "canonical_tag": "armor", "value": "Armor", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "footwear", "canonical_tag": "shoes", "value": "Shoes", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "hair_accessory", "canonical_tag": "tress_ribbon", "value": "Tress ribbon", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]},
+        {"facet": "accessories", "canonical_tag": "zipper", "value": "Zipper", "source_refs": ["danbooru:wiki:akashi_(kancolle)", "gelbooru:wiki:akashi_(kancolle)"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "character_tag": "ibuki_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ibuki_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ibuki_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ibuki_(blue_archive).json",
+      "source_tier": 1,
+      "title": "ibuki_(blue_archive)",
+      "excerpt": "A character from Blue Archive. Member of Gehenna Academy's Pandemonium Society (blue archive)|Pandemonium Society. Her full name is Tanga Ibuki. Carries an H&K HK416 assault rifle. Voiced by: Haruse Natsumi. Original artist: byulzzi. h4. Appearance * !post #4669104 * !post #7165168: Ibuki (Dress) (Blue Archive)|Dress * !post #8800446: Ibuki (Anniversary Swimsuit) (Blue Archive)|Anniversary Swimsuit",
+      "captured_at": "2026-09-16",
+      "source_sha256": "c7fe7e25422a501f7816e8a6a0b23a9ce1da0c6b1a924154b1e0adde6ea7ff5b"
+    },
+    {
+      "id": "gelbooru:wiki:ibuki_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ibuki_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ibuki_(blue_archive)",
+      "source_tier": 1,
+      "title": "ibuki_(blue_archive)",
+      "excerpt": "A character from Blue Archive. Member of Gehenna Academy's Pandemonium Society (blue archive)|Pandemonium Society. Her full name is Tanga Ibuki. Carries an H&K HK416 assault rifle. Voiced by: Haruse Natsumi. Original artist: byulzzi. h4. Appearance * !post #7873034: Ibuki (Blue Archive)|Default * !post #7165168: Ibuki (Dress) (Blue Archive)|Dress",
+      "captured_at": "2026-09-16",
+      "source_sha256": "35c0e9e2aa9af41d939821686c3c6d7ec4c1dfde8b5b7607b373515f5ae07350"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ibuki_(blue_archive)::default",
+      "variant_tag": "ibuki_(blue_archive)",
+      "display_name": "Ibuki (Blue Archive) — base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "reviewed",
+      "confidence": "low",
+      "provenance": "danbooru_gelbooru_wiki_reviewed_deferred",
+      "notes": "Wiki section 'Appearance' contains only post references (!post #4669104 default, !post #7165168 Dress, !post #8800446 Anniversary Swimsuit) with no textual description of visual traits for the base profile. Cannot derive deterministic appearance features from post-reference-only section without inspecting the referenced posts individually. Dress listed as separate variant. Deferred pending either explicit visual description or separate post-level review.",
+      "features": []
+    }
+  ]
+}

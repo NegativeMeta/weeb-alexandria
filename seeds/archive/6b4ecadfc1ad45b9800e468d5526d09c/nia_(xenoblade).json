@@ -1,0 +1,116 @@
+{
+  "character_tag": "nia_(xenoblade)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nia_(xenoblade)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nia_(xenoblade)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nia_(xenoblade).json",
+      "source_tier": 1,
+      "title": "nia_(xenoblade)",
+      "excerpt": "She has [[short hair|short]] [[grey hair]] with [[blunt bangs]], [[yellow eyes]] and [[cat ears]]. She wears a [[yellow bodysuit]] with [[white gloves]]. She usually has [[small breasts]] or a [[flat chest]], depending on the artist.",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:nia_(xenoblade)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nia_(xenoblade)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nia_(xenoblade)",
+      "source_tier": 1,
+      "title": "nia_(xenoblade)",
+      "excerpt": "She has [[short hair|short]] [[grey hair]] with [[blunt bangs]], [[yellow eyes]] and [[cat ears]]. She wears a [[yellow bodysuit]] with [[white gloves]]. She usually has [[small breasts]] or a [[flat chest]], depending on the artist.",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nia_(xenoblade)::default",
+      "variant_tag": "nia_(xenoblade)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Xenoblade Chronicles 2 Driver. Gormotti. Base: yellow bodysuit, white gloves. Blade: Byakko/Dromarch. Flesh Eater Blade / Queen of Agnus variants excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Short grey hair",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "Yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "cat_ears",
+          "value": "Cat ears",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "yellow_bodysuit",
+          "value": "Yellow bodysuit",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "White gloves",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "small_breasts",
+          "value": "Usually small breasts or flat chest",
+          "source_refs": [
+            "danbooru:wiki:nia_(xenoblade)",
+            "gelbooru:wiki:nia_(xenoblade)"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "notes": "Danbooru and Gelbooru wiki reviewed."
+}

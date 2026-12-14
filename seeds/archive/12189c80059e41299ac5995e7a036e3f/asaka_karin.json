@@ -1,0 +1,141 @@
+{
+  "character_tag": "asaka_karin",
+  "sources": [
+    {
+      "id": "danbooru:wiki:asaka_karin",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "asaka_karin",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/asaka_karin.json",
+      "source_tier": 1,
+      "title": "Asaka Karin",
+      "excerpt": "A character from [[Love Live! Nijigasaki High School Idol Club]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:asaka_karin",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "asaka_karin",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=asaka_karin",
+      "source_tier": 1,
+      "title": "Asaka Karin",
+      "excerpt": "One of the nine main characters of Perfect_Dream_Project .",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "asaka_karin::default",
+      "variant_tag": "asaka_karin",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Nijigasaki School Uniform",
+          "canonical_tag": "nijigasaki_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Medium Hair",
+          "canonical_tag": "medium_hair",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Blunt Bangs",
+          "canonical_tag": "blunt_bangs",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Pantyhose",
+          "canonical_tag": "black_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Pantyhose",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:asaka_karin",
+            "gelbooru:wiki:asaka_karin"
+          ]
+        }
+      ]
+    }
+  ]
+}

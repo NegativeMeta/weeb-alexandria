@@ -1,0 +1,204 @@
+{
+  "character_tag": "atlanta_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:atlanta_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "atlanta_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/atlanta_(kancolle).json",
+      "source_tier": 1,
+      "title": "Atlanta (Kancolle)",
+      "excerpt": "Visually, she is tall with a [[large_breasts|large bustline]], and has [[long_hair|long]] [[brown hair]] in a [[two side up]] hairstyle and [[grey eyes]]. She wears a [[black headwear|black]] [[garrison cap]] with the number 51 written on it, silver [[star earrings]], an [[anchor hair ornament]], a [[long_sleeves|long-sleeved]] [[white shirt|white]] [[dress shirt]] that reaches her thighs, a [[high-waist_skirt|high-waisted]] [[black skirt|black]] [[suspender skirt]] over it that also reaches her upper thighs. [[Garter straps]] are visible below her skirt, attached to two [[thigh strap]]s. She also wears [[black footwear|black]] [[rudder_footwear|rudder]] [[boots]], and [[white gloves|white]] [[partially fingerless gloves]] which expose only her thumb and index finger and cover the other fingers in a mitten-style. Her [[machinery]] includes four [[turret]]s and a [[crane_(machine)|]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:atlanta_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "atlanta_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=atlanta_(kancolle)",
+      "source_tier": 1,
+      "title": "Atlanta (Kancolle)",
+      "excerpt": "Visually, she is tall with a [[large_breasts|large bustline]], and has [[long_hair|long]] [[brown hair]] in a [[two side up]] hairstyle and [[grey eyes]]. She wears a [[black headwear|black]] [[garrison cap]] with the number 51 written on it, silver [[star earrings]], an [[anchor hair ornament]], a [[long_sleeves|long-sleeved]] [[white shirt|white]] [[dress shirt]] that reaches her thighs, a [[high-waist_skirt|high-waisted]] [[black skirt|black]] [[suspender skirt]] over it that also reaches her upper thighs. [[Garter straps]] are visible below her skirt, attached to two [[thigh strap]]s. She also wears [[black footwear|black]] [[rudder_footwear|rudder]] [[boots]], and [[white gloves|white]] [[partially fingerless gloves]] which expose only her thumb and index finger and cover the other fingers in a mitten-style. Her [[machinery]] includes four [[turret]]s and a [[crane_(machine)|]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "atlanta_(kancolle)::default",
+      "variant_tag": "atlanta_(kancolle)",
+      "display_name": "Default Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis agree on this design. Ship machinery is in the excerpt but not modeled as a personal clothing feature. The ring candidate is unrelated prose and is omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "two_side_up",
+          "value": "Two side-up hairstyle",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "anchor_hair_ornament",
+          "value": "Anchor hair ornament",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "Grey eyes",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "garrison_cap",
+          "value": "Black garrison cap numbered 51",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "star_earrings",
+          "value": "Silver star earrings",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White dress shirt",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress_shirt",
+          "value": "Dress shirt",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "high_waist_skirt",
+          "value": "High-waisted skirt",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "Black skirt",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "suspender_skirt",
+          "value": "Suspender skirt",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "garter_straps",
+          "value": "Garter straps below the skirt",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "rudder_footwear",
+          "value": "Rudder-shaped boots",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "Black footwear",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "White gloves",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "partially_fingerless_gloves",
+          "value": "Partially fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:atlanta_(kancolle)",
+            "gelbooru:wiki:atlanta_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

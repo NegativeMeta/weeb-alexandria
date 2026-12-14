@@ -1,0 +1,47 @@
+{
+  "character_tag": "kotonoha_aoi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kotonoha_aoi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kotonoha_aoi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kotonoha_aoi.json",
+      "source_tier": 1,
+      "title": "kotonoha_aoi",
+      "excerpt": "She has [[blue hair]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kotonoha_aoi::default",
+      "variant_tag": "kotonoha_aoi",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "VOICEROID Kotonoha Aoi; blue hair (sister of Akane).",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:kotonoha_aoi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:kotonoha_aoi"
+          ]
+        }
+      ]
+    }
+  ]
+}

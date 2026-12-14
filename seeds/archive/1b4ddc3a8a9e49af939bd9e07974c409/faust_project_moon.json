@@ -1,0 +1,150 @@
+{
+  "character_tag": "faust_(project_moon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:faust_(project_moon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "faust_(project_moon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/faust_(project_moon).json",
+      "source_tier": 1,
+      "title": "Faust (Project Moon)",
+      "excerpt": "She has [[medium hair|medium length]] [[white hair]] and [[blue eyes]]. She wears the uniform of all Limbus Company sinners, consisting of a [[red necktie]], [[black vest]], [[belt]], [[black pants]] but wears a [[turtleneck sweater]] instead of the standard [[white shirt|white]] [[collared shirt]] and a [[torn coat|torn]] [[black coat]] she wears on her [[coat on shoulders|shoulders]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:faust_(project_moon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "faust_(project_moon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=faust_(project_moon)",
+      "source_tier": 1,
+      "title": "Faust (Project Moon)",
+      "excerpt": "She has [[medium hair|medium length]] [[white hair]] and [[blue eyes]]. She wears the uniform of all Limbus Company sinners, consisting of a [[red necktie]], [[black vest]], [[belt]], [[black pants]] but wears a [[turtleneck sweater]] instead of the standard [[white shirt|white]] [[collared shirt]] and a [[torn coat|torn]] [[black coat]] she wears on her [[coat on shoulders|shoulders]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "faust_(project_moon)::default",
+      "variant_tag": "faust_(project_moon)",
+      "display_name": "Limbus Company base identity",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "This profile covers Faust's base identity: the modified Sinner uniform and torn coat worn over her shoulders. The text says she wears a turtleneck instead of the standard white collared shirt, so the white-shirt candidates are intentionally excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium-length hair",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White hair",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Limbus Company Sinner uniform",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "Belt",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_vest",
+          "value": "Black vest",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "Black pants",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "Red necktie",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "turtleneck_sweater",
+          "value": "Turtleneck sweater",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_coat",
+          "value": "Black coat",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "torn_coat",
+          "value": "Torn coat",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat_on_shoulders",
+          "value": "Coat worn over the shoulders",
+          "source_refs": [
+            "danbooru:wiki:faust_(project_moon)",
+            "gelbooru:wiki:faust_(project_moon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

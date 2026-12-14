@@ -1,0 +1,60 @@
+{
+  "character_tag": "pyonta",
+  "sources": [
+    {
+      "id": "danbooru:wiki:pyonta",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "pyonta",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/pyonta.json",
+      "source_tier": 1,
+      "title": "pyonta",
+      "excerpt": "A fan name given to [[Moriya Suwako]]'s hat in post #458119.\r\n\r\nTag is only to be used in cases where the hat acts independently of Suwako or otherwise does something interesting.\r\n\r\nPyonta also has a humanoid form in some fanworks, depicted as a muscular man ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:pyonta",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "pyonta",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=pyonta",
+      "source_tier": 1,
+      "title": "pyonta",
+      "excerpt": "A fan-made name given to moriya_suwako 's hat.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "pyonta::default",
+      "variant_tag": "pyonta",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:pyonta",
+            "gelbooru:wiki:pyonta"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:pyonta",
+            "gelbooru:wiki:pyonta"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "character_tag": "morikubo_nono",
+  "sources": [
+    {
+      "id": "danbooru:wiki:morikubo_nono",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "morikubo_nono",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/morikubo_nono.json",
+      "source_tier": 1,
+      "title": "morikubo_nono",
+      "excerpt": "An [[idol]] in the [[idolmaster cinderella girls|THE IDOLM@STER Cinderella Girls]] series. As a cowardly girl with no self-esteem, she remains an idol only because she lacks the will to quit. Even so, she often disappears from work to hide in quiet, dark place",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:morikubo_nono",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "morikubo_nono",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=morikubo_nono",
+      "source_tier": 1,
+      "title": "morikubo_nono",
+      "excerpt": "An [[idol]] in the [[idolmaster cinderella girls|THE IDOLM@STER Cinderella Girls]] series. As a cowardly girl with no self-esteem, she remains an idol only because she lacks the will to quit. Even so, she often disappears from work to hide in quiet, dark place",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "morikubo_nono::default",
+      "variant_tag": "morikubo_nono",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Averting Eyes",
+          "canonical_tag": "averting_eyes",
+          "source_refs": [
+            "danbooru:wiki:morikubo_nono",
+            "gelbooru:wiki:morikubo_nono"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:morikubo_nono",
+            "gelbooru:wiki:morikubo_nono"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Idolmaster Cinderella Girls",
+          "canonical_tag": "idolmaster_cinderella_girls",
+          "source_refs": [
+            "danbooru:wiki:morikubo_nono",
+            "gelbooru:wiki:morikubo_nono"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:morikubo_nono",
+            "gelbooru:wiki:morikubo_nono"
+          ]
+        }
+      ]
+    }
+  ]
+}

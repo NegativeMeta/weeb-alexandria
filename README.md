@@ -25,7 +25,7 @@ The current `tag_library.db` snapshot contains approximately:
 
 Database size: approximately **874 MB**.
 
-Published appearance profiles: **989** (base + outfit variants). Full list: [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md).
+Published appearance profiles: **1098** (base + outfit variants). Full list: [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md).
 
 Snapshot date: **2026-12-13**.
 
@@ -190,7 +190,7 @@ Known multi-word tags such as `red face` and `closed mouth` remain intact. Conte
 
 ## Appearance and outfit cards
 
-See [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md) for the complete list of **989 published appearance profiles** (base appearances and outfit variants).
+See [`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md) for the complete list of **1098 published appearance profiles** (base appearances and outfit variants).
 
 Appearance data is split into a base profile and separate outfit/variant profiles. Canonical rows live in `tag_library.db`:"
 

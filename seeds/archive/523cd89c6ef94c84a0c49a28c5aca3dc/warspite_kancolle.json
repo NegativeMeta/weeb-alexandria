@@ -1,0 +1,159 @@
+{
+  "character_tag": "warspite_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:warspite_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "warspite_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/warspite_(kancolle).json",
+      "source_tier": 1,
+      "title": "Warspite (Kancolle)",
+      "excerpt": "She has [[long hair|long]] [[blonde hair]] styled in a [[half up braid]] and [[blue eyes]] conforming to the Japanese stereotype of \"Western\" foreigners, along with a broader nose and face than the Japanese shipgirls in the game. Her outfit consists of a [[long sleeves|long sleeved]] [[corset|corseted]] [[white dress|white]] [[off-shoulder dress]] with a [[red ribbon]] placed at the front; said ribbon having a [[red rose]] in the middle. On her head she wears a black hairband with a [[mini crown]] on the side. Her legwear is comprised of [[white legwear|white]] [[thighhighs]] held up by [[garter straps]] and [[high heels|high heeled]] [[black footwear|black]] [[mary janes]].  Despite being a [i]Queen Elizabeth[/i]-class, her jewerly is moderate and only consists of a couple silver necklaces. The [[machinery]] behind her is in the shape of a [[throne]] on which she sits on. She carries a [[globus cruciger]] in her left hand and a [[scepter]]-like mast in her right hand.",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:warspite_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "warspite_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=warspite_(kancolle)",
+      "source_tier": 1,
+      "title": "Warspite (Kancolle)",
+      "excerpt": "She has [[long hair|long]] [[blonde hair]] styled in a [[half up braid]] and [[blue eyes]] conforming to the Japanese stereotype of \"Western\" foreigners, along with a broader nose and face than the Japanese shipgirls in the game. Her outfit consists of a [[long sleeves|long sleeved]] [[corset|corseted]] [[white dress|white]] [[off-shoulder dress]] with a [[red ribbon]] placed at the front; said ribbon having a [[red rose]] in the middle. On her head she wears a black hairband with a [[mini crown]] on the side. Her legwear is comprised of [[white legwear|white]] [[thighhighs]] held up by [[garter straps]] and [[high heels|high heeled]] [[black footwear|black]] [[mary janes]].  Despite being a [i]Queen Elizabeth[/i]-class, her jewerly is moderate and only consists of a couple silver necklaces. The [[machinery]] behind her is in the shape of a [[throne]] on which she sits on. She carries a [[globus cruciger]] in her left hand and a [[scepter]]-like mast in her right hand.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "warspite_(kancolle)::default",
+      "variant_tag": "warspite_(kancolle)",
+      "display_name": "Warspite's standard Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local descriptions agree on the white off-shoulder dress, half-up braid, crown-side hairband and legwear. The prose places the red rose ribbon at the front of the dress; that candidate was omitted because the snapshot classifies ribbons only as hair accessories.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White off-shoulder dress",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "Black footwear",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "mary_janes",
+          "value": "Black Mary Jane shoes",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Long blonde hair",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "Braid",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairband",
+          "value": "Black hairband with a mini crown",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "half_up_braid",
+          "value": "Half-up braid",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "garter_straps",
+          "value": "Garter straps",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "White thigh-highs",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necklace",
+          "value": "A couple of silver necklaces",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:warspite_(kancolle)",
+            "gelbooru:wiki:warspite_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

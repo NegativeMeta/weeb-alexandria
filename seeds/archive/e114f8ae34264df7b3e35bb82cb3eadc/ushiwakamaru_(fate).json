@@ -1,0 +1,105 @@
+{
+  "character_tag": "ushiwakamaru_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ushiwakamaru_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ushiwakamaru_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ushiwakamaru_(fate).json",
+      "source_tier": 1,
+      "title": "ushiwakamaru_(fate)",
+      "excerpt": "A Rider-class Servant, first debuted in [[Fate/Grand Order]].\r\n\r\nTypically wears a kanmuri hat, which is tagged as [[tate eboshi]]. Somewhat (in)famous for her [[revealing clothes]] consists of minimal armor plates [[breast curtains|just barely covering]] her ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:ushiwakamaru_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ushiwakamaru_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ushiwakamaru_(fate)",
+      "source_tier": 1,
+      "title": "ushiwakamaru_(fate)",
+      "excerpt": "A Rider-class Servant, first debuted in [[Fate/Grand Order]].\r\n\r\nTypically wears a kanmuri hat, which is tagged as [[tate eboshi]]. Somewhat (in)famous for her [[revealing clothes]] consists of minimal armor plates [[breast curtains|just barely covering]] her ",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ushiwakamaru_(fate)::default",
+      "variant_tag": "ushiwakamaru_(fate)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Black Leotard",
+          "canonical_tag": "black_leotard",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Armor",
+          "canonical_tag": "armor",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:ushiwakamaru_(fate)",
+            "gelbooru:wiki:ushiwakamaru_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

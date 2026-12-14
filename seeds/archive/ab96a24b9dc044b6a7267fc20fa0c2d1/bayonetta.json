@@ -1,0 +1,83 @@
+{
+  "character_tag": "bayonetta",
+  "sources": [
+    {
+      "id": "danbooru:wiki:bayonetta",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "bayonetta",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/bayonetta.json",
+      "source_tier": 1,
+      "title": "bayonetta",
+      "excerpt": "The main character of the action game series [[bayonetta (series)|Bayonetta]]. She uses pistols and magical attacks to defeat enemies.\r\n\r\nThe guns attached to her [[high heels]] are [[ankle gun]]s.\r\n\r\nh4. See also\r\n\r\n* [[Cereza]]",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:bayonetta",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "bayonetta",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=bayonetta",
+      "source_tier": 1,
+      "title": "bayonetta",
+      "excerpt": "Covers anything referring to this 3d hack and slash action game series; Bayonetta herself does not need to be in the picture or gif. The character is tagged as bayonetta_(character) . It is an action game series developed by Platinum Games. The first game was ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:bayonetta",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "bayonetta",
+      "source_url": "https://e621.net/wiki_pages/bayonetta.json",
+      "source_tier": 1,
+      "title": "bayonetta",
+      "excerpt": "\"Bayonetta\":https://en.wikipedia.org/wiki/Bayonetta is a third-person action game developed by PlatinumGames and published by Sega. The game was originally released for [[Xbox]] 360 and [[PlayStation]] 3 in Japan in October [[2009]], and in North [[America]] a",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "bayonetta::default",
+      "variant_tag": "bayonetta",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:bayonetta",
+            "gelbooru:wiki:bayonetta",
+            "e621:wiki:bayonetta"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:bayonetta",
+            "gelbooru:wiki:bayonetta",
+            "e621:wiki:bayonetta"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:bayonetta",
+            "gelbooru:wiki:bayonetta",
+            "e621:wiki:bayonetta"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "character_tag": "takeba_yukari",
+  "sources": [
+    {
+      "id": "danbooru:wiki:takeba_yukari",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "takeba_yukari",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/takeba_yukari.json",
+      "source_tier": 1,
+      "title": "takeba_yukari",
+      "excerpt": "Classmate of the main protagonist in [[Persona 3]], student at Gekkoukan High School, and member of SEES (Specialized Extracurricular Execution Squad).",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:takeba_yukari",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "takeba_yukari",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=takeba_yukari",
+      "source_tier": 1,
+      "title": "takeba_yukari",
+      "excerpt": "Classmate of the main protagonist in [[Persona 3]], student at Gekkoukan High School, and member of SEES (Specialized Extracurricular Execution Squad).",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "takeba_yukari::default",
+      "variant_tag": "takeba_yukari",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Gekkoukan High School Uniform",
+          "canonical_tag": "gekkoukan_high_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:takeba_yukari",
+            "gelbooru:wiki:takeba_yukari"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:takeba_yukari",
+            "gelbooru:wiki:takeba_yukari"
+          ]
+        }
+      ]
+    }
+  ]
+}

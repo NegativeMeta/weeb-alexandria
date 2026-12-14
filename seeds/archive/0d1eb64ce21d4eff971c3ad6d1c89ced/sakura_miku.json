@@ -1,0 +1,267 @@
+{
+  "character_tag": "sakura_miku",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sakura_miku",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sakura_miku",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sakura_miku.json",
+      "source_tier": 1,
+      "title": "sakura_miku",
+      "excerpt": "She has [[pink hair]] stylized in [[twintails]]. She wears [[cherry hair ornament]]s, a [[sleeveless shirt|sleeveless]] [[white shirt|white]] [[collared shirt]], [[detached sleeves|detached]] [[pink sleeves]], a",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:sakura_miku",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "sakura_miku",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=sakura_miku",
+      "source_tier": 1,
+      "title": "sakura_miku",
+      "excerpt": "An alternate_color Hatsune_Miku , done with a pink -scheme; created to represent the arrival of Spring_(season) .",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sakura_miku::default",
+      "variant_tag": "sakura_miku",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "High Heel Boots",
+          "canonical_tag": "high_heel_boots",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Pink Footwear",
+          "canonical_tag": "pink_footwear",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Thigh Boots",
+          "canonical_tag": "thigh_boots",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Cherry Hair Ornament",
+          "canonical_tag": "cherry_hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Spring (Season)",
+          "canonical_tag": "spring_(season)",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pink Skirt",
+          "canonical_tag": "pink_skirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Necktie",
+          "canonical_tag": "necktie",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Pink Necktie",
+          "canonical_tag": "pink_necktie",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Detached Sleeves",
+          "canonical_tag": "detached_sleeves",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Pink Sleeves",
+          "canonical_tag": "pink_sleeves",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sleeveless Shirt",
+          "canonical_tag": "sleeveless_shirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:sakura_miku",
+            "gelbooru:wiki:sakura_miku"
+          ]
+        }
+      ]
+    }
+  ]
+}

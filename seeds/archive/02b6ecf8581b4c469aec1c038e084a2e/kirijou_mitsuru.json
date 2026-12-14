@@ -1,0 +1,48 @@
+{
+  "character_tag": "kirijou_mitsuru",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kirijou_mitsuru",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kirijou_mitsuru",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kirijou_mitsuru.json",
+      "source_tier": 1,
+      "title": "Kirijou Mitsuru",
+      "excerpt": "!post #9646547: [[Gekkoukan High school uniform]] \r\n* !post #9646548: [[S.E.E.S]] uniform",
+      "captured_at": "2026-11-06",
+      "source_sha256": "e40ca6ed08b3d840c4a7ef0433871d840e2846e52782a5f00d4fed0bc8547815"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kirijou_mitsuru::default",
+      "variant_tag": "kirijou_mitsuru",
+      "display_name": "Kirijou Mitsuru default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Persona 3 student council president (Kirijo Mitsuru). Gekkoukan High school uniform / S.E.E.S uniform.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "gekkoukan_high_school_uniform",
+          "value": "Gekkoukan High school uniform",
+          "source_refs": [
+            "danbooru:wiki:kirijou_mitsuru"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:kirijou_mitsuru"
+          ]
+        }
+      ]
+    }
+  ]
+}

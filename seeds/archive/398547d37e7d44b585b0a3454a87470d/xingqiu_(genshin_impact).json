@@ -1,0 +1,207 @@
+{
+  "character_tag": "xingqiu_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:xingqiu_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "xingqiu_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/xingqiu_(genshin_impact).json",
+      "source_tier": 1,
+      "title": "xingqiu_(genshin_impact)",
+      "excerpt": "Xingqiu has dark, navy [[blue hair]] with [[asymmetrical bangs]] and [[yellow_eyes|golden amber eyes]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "xingqiu_(genshin_impact)::default",
+      "variant_tag": "xingqiu_(genshin_impact)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Genshin Xingqiu; dark navy blue hair asymmetrical bangs golden amber eyes, single right blue earring with gold tassel, frilled shirt collar long sleeves, long coat, blue shorts boots, bamboo prop, belt buttons brooch. Hat/ring candidates excluded as noise.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "asymmetrical_bangs",
+          "value": "asymmetrical bangs",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "single_earring",
+          "value": "single earring",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "tassel_earrings",
+          "value": "tassel earrings",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "earrings",
+          "value": "earrings",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "brooch",
+          "value": "brooch",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "frilled_shirt_collar",
+          "value": "frilled shirt collar",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "frilled_shirt",
+          "value": "frilled shirt",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "frilled_sleeves",
+          "value": "frilled sleeves",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "long sleeves",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "long_coat",
+          "value": "long coat",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat",
+          "value": "coat",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_shorts",
+          "value": "blue shorts",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "belt",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "buttons",
+          "value": "buttons",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "bamboo",
+          "value": "bamboo",
+          "source_refs": [
+            "danbooru:wiki:xingqiu_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

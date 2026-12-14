@@ -1,0 +1,71 @@
+{
+  "character_tag": "artoria_pendragon_(swimsuit_ruler)_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "source_tier": 1,
+      "title": "artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "excerpt": "Ruler-class version of [[Artoria Pendragon (fate)|]] first appearing in the [[Kenzan! Las Vegas Gozenjiai]] event. This one is based on her [[Artoria Pendragon (lancer) (fate)|Lancer]] version, sporting a [[playboy bunny]] outfit. While she calls herself the Summer Lion King and has the same lime [[green eyes]] with [[bright pupils]] as the [[Lion King (Lancer) (fate)|Lion King]] appearing in the [[Camelot (fate/grand order)|]] singularity, she says she is \"entirely different\".",
+      "captured_at": "2026-12-01",
+      "source_sha256": "8afdd7632ac72447f8ec1ac6f99c3c67a168f2e252df9534ce568771f7b5d301"
+    },
+    {
+      "id": "gelbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "source_tier": 1,
+      "title": "artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "excerpt": "Ruler-class version of [[artoria pendragon (fate)|Artoria Pendragon]]. This one is based on her [[artoria pendragon (lancer) (fate)|Lancer]] version, sporting a [[playboy bunny]] outfit.",
+      "captured_at": "2026-12-01",
+      "source_sha256": "5dbbfa36fc3f95c8aa32c50c6cb47910c0f532b80c38c2881d1b976148ef4293"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "artoria_pendragon_(swimsuit_ruler)_(fate)::default",
+      "variant_tag": "artoria_pendragon_(swimsuit_ruler)_(fate)",
+      "display_name": "artoria_pendragon_(swimsuit_ruler)_(fate) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Fate/Grand Order. Ruler-class Artoria (swimsuit). Based on Lancer version, sporting playboy bunny outfit. Green eyes, ring, playboy bunny species. Props and ascension costumes excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green Eyes",
+          "source_refs": [
+            "danbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)",
+            "gelbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "Ring",
+          "source_refs": [
+            "danbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)",
+            "gelbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "playboy_bunny",
+          "value": "Playboy Bunny",
+          "source_refs": [
+            "danbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)",
+            "gelbooru:wiki:artoria_pendragon_(swimsuit_ruler)_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

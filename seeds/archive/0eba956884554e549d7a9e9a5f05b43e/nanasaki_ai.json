@@ -1,0 +1,251 @@
+{
+  "character_tag": "nanasaki_ai",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nanasaki_ai",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nanasaki_ai",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nanasaki_ai",
+      "source_tier": 1,
+      "title": "nanasaki_ai",
+      "excerpt": "She has [[brown eyes]], [[medium breasts]], and [[short hair|short]] [[black hair]] with [[bangs]]. She wears a [[Kibito High School Uniform]] consisting of an [[open jacket|open]] [[black jacket]], [[black sailor collar]], [[white shirt|white]] [[collared shirt]], [[blue sweater]], [[black skirt|black]] [[pleated skirt]], and [[black socks|black]] [[kneehighs]]. Her Swimming Team Swimsuit consists of a [[black one-piece swimsuit|black]] [[one-piece swimsuit|one-piece]] [[competition swimsuit]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "d9db4fa62460d89b13d918f876e794d6aa5f5204b4ff37f83384d270a017386f"
+    },
+    {
+      "id": "gelbooru:wiki:nanasaki_ai",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nanasaki_ai",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nanasaki_ai",
+      "source_tier": 1,
+      "title": "nanasaki_ai",
+      "excerpt": "She has [[brown eyes]], [[medium breasts]], and [[short hair|short]] [[black hair]] with [[bangs]]. She wears a [[Kibito High School Uniform]] consisting of an [[open jacket|open]] [[black jacket]], [[black sailor collar]], [[white shirt|white]] [[collared shirt]], [[blue sweater]], [[black skirt|black]] [[pleated skirt]], and [[black socks|black]] [[kneehighs]]. Her Swimming Team Swimsuit consists of a [[black one-piece swimsuit|black]] [[one-piece swimsuit|one-piece]] [[competition swimsuit]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "d9db4fa62460d89b13d918f876e794d6aa5f5204b4ff37f83384d270a017386f"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nanasaki_ai::default",
+      "variant_tag": "nanasaki_ai",
+      "display_name": "nanasaki_ai default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Amagami. Underclassman. Brown eyes, medium breasts, short black hair with bangs. Kibito High School Uniform: open black jacket, black sailor collar, white collared shirt, blue sweater, black pleated skirt, black kneehighs. Swimming Team Swimsuit: black one-piece competition swimsuit. Props excluded.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "medium_breasts",
+          "value": "Medium Breasts",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "kibito_high_school_uniform",
+          "value": "Kibito High School Uniform",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown Eyes",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black Hair",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black Jacket",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "Jacket",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_jacket",
+          "value": "Open Jacket",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_socks",
+          "value": "Black Socks",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "Kneehighs",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "Socks",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "Black Skirt",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated Skirt",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_sailor_collar",
+          "value": "Black Sailor Collar",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Collar",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "blue_sweater",
+          "value": "Blue Sweater",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared Shirt",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "sweater",
+          "value": "Sweater",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White Shirt",
+          "source_refs": [
+            "danbooru:wiki:nanasaki_ai",
+            "gelbooru:wiki:nanasaki_ai"
+          ]
+        }
+      ]
+    }
+  ]
+}

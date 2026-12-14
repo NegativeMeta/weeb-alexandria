@@ -1,0 +1,47 @@
+{
+  "character_tag": "lopunny",
+  "sources": [
+    {
+      "id": "e621:wiki:lopunny",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "lopunny",
+      "source_url": "https://e621.net/wiki_pages/lopunny",
+      "source_tier": 1,
+      "title": "Lopunny",
+      "excerpt": "Lopunny[/b] (Japanese: ミミロップ Mimilop) is a bipedal [[lagomorph]] [[Pokémon]], introduced in [[Generation IV|generation_4_pokemon]]. It has dark [[brown fur]] and a short tail, [[pink eyes]] with [[black sclera]], a small [[pink nose]], long tufts of fur above the eyes, and long, fluffy [[lop ears]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lopunny::default",
+      "variant_tag": "lopunny",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base Lopunny species design only. Mega Lopunny and anthropomorphic or humanoid fan interpretations are kept separate.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "Pink eyes with black sclera",
+          "source_refs": [
+            "e621:wiki:lopunny"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Short, round tail",
+          "source_refs": [
+            "e621:wiki:lopunny"
+          ]
+        }
+      ]
+    }
+  ]
+}

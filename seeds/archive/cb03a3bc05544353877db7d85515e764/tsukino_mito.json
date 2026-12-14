@@ -1,0 +1,63 @@
+{
+  "character_tag": "tsukino_mito",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tsukino_mito",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tsukino_mito",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tsukino_mito.json",
+      "source_tier": 1,
+      "title": "Tsukino Mito",
+      "excerpt": "She has [[long hair|long]] [[black hair]] and dark [[blue eyes]].\r\n\r\nh4. Costumes\r\n\r\nh5. Official costumes with a model\r\n\r\n* !post #3067297: [[Tsukino Mito (1st costume)|Default]]: Winter uniform",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tsukino_mito::default",
+      "variant_tag": "tsukino_mito",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base character traits and first/default winter uniform only. The many later costumes are separate looks and are not merged here.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:tsukino_mito"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:tsukino_mito"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Dark blue eyes",
+          "source_refs": [
+            "danbooru:wiki:tsukino_mito"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Default winter school uniform",
+          "source_refs": [
+            "danbooru:wiki:tsukino_mito"
+          ]
+        }
+      ]
+    }
+  ]
+}

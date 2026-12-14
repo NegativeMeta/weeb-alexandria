@@ -1,0 +1,55 @@
+{
+  "character_tag": "ohara_mari",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ohara_mari",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ohara_mari",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ohara_mari.json",
+      "source_tier": 1,
+      "title": "Ohara Mari",
+      "excerpt": "She has [[blonde hair]] and [[yellow eyes|yellow]] or [[green eyes|green]] eyes. She has a [[crown braid]] atop her head, and a [[single hair ring]] on her left.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ohara_mari::default",
+      "variant_tag": "ohara_mari",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Eye color is described as yellow or green, so no single color is fixed in this base profile. Later series appearances and outfits remain separate variants.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:ohara_mari"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crown_braid",
+          "value": "Crown braid",
+          "source_refs": [
+            "danbooru:wiki:ohara_mari"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "single_hair_ring",
+          "value": "Single hair ring on the left",
+          "source_refs": [
+            "danbooru:wiki:ohara_mari"
+          ]
+        }
+      ]
+    }
+  ]
+}

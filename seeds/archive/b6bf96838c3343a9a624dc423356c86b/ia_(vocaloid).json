@@ -1,0 +1,150 @@
+{
+  "character_tag": "ia_(vocaloid)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ia_(vocaloid)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ia_(vocaloid)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ia_(vocaloid).json",
+      "source_tier": 1,
+      "title": "ia_(vocaloid)",
+      "excerpt": "IA is a Japanese [[VOCALOID]] developed and distributed by 1st Place Co., Ltd., and was released for the VOCALOID3 engine. She gained an English vocal in 2018 with the [[CeVIO]] engine.\r\n\r\nDeveloped for the \"-ARIA ON THE PLANETES-,\" project, her voice provider",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:ia_(vocaloid)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ia_(vocaloid)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ia_(vocaloid)",
+      "source_tier": 1,
+      "title": "ia_(vocaloid)",
+      "excerpt": "Female Vocaloid created by 1st Place and released on Jan. 27, 2012. She is a teen girl who wears a shoulder baring outfit and a skirt. Her voice is provided by the singer Lia.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ia_(vocaloid)::default",
+      "variant_tag": "ia_(vocaloid)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "White Boots",
+          "canonical_tag": "white_boots",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Very Long Hair",
+          "canonical_tag": "very_long_hair",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Ornament",
+          "canonical_tag": "hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Uneven Legwear",
+          "canonical_tag": "uneven_legwear",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Tank Top",
+          "canonical_tag": "tank_top",
+          "source_refs": [
+            "danbooru:wiki:ia_(vocaloid)",
+            "gelbooru:wiki:ia_(vocaloid)"
+          ]
+        }
+      ]
+    }
+  ]
+}

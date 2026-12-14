@@ -1,0 +1,129 @@
+{
+  "character_tag": "marie_(splatoon)",
+  "variant_tag": "marie_(splatoon)",
+  "appearance_key": "marie_(splatoon)::default",
+  "display_name": "marie_(splatoon)",
+  "appearance_kind": "default",
+  "is_default": true,
+  "status": "published",
+  "confidence": "high",
+  "provenance": "booru_reviewed",
+  "notes": "Base appearance from wiki review.",
+  "profiles": [
+    {
+      "appearance_key": "marie_(splatoon)::default",
+      "character_tag": "marie_(splatoon)",
+      "variant_tag": "marie_(splatoon)",
+      "display_name": "marie_(splatoon)",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "booru_reviewed",
+      "notes": "Base appearance from wiki review.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "detached_collar",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "white_collar",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "e621:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_eye",
+          "source_refs": [
+            "danbooru:wiki:marie_(splatoon)",
+            "gelbooru:wiki:marie_(splatoon)"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "danbooru:wiki:marie_(splatoon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "marie_(splatoon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/marie_(splatoon).json",
+      "source_tier": 2,
+      "title": "marie_(splatoon)",
+      "excerpt": "She wears a green and black-themed outfit matching Callie's and wears a food cup on her head. Other features of this default costume & appearance include [[bow-shaped hair]] and a [[detached collar|detached]] [[white collar]]. In general she is usually depicted with a [[mole under eye|mole under her eye]], [[thick eyebrows]] and [[star-shaped pupils]].",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "33589b4141c7532c98b67860873d5398b88d5bc19bc18da6e054f64ce86af9d6"
+    },
+    {
+      "id": "gelbooru:wiki:marie_(splatoon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "marie_(splatoon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=marie_(splatoon)",
+      "source_tier": 2,
+      "title": "marie_(splatoon)",
+      "excerpt": "She wears a green and black-themed outfit matching Callie's and wears a food cup on her head. Other features of this default costume & appearance include [[bow-shaped hair]] and a [[detached collar|detached]] [[white collar]]. In general she is usually depicted with a [[mole under eye|mole under her eye]], [[thick eyebrows]] and [[star-shaped pupils]].",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "14b52bcbfd5d10bfc958eae448a34e530b8b76ede31180fdabea1f4826dc8043"
+    },
+    {
+      "id": "e621:wiki:marie_(splatoon)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "marie_(splatoon)",
+      "source_url": "https://e621.net/wiki_pages/marie_(splatoon)",
+      "source_tier": 2,
+      "title": "marie_(splatoon)",
+      "excerpt": "Marie's birthmark is on her right side. She seems to like the colour green and wears a dress rather than shorts.",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "322d5d9ddb35321e8c8a2c316cc8eefb3b7027f0c8124b624c636bb5d429ae51"
+    }
+  ]
+}

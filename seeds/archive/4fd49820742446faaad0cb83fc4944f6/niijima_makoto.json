@@ -1,0 +1,105 @@
+{
+  "character_tag": "niijima_makoto",
+  "sources": [
+    {
+      "id": "danbooru:wiki:niijima_makoto",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "niijima_makoto",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/niijima_makoto.json",
+      "source_tier": 1,
+      "title": "niijima_makoto",
+      "excerpt": "Wears a [[backless outfit|backless]] [[black vest|black]] [[halterneck]] [[vest]] over her [[white shirt|white]]",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:niijima_makoto",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "niijima_makoto",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=niijima_makoto",
+      "source_tier": 1,
+      "title": "niijima_makoto",
+      "excerpt": "Wears a [[backless outfit|backless]] [[black vest|black]] [[halterneck]] [[vest]] over her [[white shirt|white]]",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "niijima_makoto::default",
+      "variant_tag": "niijima_makoto",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Shuujin Academy School Uniform",
+          "canonical_tag": "shuujin_academy_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Vest",
+          "canonical_tag": "black_vest",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Vest",
+          "canonical_tag": "vest",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Overalls",
+          "canonical_tag": "overalls",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:niijima_makoto",
+            "gelbooru:wiki:niijima_makoto"
+          ]
+        }
+      ]
+    }
+  ]
+}

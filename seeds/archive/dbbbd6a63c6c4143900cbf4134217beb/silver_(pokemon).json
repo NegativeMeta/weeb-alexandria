@@ -1,0 +1,71 @@
+{
+  "character_tag": "silver_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:silver_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "silver_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/silver_(pokemon).json",
+      "source_tier": 1,
+      "title": "silver_(pokemon)",
+      "excerpt": "a boy with [[red eyes]] and [[red hair]] who often wears a [[black shirt]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "silver_(pokemon)::default",
+      "variant_tag": "silver_(pokemon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Pokemon Silver; red eyes and red hair, often wears a black shirt. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "danbooru:wiki:silver_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:silver_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:silver_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "black shirt",
+          "source_refs": [
+            "danbooru:wiki:silver_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:silver_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

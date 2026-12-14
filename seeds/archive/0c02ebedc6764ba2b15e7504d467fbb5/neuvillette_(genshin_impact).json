@@ -1,0 +1,258 @@
+{
+  "character_tag": "neuvillette_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:neuvillette_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "neuvillette_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/neuvillette_(genshin_impact).json",
+      "source_tier": 1,
+      "title": "neuvillette_(genshin_impact)",
+      "excerpt": "He has [[very long hair|very long]] [[white hair]] with [[blue hair|blue]] [[streaked hair|streaks]] and styled in a [[low-tied_long_hair|low-tied]] [[ponytail]], and [[blue eyes|blue]] [[tsurime]] eyes, giv",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:neuvillette_(genshin_impact)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "neuvillette_(genshin_impact)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=neuvillette_(genshin_impact)",
+      "source_tier": 1,
+      "title": "neuvillette_(genshin_impact)",
+      "excerpt": "A playable [[Genshin Impact]] character released in Version 4.1. The Chief Justice of Fontaine, known as the Iudex, and second-in-command to the Hydro Archon, [[Furina_(genshin_impact)|]]. He appears serious, aloof and perfectly impartial befitting his position, but is a genuinely kind person who can be socially awkward at times due to his unfamiliarity with human customs and feelings. The [[Melus",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "neuvillette_(genshin_impact)::default",
+      "variant_tag": "neuvillette_(genshin_impact)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Boots",
+          "canonical_tag": "black_boots",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Thigh Boots",
+          "canonical_tag": "thigh_boots",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Black Gloves",
+          "canonical_tag": "black_gloves",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Low Tied Long Hair",
+          "canonical_tag": "low_tied_long_hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Streaked Hair",
+          "canonical_tag": "streaked_hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Very Long Hair",
+          "canonical_tag": "very_long_hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "White Hair",
+          "canonical_tag": "white_hair",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Black Capelet",
+          "canonical_tag": "black_capelet",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Blue Capelet",
+          "canonical_tag": "blue_capelet",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Capelet",
+          "canonical_tag": "capelet",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Coat",
+          "canonical_tag": "black_coat",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhigh Gaiters",
+          "canonical_tag": "thighhigh_gaiters",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Black Pants",
+          "canonical_tag": "black_pants",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Black Shirt",
+          "canonical_tag": "black_shirt",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:neuvillette_(genshin_impact)",
+            "gelbooru:wiki:neuvillette_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

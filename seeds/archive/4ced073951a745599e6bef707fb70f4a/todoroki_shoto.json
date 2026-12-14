@@ -1,0 +1,116 @@
+{
+  "character_tag": "todoroki_shoto",
+  "sources": [
+    {
+      "id": "danbooru:wiki:todoroki_shoto",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "todoroki_shoto",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/todoroki_shoto.json",
+      "source_tier": 1,
+      "title": "todoroki_shoto",
+      "excerpt": "Character from [i][[Boku no Hero Academia]][/i].\r\n\r\nA student in Class 1-A, chosen to enter U.A. via official recommendations. Despite being the ace of his class, Todoroki is very aloof and anti-socia",
+      "captured_at": "2026-11-05",
+      "source_sha256": "185684c3a6c90c6a66035202556d222f5071b16d38e0031de215119edbe6e3ac"
+    },
+    {
+      "id": "gelbooru:wiki:todoroki_shoto",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "todoroki_shoto",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=todoroki_shoto",
+      "source_tier": 1,
+      "title": "todoroki_shoto",
+      "excerpt": "Character from [i][[Boku no Hero Academia]][/i].\r\n\r\nA student in Class 1-A, chosen to enter U.A. via official recommendations. Despite being the ace of his class, Todoroki is very aloof and anti-socia",
+      "captured_at": "2026-11-05",
+      "source_sha256": "185684c3a6c90c6a66035202556d222f5071b16d38e0031de215119edbe6e3ac"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "todoroki_shoto::default",
+      "variant_tag": "todoroki_shoto",
+      "display_name": "todoroki_shoto default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Boku no Hero Academia. Two-tone red/white hair, heterochromia (grey/blue eyes), burn scar on face. Quirk: fire (left) and ice (right).",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue Eyes",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "Grey Eyes",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "scar_on_face",
+          "value": "Scar On Face",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red Hair",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "Two Tone Hair",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White Hair",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "Scar",
+          "source_refs": [
+            "danbooru:wiki:todoroki_shoto",
+            "gelbooru:wiki:todoroki_shoto"
+          ]
+        }
+      ]
+    }
+  ]
+}

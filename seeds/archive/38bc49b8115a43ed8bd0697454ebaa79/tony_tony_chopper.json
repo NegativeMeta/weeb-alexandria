@@ -1,0 +1,69 @@
+{
+  "character_tag": "tony_tony_chopper",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tony_tony_chopper",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tony_tony_chopper",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tony_tony_chopper.json",
+      "source_tier": 1,
+      "title": "tony_tony_chopper",
+      "excerpt": "One of the main protagonists of the manga and anime [[One Piece]]. He is the ship's doctor of the [[Straw Hat Pirates]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:tony_tony_chopper",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tony_tony_chopper",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tony_tony_chopper",
+      "source_tier": 1,
+      "title": "tony_tony_chopper",
+      "excerpt": "[[One Piece]] character. The doctor of the [[Straw Hat Pirates]] with a superhero alter ego named Chopperman.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tony_tony_chopper::default",
+      "variant_tag": "tony_tony_chopper",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:tony_tony_chopper",
+            "gelbooru:wiki:tony_tony_chopper"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Straw Hat Pirates",
+          "canonical_tag": "straw_hat_pirates",
+          "source_refs": [
+            "danbooru:wiki:tony_tony_chopper",
+            "gelbooru:wiki:tony_tony_chopper"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:tony_tony_chopper",
+            "gelbooru:wiki:tony_tony_chopper"
+          ]
+        }
+      ]
+    }
+  ]
+}

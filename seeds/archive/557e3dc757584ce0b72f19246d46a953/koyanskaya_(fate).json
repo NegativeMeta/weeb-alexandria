@@ -1,0 +1,123 @@
+{
+  "character_tag": "koyanskaya_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:koyanskaya_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "koyanskaya_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/koyanskaya_(fate).json",
+      "source_tier": 1,
+      "title": "koyanskaya_(fate)",
+      "excerpt": "Alter Ego-class Servant seen in [[Fate/Grand Order]]. She is originally introduced as Tamamo Vitch, one of the [[Tamamo Nine]]. [[Shi Huang Di (fate)|]] also calls her \"Da Ji\", a Chinese figure who ruined dynasties.\r\n\r\nKoyanskaya actually has no True Name to s",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:koyanskaya_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "koyanskaya_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=koyanskaya_(fate)",
+      "source_tier": 1,
+      "title": "koyanskaya_(fate)",
+      "excerpt": "Alter Ego-class Servant seen in [[Fate/Grand Order]].\r\n\r\nKoyanskaya is originally introduced as Tamamo Vitch, one of the Tamamo Nine. [[Shi Huang Di (fate)|]] also calls her \"Da Ji\", a Chinese figure who ruined dynasties.\r\n\r\n[spoilers]However, Koyanskaya actua",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:koyanskaya_(fate)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "koyanskaya_(fate)",
+      "source_url": "https://e621.net/wiki_pages/koyanskaya_(fate).json",
+      "source_tier": 1,
+      "title": "koyanskaya_(fate)",
+      "excerpt": "TV (Tamamo Vitch) Koyanskaya (TV(タマモヴィッチ)・コヤンスカヤ, TV (Tamamo Vicchi) Koyansukaya), Class Name Beast IV: L (ビーストⅣ：Ｌ, Bīsuto Fō: Eru), full name Beast IV: Lost (ビーストⅣ：ロスト, Bīsuto Fō: Rosuto), is a Beast-class Servant working alongside Beast VII in the Grand Orde",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "koyanskaya_(fate)::default",
+      "variant_tag": "koyanskaya_(fate)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Belt",
+          "canonical_tag": "belt",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "value": "Horns",
+          "canonical_tag": "horns",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:koyanskaya_(fate)",
+            "gelbooru:wiki:koyanskaya_(fate)",
+            "e621:wiki:koyanskaya_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

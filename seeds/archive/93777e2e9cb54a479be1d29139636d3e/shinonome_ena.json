@@ -1,0 +1,159 @@
+{
+  "character_tag": "shinonome_ena",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shinonome_ena",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shinonome_ena",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shinonome_ena.json",
+      "source_tier": 1,
+      "title": "shinonome_ena",
+      "excerpt": "Ena has [[brown eyes]] and [[brown hair|brown]] [[short hair]] with a [[single braid]] on the [[side braid|side]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:shinonome_ena",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shinonome_ena",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shinonome_ena",
+      "source_tier": 1,
+      "title": "shinonome_ena",
+      "excerpt": "Ena has [[brown eyes]] and [[brown hair|brown]] [[short hair]] with a [[single braid]] on the [[side braid|side]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shinonome_ena::default",
+      "variant_tag": "shinonome_ena",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "context",
+          "value": "Miko",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Kamiyama High School Uniform (Project Sekai)",
+          "canonical_tag": "kamiyama_high_school_uniform_(project_sekai)",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Side Braid",
+          "canonical_tag": "side_braid",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Single Braid",
+          "canonical_tag": "single_braid",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:shinonome_ena",
+            "gelbooru:wiki:shinonome_ena"
+          ]
+        }
+      ]
+    }
+  ]
+}

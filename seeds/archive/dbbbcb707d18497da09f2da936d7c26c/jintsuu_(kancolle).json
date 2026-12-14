@@ -1,0 +1,240 @@
+{
+  "character_tag": "jintsuu_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:jintsuu_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "jintsuu_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/jintsuu_(kancolle).json",
+      "source_tier": 1,
+      "title": "jintsuu_(kancolle)",
+      "excerpt": "Jintsuu is the second ship of the Sendai-class Light Cruisers in [[Kantai Collection]].\r\n\r\nThe Sendai-class wear a orange and white petaled [[serafuku]] with a black skirt and scarf. Cannons and a crane are attached to their [[elbow gloves]]. Each of them have",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:jintsuu_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "jintsuu_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=jintsuu_(kancolle)",
+      "source_tier": 1,
+      "title": "jintsuu_(kancolle)",
+      "excerpt": "Jintsuu is the second ship of the Sendai-class Light Cruisers in [[Kantai Collection]].\r\n\r\nThe Sendai-class wear a orange and white petaled [[serafuku]] with a black skirt and scarf. Cannons and a crane are attached to their [[elbow gloves]]. Each of them have",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "jintsuu_(kancolle)::default",
+      "variant_tag": "jintsuu_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "value": "Samurai",
+          "canonical_tag": "samurai",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Serafuku",
+          "canonical_tag": "serafuku",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Elbow Gloves",
+          "canonical_tag": "elbow_gloves",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Intakes",
+          "canonical_tag": "hair_intakes",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Scarf",
+          "canonical_tag": "scarf",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Detached Sleeves",
+          "canonical_tag": "detached_sleeves",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:jintsuu_(kancolle)",
+            "gelbooru:wiki:jintsuu_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

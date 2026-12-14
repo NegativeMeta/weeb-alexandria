@@ -1,0 +1,185 @@
+{
+  "character_tag": "tokitsukaze_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tokitsukaze_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tokitsukaze_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tokitsukaze_(kancolle).json",
+      "source_tier": 1,
+      "title": "Tokitsukaze (Kancolle)",
+      "excerpt": "She has [[brown eyes]] and [[short_hair|short]] [[black hair]] with [[short_hair_with_long_locks|long]] [[sidelocks]]. Her shirt (which resembles [[yukikaze (kancolle)|Yukikaze]]'s) is [[tied_shirt|tied off into a knot on her left hip]], and she wears a small smokestack-like [[hat]] cocked to the left (much like [[amatsukaze (kancolle)|Amatsukaze]]). She also wears [[black_pantyhose|black]] [[lowleg pantyhose]] with a [[side-seamed_legwear|side seam]], and [[white_panties|white]] [[side-tie panties]] [[panties_under_pantyhose|underneath]]. Her shoes are [[red footwear|red]] [[rudder footwear|rudder]] [[high heels|heels]], like those worn by [[shimakaze (kancolle)|Shimakaze]], [[yukikaze (kancolle)|Yukikaze]], and others.",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:tokitsukaze_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tokitsukaze_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tokitsukaze_(kancolle)",
+      "source_tier": 1,
+      "title": "Tokitsukaze (Kancolle)",
+      "excerpt": "She has [[brown eyes]] and [[short_hair|short]] [[black hair]] with [[short_hair_with_long_locks|long]] [[sidelocks]]. Her shirt (which resembles [[yukikaze (kancolle)|Yukikaze]]'s) is [[tied_shirt|tied off into a knot on her left hip]], and she wears a small smokestack-like [[hat]] cocked to the left (much like [[amatsukaze (kancolle)|Amatsukaze]]). She also wears [[black_pantyhose|black]] [[lowleg pantyhose]] with a [[side-seamed_legwear|side seam]], and [[white_panties|white]] [[side-tie panties]] [[panties_under_pantyhose|underneath]]. Her shoes are [[red footwear|red]] [[rudder footwear|rudder]] [[high heels|heels]], like those worn by [[shimakaze (kancolle)|Shimakaze]], [[yukikaze (kancolle)|Yukikaze]], and others.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tokitsukaze_(kancolle)::default",
+      "variant_tag": "tokitsukaze_(kancolle)",
+      "display_name": "Tokitsukaze's standard Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The wikis describe black hair with light grey streaks at the back, a smokestack-like hat, a tied shirt, black low-leg pantyhose and red rudder heels. High stockings are an artist-dependent alternative and are excluded from this default profile. The shirt knot is compared to a dog tail but is not a literal tail feature.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "red_footwear",
+          "value": "Red footwear",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "rudder_footwear",
+          "value": "Rudder-like footwear",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "Red high-heeled shoes",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Light grey streaks at the back of her hair",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "short_hair_with_long_locks",
+          "value": "Short hair with long locks",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Long sidelocks",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Small smokestack-like hat tilted left",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_pantyhose",
+          "value": "Black pantyhose",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "lowleg_pantyhose",
+          "value": "Low-leg pantyhose",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "panties_under_pantyhose",
+          "value": "White side-tie panties under pantyhose",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "Pantyhose",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt tied in a knot at the left hip",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "tied_shirt",
+          "value": "Tied shirt",
+          "source_refs": [
+            "danbooru:wiki:tokitsukaze_(kancolle)",
+            "gelbooru:wiki:tokitsukaze_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

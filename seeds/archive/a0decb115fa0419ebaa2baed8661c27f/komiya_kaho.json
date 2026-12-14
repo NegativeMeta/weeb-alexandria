@@ -1,0 +1,119 @@
+{
+  "character_tag": "komiya_kaho",
+  "sources": [
+    {
+      "id": "danbooru:wiki:komiya_kaho",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "komiya_kaho",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/komiya_kaho.json",
+      "source_tier": 1,
+      "title": "komiya_kaho",
+      "excerpt": "[[long hair]], [[pink eyes]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "komiya_kaho::default",
+      "variant_tag": "komiya_kaho",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Idolmaster Shiny Colors Komiya Kaho (age 12); long pink/red hair ahoge, orange jacket around waist, shorts. Pink/red hair kept as sourced variants.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "pink eyes",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "orange_jacket",
+          "value": "orange jacket",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket_around_waist",
+          "value": "jacket around waist",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bear_print",
+          "value": "bear print",
+          "source_refs": [
+            "danbooru:wiki:komiya_kaho"
+          ]
+        }
+      ]
+    }
+  ]
+}

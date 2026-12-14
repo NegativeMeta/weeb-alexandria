@@ -1,0 +1,103 @@
+{
+  "character_tag": "ange_katrina",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ange_katrina",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ange_katrina",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ange_katrina.json",
+      "source_tier": 1,
+      "title": "Ange Katrina",
+      "excerpt": "She has [[red hair]] with [[hair intakes]] and [[long bangs|long]] [[crossed bangs]] hanging [[hair between eyes|between her eyes]]. She often wears a [[triangle hair ornament]] or other triangle-themed jewelry.  Her eyes are [[blue eyes|blue]] with a [[purple eyes|purple]] [[gradient eyes|gradient]], and she is depicted with either a [[flat chest]] or [[small breasts]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ange_katrina::default",
+      "variant_tag": "ange_katrina",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Stable character-design traits only. Costume entries are kept as separate appearance variants; bust depiction and triangle-themed jewelry are not asserted as fixed traits.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_intakes",
+          "value": "Hair intakes",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "long_bangs",
+          "value": "Long bangs",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crossed_bangs",
+          "value": "Crossed bangs",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Bangs between her eyes",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple gradient in her eyes",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "gradient_eyes",
+          "value": "Blue-to-purple gradient eyes",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "triangle_hair_ornament",
+          "value": "Triangle hair ornament",
+          "source_refs": [
+            "danbooru:wiki:ange_katrina"
+          ]
+        }
+      ]
+    }
+  ]
+}

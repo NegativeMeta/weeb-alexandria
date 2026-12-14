@@ -1,0 +1,63 @@
+{
+  "character_tag": "edward_elric",
+  "sources": [
+    {
+      "id": "danbooru:wiki:edward_elric",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "edward_elric",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/edward_elric.json",
+      "source_tier": 1,
+      "title": "edward_elric",
+      "excerpt": "He is a young teen with [[yellow eyes]] and [[blonde hair]], usually in a [[braid]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "edward_elric::default",
+      "variant_tag": "edward_elric",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Fullmetal Alchemist Edward Elric; yellow (golden) eyes, blonde hair usually in a braid. Red cloak and automail limbs have no candidates; armor/ring/hat noise excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:edward_elric"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "blonde hair",
+          "source_refs": [
+            "danbooru:wiki:edward_elric"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:edward_elric"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "braid",
+          "source_refs": [
+            "danbooru:wiki:edward_elric"
+          ]
+        }
+      ]
+    }
+  ]
+}

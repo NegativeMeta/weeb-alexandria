@@ -1,0 +1,39 @@
+{
+  "character_tag": "umbreon",
+  "sources": [
+    {
+      "id": "e621:wiki:umbreon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "umbreon",
+      "source_url": "https://e621.net/wiki_pages/umbreon",
+      "source_tier": 1,
+      "title": "Umbreon",
+      "excerpt": "Umbreon, known as the Moonlight Pokémon, evolves from Eevee when leveled up at night with high friendship. It has a black body with a pair of crimson eyes and yellow bands on its ears and tail. Umbreon's forehead and legs have yellow rings on them, which are said to glow at night.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "umbreon::default",
+      "variant_tag": "umbreon",
+      "display_name": "Default Pokémon appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The candidate snapshot only accepts the tail trait; forehead and leg rings, body color, and eye traits are described by the sources but do not have useful accepted candidates here.",
+      "features": [
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail with yellow bands",
+          "source_refs": [
+            "e621:wiki:umbreon"
+          ]
+        }
+      ]
+    }
+  ]
+}

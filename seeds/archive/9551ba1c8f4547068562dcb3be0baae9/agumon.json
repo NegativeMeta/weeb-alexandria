@@ -1,0 +1,47 @@
+{
+  "character_tag": "agumon",
+  "sources": [
+    {
+      "id": "e621:wiki:agumon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "agumon",
+      "source_url": "https://e621.wiki/agumon",
+      "source_tier": 1,
+      "title": "agumon",
+      "excerpt": "light [[green eyes]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "agumon::default",
+      "variant_tag": "agumon",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Digimon Agumon base form; orange skin and three-clawed hands excluded (no candidate match).",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "green eyes",
+          "source_refs": [
+            "e621:wiki:agumon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "e621:wiki:agumon"
+          ]
+        }
+      ]
+    }
+  ]
+}

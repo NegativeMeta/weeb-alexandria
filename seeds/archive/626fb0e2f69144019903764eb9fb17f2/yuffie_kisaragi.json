@@ -1,0 +1,248 @@
+{
+  "character_tag": "yuffie_kisaragi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yuffie_kisaragi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yuffie_kisaragi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yuffie_kisaragi.json",
+      "source_tier": 1,
+      "title": "Yuffie Kisaragi",
+      "excerpt": "She has [[short hair|short]], [[black hair]] and either [[brown eyes|brown]] or [[grey eyes]]. She wears a [[crop top|cropped]] [[green shirt|green]] [[sleeveless turtleneck]] with [[shoulder armor]] and a [[single sleeve|single]] [[yellow sleeves|yellow sleeve]] over her left arm, leaving the other [[single bare shoulder|shoulder bare]]. She wears either [[yellow shorts|yellow]] or [[grey shorts|grey]] [[open fly|unbuttoned]] [[short shorts]], and has [[asymmetrical legwear]] consisting of [[leg armor]] and a [[fishnet thighhighs|fishnet thighhigh]] on her left leg, and [[leg warmers]] on both legs. She also wears a [[headband]], [[fishnet gloves]], [[orange gloves|orange]] [[fingerless gloves]] and [[orange shoes|orange]] [[sneakers]].\r\n\r\nShe wields a [[shuriken]] and is frequently in possession of [[materia]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:yuffie_kisaragi",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yuffie_kisaragi",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yuffie_kisaragi",
+      "source_tier": 1,
+      "title": "Yuffie Kisaragi",
+      "excerpt": "Yuffie has [[short hair|short]], [[black hair]] and either [[brown eyes|brown]] or [[grey eyes]].  She wears a [[crop top|cropped]] [[\r\ngreen shirt|green]] [[sleeveless turtleneck]] with [[shoulder armor]] and a [[single sleeve|single]] [[yellow sleeves|yellow sleeve]] over her left arm, leaving the other [[single bare shoulder|shoulder bare]].  She wears either [[yellow shorts|yellow]] or [[grey shorts|grey]] [[open fly|unbuttoned]] [[short shorts]], and has [[asymmetrical legwear]] consisting of [[leg armor]] and a [[fishnet thighhighs|fishnet thighhigh]] on her left leg, and [[leg warmers]] on both legs.  She also wears a [[headband]], [[fishnet armwear]], [[orange gloves|orange]] [[fingerless gloves]] and [[orange footwear|orange]] [[sneakers]].  Generally depicted with [[small breasts|small]] to [[medium breasts]].\r\n\r\nYuffie wields a [[shuriken]] and is frequently in possession of [[materia]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "e621:wiki:yuffie_kisaragi",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "yuffie_kisaragi",
+      "source_url": "https://e621.net/wiki_pages/yuffie_kisaragi",
+      "source_tier": 1,
+      "title": "Yuffie Kisaragi",
+      "excerpt": "[b]Yuffie Kisaragi[/b] is a playable character in [i][[Final Fantasy VII]][/i]. She is a [[human]] with [[pale skin]] and short [[black hair]], but may be subject to [[furrification]] in fanart hosted here. She is a potential love interest of the protagonist, [[Cloud Strife]].\n\nYuffie is a [[ninja]] who fights with large [[shuriken]]. Like all playable characters in [i]Final Fantasy VII[/i], she is potentially a [[magic user]] through the use of materia.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yuffie_kisaragi::default",
+      "variant_tag": "yuffie_kisaragi",
+      "display_name": "Yuffie Kisaragi's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The character wikis describe her usual crop-top outfit, asymmetrical legwear, gloves and sneakers. Eye color, breast size and shorts color are explicitly variable across depictions, so both listed options are retained with their conditional meanings. Costume-specific candidate rows (including Bunny Apron and seasonal outfits) and misclassified leg armor are excluded from this default profile.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "medium_breasts",
+          "value": "Medium-breast depictions",
+          "source_refs": [
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "small_breasts",
+          "value": "Small-breast depictions",
+          "source_refs": [
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes in some depictions",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "Grey eyes in some depictions",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "orange_shoes",
+          "value": "Orange shoes",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sneakers",
+          "value": "Sneakers",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "Fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fishnet_gloves",
+          "value": "Fishnet gloves",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "orange_gloves",
+          "value": "Orange gloves",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi",
+            "e621:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "asymmetrical_legwear",
+          "value": "Asymmetrical legwear: armor on one leg and fishnet on the other",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "fishnet_thighhighs",
+          "value": "Fishnet thighhigh on the left leg",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "grey_shorts",
+          "value": "Grey short shorts in some depictions",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "short_shorts",
+          "value": "Short shorts",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "yellow_shorts",
+          "value": "Yellow short shorts in some depictions",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "single_sleeve",
+          "value": "Single sleeve on the left arm",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless_turtleneck",
+          "value": "Sleeveless turtleneck",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "yellow_sleeves",
+          "value": "Yellow sleeve on the left arm",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "Cropped top",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "green_shirt",
+          "value": "Green shirt",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shoulder_armor",
+          "value": "Shoulder armor",
+          "source_refs": [
+            "danbooru:wiki:yuffie_kisaragi",
+            "gelbooru:wiki:yuffie_kisaragi"
+          ]
+        }
+      ]
+    }
+  ]
+}

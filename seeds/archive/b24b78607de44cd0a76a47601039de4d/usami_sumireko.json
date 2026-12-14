@@ -1,0 +1,127 @@
+{
+  "character_tag": "usami_sumireko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:usami_sumireko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "usami_sumireko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/usami_sumireko.json",
+      "source_tier": 1,
+      "title": "Usami Sumireko",
+      "excerpt": "She has [[short_hair|short]] [[brown hair]] worn in [[low twintails]], and wears a [[high collar]] [[cloak]] with [[runes]] [[clothes_writing|inscribed on its interior]] and a [[Quimbaya airplane]] for a clasp. She also wears a [[plaid skirt]] and [[plaid vest]], which is made to look like her [[school uniform]]. She also sports red [[glasses]], and a black [[hat]] with a white [[bow|hat bow]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:usami_sumireko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "usami_sumireko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=usami_sumireko",
+      "source_tier": 1,
+      "title": "Usami Sumireko",
+      "excerpt": "She wears red-framed_eyewear under-rim_eyewear glasses , has short_hair brown_hair worn in low_twintails , and wears a cape / cloak over her school_uniform secured with a Quimbaya_airplane clasp.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "usami_sumireko::default",
+      "variant_tag": "usami_sumireko",
+      "display_name": "Usami Sumireko's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The wikis agree on brown short hair with low twintails and red glasses. Danbooru describes her hat with a white bow, plaid vest and skirt styled as a school uniform, and a high-collar cloak. The airplane clasp and inner runes have no accepted candidates in this snapshot, so they are not published as features.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "White bow on the hat",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "School-uniform styling",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko",
+            "gelbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "Red-framed glasses",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko",
+            "gelbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko",
+            "gelbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko",
+            "gelbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twintails",
+          "value": "Low twintails",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko",
+            "gelbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Black hat",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "plaid_vest",
+          "value": "Plaid vest",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "plaid_skirt",
+          "value": "Plaid skirt",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "high_collar",
+          "value": "High collar on the cloak",
+          "source_refs": [
+            "danbooru:wiki:usami_sumireko"
+          ]
+        }
+      ]
+    }
+  ]
+}

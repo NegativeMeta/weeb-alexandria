@@ -1,0 +1,78 @@
+{
+  "character_tag": "seele_vollerei",
+  "sources": [
+    {
+      "id": "danbooru:wiki:seele_vollerei",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "seele_vollerei",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/seele_vollerei.json",
+      "source_tier": 1,
+      "title": "Seele Vollerei",
+      "excerpt": "She has [[blue eyes]] and [[two-tone hair]] ([[black hair|black]] and [[blue hair|blue]]). The stigma on her chest has its own twisted [[Seele (alter ego)|alter ego]] who is sometimes called \"Veliona\" in the localization. When \"she\" overtakes, Seele's overall theme is changed from blue to red.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:seele_vollerei",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "seele_vollerei",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=seele_vollerei",
+      "source_tier": 1,
+      "title": "Seele Vollerei",
+      "excerpt": "She has [[blue eyes]] and [[two-tone hair]] ([[black_hair|black]] and [[blue hair|blue]]). The stigma on her chest has its own twisted [[Seele_(alter_ego)|alter ego]] who is sometimes called \"Veliona\" in the localization. When \"she\" overtakes, Seele's overall theme is changed from blue to red.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "seele_vollerei::default",
+      "variant_tag": "seele_vollerei",
+      "display_name": "Default blue-themed appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "This profile records the shared base description: blue eyes and black-and-blue two-tone hair. The alter-ego takeover changes the overall theme to red, and the many named forms and costumes listed on the pages remain separate. The root ring and wings candidates are not supported by the descriptive passage and are omitted.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:seele_vollerei",
+            "gelbooru:wiki:seele_vollerei"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "Black-and-blue two-tone hair",
+          "source_refs": [
+            "danbooru:wiki:seele_vollerei",
+            "gelbooru:wiki:seele_vollerei"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black portion of the two-tone hair",
+          "source_refs": [
+            "danbooru:wiki:seele_vollerei",
+            "gelbooru:wiki:seele_vollerei"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "Blue portion of the two-tone hair",
+          "source_refs": [
+            "danbooru:wiki:seele_vollerei",
+            "gelbooru:wiki:seele_vollerei"
+          ]
+        }
+      ]
+    }
+  ]
+}

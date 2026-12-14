@@ -1,0 +1,232 @@
+{
+  "character_tag": "kaveh_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kaveh_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kaveh_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kaveh_(genshin_impact).json",
+      "source_tier": 1,
+      "title": "Kaveh (Genshin Impact)",
+      "excerpt": "Kaveh has [[long hair|long]] [[blonde hair]] with [[double-parted bangs]] hanging [[hair between eyes|between his eyes]], a [[single braid]] on the back of his head and [[tsurime|sharp]] [[red eyes]]. He wears a [[white shirt]] with [[long sleeves]], a [[cleavage cutout]] exposing his [[pectoral cleavage]] and a [[back cutout]], a [[red cape]] with [[tassel]]s, a [[blue sash]], [[black gloves|black]] [[partially fingerless gloves]], [[black pants]] and a pair of [[white shoes]]. He has a blue [[feather hair ornament]] and multiple red [[hairclip]]s, [[gold earrings]], a [[gold necklace]] and a [[gold thighlet]] on his left leg.",
+      "captured_at": "2026-11-06",
+      "source_sha256": "e9373a6fcca6e0390ae2d6cd077003851e06b60adc0fd058f4d7c4a9ce166678"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kaveh_(genshin_impact)::default",
+      "variant_tag": "kaveh_(genshin_impact)",
+      "display_name": "Kaveh (Genshin Impact) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Genshin Impact architect from Sumeru. Long blonde hair with double-parted bangs and a single braid; red eyes; white shirt with long sleeves, red cape, black partially fingerless gloves, black pants, white shoes, blue feather ornament and gold earrings/necklace.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Hair between eyes",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "double_parted_bangs",
+          "value": "Double-parted bangs",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "single_braid",
+          "value": "Single braid",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "Braid",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "feather_hair_ornament",
+          "value": "Feather hair ornament",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "Hairclip",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "red_cape",
+          "value": "Red cape",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "cape",
+          "value": "Cape",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black gloves",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "partially_fingerless_gloves",
+          "value": "Partially fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "Gloves",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "Black pants",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_shoes",
+          "value": "White shoes",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "Shoes",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "gold_earrings",
+          "value": "Gold earrings",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "earrings",
+          "value": "Earrings",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "gold_necklace",
+          "value": "Gold necklace",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necklace",
+          "value": "Necklace",
+          "source_refs": [
+            "danbooru:wiki:kaveh_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

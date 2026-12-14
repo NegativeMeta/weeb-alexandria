@@ -1,0 +1,113 @@
+{
+  "character_tag": "florian_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:florian_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "florian_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/florian_(pokemon).json",
+      "source_tier": 1,
+      "title": "florian_(pokemon)",
+      "excerpt": "Male protagonist of [[Pokemon Scarlet and Violet]]. Known as <b>Haruto</b> in Japan.\r\n\r\nHis female counterpart is [[Juliana (pokemon)|]].\r\n\r\nHis [[Pokemon Adventures]] counterpart is [[Violet Lang]] who has [[orange eyes]] and [[blonde hair]].\r\n\r\nh4. Official ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:florian_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "florian_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=florian_(pokemon)",
+      "source_tier": 1,
+      "title": "florian_(pokemon)",
+      "excerpt": "Male protagonist of [[Pokemon SV|Pokemon Scarlet and Violet]]. Known as <b>Haruto</b> in Japan.\r\n\r\nHis female counterpart is [[Juliana (pokemon)|]].\r\n\r\nh4. Official art\r\n\r\n* !post #5159443: Violet\r\n* !post #5159441: Scarlet\r\n* !post #6103063: The Teal Mask\r\n* ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:florian_(pokemon)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "florian_(pokemon)",
+      "source_url": "https://e621.net/wiki_pages/florian_(pokemon).json",
+      "source_tier": 1,
+      "title": "florian_(pokemon)",
+      "excerpt": "[b]Florian[/b] is the male player character in [i][[Pokémon]] Scarlet & Violet Versions[/i]. His female counterpart is [[juliana_(Pokemon)|Juliana]] and his rival is [[nemona_(pokemon)|Nemona]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "florian_(pokemon)::default",
+      "variant_tag": "florian_(pokemon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Blueberry Academy School Uniform",
+          "canonical_tag": "blueberry_academy_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:florian_(pokemon)",
+            "gelbooru:wiki:florian_(pokemon)",
+            "e621:wiki:florian_(pokemon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:florian_(pokemon)",
+            "gelbooru:wiki:florian_(pokemon)",
+            "e621:wiki:florian_(pokemon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Orange Eyes",
+          "canonical_tag": "orange_eyes",
+          "source_refs": [
+            "danbooru:wiki:florian_(pokemon)",
+            "gelbooru:wiki:florian_(pokemon)",
+            "e621:wiki:florian_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:florian_(pokemon)",
+            "gelbooru:wiki:florian_(pokemon)",
+            "e621:wiki:florian_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:florian_(pokemon)",
+            "gelbooru:wiki:florian_(pokemon)",
+            "e621:wiki:florian_(pokemon)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:florian_(pokemon)",
+            "gelbooru:wiki:florian_(pokemon)",
+            "e621:wiki:florian_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

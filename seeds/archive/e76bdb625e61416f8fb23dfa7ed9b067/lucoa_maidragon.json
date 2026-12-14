@@ -1,0 +1,78 @@
+{
+  "character_tag": "lucoa_(maidragon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lucoa_(maidragon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lucoa_(maidragon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lucoa_(maidragon).json",
+      "source_tier": 1,
+      "title": "Lucoa (Maidragon)",
+      "excerpt": "She wears a black [[tank top]], short jeans and red [[baseball cap]]. Her hair color is yellowish-green (with bright green color on the tips of her [[long hair]]). Her eyes are [[heterochromia|bicolored]] (her left eye color is black with yellow pupils and her right eye color is green). Her [[horns]] are tube-shaped",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:lucoa_(maidragon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "lucoa_(maidragon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=lucoa_(maidragon)",
+      "source_tier": 1,
+      "title": "Lucoa (Maidragon)",
+      "excerpt": "She wears a black [[tank top]], short jeans and red [[baseball cap]]. Her hair color is yellowish-green (with bright green color on the tips of her [[long hair]]). Her eyes are [[heterochromia|bicolored]] (her left eye color is black with yellow pupils and her right eye color is green). Her [[horns]] are tube-shaped",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lucoa_(maidragon)::default",
+      "variant_tag": "lucoa_(maidragon)",
+      "display_name": "Lucoa's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis agree on her black tank top, red baseball cap, long hair and tube-shaped horns. The exact hair and eye colors and body measurements are not represented by accepted candidate rows in this snapshot and are left for later review.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:lucoa_(maidragon)",
+            "gelbooru:wiki:lucoa_(maidragon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "baseball_cap",
+          "value": "Red baseball cap",
+          "source_refs": [
+            "danbooru:wiki:lucoa_(maidragon)",
+            "gelbooru:wiki:lucoa_(maidragon)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "horns",
+          "value": "Tube-shaped horns",
+          "source_refs": [
+            "danbooru:wiki:lucoa_(maidragon)",
+            "gelbooru:wiki:lucoa_(maidragon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "tank_top",
+          "value": "Black tank top",
+          "source_refs": [
+            "danbooru:wiki:lucoa_(maidragon)",
+            "gelbooru:wiki:lucoa_(maidragon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

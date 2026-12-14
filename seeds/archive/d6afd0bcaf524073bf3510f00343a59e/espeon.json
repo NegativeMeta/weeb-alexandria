@@ -1,0 +1,113 @@
+{
+  "character_tag": "espeon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:espeon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "espeon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/espeon.json",
+      "source_tier": 1,
+      "title": "espeon",
+      "excerpt": "[[pokemon_(creature)|Pokémon]] #0196 in the National Pokédex, a Psychic-type Pokémon.\r\n\r\nHas [[purple fur]], a [[forked_tail|split tail]], [[purple sclera|purple sclerae]], and a [[forehead jewel]].\r\n\r\nEvolves from [[Eevee]]. Its counterpart is [[Umbreon]].\r\n\r",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:espeon",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "espeon",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=espeon",
+      "source_tier": 1,
+      "title": "espeon",
+      "excerpt": "[[pokemon|Pokémon]] #196 in the National Pokédex, a Psychic type Pokémon.\r\n\r\nA psychic evolution, its purple body ends in a [[forked_tail|splitting tail]] (and starts with muttonchops!). It also has a [[forehead jewel]].\r\n\r\nEvolves from [[Eevee]].\r\n\r\nJapanese ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:espeon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "espeon",
+      "source_url": "https://e621.net/wiki_pages/espeon.json",
+      "source_tier": 1,
+      "title": "espeon",
+      "excerpt": "thumb #239929 thumb #1446960 thumb #28869\n\nEspeon is a [[Pokémon]] species in Nintendo and Game Freak's Pokémon franchise. Created by Ken Sugimori, they first appeared in the video games Pokémon Gold and Silver and subsequent sequels, later appearing in variou",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "espeon::default",
+      "variant_tag": "espeon",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:espeon",
+            "gelbooru:wiki:espeon",
+            "e621:wiki:espeon"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:espeon",
+            "gelbooru:wiki:espeon",
+            "e621:wiki:espeon"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:espeon",
+            "gelbooru:wiki:espeon",
+            "e621:wiki:espeon"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:espeon",
+            "gelbooru:wiki:espeon",
+            "e621:wiki:espeon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Forked Tail",
+          "canonical_tag": "forked_tail",
+          "source_refs": [
+            "danbooru:wiki:espeon",
+            "gelbooru:wiki:espeon",
+            "e621:wiki:espeon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:espeon",
+            "gelbooru:wiki:espeon",
+            "e621:wiki:espeon"
+          ]
+        }
+      ]
+    }
+  ]
+}

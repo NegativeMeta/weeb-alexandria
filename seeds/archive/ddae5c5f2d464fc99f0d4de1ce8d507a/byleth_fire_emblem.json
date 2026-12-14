@@ -1,0 +1,39 @@
+{
+  "character_tag": "byleth_(fire_emblem)",
+  "sources": [
+    {
+      "id": "e621:wiki:byleth_(fire_emblem)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "byleth_(fire_emblem)",
+      "source_url": "https://e621.net/wiki_pages/byleth_(fire_emblem)",
+      "source_tier": 1,
+      "title": "Byleth (Fire Emblem)",
+      "excerpt": "Byleth is the protagonist of the video game [i][[Fire Emblem Three Houses]][/i]. Their sex is determined by the player, but both sexes have dark [[teal hair]], [[blue eyes]], and [[light skin]]. They share their body with [[sothis_(fire_emblem)|Sothis]], a god. They can fuse with Sothis to gain additional powers, whereupon their hair color changes to a neon [[green_hair|green]]. Byleth can fight with any weapon, including [[magic]], but is most commonly depicted wielding their personal weapon, the [[Sword]] of the Creator. (Said sword is actually forged from the bones of Sothis.) In the story of [i]Three Houses[/i], Byleth serves as a professor for the Officers' Academy.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "byleth_(fire_emblem)::default",
+      "variant_tag": "byleth_(fire_emblem)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only one shared trait is recorded. Male/female Byleth designs and Sothis-fused green-haired form remain separate; shared teal hair has no matching accepted candidate in this snapshot.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes, shared by male and female Byleth",
+          "source_refs": [
+            "e621:wiki:byleth_(fire_emblem)"
+          ]
+        }
+      ]
+    }
+  ]
+}

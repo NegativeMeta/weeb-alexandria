@@ -1,0 +1,161 @@
+{
+  "character_tag": "hatsuyuki_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hatsuyuki_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hatsuyuki_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hatsuyuki_(kancolle).json",
+      "source_tier": 1,
+      "title": "hatsuyuki_(kancolle)",
+      "excerpt": "初雪 \"First Snow\" (as in, \"first snow of the year\")\r\n\r\nThe personification of the Japanese destroyer [i]Hatsuyuki[/i] in [i][[Kantai Collection]][/i]. \r\nCharacter design by [[Shibafu (glock23)|]], voice",
+      "captured_at": "2026-11-05",
+      "source_sha256": "75483d0ed1e92736b012b7a583a8d3ebb67029877d80dc8e610743356ec441ab"
+    },
+    {
+      "id": "gelbooru:wiki:hatsuyuki_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hatsuyuki_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hatsuyuki_(kancolle)",
+      "source_tier": 1,
+      "title": "hatsuyuki_(kancolle)",
+      "excerpt": "初雪 \"First Snow\" (as in, \"first snow of the year\")\r\n\r\nThe personification of the Japanese destroyer [i]Hatsuyuki[/i] in [i][[Kantai Collection]][/i]. \r\nCharacter design by [[Shibafu (glock23)|]], voice",
+      "captured_at": "2026-11-05",
+      "source_sha256": "75483d0ed1e92736b012b7a583a8d3ebb67029877d80dc8e610743356ec441ab"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hatsuyuki_(kancolle)::default",
+      "variant_tag": "hatsuyuki_(kancolle)",
+      "display_name": "hatsuyuki_(kancolle) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection destroyer. Long black hime-cut hair with blunt bangs, brown eyes. White-and-navy-blue serafuku, short-sleeved collared shirt, neckerchief, pleated skirt.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "Serafuku",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown Eyes",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black Hair",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long Hair",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt Bangs",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated Skirt",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Collar",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armor",
+          "value": "Armor",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared Shirt",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:hatsuyuki_(kancolle)",
+            "gelbooru:wiki:hatsuyuki_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

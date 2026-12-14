@@ -1,0 +1,127 @@
+{
+  "character_tag": "niwatari_kutaka",
+  "sources": [
+    {
+      "id": "danbooru:wiki:niwatari_kutaka",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "niwatari_kutaka",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/niwatari_kutaka.json",
+      "source_tier": 1,
+      "title": "niwatari_kutaka",
+      "excerpt": "Kutaka has a small [[chick]] [[bird_on_head|perched atop]] of her [[blonde_hair|light yellow]]-[[red_hair|red]] [[two-tone hair]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "niwatari_kutaka::default",
+      "variant_tag": "niwatari_kutaka",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Touhou 17 Kutaka Niwatari; light yellow-red two-tone hair with chick perched, bird wings and long bird tail, white shirt over orange dress, whistle in Gouyoku Ibun. Scout/hat candidates excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "blonde hair",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "two tone hair",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "bird_tail",
+          "value": "bird tail",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "bird_wings",
+          "value": "bird wings",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "wings",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "orange_dress",
+          "value": "orange dress",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:niwatari_kutaka"
+          ]
+        }
+      ]
+    }
+  ]
+}

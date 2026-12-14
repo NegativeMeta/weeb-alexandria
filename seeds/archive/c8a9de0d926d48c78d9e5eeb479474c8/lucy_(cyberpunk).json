@@ -1,0 +1,143 @@
+{
+  "character_tag": "lucy_(cyberpunk)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lucy_(cyberpunk)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lucy_(cyberpunk)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lucy_(cyberpunk).json",
+      "source_tier": 1,
+      "title": "lucy_(cyberpunk)",
+      "excerpt": "Lucy is portrayed as a woman with [[short hair|short]], [[multicolored hair]] with [[short hair with long locks|long locks]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lucy_(cyberpunk)::default",
+      "variant_tag": "lucy_(cyberpunk)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Cyberpunk Edgerunners Lucy; short multicolored asymmetrical hair with long locks, multicolored eyes, medium breasts, blue highleg leotard over white shorts, blue pantyhose knee boots sleeveless. Ring noise excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "multicolored_eyes",
+          "value": "multicolored eyes",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "multicolored_hair",
+          "value": "multicolored hair",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "short_hair_with_long_locks",
+          "value": "short hair with long locks",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "asymmetrical_bangs",
+          "value": "asymmetrical bangs",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "medium_breasts",
+          "value": "medium breasts",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "white_shorts",
+          "value": "white shorts",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "blue_pantyhose",
+          "value": "blue pantyhose",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "knee_boots",
+          "value": "knee boots",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:lucy_(cyberpunk)"
+          ]
+        }
+      ]
+    }
+  ]
+}

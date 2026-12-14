@@ -1,0 +1,73 @@
+{
+  "character_tag": "iris_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:iris_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "iris_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/iris_(pokemon).json",
+      "source_tier": 1,
+      "title": "iris_(pokemon)",
+      "excerpt": "A [[Pokemon]] character.\r\n\r\nIn the games, Iris is a young, nature-loving girl and Unova's eighth Gym Leader in [[Pokemon Black and White|Pokémon White]]. Her specialty is Dragon-types, and she is [[Drayden (pokemon)|]]'s apprentice. Her main Pokémon is [[Haxor",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:iris_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "iris_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=iris_(pokemon)",
+      "source_tier": 1,
+      "title": "iris_(pokemon)",
+      "excerpt": "A young, nature-loving girl and Unova's eighth Gym_Leader in Pokemon_Black_and_White (White). Her specialty is Dragon-types, and she is Shaga_(pokemon) 's apprentice. Her main Pokémon is Haxorus . Returns in Pokemon_Black_and_White_2 In the anime , she is also",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:iris_(pokemon)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "iris_(pokemon)",
+      "source_url": "https://e621.net/wiki_pages/iris_(pokemon).json",
+      "source_tier": 1,
+      "title": "iris_(pokemon)",
+      "excerpt": "Iris is a Dragon-type [[gym leader]] of the Unova region in [i][[Pokemon]] Black & White Versions[/i]. In the sequels [i]Black 2 & White 2 Versions[/i], she succeeds [[alder_(pokemon)|Alder]] as the Unovan [[Pokemon champion]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "iris_(pokemon)::default",
+      "variant_tag": "iris_(pokemon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:iris_(pokemon)",
+            "gelbooru:wiki:iris_(pokemon)",
+            "e621:wiki:iris_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:iris_(pokemon)",
+            "gelbooru:wiki:iris_(pokemon)",
+            "e621:wiki:iris_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "character_tag": "theresa_apocalypse",
+  "sources": [
+    {
+      "id": "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "theresa_apocalypse_(valkyrie_pledge)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/theresa_apocalypse_(valkyrie_pledge).json",
+      "source_tier": 1,
+      "title": "Theresa Apocalypse (Valkyrie Pledge)",
+      "excerpt": "The default outfit of [[Honkai Impact 3rd]]'s [[Theresa Apocalypse]] when you first encounter her in-game. \r\n\r\nIt is nun-themed and it comprises a [[layered dress|layered]] [[white dress|white]]-[[black dress]] with [[long sleeves]], [[black veil]], [[white socks|white kneehighs]], and [[black footwear|black]] [[knee boots]]. It is the Universal Valkyria uniform used by the Schicksal (of which she is a part of).",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:theresa_apocalypse_(valkyrie_pledge)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "theresa_apocalypse_(valkyrie_pledge)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=theresa_apocalypse_(valkyrie_pledge)",
+      "source_tier": 1,
+      "title": "Theresa Apocalypse (Valkyrie Pledge)",
+      "excerpt": "Universal Valkyria uniform used by the Schicksal in the early days. It has now been mostly replaced with modern uniforms and is only used occasionally in very few situations. A very historical piece of clothing.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "theresa_apocalypse::theresa_apocalypse_(valkyrie_pledge)",
+      "variant_tag": "theresa_apocalypse_(valkyrie_pledge)",
+      "display_name": "Theresa Apocalypse's Valkyrie Pledge appearance",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "local_booru_wiki_reviewed",
+      "notes": "Danbooru identifies Valkyrie Pledge as the outfit Theresa wears when first encountered in Honkai Impact 3rd; both wikis identify it as the Universal Valkyria uniform. The default character page only lists outfits, so this named costume is stored as its own appearance rather than as a generic base look.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "black_dress",
+          "value": "Black layer of the nun-themed dress",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "layered_dress",
+          "value": "Layered nun-themed dress",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Universal Valkyria uniform",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)",
+            "gelbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White layer of the nun-themed dress",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "Black footwear",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "knee_boots",
+          "value": "Knee boots",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "White kneehighs",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_socks",
+          "value": "White socks",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:theresa_apocalypse_(valkyrie_pledge)"
+          ]
+        }
+      ]
+    }
+  ]
+}

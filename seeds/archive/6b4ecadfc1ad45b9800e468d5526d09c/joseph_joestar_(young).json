@@ -1,0 +1,41 @@
+{
+  "character_tag": "joseph_joestar_(young)",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:joseph_joestar_(young)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "joseph_joestar_(young)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=joseph_joestar_(young)",
+      "source_tier": 1,
+      "title": "joseph_joestar_(young)",
+      "excerpt": "Refers to the younger version of Joseph Joestar who has black hair and wears a scarf.",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "joseph_joestar_(young)::default",
+      "variant_tag": "joseph_joestar_(young)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "gelbooru_wiki_reviewed",
+      "notes": "Battle Tendency young Joseph. Only the explicitly stated scarf is included; the local base wiki does not provide enough direct appearance evidence for additional features.",
+      "features": [
+        {
+          "facet": "neck",
+          "canonical_tag": "scarf",
+          "value": "Scarf",
+          "source_refs": [
+            "gelbooru:wiki:joseph_joestar_(young)"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "notes": "Gelbooru wiki reviewed; conservative seed with one directly supported appearance feature."
+}

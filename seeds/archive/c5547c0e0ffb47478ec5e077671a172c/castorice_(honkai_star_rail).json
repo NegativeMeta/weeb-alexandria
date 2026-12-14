@@ -1,0 +1,278 @@
+{
+  "character_tag": "castorice_(honkai:_star_rail)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:castorice_(honkai:_star_rail)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "castorice_(honkai:_star_rail)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/castorice_(honkai:_star_rail)",
+      "source_tier": 1,
+      "title": "castorice_(honkai:_star_rail)",
+      "excerpt": "She has [[long hair|long]] [[grey hair|grey]]-[[purple hair]] tied into [[low twintails]], [[purple eyes]], [[pointy ears]], and [[medium breasts|medium]] / [[large breasts]]. Her default outfit consists of a [[sleeveless dress|sleeveless]] [[frilled dress|frilled]] [[white dress]] with flowers, a black five-spike [[tiara]], [[black gloves|black]] [[elbow gloves]] with butterfly pattern ends, [[white boots|white]] [[high heel boots]], and multiple [[hair flower]]s around the tiara. ",
+      "captured_at": "2026-12-01",
+      "source_sha256": "0e7e8a3afc973d407562091dabde791c4e1271ceade96e9850146e6b19898fe0"
+    },
+    {
+      "id": "gelbooru:wiki:castorice_(honkai:_star_rail)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "castorice_(honkai:_star_rail)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=castorice_(honkai:_star_rail)",
+      "source_tier": 1,
+      "title": "castorice_(honkai:_star_rail)",
+      "excerpt": "She has [[long hair|long]] [[grey hair|grey]]-[[purple hair]] tied into [[low twintails]], [[purple eyes]], [[pointy ears]], and [[medium breasts|medium]] / [[large breasts]]. Her default outfit consists of a [[sleeveless dress|sleeveless]] [[frilled dress|frilled]] [[white dress]] with flowers, a black five-spike [[tiara]], [[black gloves|black]] [[elbow gloves]] with butterfly pattern ends, [[white boots|white]] [[high heel boots]], and multiple [[hair flower]]s around the tiara. ",
+      "captured_at": "2026-12-01",
+      "source_sha256": "4b18ce355755c506ba01009808c59e1f9488ae07b4860faddb82c45d0828ba2f"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "castorice_(honkai:_star_rail)::default",
+      "variant_tag": "castorice_(honkai:_star_rail)",
+      "display_name": "castorice_(honkai:_star_rail) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Honkai: Star Rail. Chrysos Heir. Long grey-purple hair in low twintails, purple eyes, pointy ears, medium/large breasts. Sleeveless frilled white dress, black gloves, white high-heel boots. Props (flower) excluded.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Bow",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "medium_breasts",
+          "value": "Medium Breasts",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "chrysos_heirs_school_uniform",
+          "value": "Chrysos Heirs School Uniform",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "frilled_dress",
+          "value": "Frilled Dress",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sleeveless_dress",
+          "value": "Sleeveless Dress",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White Dress",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "pointy_ears",
+          "value": "Pointy Ears",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple Eyes",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Boots",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High Heel Boots",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_boots",
+          "value": "White Boots",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black Gloves",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "Elbow Gloves",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "Gloves",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey Hair",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long Hair",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple Hair",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_flower",
+          "value": "Hair Flower",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twintails",
+          "value": "Low Twintails",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "Twintails",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "flower",
+          "value": "Flower",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "Sleeveless",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail",
+          "source_refs": [
+            "danbooru:wiki:castorice_(honkai:_star_rail)",
+            "gelbooru:wiki:castorice_(honkai:_star_rail)"
+          ]
+        }
+      ]
+    }
+  ]
+}

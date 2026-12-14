@@ -1,0 +1,87 @@
+{
+  "character_tag": "senshi_(dungeon_meshi)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:senshi_(dungeon_meshi)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "senshi_(dungeon_meshi)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/senshi_(dungeon_meshi).json",
+      "source_tier": 1,
+      "title": "senshi_(dungeon_meshi)",
+      "excerpt": "He has thick [[black hair]], a [[mustache]], and a [[beard]] nearly as long as he is tall.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "senshi_(dungeon_meshi)::default",
+      "variant_tag": "senshi_(dungeon_meshi)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Dungeon Meshi Senshi dwarf cook; thick black hair mustache and beard nearly as long as tall, signature horned helmet, bracer and light armor. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "helmet",
+          "value": "helmet",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "horned_helmet",
+          "value": "horned helmet",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "bracer",
+          "value": "bracer",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armor",
+          "value": "armor",
+          "source_refs": [
+            "danbooru:wiki:senshi_(dungeon_meshi)"
+          ]
+        }
+      ]
+    }
+  ]
+}

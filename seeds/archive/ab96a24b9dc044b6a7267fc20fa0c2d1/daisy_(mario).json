@@ -1,0 +1,39 @@
+{
+  "character_tag": "daisy_(mario)",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:daisy_(mario)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "daisy_(mario)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=daisy_(mario)",
+      "source_tier": 1,
+      "title": "daisy_(mario)",
+      "excerpt": "Daisy is a character from the Mario franchise, a princess of Sarasaland and a recurring ally to Mario. She is often depicted as a pink or red-haired woman with a determined expression.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "daisy_(mario)::default",
+      "variant_tag": "daisy_(mario)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "gelbooru:wiki:daisy_(mario)"
+          ]
+        }
+      ]
+    }
+  ]
+}

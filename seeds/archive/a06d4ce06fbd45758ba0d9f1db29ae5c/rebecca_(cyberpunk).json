@@ -1,0 +1,150 @@
+{
+  "character_tag": "rebecca_(cyberpunk)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:rebecca_(cyberpunk)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "rebecca_(cyberpunk)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/rebecca_(cyberpunk).json",
+      "source_tier": 1,
+      "title": "Rebecca (Cyberpunk)",
+      "excerpt": "A character from the [[Cyberpunk: Edgerunners]] anime, set in the [[Cyberpunk_(series)|]] universe.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:rebecca_(cyberpunk)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "rebecca_(cyberpunk)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=rebecca_(cyberpunk)",
+      "source_tier": 1,
+      "title": "Rebecca (Cyberpunk)",
+      "excerpt": "A character from the [[Cyberpunk Edgerunners]] anime, set in the [[Cyberpunk_(series)|]] universe.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "rebecca_(cyberpunk)::default",
+      "variant_tag": "rebecca_(cyberpunk)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "body",
+          "value": "Petite",
+          "canonical_tag": "petite",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "body",
+          "value": "Small Breasts",
+          "canonical_tag": "small_breasts",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "context",
+          "value": "Samurai",
+          "canonical_tag": "samurai",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Green Hair",
+          "canonical_tag": "green_hair",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Jacket",
+          "canonical_tag": "black_jacket",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Samurai Jacket (Cyberpunk)",
+          "canonical_tag": "samurai_jacket_(cyberpunk)",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:rebecca_(cyberpunk)",
+            "gelbooru:wiki:rebecca_(cyberpunk)"
+          ]
+        }
+      ]
+    }
+  ]
+}

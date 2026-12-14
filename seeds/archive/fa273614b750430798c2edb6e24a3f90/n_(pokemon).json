@@ -1,0 +1,73 @@
+{
+  "character_tag": "n_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:n_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "n_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/n_(pokemon).json",
+      "source_tier": 1,
+      "title": "n_(pokemon)",
+      "excerpt": "Lead antagonist of [[Pokemon Black And White|Pokémon Black and White]] , and supporting character in [[pokemon black 2 and white 2|Pokémon Black 2 and White 2]].\r\n\r\nHe is the \"King\" of [[Team Plasma]]. He regularly challenges the player character, [[Hilbert (p",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:n_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "n_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=n_(pokemon)",
+      "source_tier": 1,
+      "title": "n_(pokemon)",
+      "excerpt": "Lead antagonist of [[pokemon_bw|Pokemon Black and White]], and supporting character in [[pokemon_bw2|Pokemon Black 2 and White 2]].\r\n\r\nHe is the \"King\" of [[Team Plasma]]. He regularly challenges the player character, [[Hilbert (pokemon)|]] or [[Hilda (pokemon",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:n_(pokemon)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "n_(pokemon)",
+      "source_url": "https://e621.net/wiki_pages/n_(pokemon).json",
+      "source_tier": 1,
+      "title": "n_(pokemon)",
+      "excerpt": "[b]N[/b] (full name Natural Harmonia Gropius) is a major antagonist in [i][[pokemon|Pokémon]] Black & White[/i] Versions. He is the [[adopted son]] of [[Ghetsis]] and a figurehead \"king\" of Ghetsis' criminal organization, [[Team Plasma]]. N possesses the uniqu",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "n_(pokemon)::default",
+      "variant_tag": "n_(pokemon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:n_(pokemon)",
+            "gelbooru:wiki:n_(pokemon)",
+            "e621:wiki:n_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:n_(pokemon)",
+            "gelbooru:wiki:n_(pokemon)",
+            "e621:wiki:n_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

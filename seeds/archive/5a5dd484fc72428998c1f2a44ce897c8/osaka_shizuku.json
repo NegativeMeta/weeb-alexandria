@@ -1,0 +1,130 @@
+{
+  "character_tag": "osaka_shizuku",
+  "sources": [
+    {
+      "id": "danbooru:wiki:osaka_shizuku",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "osaka_shizuku",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/osaka_shizuku.json",
+      "source_tier": 1,
+      "title": "Osaka Shizuku",
+      "excerpt": "She has [[blue eyes]] and [[long hair|long]] [[brown hair]] with [[sidelocks]] and [[wispy bangs|choppy]] [[double-parted bangs]] reaching [[hair between eyes|between her eyes]], which she keeps in a [[half updo]] tied into a [[ponytail]] with a [[red bow|red]] [[hair bow]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:osaka_shizuku",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "osaka_shizuku",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=osaka_shizuku",
+      "source_tier": 1,
+      "title": "Osaka Shizuku",
+      "excerpt": "She has [[blue eyes]] and [[long hair|long]] [[brown hair]] with [[sidelocks]] and [[bangs]] reaching [[hair between eyes|between her eyes]], which she keeps in a [[half updo]] tied into a [[ponytail]] with a [[red bow|red]] [[hair bow]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "osaka_shizuku::default",
+      "variant_tag": "osaka_shizuku",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Stable hair and eye details only; stage and school outfit variations listed elsewhere in the wiki are not merged into the default profile.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Bangs reach between her eyes",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "double_parted_bangs",
+          "value": "Double-parted choppy bangs",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "wispy_bangs",
+          "value": "Choppy, wispy bangs",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail in a half updo",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_bow",
+          "value": "Hair bow",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "red_bow",
+          "value": "Red bow tying her ponytail",
+          "source_refs": [
+            "danbooru:wiki:osaka_shizuku",
+            "gelbooru:wiki:osaka_shizuku"
+          ]
+        }
+      ]
+    }
+  ]
+}

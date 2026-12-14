@@ -1,0 +1,62 @@
+{
+  "character_tag": "kotonoha_akane",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kotonoha_akane",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kotonoha_akane",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kotonoha_akane.json",
+      "source_tier": 1,
+      "title": "kotonoha_akane",
+      "excerpt": "A [[VOICEROID]] mascot character released as a pair along with her younger sister [[Kotonoha Aoi]]. She has [[pink hair]] and a [[kansaiben|kansaiben]] accent.\r\nBoth sisters received a [[Synthesizer V",
+      "captured_at": "2026-11-05",
+      "source_sha256": "b32f4d30979dc4aedbdf0413b802e1819ca2fe4e3e4dac9247b7468f5239c930"
+    },
+    {
+      "id": "gelbooru:wiki:kotonoha_akane",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kotonoha_akane",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kotonoha_akane",
+      "source_tier": 1,
+      "title": "kotonoha_akane",
+      "excerpt": "A [[VOICEROID]] mascot character released as a pair along with her younger sister [[Kotonoha Aoi]]. She has [[pink hair]] and a [[kansaiben|kansaiben]] accent.\r\nBoth sisters received a [[Synthesizer V",
+      "captured_at": "2026-11-05",
+      "source_sha256": "b32f4d30979dc4aedbdf0413b802e1819ca2fe4e3e4dac9247b7468f5239c930"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kotonoha_akane::default",
+      "variant_tag": "kotonoha_akane",
+      "display_name": "kotonoha_akane default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "VOICEROID mascot. Pink hair, kansaiben accent.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:kotonoha_akane",
+            "gelbooru:wiki:kotonoha_akane"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink Hair",
+          "source_refs": [
+            "danbooru:wiki:kotonoha_akane",
+            "gelbooru:wiki:kotonoha_akane"
+          ]
+        }
+      ]
+    }
+  ]
+}

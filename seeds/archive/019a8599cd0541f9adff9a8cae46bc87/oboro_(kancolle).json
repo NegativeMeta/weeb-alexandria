@@ -1,0 +1,186 @@
+{
+  "character_tag": "oboro_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:oboro_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "oboro_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/oboro_(kancolle).json",
+      "source_tier": 1,
+      "title": "oboro_(kancolle)",
+      "excerpt": "She has [[short_hair|short]] [[brown hair]], [[brown eyes]], and [[medium breasts]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:oboro_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "oboro_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=oboro_(kancolle)",
+      "source_tier": 1,
+      "title": "oboro_(kancolle)",
+      "excerpt": "[i][[Kantai Collection]][/i]'s personification of the Japanese destroyer [i]Oboro[/i]. Character design by [[Drew (drew213g)|]], voiced by [[Hayasaka Kozue]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "oboro_(kancolle)::default",
+      "variant_tag": "oboro_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "body",
+          "value": "Medium Breasts",
+          "canonical_tag": "medium_breasts",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Serafuku",
+          "canonical_tag": "serafuku",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Bandaid On Face",
+          "canonical_tag": "bandaid_on_face",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Orange Hair",
+          "canonical_tag": "orange_hair",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Blue Skirt",
+          "canonical_tag": "blue_skirt",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Blue Sailor Collar",
+          "canonical_tag": "blue_sailor_collar",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:oboro_(kancolle)",
+            "gelbooru:wiki:oboro_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

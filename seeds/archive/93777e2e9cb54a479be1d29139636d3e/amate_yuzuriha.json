@@ -1,0 +1,60 @@
+{
+  "character_tag": "amate_yuzuriha",
+  "sources": [
+    {
+      "id": "danbooru:wiki:amate_yuzuriha",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "amate_yuzuriha",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/amate_yuzuriha.json",
+      "source_tier": 1,
+      "title": "amate_yuzuriha",
+      "excerpt": "Amate's character design is similar to [[Elpeo P",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:amate_yuzuriha",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "amate_yuzuriha",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=amate_yuzuriha",
+      "source_tier": 1,
+      "title": "amate_yuzuriha",
+      "excerpt": "Amate's character design is similar to [[Elpeo P",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "amate_yuzuriha::default",
+      "variant_tag": "amate_yuzuriha",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:amate_yuzuriha",
+            "gelbooru:wiki:amate_yuzuriha"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:amate_yuzuriha",
+            "gelbooru:wiki:amate_yuzuriha"
+          ]
+        }
+      ]
+    }
+  ]
+}

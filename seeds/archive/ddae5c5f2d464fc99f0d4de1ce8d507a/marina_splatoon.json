@@ -1,0 +1,138 @@
+{
+  "character_tag": "marina_(splatoon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:marina_(splatoon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "marina_(splatoon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/marina_(splatoon).json",
+      "source_tier": 1,
+      "title": "Marina (Splatoon)",
+      "excerpt": "She has [[green eyes|green]] / [[aqua eyes]], often depicted with [[red pupils]] as [[cephalopod eyes]]. She also has a [[mole under mouth|mole under her mouth]]. Her default costume features a [[crop top|cropped]] [[black vest|black]] [[cropped vest|vest]] with an [[oversized zipper|oversized]] [[zipper pull tab]] that exposes [[midriff]] and a [[navel piercing]], [[green pantyhose|green]] / [[aqua pantyhose]] under [[black shorts|black]] [[short shorts]], [[black boots]] and [[black gloves|black]] [[fingerless gloves]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "e621:wiki:marina_(splatoon)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "marina_(splatoon)",
+      "source_url": "https://e621.net/wiki_pages/marina_(splatoon)",
+      "source_tier": 1,
+      "title": "Marina (Splatoon)",
+      "excerpt": "[b]Hair Color:[/b] [[two_tone_hair|Plum Brown/Teal]] [b]Eye Color:[/b] [[multicolored_eyes|Seafoam/Salmon Pink]]",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "marina_(splatoon)::default",
+      "variant_tag": "marina_(splatoon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Off the Hook default appearance. Sources vary on whether her eyes and pantyhose are green, aqua, or pink-toned; the profile omits a fixed eye color and legwear color. The source notes a navel piercing, but it has no accepted candidate in this snapshot. Other costumes stay separate.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "Plum-brown and teal two-tone hair",
+          "source_refs": [
+            "e621:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "cephalopod_eyes",
+          "value": "Cephalopod eyes; sources vary on exact colors",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_mouth",
+          "value": "Mole under her mouth",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_vest",
+          "value": "Black vest",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cropped_vest",
+          "value": "Cropped vest",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "oversized_zipper",
+          "value": "Oversized zipper",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "zipper_pull_tab",
+          "value": "Oversized zipper pull tab",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "Black shorts",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "short_shorts",
+          "value": "Short shorts",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_boots",
+          "value": "Black boots",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "Fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:marina_(splatoon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

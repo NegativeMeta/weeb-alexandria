@@ -1,0 +1,47 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(jungle_fever_dance)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(jungle_fever_dance)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(jungle_fever_dance).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(jungle_fever_dance)",
+      "excerpt": "[[Official alternate costume]] for [[hololive]]'s [[Inugami Korone]] that appears in [[hololive Dreams]]. It's her [[swimsuit]]-themed outfit in game.\r\n\r\nh4. Appearance\r\n\r\n* !post #12471428",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(jungle_fever_dance)",
+      "variant_tag": "inugami_korone_(jungle_fever_dance)",
+      "display_name": "Jungle Fever Dance costume",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki; facets inferred automatically.",
+      "features": [
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_alternate_costume",
+          "value": "official alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(jungle_fever_dance)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "swimsuit",
+          "value": "swimsuit",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(jungle_fever_dance)"
+          ]
+        }
+      ]
+    }
+  ]
+}

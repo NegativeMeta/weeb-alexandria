@@ -1,0 +1,413 @@
+{
+  "character_tag": "frisk_(undertale)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:frisk_(undertale)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "frisk_(undertale)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/frisk_(undertale).json",
+      "source_tier": 1,
+      "title": "frisk_(undertale)",
+      "excerpt": "The main protagonist of [i][[Undertale]][/i]. \r\n\r\nThey have [[short hair|short]] [[brown hair]] with locks [[hair behind ear|behind their ear]], [[yellow skin]] and a [[=_=]] face. They wear a [[long sleeves|long-sleeved]] [[two-tone shirt|two-tone]] [[striped",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:frisk_(undertale)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "frisk_(undertale)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=frisk_(undertale)",
+      "source_tier": 1,
+      "title": "frisk_(undertale)",
+      "excerpt": "[[Androgynous]] protagonist of [i][[Undertale]][/i]. Has [[yellow skin]] and a [[=_=]] face.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:frisk_(undertale)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "frisk_(undertale)",
+      "source_url": "https://e621.net/wiki_pages/frisk_(undertale).json",
+      "source_tier": 1,
+      "title": "frisk_(undertale)",
+      "excerpt": "thumb #1346105 thumb #797065\r\n\r\nThe playable character in [i][[Undertale]][/i], a [[video game]] created by Toby Fox.\r\n\r\nDepicted as a [[young]] [[human]] [[child]] of [[ambiguous gender]], age, and ethnicity, Frisk has straight [[brown hair]] of medium length",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "frisk_(undertale)::default",
+      "variant_tag": "frisk_(undertale)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Unusually Open Eyes",
+          "canonical_tag": "unusually_open_eyes",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Yellow Eyes",
+          "canonical_tag": "yellow_eyes",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Ankle Boots",
+          "canonical_tag": "ankle_boots",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Boots",
+          "canonical_tag": "black_boots",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Shoes",
+          "canonical_tag": "black_shoes",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Behind Ear",
+          "canonical_tag": "hair_behind_ear",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Ankle Socks",
+          "canonical_tag": "ankle_socks",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Pantyhose",
+          "canonical_tag": "black_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Socks",
+          "canonical_tag": "black_socks",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Kneehighs",
+          "canonical_tag": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Pantyhose",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Socks",
+          "canonical_tag": "socks",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Blue Pants",
+          "canonical_tag": "blue_pants",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Blue Shorts",
+          "canonical_tag": "blue_shorts",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Long Sleeves",
+          "canonical_tag": "long_sleeves",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Blue Shirt",
+          "canonical_tag": "blue_shirt",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Blue Sweater",
+          "canonical_tag": "blue_sweater",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Pink Shirt",
+          "canonical_tag": "pink_shirt",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Pink Sweater",
+          "canonical_tag": "pink_sweater",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Purple Shirt",
+          "canonical_tag": "purple_shirt",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Purple Sweater",
+          "canonical_tag": "purple_sweater",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Striped Shirt",
+          "canonical_tag": "striped_shirt",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Striped Sweater",
+          "canonical_tag": "striped_sweater",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sweater",
+          "canonical_tag": "sweater",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Two Tone Shirt",
+          "canonical_tag": "two_tone_shirt",
+          "source_refs": [
+            "danbooru:wiki:frisk_(undertale)",
+            "gelbooru:wiki:frisk_(undertale)",
+            "e621:wiki:frisk_(undertale)"
+          ]
+        }
+      ]
+    }
+  ]
+}

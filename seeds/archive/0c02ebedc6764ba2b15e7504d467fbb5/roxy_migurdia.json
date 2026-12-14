@@ -1,0 +1,123 @@
+{
+  "character_tag": "roxy_migurdia",
+  "sources": [
+    {
+      "id": "danbooru:wiki:roxy_migurdia",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "roxy_migurdia",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/roxy_migurdia.json",
+      "source_tier": 1,
+      "title": "roxy_migurdia",
+      "excerpt": "Has [[long_hair|long]] [[blue hair]], often in [[twin braids]] with [[crossed bangs]], [[blue eyes]] in [[tsurime]] style, and because of her demon race heritage, appears as a [[child]] or adolescent girl despite being around 50 years old for th",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:roxy_migurdia",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "roxy_migurdia",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=roxy_migurdia",
+      "source_tier": 1,
+      "title": "roxy_migurdia",
+      "excerpt": "Has [[long_hair|long]] [[blue hair]], often in [[twin braids]] with [[crossed bangs]], [[blue eyes]] in [[tsurime]] style, and because of her demon race, appears as a [[child]] in spite of being around 50 for the main portion of the story.  Her clothing is not generally consistent except for her trademark [[witch hat]]",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "roxy_migurdia::default",
+      "variant_tag": "roxy_migurdia",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Crossed Bangs",
+          "canonical_tag": "crossed_bangs",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twin Braids",
+          "canonical_tag": "twin_braids",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Witch Hat",
+          "canonical_tag": "witch_hat",
+          "source_refs": [
+            "danbooru:wiki:roxy_migurdia",
+            "gelbooru:wiki:roxy_migurdia"
+          ]
+        }
+      ]
+    }
+  ]
+}

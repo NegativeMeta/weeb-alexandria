@@ -1,0 +1,51 @@
+{
+  "character_tag": "haruna_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:haruna_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "haruna_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/haruna_(blue_archive).json",
+      "source_tier": 1,
+      "title": "haruna_(blue_archive)",
+      "excerpt": "A character from [[Blue Archive]]. Club president of the [[Gourmet Research Society (blue archive)|]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:haruna_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "haruna_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=haruna_(blue_archive)",
+      "source_tier": 1,
+      "title": "haruna_(blue_archive)",
+      "excerpt": "A character from [[Blue Archive]]. Club president of the [[Gourmet Research Society (blue archive)|]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "haruna_(blue_archive)::default",
+      "variant_tag": "haruna_(blue_archive)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:haruna_(blue_archive)",
+            "gelbooru:wiki:haruna_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

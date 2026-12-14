@@ -1,0 +1,40 @@
+{
+  "character_tag": "biboo",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:biboo",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "biboo",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=biboo",
+      "source_tier": 1,
+      "title": "biboo",
+      "excerpt": "Biboo is a fictional character from the anime series \"MegaMan NT Warrior\" who is a small, robotic creature. It is depicted as a small, spherical robot with a smiling face and a distinctive \"bib\" or apron-like design on its front.",
+      "captured_at": "2026-12-01",
+      "source_sha256": "a9decf3d633c7fd04fc4cb0654930696be131513d962fb85d1ec2c2b18aee362"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "biboo::default",
+      "variant_tag": "biboo",
+      "display_name": "biboo default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "gelbooru_wiki_reviewed",
+      "notes": "MegaMan NT Warrior robot. Small spherical robot with smiling face and distinctive bib/apron-like design on front. Base identity only; minimal appearance evidence.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "apron",
+          "value": "Bib/apron-like design on front",
+          "source_refs": [
+            "gelbooru:wiki:biboo"
+          ]
+        }
+      ]
+    }
+  ]
+}

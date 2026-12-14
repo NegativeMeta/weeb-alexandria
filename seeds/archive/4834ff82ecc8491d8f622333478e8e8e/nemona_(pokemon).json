@@ -1,0 +1,73 @@
+{
+  "character_tag": "nemona_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nemona_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nemona_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nemona_(pokemon).json",
+      "source_tier": 1,
+      "title": "nemona_(pokemon)",
+      "excerpt": "[b]Nemona[/b], known as [b]Nemo[/b] (ネモ) in Japan, is one of the rivals [spoiler]and the reigning champion[/spoiler] in [[Pokemon scarlet and violet|Pokémon Scarlet and Violet]].\r\n\r\nDue to her feeling that she does not have a proper friend and rival to bond wi",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nemona_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nemona_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nemona_(pokemon)",
+      "source_tier": 1,
+      "title": "nemona_(pokemon)",
+      "excerpt": "[b]Nemona[/b], known as [b]Nemo[/b] (ネモ) in Japan, is one of the rivals [spoiler]and the reigning champion[/spoiler] in [[Pokemon sv|Pokémon Scarlet and Violet]].\r\n\r\nDue to her feeling that she does not have a proper friend and rival to bond with [spoiler]afte",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:nemona_(pokemon)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "nemona_(pokemon)",
+      "source_url": "https://e621.net/wiki_pages/nemona_(pokemon).json",
+      "source_tier": 1,
+      "title": "nemona_(pokemon)",
+      "excerpt": "Nemona ([b]ネモ[/b] [i]Nemo[/i]) is a major character from the [[Pokémon]] franchise, and acts the [[male_protagonist_(pokemon_sv)|player]] [[female_protagonist_(pokemon_sv)|character's]] rival in Pokémon Scarlet and Pokémon Violet. Nemona is an experienced Poké",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nemona_(pokemon)::default",
+      "variant_tag": "nemona_(pokemon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:nemona_(pokemon)",
+            "gelbooru:wiki:nemona_(pokemon)",
+            "e621:wiki:nemona_(pokemon)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:nemona_(pokemon)",
+            "gelbooru:wiki:nemona_(pokemon)",
+            "e621:wiki:nemona_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

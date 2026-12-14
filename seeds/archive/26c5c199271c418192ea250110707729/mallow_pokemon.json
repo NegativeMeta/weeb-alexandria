@@ -1,0 +1,135 @@
+{
+  "character_tag": "mallow_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mallow_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mallow_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mallow_(pokemon).json",
+      "source_tier": 1,
+      "title": "Mallow (Pokemon)",
+      "excerpt": "She has [[dark-skinned female|dark skin]], [[green eyes]], and [[long hair|long]] [[green hair]] with [[swept bangs]] and in [[twintails]]. She wears a [[green headband|headband]] with a [[pink flower|flower]], a [[pink shirt|shirt]] under [[grey overalls|grey]] [[overall shorts|overalls]], and [[green shoes|green]] [[two-tone shoes|and]] [[white shoes]] with [[green ribbon|green]] [[footwear ribbon|ribbons]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mallow_(pokemon)::default",
+      "variant_tag": "mallow_(pokemon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Sun and Moon game design only. Anime and costume appearances are kept for separate variants; the headband color and skin tone have no accepted candidate in this snapshot.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "Green hair",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "swept_bangs",
+          "value": "Swept bangs",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "Twin tails",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "pink_flower",
+          "value": "Pink flower on her headband",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "pink_shirt",
+          "value": "Pink shirt",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "grey_overalls",
+          "value": "Grey overalls",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "overall_shorts",
+          "value": "Overall shorts",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "green_shoes",
+          "value": "Green shoes",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_shoes",
+          "value": "White shoe panels",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "two_tone_footwear",
+          "value": "Two-tone shoes",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "green_ribbon",
+          "value": "Green ribbons on her shoes",
+          "source_refs": [
+            "danbooru:wiki:mallow_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

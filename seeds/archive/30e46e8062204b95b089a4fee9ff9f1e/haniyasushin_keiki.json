@@ -1,0 +1,135 @@
+{
+  "character_tag": "haniyasushin_keiki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:haniyasushin_keiki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "haniyasushin_keiki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/haniyasushin_keiki.json",
+      "source_tier": 1,
+      "title": "haniyasushin_keiki",
+      "excerpt": "She has [[pink_eyes|pink eyes]] and wears a [[green headscarf]] atop her [[long_hair|long]], [[blue_hair|blue hair]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "haniyasushin_keiki::default",
+      "variant_tag": "haniyasushin_keiki",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Touhou 17 Keiki; pink eyes long blue hair green headscarf magatama necklace green apron over yellow dress single strap with crafting tools, sandals. Scarf candidate is noise (headscarf, not neck scarf).",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "pink eyes",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "magatama_necklace",
+          "value": "magatama necklace",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necklace",
+          "value": "necklace",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "green_apron",
+          "value": "green apron",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "apron",
+          "value": "apron",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "yellow_dress",
+          "value": "yellow dress",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sandals",
+          "value": "sandals",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "scar",
+          "source_refs": [
+            "danbooru:wiki:haniyasushin_keiki"
+          ]
+        }
+      ]
+    }
+  ]
+}

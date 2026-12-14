@@ -1,0 +1,175 @@
+{
+  "character_tag": "killua_zoldyck",
+  "sources": [
+    {
+      "id": "danbooru:wiki:killua_zoldyck",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "killua_zoldyck",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/killua_zoldyck.json",
+      "source_tier": 1,
+      "title": "killua_zoldyck",
+      "excerpt": "Killua is a young boy with [[white_hair|white]], [[messy_hair|messy]] [[spiked_hair|spiky hair]] and [[blue eyes]]. He typically wears a [[long_sleeves|long-sleeved]] [[blue_shirt|blue]]/[[black_shirt|black]] [[shirt]] with [[turtleneck]] under a [[white_shirt|white]] [[t-shirt]]. He also wears [[blue_shorts|blue]]/[[purple shorts]] and [[purple footwear|purple]] [[shoes]] (recolored [[brown footwear|brown]] in the 1999 adaptation).",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "killua_zoldyck::default",
+      "variant_tag": "killua_zoldyck",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "HxH Killua; young boy white messy spiky hair blue eyes, long-sleeved blue/black shirt with turtleneck under white t-shirt, blue/purple shorts, purple shoes (brown in 1999 anime), white tank top in Chimera Ant arc. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "messy_hair",
+          "value": "messy hair",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "spiked_hair",
+          "value": "spiked hair",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "black shirt",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "blue_shirt",
+          "value": "blue shirt",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "t_shirt",
+          "value": "t shirt",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "tank_top",
+          "value": "tank top",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "long sleeves",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_shorts",
+          "value": "blue shorts",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "purple_shorts",
+          "value": "purple shorts",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "purple_footwear",
+          "value": "purple footwear",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "brown footwear",
+          "source_refs": [
+            "danbooru:wiki:killua_zoldyck"
+          ]
+        }
+      ]
+    }
+  ]
+}

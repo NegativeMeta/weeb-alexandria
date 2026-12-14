@@ -1,0 +1,384 @@
+{
+  "character_tag": "arch_bishop_(ragnarok_online)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:arch_bishop_(ragnarok_online)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "arch_bishop_(ragnarok_online)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/arch_bishop_(ragnarok_online).json",
+      "source_tier": 1,
+      "title": "arch_bishop_(ragnarok_online)",
+      "excerpt": "The Third Job of the [[Priest (ragnarok online)|]]/[[High Priest (ragnarok online)|]] tree in [[Ragnarok Online]]. Can use a [[holding mace|mace]], [[holding book|book]], or [[holding staff|staff]]. \r\n\r\n\r\nh4. Original Appearance\r\n* !post #7301320\r\n* !post #730",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:arch_bishop_(ragnarok_online)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "arch_bishop_(ragnarok_online)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=arch_bishop_(ragnarok_online)",
+      "source_tier": 1,
+      "title": "arch_bishop_(ragnarok_online)",
+      "excerpt": "The Third Job of the [[Priest (ragnarok online)|]]/[[High Priest (ragnarok online)|]] tree in [[Ragnarok Online]]. Can use a [[holding mace|mace]], [[holding book|book]], or [[holding staff|staff]]. \r\n\r\n\r\nh4. Original Appearance\r\n* !post #7301320\r\n* !post #730",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "arch_bishop_(ragnarok_online)::default",
+      "variant_tag": "arch_bishop_(ragnarok_online)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Yellow Bow",
+          "canonical_tag": "yellow_bow",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Blue Dress",
+          "canonical_tag": "blue_dress",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress Bow",
+          "canonical_tag": "dress_bow",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Frilled Dress",
+          "canonical_tag": "frilled_dress",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Two Tone Dress",
+          "canonical_tag": "two_tone_dress",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "White Dress",
+          "canonical_tag": "white_dress",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Footwear",
+          "canonical_tag": "black_footwear",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Two Tone Footwear",
+          "canonical_tag": "two_tone_footwear",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "White Footwear",
+          "canonical_tag": "white_footwear",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Black Gloves",
+          "canonical_tag": "black_gloves",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Fingerless Gloves",
+          "canonical_tag": "fingerless_gloves",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Capelet",
+          "canonical_tag": "capelet",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "White Capelet",
+          "canonical_tag": "white_capelet",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Blue Coat",
+          "canonical_tag": "blue_coat",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Cropped Jacket",
+          "canonical_tag": "cropped_jacket",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Open Coat",
+          "canonical_tag": "open_coat",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "White Jacket",
+          "canonical_tag": "white_jacket",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Fishnet Thighhighs",
+          "canonical_tag": "fishnet_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Frilled Thighhighs",
+          "canonical_tag": "frilled_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "White Thighhighs",
+          "canonical_tag": "white_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "White Pants",
+          "canonical_tag": "white_pants",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Black Choker",
+          "canonical_tag": "black_choker",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Choker",
+          "canonical_tag": "choker",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Cross Choker",
+          "canonical_tag": "cross_choker",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Cross Necklace",
+          "canonical_tag": "cross_necklace",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Necklace",
+          "canonical_tag": "necklace",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Frilled Sleeves",
+          "canonical_tag": "frilled_sleeves",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Juliet Sleeves",
+          "canonical_tag": "juliet_sleeves",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Long Sleeves",
+          "canonical_tag": "long_sleeves",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Black Shirt",
+          "canonical_tag": "black_shirt",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:arch_bishop_(ragnarok_online)",
+            "gelbooru:wiki:arch_bishop_(ragnarok_online)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "character_tag": "hyuuga_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hyuuga_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hyuuga_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hyuuga_(kancolle).json",
+      "source_tier": 1,
+      "title": "hyuuga_(kancolle)",
+      "excerpt": "Hyuuga has [[short_hair|short]] [[brown hair]] and [[brown eyes]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hyuuga_(kancolle)::default",
+      "variant_tag": "hyuuga_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Hyuuga battleship; short brown hair brown eyes, nontraditional miko outfit white kimono black undershirt brown hakama skirt. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "canonical_tag": "nontraditional_miko",
+          "value": "nontraditional miko",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "canonical_tag": "miko",
+          "value": "miko",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "undershirt",
+          "value": "undershirt",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:hyuuga_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

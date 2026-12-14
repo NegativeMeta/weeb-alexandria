@@ -1,0 +1,285 @@
+{
+  "character_tag": "azusa_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:azusa_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "azusa_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/azusa_(blue_archive).json",
+      "source_tier": 1,
+      "title": "Azusa (Blue Archive)",
+      "excerpt": "She has [[long hair|long]] [[white hair]] with [[crossed bangs]] that reach [[hair between eyes|between the eyes]], [[purple eyes|purple]] to [[pink eyes]], [[low wings|low]] [[white wings|white]] [[feathered wings|feathered]] [[angel wings]], and a [[yellow halo|yellow]] [[crescent halo|crescent]] [[halo]]. She wears a [[frilled dress|frilled]] [[black dress|black]] [[dress]] with [[dress flower|flower]] and [[petticoat]], [[hair flower]] and [[black ribbon|black]] [[hair ribbon|hair]] [[ribbon]], [[yellow neckerchief|yellow]] [[neckerchief]], [[loose socks|loose]] [[frilled socks|frilled]] [[black socks|black]] [[socks]] with [[ankle flower]], [[white shoes|white]] [[mary janes]], [[black sailor collar|black]] [[sailor collar]], and a [[open jacket|open]] [[white jacket|white]] [[jacket]] with [[puffy long sleeves]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:azusa_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "azusa_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=azusa_(blue_archive)",
+      "source_tier": 1,
+      "title": "Azusa (Blue Archive)",
+      "excerpt": "She has [[long hair|long]] [[white hair]] with [[crossed bangs]] that reach [[hair between eyes|between the eyes]], [[purple eyes|purple]] to [[pink eyes]], [[low wings|low]] [[white wings|white]] [[feathered wings|feathered]] [[angel wings]], and a [[yellow halo|yellow]] [[crescent halo|crescent]] [[halo]].\r\n\r\nShe wears a [[frilled dress|frilled]] [[black dress|black]] [[dress]] with [[dress flower|flower]] and [[petticoat]], [[hair flower]] and [[black ribbon|black]] [[hair ribbon|hair]] [[ribbon]], [[yellow ribbon|yellow]] [[neck ribbon|neck]] [[ribbon]], [[loose socks|loose]] [[frilled socks|frilled]] [[black socks|black]] [[socks]] with [[ankle flower]], [[white footwear|white]] [[shoes]], [[black sailor collar|black]] [[sailor collar]], and a [[open jacket|open]] [[white jacket|white]] [[jacket]] with [[puffy long sleeves]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "azusa_(blue_archive)::default",
+      "variant_tag": "azusa_(blue_archive)",
+      "display_name": "Default Make-Up Work Club appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default appearance described in both local wikis. Eye color is described as purple to pink; the selected purple candidate records that range. Swimsuit, Trinity uniform, and sportswear looks remain separate. The conflicting yellow neckwear descriptions are omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White hair",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Hair reaches between the eyes",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crossed_bangs",
+          "value": "Crossed bangs",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes shading toward pink",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "angel_wings",
+          "value": "Angel wings",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "feathered_wings",
+          "value": "Feathered wings",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "low_wings",
+          "value": "Low-set wings",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "white_wings",
+          "value": "White wings",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "halo",
+          "value": "Yellow crescent halo",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_dress",
+          "value": "Black dress",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "frilled_dress",
+          "value": "Frilled dress",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress_flower",
+          "value": "Flower detail on the dress",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_ribbon",
+          "value": "Black hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "Hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_flower",
+          "value": "Flower in the hair",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_socks",
+          "value": "Black socks",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "frilled_socks",
+          "value": "Frilled socks",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "loose_socks",
+          "value": "Loose socks",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_shoes",
+          "value": "White shoes",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "mary_janes",
+          "value": "Mary Jane shoes",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_sailor_collar",
+          "value": "Black sailor collar",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "sailor_collar",
+          "value": "Sailor collar",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_jacket",
+          "value": "Open jacket",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "white_jacket",
+          "value": "White jacket",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "puffy_long_sleeves",
+          "value": "Puffy long sleeves",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "ankle_flower",
+          "value": "Flower detail at the ankle",
+          "source_refs": [
+            "danbooru:wiki:azusa_(blue_archive)",
+            "gelbooru:wiki:azusa_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

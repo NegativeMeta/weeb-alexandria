@@ -1,0 +1,211 @@
+{
+  "character_tag": "suigintou",
+  "sources": [
+    {
+      "id": "danbooru:wiki:suigintou",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "suigintou",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/suigintou.json",
+      "source_tier": 1,
+      "title": "suigintou",
+      "excerpt": "[i]Mercury Lamp[/i]\r\n\r\nFirst of the [[Rozen Maiden]] dolls. An arrogant, sadistic, and ruthless doll devoted to winning the Alice Game who uses the [[feathers]] from her [[black wings|black]] [[feathered wings|wings]] in battle. Her master is [[Kakizaki Megu]].\r\n\r\nShe has [[red eyes]] and [[long hair|long]] [[grey hair]] with [[blunt bangs]]. Her [[gothic lolita|outfit]] consists of a [[frilled hairband|frilled]] [[black hairband|black]] [[lolita hairband]] adorned with a [[black rose]] and [[black ribbon|black]] [[hair ribbon]]s, a [[detached collar|detached]] [[black collar]] with a [[black ribbon|black]] [[neck ribbon]], a [[layered dress|layered]] [[cross-laced dress|cross-laced]] [[frilled dress|frilled]] [[black dress|black]] and [[white dress]] with [[cross print]]s and [[juliet sleeves]], and [[black footwear|black]] [[thigh boots]].",
+      "captured_at": "2026-09-15",
+      "source_sha256": "0a582b6866aecf366b453e7c9a54d3e59da4cdb33b2d27ad4c5e975e217794a2"
+    },
+    {
+      "id": "gelbooru:wiki:suigintou",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "suigintou",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=suigintou",
+      "source_tier": 1,
+      "title": "suigintou",
+      "excerpt": "First Rozen Maiden doll. She has white hair and is dressed in a black gothic dress. She is one of the major antagonists of the Rozen Maiden series.",
+      "captured_at": "2026-09-15",
+      "source_sha256": "3156cfd274be73c35cc1e94623e82eabbfd968341fc7a443fb84c8ec4f110ff4"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "suigintou::default",
+      "variant_tag": "suigintou",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "First Rozen Maiden doll from the Rozen Maiden series. Base appearance from Danbooru wiki (detailed) with Gelbooru wiki corroboration. Hair color conflict: Danbooru says grey hair, Gelbooru says white hair.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Red eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair",
+          "value": "Long hair",
+          "canonical_tag": "long_hair",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair",
+          "value": "Grey hair",
+          "canonical_tag": "grey_hair",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Blunt bangs",
+          "canonical_tag": "blunt_bangs",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Frilled hairband",
+          "canonical_tag": "frilled_hairband",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Black hairband",
+          "canonical_tag": "black_hairband",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Black ribbon",
+          "canonical_tag": "black_ribbon",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair ribbon",
+          "canonical_tag": "hair_ribbon",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Neck ribbon",
+          "canonical_tag": "neck_ribbon",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "neck",
+          "value": "Detached collar",
+          "canonical_tag": "detached_collar",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "neck",
+          "value": "Black collar",
+          "canonical_tag": "black_collar",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "dress",
+          "value": "Layered dress",
+          "canonical_tag": "layered_dress",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "dress",
+          "value": "Frilled dress",
+          "canonical_tag": "frilled_dress",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "dress",
+          "value": "Black dress",
+          "canonical_tag": "black_dress",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "dress",
+          "value": "White dress",
+          "canonical_tag": "white_dress",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": ["danbooru:wiki:suigintou", "gelbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "accessories",
+          "value": "Cross print",
+          "canonical_tag": "cross_print",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Juliet sleeves",
+          "canonical_tag": "juliet_sleeves",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "footwear",
+          "value": "Thigh boots",
+          "canonical_tag": "thigh_boots",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black footwear",
+          "canonical_tag": "black_footwear",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "wings",
+          "value": "Black wings",
+          "canonical_tag": "black_wings",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "wings",
+          "value": "Feathered wings",
+          "canonical_tag": "feathered_wings",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        },
+        {
+          "facet": "wings",
+          "value": "Wings",
+          "canonical_tag": "wings",
+          "source_refs": ["danbooru:wiki:suigintou"]
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_key": "suigintou::default:hair_color",
+      "facet": "hair",
+      "alternatives": ["grey_hair (danbooru:wiki:suigintou)", "white_hair (gelbooru:wiki:suigintou)"],
+      "status": "open",
+      "reason": "Danbooru wiki describes grey hair; Gelbooru wiki describes white hair.",
+      "source_refs": ["danbooru:wiki:suigintou", "gelbooru:wiki:suigintou"],
+      "resolution_note": "Prefer Danbooru grey_hair; Gelbooru white_hair may reflect different art style."
+    }
+  ]
+}

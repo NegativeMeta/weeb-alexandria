@@ -1,0 +1,87 @@
+{
+  "character_tag": "illustrious_(azur_lane)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:illustrious_(azur_lane)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "illustrious_(azur_lane)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/illustrious_(azur_lane).json",
+      "source_tier": 1,
+      "title": "Illustrious (Azur Lane)",
+      "excerpt": "She is portrayed as an elegant lady and as a big sister figure to [[Unicorn (azur lane)|]]. In her default outfit she wears a [[strapless dress|strapless]] [[white dress]] with black [[lace trim]], a [[white hat|white]] [[sun hat]], and [[white gloves|white]] [[elbow gloves]] and [[white thighhighs]]. She is perhaps best known for her particularly [[large breasts]] (which often end up [[huge breasts|huge]] in fanart) to the point of in-game nods/gags.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "illustrious_(azur_lane)::default",
+      "variant_tag": "illustrious_(azur_lane)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default outfit only; the named skins, Muse form, and Little Illustrious are separate appearances.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "strapless_dress",
+          "value": "Strapless dress",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White dress",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "sun_hat",
+          "value": "Sun hat",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "white_hat",
+          "value": "White hat",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "White gloves",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "Elbow-length gloves",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "White thigh-high stockings",
+          "source_refs": [
+            "danbooru:wiki:illustrious_(azur_lane)"
+          ]
+        }
+      ]
+    }
+  ]
+}

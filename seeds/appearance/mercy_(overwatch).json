@@ -1,0 +1,55 @@
+{
+  "character_tag": "mercy_(overwatch)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mercy_(overwatch)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mercy_(overwatch)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mercy_(overwatch).json",
+      "source_tier": 1,
+      "title": "mercy_(overwatch)",
+      "excerpt": "\"I'll be watching over you.\" Real Name: Angela Ziegler. Age: 37. Occupation: Field Medic, First Responder. Country: Zürich, Switzerland. A support-class character in Overwatch. Before joining Overwatch, Dr. Ziegler was the head of surgery at a prominent Swiss hospital, where her research led to a breakthrough in the field of applied nanobiology. Her signature \"weapon\" is the Caduceus Staff. h4. Alternate Skins * Devil Mercy / Imp Mercy * Dr. Ziegler (overwatch)| * Sigrun Mercy / Valkyrie Mercy h4. Limited Event Skins * 2019 Atlantic All-stars Mercy * Combat Medic Ziegler * Dragoon Mercy * Eidgenossin Mercy * Fortune Mercy * Pink Mercy * Sugar Plum Fairy Mercy * Winged Victory Mercy * Witch Mercy * Zhuque Mercy",
+      "captured_at": "2026-09-16",
+      "source_sha256": "26979141d25841c0a9db37321849f777b5a6ab1bbd1644a8343b1a0d9cf4d266"
+    },
+    {
+      "id": "gelbooru:wiki:mercy_(overwatch)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mercy_(overwatch)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mercy_(overwatch)",
+      "source_tier": 1,
+      "title": "mercy_(overwatch)",
+      "excerpt": "mercy Mercy マーシー 메르시 \"I'll be watching over you.\" Real Name: Angela Ziegler Age: 37 Occupation: Field Medic, First Responder Country: Zürich, Switzerland A support-class character in Overwatch. Before joining Overwatch, Dr. Ziegler was the head of surgery at a prominent Swiss hospital, where her research led to a breakthrough in the field of applied nanobiology. Her signature \"weapon\" is the Caduceus Staff. VA: Voiced by: Lucie Pohl (English), Oohara_Sayaka (Japanese), Circe Luna (Latin American Spanish), Adelaida López (European Spanish), Sybille Tureau (French) Devil_Mercy Imp_Mercy Sigrun_Mercy Pink_Mercy Combat_Medic_Ziegler",
+      "captured_at": "2026-09-16",
+      "source_sha256": "f45f07f2834ec3a5e4d9e5ec4d050fbd2ddda7cd9b90e8dbf40bf5ea708f4ac8"
+    },
+    {
+      "id": "e621:wiki:mercy_(overwatch)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "mercy_(overwatch)",
+      "source_url": "https://e621.net/wiki_pages/mercy_(overwatch).json",
+      "source_tier": 1,
+      "title": "mercy_(overwatch)",
+      "excerpt": "Angela Ziegler. Age: 37. Occupation: Doctor, Field Medic, First Responder. Base of Operations: Zürich, Switzerland. Affiliation: Overwatch (Formerly). Playable character from the first person action shooter Overwatch created by Blizzard Entertainment. Mercy is a support focused hero with abilities that focus on healing and maneuverability. To aid her in her role she donned the Valkyrie swift-response armor, giving her incredible mobility and a passive regenerative aura for herself when in combat.",
+      "captured_at": "2026-09-16",
+      "source_sha256": "ff9e2e2ab1b4866fc376372c15fe522d57dc7614c395274780e9d5d31edda145"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mercy_(overwatch)::default",
+      "variant_tag": "mercy_(overwatch)",
+      "display_name": "Mercy (Overwatch) — base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "reviewed",
+      "confidence": "low",
+      "provenance": "danbooru_gelbooru_e621_wiki_reviewed_deferred",
+      "notes": "Wiki describes identity, backstory, abilities, and lists alternate/event skins exhaustively, but provides no textual description of base visual traits (hair color/length, eye color, base medical attire). The only candidate produced by the builder is 'armor' from e621 wiki, which describes the Valkyrie swift-response armor — a combat skin, not the base field medic appearance. The wiki's mention of 'Valkyrie armor' in e621 and 'Sigrun Mercy / Valkyrie Mercy' in Danbooru confirms armor is a variant skin, not the base profile. Deferred: requires explicit visual description of base medical attire or separate review of default-skin source material before publishing any profile.",
+      "features": []
+    }
+  ]
+}

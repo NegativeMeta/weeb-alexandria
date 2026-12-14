@@ -1,0 +1,133 @@
+{
+  "character_tag": "hinoshita_kaho",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hinoshita_kaho",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hinoshita_kaho",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hinoshita_kaho.json",
+      "source_tier": 1,
+      "title": "hinoshita_kaho",
+      "excerpt": "A [[virtual youtuber|virtual school idol]] and member of [[Love Live! Hasu no Sora Jogakuin School Idol Club]]'s [[Cerise Bouquet]] from the [[hasu no sanrenka|103rd graduating class]]. \r\n\r\nAn extremely energetic girl, she enrolled into the academy in order to \"bloom\". \r\n\r\nIn her third year, she acts as co-president of the School Idol Club along with [[Murano Sayaka]], succeeding [[Otomune Kozue]]. They are succeeded by [[Momose Ginko]].\r\n\r\nShe has [[aqua eyes]] (sometimes depicted [[green eyes|green]]) and [[medium hair|medium]] [[orange hair]]. Her hair is usually styled with [[crossed bangs]], side ahoge-like [[two side up]], and [[rabbit hair ornament|rabbit hair ornaments]] on either side of her face.\r\n\r\nShe has graduated from Hasu no Sora along with fellow 103rd year members Murano Sayaka and [[Osawa Rurino]] in March 2026, thus ending her school idol activities at Hasu no Sora. \r\n\r\nVoiced by [[Nirei Nozomi]].\r\n\r\nh4. Appearance\r\nh5. Costumes with 3D models\r\n* !post #6057278: [[Hasu no Sora school uniform]]\r\n* !post #8481631: [[hinoshita kaho (Summer training wear)|Summer training wear]]\r\n* !post #7492216: [[hinoshita kaho (Summer loungewear)|Summer loungewear]]\r\n* !post #8464",
+      "captured_at": "2026-09-15",
+      "source_sha256": "23e08c42080bceeb6f0aa8da360e0704780250908b7ba9f41f82a378f1380f68"
+    },
+    {
+      "id": "gelbooru:wiki:hinoshita_kaho",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hinoshita_kaho",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hinoshita_kaho",
+      "source_tier": 1,
+      "title": "hinoshita_kaho",
+      "excerpt": "A character from [[Link! Like! Love Live!]] who joined the Hasu no Sora Jogakuin School Idol Club in the 103rd term. An extremely energetic girl, she enrolled into the academy in order to \"bloom\".\r\n\r\nShe has [[aqua eyes]] (sometimes depicted [[green eyes|green]]) and [[medium hair|medium]] [[orange hair]]. Her hair is usually styled with [[crossed bangs]], side ahoge-like [[two side up]], and [[rabbit hair ornament|rabbit hair ornaments]] on either side of her face.\r\n\r\nShe is a member of [[Cerise Bouquet]].\r\n\r\nVoiced by [[Nirei Nozomi]].",
+      "captured_at": "2026-09-15",
+      "source_sha256": "d59cad1e671ceb63f3b3c306662cb3f8046278336edb9a2a9258e23b7a56b35c"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hinoshita_kaho::default",
+      "variant_tag": "hinoshita_kaho",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Hinoshita Kaho from Link! Like! Love Live! (Hasu no Sora). Base appearance with school uniform as default outfit. Both Danbooru and Gelbooru wiki agree on core appearance. Eye color conflict: primarily aqua eyes, sometimes depicted green.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Aqua eyes",
+          "canonical_tag": "aqua_eyes",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Green eyes (alternate depiction)",
+          "canonical_tag": "green_eyes",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Medium hair",
+          "canonical_tag": "medium_hair",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Orange hair",
+          "canonical_tag": "orange_hair",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Crossed bangs",
+          "canonical_tag": "crossed_bangs",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Two side up",
+          "canonical_tag": "two_side_up",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Rabbit hair ornament",
+          "canonical_tag": "rabbit_hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:hinoshita_kaho",
+            "gelbooru:wiki:hinoshita_kaho"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_key": "hinoshita_kaho::default:eye_color",
+      "facet": "eyes",
+      "alternatives": [
+        "aqua_eyes (primary)",
+        "green_eyes (alternate depiction)"
+      ],
+      "status": "open",
+      "reason": "Both Danbooru and Gelbooru note that Kaho has aqua eyes but is sometimes depicted with green eyes. Both eye colors documented in both sources.",
+      "source_refs": [
+        "danbooru:wiki:hinoshita_kaho",
+        "gelbooru:wiki:hinoshita_kaho"
+      ],
+      "resolution_note": "Both aqua_eyes (primary) and green_eyes (alternate depiction) are valid visual attributes per sources."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "character_tag": "burnice_white",
+  "sources": [
+    {
+      "id": "danbooru:wiki:burnice_white",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "burnice_white",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/burnice_white.json",
+      "source_tier": 1,
+      "title": "burnice_white",
+      "excerpt": "A playable character in [[Zenless Zone Zero]]. A member of the Sons of Calydon, voiced by [[Takahashi Karin]] in Japanese.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:burnice_white",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "burnice_white",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=burnice_white",
+      "source_tier": 1,
+      "title": "burnice_white",
+      "excerpt": "A playable character in [[Zenless Zone Zero]]. A member of the Sons of Calydon.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "burnice_white::default",
+      "variant_tag": "burnice_white",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Belt",
+          "canonical_tag": "belt",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Black Belt",
+          "canonical_tag": "black_belt",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Flame Print",
+          "canonical_tag": "flame_print",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Red Belt",
+          "canonical_tag": "red_belt",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Thigh Belt",
+          "canonical_tag": "thigh_belt",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Glasses",
+          "canonical_tag": "glasses",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Boots",
+          "canonical_tag": "black_boots",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Thigh Boots",
+          "canonical_tag": "thigh_boots",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Black Gloves",
+          "canonical_tag": "black_gloves",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Fingerless Gloves",
+          "canonical_tag": "fingerless_gloves",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Jacket",
+          "canonical_tag": "black_jacket",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Cropped Jacket",
+          "canonical_tag": "cropped_jacket",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Leather Jacket",
+          "canonical_tag": "leather_jacket",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Black Skirt",
+          "canonical_tag": "black_skirt",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Black Tube Top",
+          "canonical_tag": "black_tube_top",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Crop Top",
+          "canonical_tag": "crop_top",
+          "source_refs": [
+            "danbooru:wiki:burnice_white",
+            "gelbooru:wiki:burnice_white"
+          ]
+        }
+      ]
+    }
+  ]
+}

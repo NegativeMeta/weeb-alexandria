@@ -1,0 +1,47 @@
+{
+  "character_tag": "saotome_ranma_(female)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:saotome_ranma_(female)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "saotome_ranma_(female)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/saotome_ranma_(female).json",
+      "source_tier": 1,
+      "title": "saotome_ranma_(female)",
+      "excerpt": "has [[red hair]] as opposed to [[black hair]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "saotome_ranma_(female)::default",
+      "variant_tag": "saotome_ranma_(female)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Ranma 1/2 cursed female form; red hair distinguishing from male black hair; martial arts outfit variants excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:saotome_ranma_(female)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:saotome_ranma_(female)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "character_tag": "dimitri_alexandre_blaiddyd",
+  "sources": [
+    {
+      "id": "e621:wiki:dimitri_alexandre_blaiddyd",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "dimitri_alexandre_blaiddyd",
+      "source_url": "https://e621.net/wiki_pages/dimitri_alexandre_blaiddyd",
+      "source_tier": 1,
+      "title": "Dimitri Alexandre Blaiddyd",
+      "excerpt": "Dimitri Alexandre Blaiddyd is a playable character in [i][[Fire Emblem Three Houses]][/i], as a member of the Blue Lions house. He is the hero in Azure Moon, a major antagonist in Crimson Flower, and a minor character in other routes. He is a [[human]] [[spear]] fighter with [[light skin]] and [[blonde hair]]. In all routes except Crimson Flower, Dimitri loses an eye and wears an [[eyepatch]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "dimitri_alexandre_blaiddyd::default",
+      "variant_tag": "dimitri_alexandre_blaiddyd",
+      "display_name": "Dimitri Alexandre Blaiddyd's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The e621 bio confirms blonde hair and describes his route-dependent post-timeskip eyepatch: he loses an eye in all routes except Crimson Flower. Candidate hat and flower rows are substring matches from unrelated words and are excluded; detailed pre- and post-timeskip designs remain future appearance profiles.",
+      "features": [
+        {
+          "facet": "face",
+          "canonical_tag": "eyepatch",
+          "value": "Post-timeskip eyepatch except in the Crimson Flower route",
+          "source_refs": [
+            "e621:wiki:dimitri_alexandre_blaiddyd"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "e621:wiki:dimitri_alexandre_blaiddyd"
+          ]
+        }
+      ]
+    }
+  ]
+}

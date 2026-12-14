@@ -1,0 +1,53 @@
+{
+  "character_tag": "kise_yayoi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kise_yayoi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kise_yayoi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kise_yayoi.json",
+      "source_tier": 1,
+      "title": "Kise Yayoi",
+      "excerpt": "The blonde-haired girl in [[Smile Precure!]] who is a bit of a crybaby but is an overachiever and loves drawing manga.",
+      "captured_at": "2026-11-06",
+      "source_sha256": "e32e670d40c0d90af923f5c59ab40a5a5e50ec3435c392681c902839174f0ee8"
+    },
+    {
+      "id": "gelbooru:wiki:kise_yayoi",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kise_yayoi",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kise_yayoi",
+      "source_tier": 1,
+      "title": "Kise Yayoi",
+      "excerpt": "The blonde-haired girl in [[Smile Precure!]] who is a bit of a crybaby but is an overachiever and loves drawing manga.",
+      "captured_at": "2026-11-06",
+      "source_sha256": "e32e670d40c0d90af923f5c59ab40a5a5e50ec3435c392681c902839174f0ee8"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kise_yayoi::default",
+      "variant_tag": "kise_yayoi",
+      "display_name": "Kise Yayoi default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Smile Precure! character (Kise Yayoi / Cure Peace). Blonde-haired girl.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:kise_yayoi",
+            "gelbooru:wiki:kise_yayoi"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "character_tag": "nicole_demara",
+  "character_display_name": "Nicole Demara",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nicole_demara",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nicole_demara",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nicole_demara.json",
+      "source_tier": 1,
+      "title": "nicole_demara",
+      "excerpt": "She has [[long hair|long]] [[pink hair]] with [[black ribbon|black]] [[hair ribbon|ribbons]], [[green eyes]], and wears [[earrings]]. She wears a [[cropped jacket|cropped]] [[black jacket]] with [[shoulder cutout|shoulder cutout]], a [[crop top|cropped]] [[white tube top]] with an illegible [[clothes writing|writing]] on it (that reveals a [[mole on breast|mole on her breast]]) [[black shorts|black]] [[fur-trimmed shorts|fur-trimed]] [[micro shorts]], black [[asymmetrical legwear]], [[multiple thigh straps]], and [[black boots]].",
+      "captured_at": "2026-09-16",
+      "source_sha256": "df77ac8ffa11ad7c71b88ac27d048a5af71e6b71222e21f382f217e64f4691fa"
+    },
+    {
+      "id": "gelbooru:wiki:nicole_demara",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nicole_demara",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nicole_demara",
+      "source_tier": 1,
+      "title": "nicole_demara",
+      "excerpt": "Playable character in [[Zenless Zone Zero]] belonging to the Cunning Hares faction.",
+      "captured_at": "2026-09-16",
+      "source_sha256": "b3c948c92e49244dc08d3174f1c9cb707f9b108ce23242aa7e9a55e215eaf913"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nicole_demara::default",
+      "variant_tag": "nicole_demara",
+      "display_name": "Main outfit base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Zenless Zone Zero playable (Cunning Hares). Base/main outfit per Danbooru wiki; McDonalds promotional outfit (red shirt, red hat, white miniskirt) and Cunning Cutie variant held out of base profile as separate outfit scope. Mole face candidate excluded: source places the mole on the breast, not the face. Briefcase excluded: weapon/prop, not wearable. Illegible clothes writing excluded: not a stable visual feature. micro_shorts, multiple_thigh_straps, fur_trimmed_shorts not published: not resolvable to a canonical_tag in the appearance_feature_catalog.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink hair",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_ribbon",
+          "value": "Black hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "earrings",
+          "value": "Earrings",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cropped_jacket",
+          "value": "Cropped jacket",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black jacket",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "Crop top",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "Black shorts",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "asymmetrical_legwear",
+          "value": "Asymmetrical legwear",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_boots",
+          "value": "Black boots",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "mole_on_breast",
+          "value": "Mole on breast",
+          "source_refs": [
+            "danbooru:wiki:nicole_demara"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "key": "nicole_demara_hair_ribbon_vs_black_ribbon",
+      "facet": "hair_accessory",
+      "alternatives": [
+        "black_ribbon",
+        "hair_ribbon"
+      ],
+      "status": "resolved",
+      "reason": "Danbooru wiki specifies black ribbons; hair_ribbon catalog default value is 'red or pink hair ribbon', which conflicts with the source. black_ribbon used as primary; hair_ribbon deferred.",
+      "source_refs": [
+        "danbooru:wiki:nicole_demara"
+      ],
+      "resolution_note": "Published black_ribbon; hair_ribbon not published."
+    }
+  ],
+  "notes": ""
+}

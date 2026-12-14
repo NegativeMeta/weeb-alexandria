@@ -1,0 +1,71 @@
+{
+  "character_tag": "hanako_(swimsuit)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hanako_(swimsuit)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hanako_(swimsuit)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hanako_(swimsuit)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "Hanako (Swimsuit) (Blue Archive)",
+      "excerpt": "In this costume, Hanako's [[ahoge]] is [[huge ahoge|much larger]] compared to her standard costume. She wears simple set of [[pink bikini]] with blue outlines and strings, and an [[oversized shirt|oversized]] [[white shirt]] on top of it (likely belongs to [[Sensei (Blue Archive)|Sensei]]), and a pair of [[black sandals]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hanako_(swimsuit)_(blue_archive)::default",
+      "variant_tag": "hanako_(swimsuit)_(blue_archive)",
+      "display_name": "Swimsuit costume",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "This character tag is Hanako's named swimsuit costume. The source supports a larger ahoge, pink bikini, oversized white shirt, and black sandals. The uncertain bikini-bottom detail and substring-derived ring candidate are omitted.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "huge_ahoge",
+          "value": "Much larger ahoge than in her standard costume",
+          "source_refs": [
+            "danbooru:wiki:hanako_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "pink_bikini",
+          "value": "Pink bikini with blue outlines and strings",
+          "source_refs": [
+            "danbooru:wiki:hanako_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "oversized_shirt",
+          "value": "Oversized shirt worn over the bikini",
+          "source_refs": [
+            "danbooru:wiki:hanako_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:hanako_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_sandals",
+          "value": "Black sandals",
+          "source_refs": [
+            "danbooru:wiki:hanako_(swimsuit)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

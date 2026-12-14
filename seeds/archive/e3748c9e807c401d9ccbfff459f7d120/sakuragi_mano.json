@@ -1,0 +1,151 @@
+{
+  "character_tag": "sakuragi_mano",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sakuragi_mano",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sakuragi_mano",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sakuragi_mano.json",
+      "source_tier": 1,
+      "title": "sakuragi_mano",
+      "excerpt": "Appearance: [[brown hair]], [[brown eyes]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sakuragi_mano::default",
+      "variant_tag": "sakuragi_mano",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Shiny Colors Sakuragi Mano; brown hair and eyes, school uniform with blue bow plaid bowtie black shirt plaid pleated miniskirt.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "school uniform",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "plaid_bowtie",
+          "value": "plaid bowtie",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "bowtie",
+          "value": "bowtie",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "blue_bow",
+          "value": "blue bow",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "black shirt",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "plaid_skirt",
+          "value": "plaid skirt",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:sakuragi_mano"
+          ]
+        }
+      ]
+    }
+  ]
+}

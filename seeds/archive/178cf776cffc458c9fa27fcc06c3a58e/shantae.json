@@ -1,0 +1,133 @@
+{
+  "character_tag": "shantae",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shantae",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shantae",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shantae.json",
+      "source_tier": 1,
+      "title": "Shantae",
+      "excerpt": "Her attire consists of a [[red bandeau]] (often mistaken for a [[red bra]]) with [[o-ring top| o-ring]] with a matching pair of [[harem pants]] and [[red shoes|red]] [[pointy shoes]]. Gold [[jewelry]] has a significant role in her design with a [[hair ornament]] that gives her a [[high ponytail]], a pair of [[bracer]]s, [[hoop earrings]], and a [[circlet]]. She also wears a [[purple choker]] to match her [[very long hair|very long]] [[purple hair]].\r\n\r\n",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "e621:wiki:shantae",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "shantae",
+      "source_url": "https://e621.net/wiki_pages/shantae.json",
+      "source_tier": 1,
+      "title": "Shantae",
+      "excerpt": "[section,expanded= Appearance Tags]\r\n[i]Tags inherent to the character's canonical appearance:[/i]\r\n* [[humanoid]]\r\n** [[humanoid_pointy_ears]]\r\n* [[ponytail]]\r\n* [[purple_hair]]\r\n* [[blue_eyes]]\r\n* [[brown_skin]]\r\n[/section]",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shantae::default",
+      "variant_tag": "shantae",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_e621_wiki_reviewed",
+      "notes": "Default Half-Genie Hero design only. Transformations, game-specific costume variants, and alternate forms are excluded.",
+      "features": [
+        {
+          "facet": "ears",
+          "canonical_tag": "pointy_ears",
+          "value": "Pointed humanoid ears",
+          "source_refs": [
+            "e621:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "e621:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple hair",
+          "source_refs": [
+            "danbooru:wiki:shantae",
+            "e621:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very long hair",
+          "source_refs": [
+            "danbooru:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ornament",
+          "value": "Gold hair ornament",
+          "source_refs": [
+            "danbooru:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "high_ponytail",
+          "value": "High ponytail formed by the hair ornament",
+          "source_refs": [
+            "danbooru:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "hoop_earrings",
+          "value": "Hoop earrings",
+          "source_refs": [
+            "danbooru:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "harem_pants",
+          "value": "Matching harem pants",
+          "source_refs": [
+            "danbooru:wiki:shantae",
+            "e621:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "purple_choker",
+          "value": "Purple choker",
+          "source_refs": [
+            "danbooru:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "bracer",
+          "value": "Gold bracers",
+          "source_refs": [
+            "danbooru:wiki:shantae",
+            "e621:wiki:shantae"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "red_shoes",
+          "value": "Pointed red shoes",
+          "source_refs": [
+            "danbooru:wiki:shantae"
+          ]
+        }
+      ]
+    }
+  ]
+}

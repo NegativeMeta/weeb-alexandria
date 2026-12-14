@@ -1,0 +1,59 @@
+{
+  "character_tag": "midna",
+  "sources": [
+    {
+      "id": "danbooru:wiki:midna",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "midna",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/midna.json",
+      "source_tier": 1,
+      "title": "Midna",
+      "excerpt": "She has [[prehensile hair]] that she can form into large arms.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:midna",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "midna",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=midna",
+      "source_tier": 1,
+      "title": "Midna",
+      "excerpt": "She wears a helmet on her head and has prehensile hair that she uses to grab things.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "midna::default",
+      "variant_tag": "midna",
+      "display_name": "Imp form (default)",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Imp form from Twilight Princess only; Midna's true form is represented separately and is not merged into this starter profile.",
+      "features": [
+        {
+          "facet": "headwear",
+          "canonical_tag": "helmet",
+          "value": "Helmet",
+          "source_refs": [
+            "gelbooru:wiki:midna"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "prehensile_hair",
+          "value": "Prehensile hair used as grasping arms",
+          "source_refs": [
+            "danbooru:wiki:midna",
+            "gelbooru:wiki:midna"
+          ]
+        }
+      ]
+    }
+  ]
+}

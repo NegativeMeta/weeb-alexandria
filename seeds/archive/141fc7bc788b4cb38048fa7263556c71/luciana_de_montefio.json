@@ -1,0 +1,191 @@
+{
+  "character_tag": "luciana_de_montefio",
+  "sources": [
+    {
+      "id": "danbooru:wiki:luciana_de_montefio",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "luciana_de_montefio",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/luciana_de_montefio.json",
+      "source_tier": 1,
+      "title": "luciana_de_montefio",
+      "excerpt": "Lucy is a [[petite]], [[blonde hair|blonde haired]] girl with a [[side ponytail]]. She wears a [[black jacket|black]] [[leather jacket]], a [[crop top]], [[black shorts|black]] [[micro shorts]] with a [[studded belt]], [[black boots|black]] [[high heel boots|high heel]] [[knee boots]], [[black gloves|black]] [[half gloves]], and a [[pickelhaube]] helmet.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "luciana_de_montefio::default",
+      "variant_tag": "luciana_de_montefio",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "ZZZ Lucy; petite blonde side ponytail, black leather jacket, crop top, black micro shorts studded belt, black high-heel knee boots, black half gloves, pickelhaube helmet. Baseball bat prop excluded.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "petite",
+          "value": "petite",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "blonde hair",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_ponytail",
+          "value": "side ponytail",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "black jacket",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "leather_jacket",
+          "value": "leather jacket",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "crop top",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "black shorts",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "micro_shorts",
+          "value": "micro shorts",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "studded_belt",
+          "value": "studded belt",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "belt",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_boots",
+          "value": "black boots",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "high heel boots",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "knee_boots",
+          "value": "knee boots",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "black gloves",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "half_gloves",
+          "value": "half gloves",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "helmet",
+          "value": "helmet",
+          "source_refs": [
+            "danbooru:wiki:luciana_de_montefio"
+          ]
+        }
+      ]
+    }
+  ]
+}

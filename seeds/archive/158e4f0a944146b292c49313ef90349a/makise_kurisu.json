@@ -1,0 +1,114 @@
+{
+  "character_tag": "makise_kurisu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:makise_kurisu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "makise_kurisu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/makise_kurisu.json",
+      "source_tier": 1,
+      "title": "makise_kurisu",
+      "excerpt": "The main heroine in [[Steins;Gate]].\r\n\r\nShe has [[long_hair|long]] [[red_hair|red]] or [[brown hair]] and [[grey eyes|grayish]] [[blue eyes]]. She wears a khaki [[jacket]] and a  [[white shirt|white]] [[dress shirt]] with a long [[red necktie]]. Her shirt is tucked into a pair of [[black shorts]] and held up by a white [[belt]]. She also wears [[black pantyhose]] and [[black footwear|black]] [[boots]].\r\n \r\n[[Okabe Rintarou]] often calls her Assistant (助手) or Christina (クリスティーナ).\r\n\r\nh4. Appearance\r\n\r\n* !post #518329\r\n* !post #9441779: [[Makise Kurisu (Amadeus)|Amadeus]]\r\n\r\nh4. External links\r\n\r\n* \"Steins;Gate Wiki: Kurisu Makise\":https://steins-gate.fandom.com/wiki/Kurisu_Makise",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:makise_kurisu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "makise_kurisu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=makise_kurisu",
+      "source_tier": 1,
+      "title": "makise_kurisu",
+      "excerpt": "The main heroine in [[Steins;Gate]].\r\n\r\nShe has [[long_hair|long]] [[red_hair|red]] or [[brown hair]] and [[grey eyes|grayish]] [[blue eyes]]. She wears a khaki [[jacket]] and a  [[white shirt|white]] [[dress shirt]] with a long [[red necktie]]. Her shirt is tucked into a pair of [[black shorts]] and held up by a white [[belt]]. She also wears [[black pantyhose]] and [[black footwear|black]] [[boots]].\r\n \r\n[[Okabe Rintarou]] often calls her Assistant (助手) or Cristina (クリスティーナ).",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "makise_kurisu::default",
+      "variant_tag": "makise_kurisu",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local wiki gives alternative red or brown hair and grayish-blue eyes, so those color traits are omitted. This default profile records the unambiguous hairstyle and outfit; the Amadeus appearance is a separate variant.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "Khaki jacket",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White dress shirt",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "Long red necktie",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "Black shorts",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "White belt",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_pantyhose",
+          "value": "Black pantyhose",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Black boots",
+          "source_refs": [
+            "danbooru:wiki:makise_kurisu",
+            "gelbooru:wiki:makise_kurisu"
+          ]
+        }
+      ]
+    }
+  ]
+}

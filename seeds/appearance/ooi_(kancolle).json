@@ -1,0 +1,57 @@
+{
+  "character_tag": "ooi_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ooi_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ooi_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ooi_(kancolle).json",
+      "source_tier": 1,
+      "title": "Ooi",
+      "excerpt": "She has [[long_hair|long]] [[brown hair]], and [[brown eyes]]. Her base outfit, shared with her sister [[Kitakami (Kancolle)|]], is composed of a [[green shirt]] with a [[green sailor collar]], [[black neckerchief]], [[green skirt|green]] [[pleated skirt]], [[black socks]] with white stripes, and [[brown footwear|brown]] [[loafers]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "bd51f6c91e5fbbf695eb977609252f561e30ad1dad8b0ee76fd31decad285b8b"
+    },
+    {
+      "id": "gelbooru:wiki:ooi_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ooi_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ooi_(kancolle)",
+      "source_tier": 1,
+      "title": "Ooi",
+      "excerpt": "She has [[brown eyes]] and [[long_hair|long]] [[brown hair]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "1e70bb5ce59cb52176d0f3e35ed4bc8fdd7397667785f36cbb02d8b0b05b2617"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ooi_(kancolle)::default",
+      "variant_tag": "ooi_(kancolle)",
+      "display_name": "Ooi default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection light cruiser. Base outfit shared with Kitakami.",
+      "features": [
+        {"facet": "hair", "canonical_tag": "long_hair", "value": "Long hair", "source_refs": ["danbooru:wiki:ooi_(kancolle)", "gelbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "hair", "canonical_tag": "brown_hair", "value": "Brown hair", "source_refs": ["danbooru:wiki:ooi_(kancolle)", "gelbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "hair", "canonical_tag": "hair", "value": "Hair", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "eyes", "canonical_tag": "brown_eyes", "value": "Brown eyes", "source_refs": ["danbooru:wiki:ooi_(kancolle)", "gelbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "upper_body", "canonical_tag": "green_shirt", "value": "Green shirt", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "neck", "canonical_tag": "green_sailor_collar", "value": "Green sailor collar", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "neck", "canonical_tag": "collar", "value": "Collar", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "lower_body", "canonical_tag": "green_skirt", "value": "Green skirt", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "lower_body", "canonical_tag": "pleated_skirt", "value": "Pleated skirt", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "lower_body", "canonical_tag": "skirt", "value": "Skirt", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "legwear", "canonical_tag": "black_socks", "value": "Black socks", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "legwear", "canonical_tag": "socks", "value": "Socks", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]},
+        {"facet": "footwear", "canonical_tag": "brown_footwear", "value": "Brown footwear", "source_refs": ["danbooru:wiki:ooi_(kancolle)"]}
+      ]
+    }
+  ]
+}

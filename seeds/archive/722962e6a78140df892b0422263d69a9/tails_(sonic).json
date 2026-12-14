@@ -1,0 +1,39 @@
+{
+  "character_tag": "tails_(sonic)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tails_(sonic)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tails_(sonic)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tails_(sonic).json",
+      "source_tier": 1,
+      "title": "tails_(sonic)",
+      "excerpt": "He has [[multiple tails|two tails]] that he uses for flying like a helicopter",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tails_(sonic)::default",
+      "variant_tag": "tails_(sonic)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Sonic Tails (Miles Prower); orange fox sidekick with two tails used as helicopter. Gloves/shoes/hair color have no candidates; detective/hat/ring noise excluded.",
+      "features": [
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:tails_(sonic)"
+          ]
+        }
+      ]
+    }
+  ]
+}

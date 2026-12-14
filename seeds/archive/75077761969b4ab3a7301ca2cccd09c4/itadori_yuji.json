@@ -1,0 +1,87 @@
+{
+  "character_tag": "itadori_yuji",
+  "sources": [
+    {
+      "id": "danbooru:wiki:itadori_yuji",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "itadori_yuji",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/itadori_yuji.json",
+      "source_tier": 1,
+      "title": "itadori_yuji",
+      "excerpt": "[[Itadori Yuji]] is the protagonist of [[Jujutsu Kaisen]]. [[Itadori Yuji|Yuuji]] grew up in Sendai but soon moved to Tokyo to enroll in the Tokyo Jujutsu High School. There, he is a first-year student at the school where he goes on missions with his classmate",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:itadori_yuji",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "itadori_yuji",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=itadori_yuji",
+      "source_tier": 1,
+      "title": "itadori_yuji",
+      "excerpt": "[[Itadori Yuji]] is the protagonist of [[Jujutsu Kaisen]]. [[Itadori Yuji|Yuuji]] grew up in Sendai but soon moved to Tokyo to enroll in the Tokyo Jujutsu High School. There, he is a first-year student at the school where he goes on missions with his classmate",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "itadori_yuji::default",
+      "variant_tag": "itadori_yuji",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:itadori_yuji",
+            "gelbooru:wiki:itadori_yuji"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Extra Mouth",
+          "canonical_tag": "extra_mouth",
+          "source_refs": [
+            "danbooru:wiki:itadori_yuji",
+            "gelbooru:wiki:itadori_yuji"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:itadori_yuji",
+            "gelbooru:wiki:itadori_yuji"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:itadori_yuji",
+            "gelbooru:wiki:itadori_yuji"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:itadori_yuji",
+            "gelbooru:wiki:itadori_yuji"
+          ]
+        }
+      ]
+    }
+  ]
+}

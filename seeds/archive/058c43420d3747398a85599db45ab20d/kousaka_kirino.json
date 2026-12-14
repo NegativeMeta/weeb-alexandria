@@ -1,0 +1,39 @@
+{
+  "character_tag": "kousaka_kirino",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:kousaka_kirino",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kousaka_kirino",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kousaka_kirino",
+      "source_tier": 1,
+      "title": "Kousaka Kirino",
+      "excerpt": "The light brown haired female lead of Ore no Imouto. She is Kousaka Kyousuke's younger sister and has a noticeable fang.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kousaka_kirino::default",
+      "variant_tag": "kousaka_kirino",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "gelbooru_wiki_reviewed",
+      "notes": "The local Gelbooru wiki describes light brown hair and a noticeable fang, but only fang has an accepted visual candidate in this snapshot.",
+      "features": [
+        {
+          "facet": "face",
+          "canonical_tag": "fang",
+          "value": "Noticeable fang",
+          "source_refs": [
+            "gelbooru:wiki:kousaka_kirino"
+          ]
+        }
+      ]
+    }
+  ]
+}

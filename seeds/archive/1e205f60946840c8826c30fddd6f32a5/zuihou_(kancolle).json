@@ -1,0 +1,150 @@
+{
+  "character_tag": "zuihou_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:zuihou_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "zuihou_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/zuihou_(kancolle).json",
+      "source_tier": 1,
+      "title": "Zuihou (Kancolle)",
+      "excerpt": "She has [[long_hair|long]], [[grey_hair|grey]] or [[brown_hair|brown hair]] with a [[high_ponytail|high ponytail]]. Her default outfit at base form is a [[nontraditional miko]] set of a [[white kimono]] top with sleeves visibly attached over a red one, lattice trimming on the sleeve ends, [[red shorts]], [[muneate]], red and white-striped [[hachimaki]], and uses a [[bow_(weapon)|bow]] and arrow set.",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:zuihou_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "zuihou_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=zuihou_(kancolle)",
+      "source_tier": 1,
+      "title": "Zuihou (Kancolle)",
+      "excerpt": "She has [[long_hair|long]], [[grey_hair|grey]] or [[brown_hair|brown hair]] with a [[high_ponytail|high ponytail]]. Her default outfit at base form is a [[nontraditional miko]] set of a [[white kimono]] top with sleeves visibly attached over a red one, lattice trimming on the sleeve ends, [[red shorts]], [[muneate]], red and white-striped [[hachimaki]], and uses a [[bow_(weapon)|bow]] and arrow set.",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "zuihou_(kancolle)::default",
+      "variant_tag": "zuihou_(kancolle)",
+      "display_name": "Default base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base form only; Kai, Kai Ni, New Year, Lawson, Halloween, Valentine, and collaboration costumes excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey hair",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "high_ponytail",
+          "value": "High ponytail",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "kimono",
+          "value": "Kimono top",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_kimono",
+          "value": "White kimono top",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "canonical_tag": "miko",
+          "value": "Miko outfit",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "canonical_tag": "nontraditional_miko",
+          "value": "Nontraditional miko outfit",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "red_shorts",
+          "value": "Red shorts",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "Shorts",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "bow_(weapon)",
+          "value": "Bow and arrow set",
+          "source_refs": [
+            "danbooru:wiki:zuihou_(kancolle)",
+            "gelbooru:wiki:zuihou_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

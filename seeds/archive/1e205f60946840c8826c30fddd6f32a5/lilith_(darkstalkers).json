@@ -1,0 +1,103 @@
+{
+  "character_tag": "lilith_(darkstalkers)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lilith_(darkstalkers)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lilith_(darkstalkers)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lilith_(darkstalkers).json",
+      "source_tier": 1,
+      "title": "Lilith (Darkstalkers)",
+      "excerpt": "She sports the same kind of outfit Morrigan wears, albeit with a [[red leotard]], [[blue bridal gauntlets]], and [[blue pantyhose]], and has [[bat wings]] on her back and [[head wings|head]]. In contrast, she has [[short hair|short]], [[purple hair]] and is [[flat chest|much less-endowed]].",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:lilith_(darkstalkers)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "lilith_(darkstalkers)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=lilith_(darkstalkers)",
+      "source_tier": 1,
+      "title": "Lilith (Darkstalkers)",
+      "excerpt": "She is a part of [[Morrigan Aensland]]'s power that was sealed away and later developed self-awareness. She sports the same kind of outfit Morrigan wears and has [[bat wings]] on her back and [[head wings|head]]. In contrast, she has [[short hair|short]], [[purple hair]] and is [[flat chest|much less-endowed]].",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lilith_(darkstalkers)::default",
+      "variant_tag": "lilith_(darkstalkers)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default Darkstalkers design; official alternate costumes excluded.",
+      "features": [
+        {
+          "facet": "wings",
+          "canonical_tag": "bat_wings",
+          "value": "Bat wings on her back",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)",
+            "gelbooru:wiki:lilith_(darkstalkers)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "head_wings",
+          "value": "Head wings",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)",
+            "gelbooru:wiki:lilith_(darkstalkers)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "Wings",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)",
+            "gelbooru:wiki:lilith_(darkstalkers)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "blue_pantyhose",
+          "value": "Blue pantyhose",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "Pantyhose",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple hair",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)",
+            "gelbooru:wiki:lilith_(darkstalkers)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:lilith_(darkstalkers)",
+            "gelbooru:wiki:lilith_(darkstalkers)"
+          ]
+        }
+      ]
+    }
+  ]
+}

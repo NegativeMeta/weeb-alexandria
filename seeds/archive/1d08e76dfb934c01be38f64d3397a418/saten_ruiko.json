@@ -1,0 +1,96 @@
+{
+  "character_tag": "saten_ruiko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:saten_ruiko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "saten_ruiko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/saten_ruiko.json",
+      "source_tier": 1,
+      "title": "Saten Ruiko",
+      "excerpt": "* [b]Physical traits[/b]: [[long hair]], [[black hair]], [[blue eyes]], [[medium breasts]]\r\n* [b]Clothing/accessories[/b]: [[Sakugawa School uniform|Sakugawa Middle School uniform]], [[hair flower]]",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:saten_ruiko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "saten_ruiko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=saten_ruiko",
+      "source_tier": 1,
+      "title": "Saten Ruiko",
+      "excerpt": "* [b]Physical traits[/b]: [[long hair]], [[black hair]], [[blue eyes]], [[medium breasts]]\r\n* [b]Clothing/accessories[/b]: [[Sakugawa School uniform|Sakugawa Middle School uniform]], [[hair flower]]",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "saten_ruiko::default",
+      "variant_tag": "saten_ruiko",
+      "display_name": "Saten Ruiko's Toaru appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe her long black hair, blue eyes, medium bust, Sakugawa Middle School uniform and hair flower. The Blue Archive crossover halo and firearm are a separate appearance context and are excluded here.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "medium_breasts",
+          "value": "Medium breasts",
+          "source_refs": [
+            "danbooru:wiki:saten_ruiko",
+            "gelbooru:wiki:saten_ruiko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sakugawa_school_uniform",
+          "value": "Sakugawa Middle School uniform",
+          "source_refs": [
+            "danbooru:wiki:saten_ruiko",
+            "gelbooru:wiki:saten_ruiko"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:saten_ruiko",
+            "gelbooru:wiki:saten_ruiko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:saten_ruiko",
+            "gelbooru:wiki:saten_ruiko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:saten_ruiko",
+            "gelbooru:wiki:saten_ruiko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_flower",
+          "value": "Hair flower",
+          "source_refs": [
+            "danbooru:wiki:saten_ruiko",
+            "gelbooru:wiki:saten_ruiko"
+          ]
+        }
+      ]
+    }
+  ]
+}

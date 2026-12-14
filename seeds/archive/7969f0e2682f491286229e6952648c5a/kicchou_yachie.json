@@ -1,0 +1,177 @@
+{
+  "character_tag": "kicchou_yachie",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kicchou_yachie",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kicchou_yachie",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kicchou_yachie.json",
+      "source_tier": 1,
+      "title": "kicchou_yachie",
+      "excerpt": "She is a [[turtle shell|turtle]]-[[dragon girl|dragon]] creature, a Jidiao or Kicchou (吉弔), with [[short hair|short]], [[blonde hair]], [[red eyes]], a prominent [[dragon tail]], and a pair of [[antlers]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kicchou_yachie",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kicchou_yachie",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kicchou_yachie",
+      "source_tier": 1,
+      "title": "kicchou_yachie",
+      "excerpt": "She is a turtle-dragon creature ( turtle_shell , dragon_girl ), a Jidiao or Kicchou (吉弔), with short_hair , blonde_hair , and a prominent dragon_tail .",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kicchou_yachie::default",
+      "variant_tag": "kicchou_yachie",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Yellow Eyes",
+          "canonical_tag": "yellow_eyes",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Mary Janes",
+          "canonical_tag": "mary_janes",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Blue Skirt",
+          "canonical_tag": "blue_skirt",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Dragon Girl",
+          "canonical_tag": "dragon_girl",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Dragon Tail",
+          "canonical_tag": "dragon_tail",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Blue Shirt",
+          "canonical_tag": "blue_shirt",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kicchou_yachie",
+            "gelbooru:wiki:kicchou_yachie"
+          ]
+        }
+      ]
+    }
+  ]
+}

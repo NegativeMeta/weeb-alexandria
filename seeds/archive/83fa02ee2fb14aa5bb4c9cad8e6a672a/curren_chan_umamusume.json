@@ -1,0 +1,51 @@
+{
+  "character_tag": "curren_chan_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:curren_chan_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "curren_chan_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/curren_chan_(umamusume).json",
+      "source_tier": 1,
+      "title": "Curren Chan (Umamusume)",
+      "excerpt": "h4. Appearance\r\n\r\n* !post #3076207: [[Tracen School Uniform]]",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:curren_chan_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "curren_chan_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=curren_chan_(umamusume)",
+      "source_tier": 1,
+      "title": "Curren Chan (Umamusume)",
+      "excerpt": "h5. Examples\r\n* !post #3076207: [[Tracen School Uniform]]",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "curren_chan_(umamusume)::default",
+      "variant_tag": "curren_chan_(umamusume)",
+      "display_name": "Tracen School Uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The uniform is identified by name and reference in both local wikis; race, casual, and named event costumes stay separate.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "tracen_school_uniform",
+          "value": "Tracen School Uniform",
+          "source_refs": [
+            "danbooru:wiki:curren_chan_(umamusume)",
+            "gelbooru:wiki:curren_chan_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

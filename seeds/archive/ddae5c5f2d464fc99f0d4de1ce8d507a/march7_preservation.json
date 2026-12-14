@@ -1,0 +1,183 @@
+{
+  "character_tag": "march_7th_(preservation)_(honkai:_star_rail)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "march_7th_(preservation)_(honkai:_star_rail)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/march_7th_(preservation)_(honkai:_star_rail).json",
+      "source_tier": 1,
+      "title": "March 7Th (Preservation) (Honkai: Star Rail)",
+      "excerpt": "Her Preservation outfit consists of a [[long sleeves|long-sleeved]] [[white shirt]], [[blue skirt|blue]] [[pleated skirt]], [[off-shoulder jacket|off-shoulder]] [[blue jacket|blue]]-[[gradient jacket|to]]-[[pink jacket|pink]] [[tied jacket]] forming an [[underbust]], [[black choker]] connecting to her [[bra strap|bra straps]], [[black gloves|black]] [[archery shooting glove]] on her right hand, [[black overskirt]] with the Nameless' badge (a stylized Astral Express at warp), green [[button badge]] with an acorn print, white [[thigh strap]], and [[high heel boots|high-heel]] [[black boots|black]]-[[two-tone boots|and]]-[[blue boots|blue]] [[fold-over_boots|fold-over]] [[ankle boots]] with [[footwear flower|flowers]] attached to the sides. Her blue Polaroid [[camera]] is normally strapped on her side.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "march_7th_(preservation)_(honkai:_star_rail)::default",
+      "variant_tag": "march_7th_(preservation)_(honkai:_star_rail)",
+      "display_name": "Preservation outfit",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "March 7th's initial Preservation outfit only. Other path variants, later forms, and costume variants are separate appearances.",
+      "features": [
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_skirt",
+          "value": "Blue skirt",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_overskirt",
+          "value": "Black overskirt",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "blue_jacket",
+          "value": "Blue jacket",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_jacket",
+          "value": "Pink portion of the gradient jacket",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "gradient_jacket",
+          "value": "Blue-to-pink gradient jacket",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "off_shoulder_jacket",
+          "value": "Off-shoulder jacket",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "tied_jacket",
+          "value": "Tied jacket forming an underbust",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_choker",
+          "value": "Black choker attached to bra straps",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black glove on the right hand",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "archery_shooting_glove",
+          "value": "Archery shooting glove",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "button_badge",
+          "value": "Green acorn-print button badge",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "ankle_boots",
+          "value": "Fold-over ankle boots",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High-heel boots",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_boots",
+          "value": "Black portion of the boots",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "blue_boots",
+          "value": "Blue portion of the boots",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "footwear_flower",
+          "value": "Flowers attached to the boots",
+          "source_refs": [
+            "danbooru:wiki:march_7th_(preservation)_(honkai:_star_rail)"
+          ]
+        }
+      ]
+    }
+  ]
+}

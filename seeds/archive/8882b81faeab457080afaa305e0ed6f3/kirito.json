@@ -1,0 +1,69 @@
+{
+  "character_tag": "kirito",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kirito",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kirito",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kirito.json",
+      "source_tier": 1,
+      "title": "Kirito",
+      "excerpt": "He has [[short hair|short]] [[black hair]], [[black eyes]], and wears black clothing. His real life appearance and Sword Art Online avatar's appearance are identical.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:kirito",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kirito",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kirito",
+      "source_tier": 1,
+      "title": "Kirito",
+      "excerpt": "He has [[short hair|short]] [[black hair]], [[black eyes]], and wears black clothing. His real life appearance and Sword Art Online avatar's appearance are identical.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kirito::default",
+      "variant_tag": "kirito",
+      "display_name": "Aincrad / real-world appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local wikis say Kirito's real-life appearance and Sword Art Online avatar are identical. ALO and GGO avatars have separate variant tags and are not included here.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:kirito",
+            "gelbooru:wiki:kirito"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:kirito",
+            "gelbooru:wiki:kirito"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "black_eyes",
+          "value": "Black eyes",
+          "source_refs": [
+            "danbooru:wiki:kirito",
+            "gelbooru:wiki:kirito"
+          ]
+        }
+      ]
+    }
+  ]
+}

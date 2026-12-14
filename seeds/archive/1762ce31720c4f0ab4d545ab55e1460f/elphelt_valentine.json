@@ -1,0 +1,83 @@
+{
+  "character_tag": "elphelt_valentine",
+  "sources": [
+    {
+      "id": "danbooru:wiki:elphelt_valentine",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "elphelt_valentine",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/elphelt_valentine.json",
+      "source_tier": 1,
+      "title": "elphelt_valentine",
+      "excerpt": "A character introduced in [[Guilty Gear Xrd]], later becoming playable. Claims to be [[Ramlethal Valentine]]'s sister.\r\n\r\nElphelt Valentine is a big fan of nature and absolutely adores all kinds of animals. She is also a sweetheart and empathetic, and cannot s",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:elphelt_valentine",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "elphelt_valentine",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=elphelt_valentine",
+      "source_tier": 1,
+      "title": "elphelt_valentine",
+      "excerpt": "エルフェルト エルフェルト=ヴァレンタイン A playable DLC character introduced in Guilty_Gear_Xrd . Claims to be Ramlethal_Valentine 's sister. Elphelt Valentine is a big fan of nature and absolutely adores all kinds of animals. She is also a sweetheart and empathetic, and cannot ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:elphelt_valentine",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "elphelt_valentine",
+      "source_url": "https://e621.net/wiki_pages/elphelt_valentine.json",
+      "source_tier": 1,
+      "title": "elphelt_valentine",
+      "excerpt": "Elphelt Valentine is a playable character from the [[Guilty_Gear|Guilty Gear Franchise]] introduced in Guilty Gear XRD -Sign-\r\n\r\nShe is a [[Valentine_(Guilty_Gear)|Valentine]] Model that uses various guns and is obsessed with finding a husband. In Strive, Elph",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "elphelt_valentine::default",
+      "variant_tag": "elphelt_valentine",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:elphelt_valentine",
+            "gelbooru:wiki:elphelt_valentine",
+            "e621:wiki:elphelt_valentine"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:elphelt_valentine",
+            "gelbooru:wiki:elphelt_valentine",
+            "e621:wiki:elphelt_valentine"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:elphelt_valentine",
+            "gelbooru:wiki:elphelt_valentine",
+            "e621:wiki:elphelt_valentine"
+          ]
+        }
+      ]
+    }
+  ]
+}

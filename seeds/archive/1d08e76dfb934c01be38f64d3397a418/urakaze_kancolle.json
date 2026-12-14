@@ -1,0 +1,122 @@
+{
+  "character_tag": "urakaze_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:urakaze_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "urakaze_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/urakaze_(kancolle).json",
+      "source_tier": 1,
+      "title": "Urakaze (Kancolle)",
+      "excerpt": "Urakaze, wears a white and blue button-up [[serafuku]] with a yellow [[neckerchief]] (similar to Yukikaze) and [[sleeves_rolled_up|rolled up sleeves]] on top of a Kagerou-class standard [[pleated skirt]] with simple [[white socks]] under everything. On her back is her rigging which she wears sideways. Unlike most of the Kagerou-class, she wears [[elbow gloves]]. She wields two pistol-like guns, one resembles the standard 12.7 cm twin gun, the other resembles an Anti-Air gun.\r\n\r\nShe has medium-length [[blue hair]] with [[double_bun|twin buns]] topped with a [[sailor hat]], and [[blue eyes]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:urakaze_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "urakaze_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=urakaze_(kancolle)",
+      "source_tier": 1,
+      "title": "Urakaze (Kancolle)",
+      "excerpt": "Urakaze, wears a white and blue button-up [[serafuku]] with a yellow [[neckerchief]] (similar to Yukikaze) and [[sleeves_rolled_up|rolled up sleeves]] on top of a Kagerou-class standard [[pleated skirt]] with simple [[white legwear]] [[socks]] under everything. On her back is her rigging which she wears sideways. Unlike most of the Kagerou-class, she wears [[elbow gloves]]. She wields two pistol-like guns, one resembles the standard 12.7 cm twin gun, the other resembles an Anti-Air gun.\r\n\r\nShe has medium-length [[blue hair]] with [[double_bun|twin buns]] topped with a [[sailor hat]], and [[blue eyes]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "urakaze_(kancolle)::default",
+      "variant_tag": "urakaze_(kancolle)",
+      "display_name": "Urakaze's default Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe her white and blue sailor uniform, rolled sleeves, pleated skirt, elbow gloves, blue hair, sailor hat and blue eyes. Twin buns and the yellow neckerchief are explicit in the prose but lack accepted candidate rows.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "White and blue button-up serafuku",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "Elbow gloves",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "Medium-length blue hair",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "sailor_hat",
+          "value": "Sailor hat",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "White socks",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_socks",
+          "value": "White socks",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeves_rolled_up",
+          "value": "Rolled-up sleeves",
+          "source_refs": [
+            "danbooru:wiki:urakaze_(kancolle)",
+            "gelbooru:wiki:urakaze_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

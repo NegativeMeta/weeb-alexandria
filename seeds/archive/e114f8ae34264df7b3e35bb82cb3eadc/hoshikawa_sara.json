@@ -1,0 +1,105 @@
+{
+  "character_tag": "hoshikawa_sara",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hoshikawa_sara",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hoshikawa_sara",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hoshikawa_sara.json",
+      "source_tier": 1,
+      "title": "hoshikawa_sara",
+      "excerpt": "A [[Nijisanji]] [[virtual YouTuber|VTuber]] and member of group Orihimeboshi. Designed by [[Komeshiro Kasu]].\r\n\r\nShe has [[very long hair|very long]] [[blonde hair]] with [[pink streaks|pink]] and [[blue streaks]] and [[heterochromia|heterochromic]] [[orange e",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:hoshikawa_sara",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hoshikawa_sara",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hoshikawa_sara",
+      "source_tier": 1,
+      "title": "hoshikawa_sara",
+      "excerpt": "A [[Nijisanji]] [[virtual YouTuber]], part of the group [[Orihimeboshi (nijisanji)|]] and designed by [[Komeshiro Kasu]].\r\n\r\nShe is portrayed with [[very long hair|very long]] [[blonde hair]] and [[heterochromia|heterochromic]] [[orange eyes|orange]] and [[red",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hoshikawa_sara::default",
+      "variant_tag": "hoshikawa_sara",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Orange Eyes",
+          "canonical_tag": "orange_eyes",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Very Long Hair",
+          "canonical_tag": "very_long_hair",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:hoshikawa_sara",
+            "gelbooru:wiki:hoshikawa_sara"
+          ]
+        }
+      ]
+    }
+  ]
+}

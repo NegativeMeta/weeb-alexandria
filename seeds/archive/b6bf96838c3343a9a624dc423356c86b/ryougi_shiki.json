@@ -1,0 +1,150 @@
+{
+  "character_tag": "ryougi_shiki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ryougi_shiki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ryougi_shiki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ryougi_shiki.json",
+      "source_tier": 1,
+      "title": "ryougi_shiki",
+      "excerpt": "One of the main protagonists of the [[Kara no Kyoukai]] novels. She is a teenage girl who possesses the [[Mystic Eyes of Death Perception]], a supernatural ability that allows the user to see the inherent mortality of everything (both living and non-living) in",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:ryougi_shiki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ryougi_shiki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ryougi_shiki",
+      "source_tier": 1,
+      "title": "ryougi_shiki",
+      "excerpt": "Ryougi Shiki (両儀式) is one of the main protagonists of the kara_no_kyoukai novels. She is a teenage girl who possesses the \"Mystic Eyes of Death Perception\", a supernatural ability that allows the user to see the inherent mortality of everything (both living an",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ryougi_shiki::default",
+      "variant_tag": "ryougi_shiki",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Blue Kimono",
+          "canonical_tag": "blue_kimono",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Kimono",
+          "canonical_tag": "kimono",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Glowing Eyes",
+          "canonical_tag": "glowing_eyes",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Leather Jacket",
+          "canonical_tag": "leather_jacket",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Red Jacket",
+          "canonical_tag": "red_jacket",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:ryougi_shiki",
+            "gelbooru:wiki:ryougi_shiki"
+          ]
+        }
+      ]
+    }
+  ]
+}

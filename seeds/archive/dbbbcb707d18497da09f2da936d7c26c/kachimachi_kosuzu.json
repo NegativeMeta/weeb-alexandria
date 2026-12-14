@@ -1,0 +1,195 @@
+{
+  "character_tag": "kachimachi_kosuzu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kachimachi_kosuzu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kachimachi_kosuzu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kachimachi_kosuzu.json",
+      "source_tier": 1,
+      "title": "kachimachi_kosuzu",
+      "excerpt": "A [[virtual youtuber|virtual school idol]] and member of [[Love Live! Hasu no Sora Jogakuin School Idol Club]]'s [[DOLLCHESTRA]] from the [[hasu no shousankaku|104th graduating class]]. \r\n\r\nShe wants to find \"something she can be proud of,\" as she feels she ha",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kachimachi_kosuzu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kachimachi_kosuzu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kachimachi_kosuzu",
+      "source_tier": 1,
+      "title": "kachimachi_kosuzu",
+      "excerpt": "A character from [[Link! Like! Love Live!]] who joined the Hasu no Sora Jogakuin School Idol Club in the 104th term. She wants to find \"something she can be proud of,\" as she feels she has no talent. This drives her to try many things to challenge herself. \r\n\r",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kachimachi_kosuzu::default",
+      "variant_tag": "kachimachi_kosuzu",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Black Bow",
+          "canonical_tag": "black_bow",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Hasu No Sora School Uniform",
+          "canonical_tag": "hasu_no_sora_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Pink Eyes",
+          "canonical_tag": "pink_eyes",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Straight Hair",
+          "canonical_tag": "straight_hair",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Center Flap Bangs",
+          "canonical_tag": "center_flap_bangs",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Bow",
+          "canonical_tag": "hair_bow",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Side Ahoge",
+          "canonical_tag": "side_ahoge",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Side Braids",
+          "canonical_tag": "side_braids",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Magical Girl",
+          "canonical_tag": "magical_girl",
+          "source_refs": [
+            "danbooru:wiki:kachimachi_kosuzu",
+            "gelbooru:wiki:kachimachi_kosuzu"
+          ]
+        }
+      ]
+    }
+  ]
+}

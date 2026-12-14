@@ -1,0 +1,330 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(roomwear)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(roomwear)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(roomwear).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(roomwear)",
+      "excerpt": "The 4th/loungewear [[official alternate costume|costume]] of [[hololive]]'s [[Inugami Korone]].\r\n\r\nIt consists of a [[pink jacket|pink]] [[hooded jacket]] with a [[dog hood]] and long [[fur-trimmed sleeves]] and [[shoulder cutout]]s (or a [[hooded vest]] with [[detached sleeves]], depending on the artist) a [[black shirt|black]] [[t-shirt]] with a [[dog print|dog]] and [[bone print|bones]] [[print shirt|print]] with [[shoulder cutout]]s (although it's often depicted as just a [[black tank top]]), a [[black choker|black]] [[o-ring choker]] with a finger-shaped [[pendant]], [[blue shorts|blue]] [[denim shorts|denim]] [[short shorts]], a black [[thigh strap]], [[striped socks|striped]] [[two-tone legwear|two-toned]] [[pink socks|pink]] and [[white socks|white]] [[loose socks]] and [[cat print]] [[slippers]], that match with Okayu's 3rd costume dog slippers.\r\n\r\nFor her [[official alternate hairstyle|official hairstyle]] with this costume, she has a [[low side ponytail]] [[hair over shoulder|over her shoulder]] with a [[pom pom hair ornament]] and an optional [[pink hairband|pink]] [[hair bow|bow]] [[bow hairband|hairband]] [[bangs pinned back|holding her bangs back]].\r\n\r\nh4. Appearance\r\n\r\n* !post #4638681: Profile",
+      "captured_at": "2026-12-10"
+    },
+    {
+      "id": "gelbooru:wiki:inugami_korone_(roomwear)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(roomwear)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=inugami_korone_(roomwear)",
+      "source_tier": 1,
+      "title": "inugami_korone_(roomwear)",
+      "excerpt": "The 4th/loungewear [[official alternate costume|costume]] of [[hololive]]'s [[Inugami Korone]].\r\n\r\nIt consists of a [[pink jacket|pink]] [[hooded jacket]] with a [[dog hood]] and long [[fur-trimmed sleeves]] and [[shoulder cutout]]s (or a [[hooded vest]] with [[detached sleeves]], depending on the artist) a [[black shirt|black]] [[t-shirt]] with a [[dog print|dog]] and [[bone print|bones]] [[print shirt|print]] with [[shoulder cutout]]s (although it's often depicted as just a [[black tank top]]), a [[black choker|black]] [[o-ring choker]] with a finger-shaped [[pendant]], [[blue shorts|blue]] [[denim shorts|denim]] [[short shorts]], a black [[thigh strap]], [[striped socks|striped]] [[two-tone legwear|two-toned]] [[pink socks|pink]] and [[white socks|white]] [[loose socks]] and [[cat print]] [[slippers]], that match with Okayu's 3rd costume dog slippers.\r\n\r\nFor her [[official alternate hairstyle|official hairstyle]] with this costume, she has a [[low side ponytail]] [[hair over shoulder|over her shoulder]] with a [[pom pom hair ornament]] and an optional [[pink hairband|pink]] [[hair bow|bow]] [[bow hairband|hairband]] [[bangs pinned back|holding her bangs back]].\r\n\r\nh4. Appearance\r\n\r\n* !post #4638681: Profile",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(roomwear)",
+      "variant_tag": "inugami_korone_(roomwear)",
+      "display_name": "Roomwear costume",
+      "appearance_kind": "casual",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki for inugami_korone_(roomwear). Facets inferred automatically; review recommended.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bangs_pinned_back",
+          "value": "bangs pinned back",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_choker",
+          "value": "black choker",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "black shirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_tank_top",
+          "value": "black tank top",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_shorts",
+          "value": "blue shorts",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bone_print",
+          "value": "bone print",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bow_hairband",
+          "value": "bow hairband",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "cat_print",
+          "value": "cat print",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "denim_shorts",
+          "value": "denim shorts",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "detached_sleeves",
+          "value": "detached sleeves",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "dog_hood",
+          "value": "dog hood",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "dog_print",
+          "value": "dog print",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "fur-trimmed_sleeves",
+          "value": "fur-trimmed sleeves",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_bow",
+          "value": "hair bow",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_over_shoulder",
+          "value": "hair over shoulder",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "hooded_jacket",
+          "value": "hooded jacket",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "hooded_vest",
+          "value": "hooded vest",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "loose_socks",
+          "value": "loose socks",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_side_ponytail",
+          "value": "low side ponytail",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "o-ring_choker",
+          "value": "o-ring choker",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_alternate_costume",
+          "value": "official alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "official_alternate_hairstyle",
+          "value": "official alternate hairstyle",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "pendant",
+          "value": "pendant",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "pink_hairband",
+          "value": "pink hairband",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_jacket",
+          "value": "pink jacket",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pink_socks",
+          "value": "pink socks",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "pom_pom_hair_ornament",
+          "value": "pom pom hair ornament",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "print_shirt",
+          "value": "print shirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "short_shorts",
+          "value": "short shorts",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "shoulder_cutout",
+          "value": "shoulder cutout",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "slippers",
+          "value": "slippers",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "striped_socks",
+          "value": "striped socks",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "t-shirt",
+          "value": "t-shirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "thigh_strap",
+          "value": "thigh strap",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "two-tone_legwear",
+          "value": "two-tone legwear",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_socks",
+          "value": "white socks",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(roomwear)"
+          ]
+        }
+      ]
+    }
+  ]
+}

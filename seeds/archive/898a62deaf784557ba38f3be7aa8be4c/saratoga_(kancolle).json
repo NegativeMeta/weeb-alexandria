@@ -1,0 +1,285 @@
+{
+  "character_tag": "saratoga_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:saratoga_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "saratoga_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/saratoga_(kancolle).json",
+      "source_tier": 1,
+      "title": "saratoga_(kancolle)",
+      "excerpt": "Saratoga wears an [[impossible_clothes|impossibly form-fitting]] [[white dress]] with [[breast_pocket|breast pockets]] over her [[large breasts]], a [[red neckerchief]] and",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:saratoga_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "saratoga_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=saratoga_(kancolle)",
+      "source_tier": 1,
+      "title": "saratoga_(kancolle)",
+      "excerpt": "Saratoga wears an [[impossible_clothes|impossibly form-fitting]] [[white dress]] with [[breast_pocket|breast pockets]] over her [[large breasts]], a [[red neckerchief]] and",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "saratoga_(kancolle)::default",
+      "variant_tag": "saratoga_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Belt",
+          "canonical_tag": "belt",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Breast Pocket",
+          "canonical_tag": "breast_pocket",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Pocket",
+          "canonical_tag": "pocket",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Black Dress",
+          "canonical_tag": "black_dress",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "White Dress",
+          "canonical_tag": "white_dress",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Grey Eyes",
+          "canonical_tag": "grey_eyes",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Fingerless Gloves",
+          "canonical_tag": "fingerless_gloves",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Ornament",
+          "canonical_tag": "hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Side Ponytail",
+          "canonical_tag": "side_ponytail",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sidelocks",
+          "canonical_tag": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Garter Straps",
+          "canonical_tag": "garter_straps",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Red Neckerchief",
+          "canonical_tag": "red_neckerchief",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Magazine (Weapon)",
+          "canonical_tag": "magazine_(weapon)",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Armor",
+          "canonical_tag": "armor",
+          "source_refs": [
+            "danbooru:wiki:saratoga_(kancolle)",
+            "gelbooru:wiki:saratoga_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

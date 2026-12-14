@@ -1,0 +1,63 @@
+{
+  "character_tag": "charlotte_dunois",
+  "sources": [
+    {
+      "id": "danbooru:wiki:charlotte_dunois",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "charlotte_dunois",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/charlotte_dunois.json",
+      "source_tier": 1,
+      "title": "charlotte_dunois",
+      "excerpt": "She has [[long hair|long]] [[blonde hair]] and [[purple eyes]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "charlotte_dunois::default",
+      "variant_tag": "charlotte_dunois",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Infinite Stratos Charlotte Dunois; long blonde hair purple eyes, custom IS Rafale Revive Custom II. Voiced by Hanazawa Kana.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:charlotte_dunois"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "blonde hair",
+          "source_refs": [
+            "danbooru:wiki:charlotte_dunois"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:charlotte_dunois"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "purple eyes",
+          "source_refs": [
+            "danbooru:wiki:charlotte_dunois"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "character_tag": "lyrica_prismriver",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lyrica_prismriver",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lyrica_prismriver",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lyrica_prismriver.json",
+      "source_tier": 1,
+      "title": "lyrica_prismriver",
+      "excerpt": "The \"Poltergeist Keyboardist\". Youngest of the Prismriver Sisters, joint Stage 4 bosses of [[Touhou]]'s [[Perfect Cherry Blossom]] and individual playable characters in [[Phantasmagoria of Flower View]].\r\n\r\nShe can play a keyboard without physical contact, and",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:lyrica_prismriver",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "lyrica_prismriver",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=lyrica_prismriver",
+      "source_tier": 1,
+      "title": "lyrica_prismriver",
+      "excerpt": "Ririka purizumuribaa is a Touhou character. The \"Poltergeist Keyboardist\". Youngest of the Prismriver Sisters, joint Stage 4 bosses of Touhou 's ' Perfect_Cherry_Blossom and individual playable characters in Phantasmagoria_of_Flower_View (PoFV). She can play a",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lyrica_prismriver::default",
+      "variant_tag": "lyrica_prismriver",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:lyrica_prismriver",
+            "gelbooru:wiki:lyrica_prismriver"
+          ]
+        }
+      ]
+    }
+  ]
+}

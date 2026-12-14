@@ -1,0 +1,224 @@
+{
+  "character_tag": "noelle_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:noelle_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "noelle_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/noelle_(genshin_impact)",
+      "source_tier": 1,
+      "title": "noelle_(genshin_impact)",
+      "excerpt": "She is portrayed with [[short hair|short]] [[grey hair]] with a [[crown braid]], [[green eyes]], and [[medium breasts]]. Her default outfit, fitting of her role as a knight-in-training/maid, consists of a [[white hat]] with [[red rose]]s, [[black dress|black]]-and-[[red dress|red]] [[armored dress]] (complete with a [[boobplate]]), [[red ascot]], [[white apron]], [[shoulder armor]], [[gauntlets]], and [[white boots|white]] [[armored boots]]. ",
+      "captured_at": "2026-12-01",
+      "source_sha256": "07c96e95ae7118eb49707837f5ba83929508b5b3d7d4e4620fab8ae43652cc77"
+    },
+    {
+      "id": "gelbooru:wiki:noelle_(genshin_impact)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "noelle_(genshin_impact)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=noelle_(genshin_impact)",
+      "source_tier": 1,
+      "title": "noelle_(genshin_impact)",
+      "excerpt": "[[Genshin Impact]] character.",
+      "captured_at": "2026-12-01",
+      "source_sha256": "f2a3b02497e3b7072087c34fea15b7ee1d7beee8ca5f7c91bfe979bec3f43863"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "noelle_(genshin_impact)::default",
+      "variant_tag": "noelle_(genshin_impact)",
+      "display_name": "noelle_(genshin_impact) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Genshin Impact. Maid/knight-in-training. Short grey hair with crown braid, green eyes, medium breasts. White hat with red roses, black-and-red armored dress with boobplate, red ascot, white apron, shoulder armor, gauntlets, white armored boots.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "apron",
+          "value": "Apron",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "white_apron",
+          "value": "White Apron",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "medium_breasts",
+          "value": "Medium Breasts",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "armored_dress",
+          "value": "Armored Dress",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_dress",
+          "value": "Black Dress",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "red_dress",
+          "value": "Red Dress",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green Eyes",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Boots",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_boots",
+          "value": "White Boots",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey Hair",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "Braid",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crown_braid",
+          "value": "Crown Braid",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "white_hat",
+          "value": "White Hat",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armor",
+          "value": "Armor",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armored_boots",
+          "value": "Armored Boots",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shoulder_armor",
+          "value": "Shoulder Armor",
+          "source_refs": [
+            "danbooru:wiki:noelle_(genshin_impact)",
+            "gelbooru:wiki:noelle_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

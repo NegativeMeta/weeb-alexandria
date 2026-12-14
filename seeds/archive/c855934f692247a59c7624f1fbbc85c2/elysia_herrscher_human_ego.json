@@ -1,0 +1,87 @@
+{
+  "character_tag": "elysia_(herrscher_of_human:_ego)_(honkai_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "elysia_(herrscher_of_human:_ego)_(honkai_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/elysia_(herrscher_of_human:_ego)_(honkai_impact).json",
+      "source_tier": 1,
+      "title": "Elysia (Herrscher Of Human: Ego) (Honkai Impact)",
+      "excerpt": "Her default Herrscher of Human: Ego battlesuit consists of an ornate [[sleeveless dress|sleeveless]] [[white dress]] with a black shorts-like bottom, [[white gloves]], [[white shoes|white]] [[knee boots]], and a white half-[[veil]] over the right side of her head. She is also seen with a [[halo]] of [[crystal]] shards.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "elysia_(herrscher_of_human:_ego)_(honkai_impact)::default",
+      "variant_tag": "elysia_(herrscher_of_human:_ego)_(honkai_impact)",
+      "display_name": "Herrscher of Human: Ego battlesuit",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Herrscher of Human: Ego battlesuit only; Peachy Spring, summer suits, and other Elysia designs are separate.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "sleeveless_dress",
+          "value": "Sleeveless dress",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White dress",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "Black shorts-like bottom",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "White gloves",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "knee_boots",
+          "value": "Knee-high boots",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_shoes",
+          "value": "White footwear",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "halo",
+          "value": "Halo of crystal shards",
+          "source_refs": [
+            "danbooru:wiki:elysia_(herrscher_of_human:_ego)_(honkai_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

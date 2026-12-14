@@ -1,0 +1,94 @@
+{
+  "character_tag": "wakasagihime",
+  "variant_tag": "wakasagihime",
+  "appearance_key": "wakasagihime::default",
+  "name": "Wakasagihime",
+  "appearance_kind": "default",
+  "status": "published",
+  "confidence": "high",
+  "provenance": "booru_wiki",
+  "notes": "Stage 1 boss of Touhou 14 Double Dealing Character. Mermaid living in Misty Lake. Visual description from Gelbooru wiki only; Danbooru wiki has no appearance body.",
+  "profiles": [
+    {
+      "appearance_key": "wakasagihime::default",
+      "variant_tag": "wakasagihime",
+      "character_tag": "wakasagihime",
+      "name": "Wakasagihime (default)",
+      "appearance_kind": "default",
+      "status": "published",
+      "confidence": "high",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "role": "present",
+          "confidence": "high",
+          "status": "published",
+          "source_refs": ["gelbooru:wiki:wakasagihime"],
+          "excerpt": "Wakasagihime has dark blue_hair and eyes"
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "kimono",
+          "role": "present",
+          "confidence": "high",
+          "status": "published",
+          "source_refs": ["gelbooru:wiki:wakasagihime"],
+          "excerpt": "She wears a frilly green leaf-patterned kimono"
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "leaf",
+          "role": "present",
+          "confidence": "high",
+          "status": "published",
+          "source_refs": ["gelbooru:wiki:wakasagihime"],
+          "excerpt": "frilly green leaf-patterned kimono"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gelbooru:wiki:wakasagihime",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "wakasagihime",
+      "source_url": null,
+      "source_tier": 2,
+      "captured_at": "2026-09-15T16:20:56.964691+00:00",
+      "excerpt": "Wakasagihime has dark blue_hair and eyes, as well as small fins in the place of ears. She wears a frilly green leaf-patterned kimono which fades to teal at the bottom. In the place of legs, she has a blue-grey fish tail ending in two large fins."
+    }
+  ],
+  "features": [
+    {
+      "facet": "hair",
+      "canonical_tag": "blue_hair",
+      "role": "present",
+      "confidence": "high",
+      "status": "published",
+      "source_refs": ["gelbooru:wiki:wakasagihime"],
+      "excerpt": "Wakasagihime has dark blue_hair and eyes"
+    },
+    {
+      "facet": "dress",
+      "canonical_tag": "kimono",
+      "role": "present",
+      "confidence": "high",
+      "status": "published",
+      "source_refs": ["gelbooru:wiki:wakasagihime"],
+      "excerpt": "She wears a frilly green leaf-patterned kimono"
+    },
+    {
+      "facet": "props",
+      "canonical_tag": "leaf",
+      "role": "present",
+      "confidence": "high",
+      "status": "published",
+      "source_refs": ["gelbooru:wiki:wakasagihime"],
+      "excerpt": "frilly green leaf-patterned kimono"
+    }
+  ],
+  "conflicts": [],
+  "replace_features": false
+}

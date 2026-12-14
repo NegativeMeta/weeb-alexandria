@@ -1,0 +1,111 @@
+{
+  "character_tag": "musashi_kai_ni_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:musashi_kai_ni_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "musashi_kai_ni_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/musashi_kai_ni_(kancolle).json",
+      "source_tier": 1,
+      "title": "musashi_kai_ni_(kancolle)",
+      "excerpt": "Outside of rigging major differences between this and Musashi's base and Kai forms is different hairstyle (long twintails vs base forms short hair with long sidelocks) and major increase in amount of clothing worn.\r\n\r\nIn February of 2018, she obtained her remodel, which is stylistically the polar opposite from her previous half-dressed self. She is wearing in full her double-breasted uniform along with her original skirt, stockings (as revealed in her damaged pose, not pantyhose), thighboots as well as a coat acting as a cape.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "musashi_kai_ni_(kancolle)::default",
+      "variant_tag": "musashi_kai_ni_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Musashi Kai Ni; long twintails (vs base short hair with long sidelocks), full double-breasted uniform, original skirt, stockings (not pantyhose per damaged pose), thighboots, coat as cape. Ring candidate excluded.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat",
+          "value": "coat",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "cape",
+          "value": "cape",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:musashi_kai_ni_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

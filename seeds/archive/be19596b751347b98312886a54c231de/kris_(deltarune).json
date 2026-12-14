@@ -1,0 +1,96 @@
+{
+  "character_tag": "kris_(deltarune)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kris_(deltarune)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kris_(deltarune)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kris_(deltarune).json",
+      "source_tier": 1,
+      "title": "kris_(deltarune)",
+      "excerpt": "The protagonist of [[Deltarune]]. They coincidentally bear a striking resemblance to [[frisk_(undertale)|Frisk]] and [[chara_(undertale)|the Fallen Child]]. They have [[short hair|short]]-[[medium hair]] and a [[shaded face]].\r\n\r\nOfficially [[1other|gender-neu",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kris_(deltarune)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kris_(deltarune)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kris_(deltarune)",
+      "source_tier": 1,
+      "title": "kris_(deltarune)",
+      "excerpt": "The protagonist of [i][[Deltarune]][/i]. They bear a striking resemblance to [[frisk_(undertale)|Frisk]] and [[chara_(undertale)|the Fallen Child]], but it is most likely a coincidence.\r\n\r\nOften portrayed as [[1boy|male]] despite being officially [[1other|gend",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kris_(deltarune)::default",
+      "variant_tag": "kris_(deltarune)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "face",
+          "value": "Shaded Face",
+          "canonical_tag": "shaded_face",
+          "source_refs": [
+            "danbooru:wiki:kris_(deltarune)",
+            "gelbooru:wiki:kris_(deltarune)"
+          ]
+        },
+        {
+          "facet": "gender",
+          "value": "1Boy",
+          "canonical_tag": "1boy",
+          "source_refs": [
+            "danbooru:wiki:kris_(deltarune)",
+            "gelbooru:wiki:kris_(deltarune)"
+          ]
+        },
+        {
+          "facet": "gender",
+          "value": "1Other",
+          "canonical_tag": "1other",
+          "source_refs": [
+            "danbooru:wiki:kris_(deltarune)",
+            "gelbooru:wiki:kris_(deltarune)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kris_(deltarune)",
+            "gelbooru:wiki:kris_(deltarune)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Medium Hair",
+          "canonical_tag": "medium_hair",
+          "source_refs": [
+            "danbooru:wiki:kris_(deltarune)",
+            "gelbooru:wiki:kris_(deltarune)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:kris_(deltarune)",
+            "gelbooru:wiki:kris_(deltarune)"
+          ]
+        }
+      ]
+    }
+  ]
+}

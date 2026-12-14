@@ -1,0 +1,96 @@
+{
+  "character_tag": "oumae_kumiko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:oumae_kumiko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "oumae_kumiko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/oumae_kumiko.json",
+      "source_tier": 1,
+      "title": "oumae_kumiko",
+      "excerpt": "Oumae Kumiko is the protagonist of [[Hibike! Euphonium]]. She plays the [[euphonium]] in the Kitauji High School concert band. She develops close relationships with other band members, especially [[Kousaka Reina]], [[Katou Hazuki]], [[Kawashima Sapphire]], [[T",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:oumae_kumiko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "oumae_kumiko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=oumae_kumiko",
+      "source_tier": 1,
+      "title": "oumae_kumiko",
+      "excerpt": "Oumae Kumiko is the protagonist of [i][[Hibike! Euphonium]][/i]. She plays the [[euphonium]] in the Kitauji High School concert band. She develops close relationships with other band members, especially [[Kousaka Reina]], [[Katou Hazuki]], [[Kawashima Sapphire",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "oumae_kumiko::default",
+      "variant_tag": "oumae_kumiko",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "context",
+          "value": "Miko",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:oumae_kumiko",
+            "gelbooru:wiki:oumae_kumiko"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:oumae_kumiko",
+            "gelbooru:wiki:oumae_kumiko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:oumae_kumiko",
+            "gelbooru:wiki:oumae_kumiko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Curly Hair",
+          "canonical_tag": "curly_hair",
+          "source_refs": [
+            "danbooru:wiki:oumae_kumiko",
+            "gelbooru:wiki:oumae_kumiko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:oumae_kumiko",
+            "gelbooru:wiki:oumae_kumiko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:oumae_kumiko",
+            "gelbooru:wiki:oumae_kumiko"
+          ]
+        }
+      ]
+    }
+  ]
+}

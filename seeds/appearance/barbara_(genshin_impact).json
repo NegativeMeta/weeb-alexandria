@@ -1,0 +1,150 @@
+{
+  "character_tag": "barbara_(genshin_impact)",
+  "variant_tag": "barbara_(genshin_impact)",
+  "appearance_key": "barbara_(genshin_impact)::default",
+  "display_name": "barbara_(genshin_impact)",
+  "appearance_kind": "default",
+  "is_default": true,
+  "status": "published",
+  "confidence": "high",
+  "provenance": "booru_reviewed",
+  "notes": "Base appearance from wiki review.",
+  "profiles": [
+    {
+      "appearance_key": "barbara_(genshin_impact)::default",
+      "character_tag": "barbara_(genshin_impact)",
+      "variant_tag": "barbara_(genshin_impact)",
+      "display_name": "barbara_(genshin_impact)",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "booru_reviewed",
+      "notes": "Base appearance from wiki review.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "detached_collar",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "detached_sleeves",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "puffy_long_sleeves",
+          "source_refs": [
+            "danbooru:wiki:barbara_(genshin_impact)",
+            "gelbooru:wiki:barbara_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "danbooru:wiki:barbara_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "barbara_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/barbara_(genshin_impact).json",
+      "source_tier": 2,
+      "title": "barbara_(genshin_impact)",
+      "excerpt": "Barbara has [[blue eyes]] and [[long hair|long]] [[blonde hair]], styled into [[twin drills]]. \r\nShe wears a [[white dress]] with a [[detached collar]], as well as [[detached sleeves|detached]], [[puffy long sleeves|puffy sleeves]]. \r\nFor legwear, she wears [[white pantyhose]] and [[fold-over boots]].",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "efecbc2741fc79fde889f5d3efd5242070240d25d64a5fab854c9c3979f63ade"
+    },
+    {
+      "id": "gelbooru:wiki:barbara_(genshin_impact)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "barbara_(genshin_impact)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=barbara_(genshin_impact)",
+      "source_tier": 2,
+      "title": "barbara_(genshin_impact)",
+      "excerpt": "Barbara has [[blue eyes]] and [[long hair|long]] [[blonde hair]], styled into [[twin drills]]. \r\nShe wears a [[white dress]] with a [[detached collar]], as well as [[detached sleeves|detached]], [[puffy long sleeves|puffy sleeves]]. \r\nFor legwear, she wears [[white pantyhose]] and [[fold-over boots]].",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "efecbc2741fc79fde889f5d3efd5242070240d25d64a5fab854c9c3979f63ade"
+    }
+  ]
+}

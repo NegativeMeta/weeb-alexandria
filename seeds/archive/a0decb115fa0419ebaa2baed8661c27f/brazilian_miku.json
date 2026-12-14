@@ -1,0 +1,119 @@
+{
+  "character_tag": "brazilian_miku",
+  "sources": [
+    {
+      "id": "e621:wiki:brazilian_miku",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "brazilian_miku",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/brazilian_miku.json",
+      "source_tier": 1,
+      "title": "brazilian_miku",
+      "excerpt": "young tanned Brazilian woman wearing a yellow [[crop top]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "brazilian_miku::default",
+      "variant_tag": "brazilian_miku",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Brazilian Miku fan design (ErinArtista/mitsuko tan); yellow crop top, denim shorts, cross necklace, big wavy pigtails with flower.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "big_hair",
+          "value": "big hair",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "wavy_hair",
+          "value": "wavy hair",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "crop top",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "bikini",
+          "value": "bikini",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "denim_shorts",
+          "value": "denim shorts",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "cross_necklace",
+          "value": "cross necklace",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necklace",
+          "value": "necklace",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "flower",
+          "value": "flower",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "glasses",
+          "source_refs": [
+            "e621:wiki:brazilian_miku"
+          ]
+        }
+      ]
+    }
+  ]
+}

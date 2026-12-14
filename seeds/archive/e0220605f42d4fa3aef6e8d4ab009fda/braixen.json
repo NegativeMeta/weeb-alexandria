@@ -1,0 +1,107 @@
+{
+  "character_tag": "braixen",
+  "sources": [
+    {
+      "id": "danbooru:wiki:braixen",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "braixen",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/braixen.json",
+      "source_tier": 1,
+      "title": "braixen",
+      "excerpt": "[[Pokemon]] #654 in the National PokéDex, a Fire-type Pokémon. \r\n\r\nIt evolves from [[Fennekin]] starting at level 16 and evolves into [[Delphox]] starting at level 36. \r\n\r\nBraixen is a bipedal, [[digi",
+      "captured_at": "2026-11-05",
+      "source_sha256": "5346bcf4a9309220619857fa76ae7c4bdf91fff3e0c63b964a5214733fa68a32"
+    },
+    {
+      "id": "gelbooru:wiki:braixen",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "braixen",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=braixen",
+      "source_tier": 1,
+      "title": "braixen",
+      "excerpt": "Pokemon #654. Evolves from Fennekin and evolves into Delphox . Braixen is a bipedal, fox-like Pokémon. The fur above its waist is yellow and white, while the fur below is black. It has red_eyes and a ",
+      "captured_at": "2026-11-05",
+      "source_sha256": "db763c7159bbe762b43ab6e06b49ee6ea9c68deb4d6f956383bc533dc172f3e0"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "braixen::default",
+      "variant_tag": "braixen",
+      "display_name": "braixen default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Pokemon #654. Fire-type fox. Base appearance with stick in tail.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "animal_ear_fluff",
+          "value": "Animal Ear Fluff",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red Eyes",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "fang",
+          "value": "Fang",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "fangs",
+          "value": "Fangs",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail",
+          "source_refs": [
+            "danbooru:wiki:braixen",
+            "gelbooru:wiki:braixen"
+          ]
+        }
+      ]
+    }
+  ]
+}

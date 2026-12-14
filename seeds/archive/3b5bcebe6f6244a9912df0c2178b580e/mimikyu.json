@@ -1,0 +1,113 @@
+{
+  "character_tag": "mimikyu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mimikyu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mimikyu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mimikyu.json",
+      "source_tier": 1,
+      "title": "mimikyu",
+      "excerpt": "[[pokemon_(creature)|Pokémon]], #0778 in the National Pokédex, a Ghost/Fairy-type.\r\n\r\nDisguises itself as a [[Pikachu]] in an effort to look less scary. Its true appearance is largely unknown, with the only visible parts being its [[solid oval eyes]] and two b",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:mimikyu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mimikyu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mimikyu",
+      "source_tier": 1,
+      "title": "mimikyu",
+      "excerpt": "[[Pokemon|Pokémon]] #778 in the National PokéDex, a dual type Ghost/Fairy Pokémon.\r\n\r\nIntroduced in Generation VII, it is a Pokémon that disguises itself as [[Pikachu]] due to Pikachu's popularity. It has a [[wavy mouth]] and its [[solid oval eyes]] are locate",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:mimikyu",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "mimikyu",
+      "source_url": "https://e621.net/wiki_pages/mimikyu.json",
+      "source_tier": 1,
+      "title": "mimikyu",
+      "excerpt": "thumb #942237 thumb #942239 thumb #942480 thumb #942668 thumb #943237 thumb #943297\nMimikyu (Japanese: ミミッキュ Mimikkyu) is a dual-type Ghost/Fairy [[pokemon|pokémon]] introduced in Generation VII.\nWhile it is not known to evolve into or from any other [[pokemon",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mimikyu::default",
+      "variant_tag": "mimikyu",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Solid Oval Eyes",
+          "canonical_tag": "solid_oval_eyes",
+          "source_refs": [
+            "danbooru:wiki:mimikyu",
+            "gelbooru:wiki:mimikyu",
+            "e621:wiki:mimikyu"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Wavy Mouth",
+          "canonical_tag": "wavy_mouth",
+          "source_refs": [
+            "danbooru:wiki:mimikyu",
+            "gelbooru:wiki:mimikyu",
+            "e621:wiki:mimikyu"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:mimikyu",
+            "gelbooru:wiki:mimikyu",
+            "e621:wiki:mimikyu"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:mimikyu",
+            "gelbooru:wiki:mimikyu",
+            "e621:wiki:mimikyu"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:mimikyu",
+            "gelbooru:wiki:mimikyu",
+            "e621:wiki:mimikyu"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:mimikyu",
+            "gelbooru:wiki:mimikyu",
+            "e621:wiki:mimikyu"
+          ]
+        }
+      ]
+    }
+  ]
+}

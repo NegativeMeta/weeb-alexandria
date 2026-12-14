@@ -1,0 +1,96 @@
+{
+  "character_tag": "nero_claudius_(swimsuit_caster)_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nero_claudius_(swimsuit_caster)_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nero_claudius_(swimsuit_caster)_(fate).json",
+      "source_tier": 1,
+      "title": "nero_claudius_(swimsuit_caster)_(fate)",
+      "excerpt": "[[Nero Claudius (Fate)|]] as a Caster-class Servant during the [[Dead Heat Summer Race!|Summer 2017 event]] in [[Fate/Grand Order]].\r\n\r\nHer swimsuit is a red-and-white [[criss-cross halter]] [[striped bikini]] top and matching [[side-tie bikini bottom]] bottom",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nero_claudius_(swimsuit_caster)_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nero_claudius_(swimsuit_caster)_(fate)",
+      "source_tier": 1,
+      "title": "nero_claudius_(swimsuit_caster)_(fate)",
+      "excerpt": "Nero_Claudius_(Fate) as a Caster-class Servant during the summer 2017 event in Fate/Grand_Order . Her swimsuit consists of a red-and-white halterneck striped_bikini at the top (with a criss-cross_halter ) and a matching side-tie_bikini piece at the bottom. Her",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nero_claudius_(swimsuit_caster)_(fate)::default",
+      "variant_tag": "nero_claudius_(swimsuit_caster)_(fate)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+            "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+            "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+            "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+            "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Bikini",
+          "canonical_tag": "bikini",
+          "source_refs": [
+            "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+            "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Striped Bikini",
+          "canonical_tag": "striped_bikini",
+          "source_refs": [
+            "danbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)",
+            "gelbooru:wiki:nero_claudius_(swimsuit_caster)_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

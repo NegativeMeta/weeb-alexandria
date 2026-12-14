@@ -1,0 +1,91 @@
+{
+  "character_tag": "emma_verde",
+  "sources": [
+    {
+      "id": "danbooru:wiki:emma_verde",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "emma_verde",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/emma_verde.json",
+      "source_tier": 1,
+      "title": "Emma Verde",
+      "excerpt": "She has [[blue eyes]], [[freckles]], and [[long hair|long]] or [[medium hair|medium]] [[brown hair]]. Her usual hairstyle consists of [[low twin braids]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:emma_verde",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "emma_verde",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=emma_verde",
+      "source_tier": 1,
+      "title": "Emma Verde",
+      "excerpt": "She has freckles and is 17 years old. Was an N girl in Love_Live!_School_Idol_Festival before PDP. Her image color is Light Green",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "emma_verde::default",
+      "variant_tag": "emma_verde",
+      "display_name": "Emma Verde's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Danbooru describes blue eyes, freckles, brown hair and low twin braids. Her hair is described as long or medium depending on the depiction; performance costumes listed on the page are kept separate.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:emma_verde"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "freckles",
+          "value": "Freckles",
+          "source_refs": [
+            "danbooru:wiki:emma_verde",
+            "gelbooru:wiki:emma_verde"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:emma_verde"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long-haired depictions",
+          "source_refs": [
+            "danbooru:wiki:emma_verde"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium-length-haired depictions",
+          "source_refs": [
+            "danbooru:wiki:emma_verde"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twin_braids",
+          "value": "Low twin braids",
+          "source_refs": [
+            "danbooru:wiki:emma_verde"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "character_tag": "hoshino_ai",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hoshino_ai",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hoshino_ai",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hoshino_ai.json",
+      "source_tier": 1,
+      "title": "Hoshino Ai",
+      "excerpt": "She has [[purple eyes]] with [[star-shaped pupils]] and [[long hair|long]] [[purple hair]] stylized with a [[one side up]], [[hair between eyes]], [[swept bangs]], and [[sidelocks]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "55a922242334e69817e6a3a01a843bdfc3406c4c8b52242e56566414f06bc370"
+    },
+    {
+      "id": "gelbooru:wiki:hoshino_ai",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hoshino_ai",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hoshino_ai",
+      "source_tier": 1,
+      "title": "Hoshino Ai",
+      "excerpt": "She has [[purple eyes]] with [[star-shaped pupils]] and [[long hair|long]] [[purple hair]] stylized with a [[one side up]], [[hair between eyes]], [[swept bangs]], and [[sidelocks]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "55a922242334e69817e6a3a01a843bdfc3406c4c8b52242e56566414f06bc370"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hoshino_ai::default",
+      "variant_tag": "hoshino_ai",
+      "display_name": "Hoshino Ai default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Oshi no Ko idol. Purple eyes with star-shaped pupils, long purple hair, rabbit hair ornament, sleeveless frilled pink dress with heart brooch, frilled pink gloves, pink thigh boots.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "sleeveless_dress",
+          "value": "Sleeveless dress",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "frilled_dress",
+          "value": "Frilled dress",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "pink_dress",
+          "value": "Pink dress",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "Sleeveless",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple hair",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Hair between eyes",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "rabbit_hair_ornament",
+          "value": "Rabbit hair ornament",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "swept_bangs",
+          "value": "Swept bangs",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "frilled_gloves",
+          "value": "Frilled gloves",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "pink_gloves",
+          "value": "Pink gloves",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "Gloves",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "thigh_boots",
+          "value": "Thigh boots",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "pink_footwear",
+          "value": "Pink footwear",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Boots",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "heart_brooch",
+          "value": "Heart brooch",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "brooch",
+          "value": "Brooch",
+          "source_refs": [
+            "danbooru:wiki:hoshino_ai",
+            "gelbooru:wiki:hoshino_ai"
+          ]
+        }
+      ]
+    }
+  ]
+}

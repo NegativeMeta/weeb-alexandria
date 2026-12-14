@@ -1,0 +1,159 @@
+{
+  "character_tag": "alice_(alice_in_wonderland)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:alice_(alice_in_wonderland)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "alice_(alice_in_wonderland)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/alice_(alice_in_wonderland).json",
+      "source_tier": 1,
+      "title": "Alice (alice in wonderland)",
+      "excerpt": "Completing the signature appearance are white [[pantyhose]], [[bloomers]] and a black [[hairband]].",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:alice_(alice_in_wonderland)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "alice_(alice_in_wonderland)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=alice_(alice_in_wonderland)",
+      "source_tier": 1,
+      "title": "Alice (alice in wonderland)",
+      "excerpt": "Completing the signature appearance are white [[pantyhose]], [[bloomers]] and a black [[hairband]].",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "alice_(alice_in_wonderland)::default",
+      "variant_tag": "alice_(alice_in_wonderland)",
+      "display_name": "Alice in Wonderland — Disney signature base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "replace_features": false,
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "blonde for her hair"
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "blue the most popular color for her dress [[blue eyes|her eyes]]"
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "blue_dress",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "pale blue knee-length dress"
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "knee-length dress"
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "apron",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "white [[apron|pinafore]] overtop"
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "white [[pantyhose]]"
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "bloomers",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "[[bloomers]]"
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_hairband",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "black [[hairband]]"
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairband",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "held back with a wide ribbon"
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)",
+            "gelbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "wide ribbon"
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "mary_janes",
+          "role": "present",
+          "confidence": "high",
+          "source_refs": [
+            "danbooru:wiki:alice_(alice_in_wonderland)"
+          ],
+          "excerpt": "Completing the signature appearance are white [[pantyhose]], [[bloomers]] and a black [[hairband]]"
+        }
+      ]
+    }
+  ]
+}

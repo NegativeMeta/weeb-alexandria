@@ -1,0 +1,114 @@
+{
+  "character_tag": "takao_(azur_lane)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:takao_(azur_lane)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "takao_(azur_lane)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/takao_(azur_lane).json",
+      "source_tier": 1,
+      "title": "Takao (Azur Lane)",
+      "excerpt": "She wears a white [[military uniform]] with a white [[pleated skirt|pleated]] [[miniskirt]] and [[black pantyhose]]. She has [[long hair|long]] [[black hair]] worn in a [[ponytail]]. Like most of the Sakura Empire ships, she has [[animal ears]]. In her case, [[dog ears]] folded down to resemble hair flaps (contrast to [[atago (azur lane)|Atago's]] erect ears). Because they blend almost perfectly with her hair, they are often omitted by fan artists or transformed into actual [[hair flaps]] or [[hair ears]].\r\n\r\nShe is often paired with her sister ship [[Atago (Azur Lane)|]], and like her sister she has [[large_breasts|large breasts]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:takao_(azur_lane)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "takao_(azur_lane)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=takao_(azur_lane)",
+      "source_tier": 1,
+      "title": "Takao (Azur Lane)",
+      "excerpt": "She wears a white [[military uniform]] with a white [[pleated skirt|pleated]] [[miniskirt]] and [[black pantyhose]]. She has [[long hair|long]] [[black hair]] worn in a [[ponytail]]. Like most of the Sakura Empire ships, she has [[animal ears]]. In her case, [[dog ears]] folded down to resemble hair flaps (contrast to [[atago (azur lane)|Atago's]] erect ears). Because they blend almost perfectly with her hair, they are often omitted by fan artists or transformed into actual [[hair flaps]] or [[hair ears]].\r\n\r\nShe is often paired with her sister ship [[Atago (Azur Lane)|]], and like her sister she has [[large_breasts|large breasts]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "takao_(azur_lane)::default",
+      "variant_tag": "takao_(azur_lane)",
+      "display_name": "Takao's standard Azur Lane appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe Takao's white uniform, black hair in a ponytail, black pantyhose and folded dog ears. Hair flaps or hair ears are described as artist substitutions for the ears and are excluded from the standard profile; ring, tail and hat are substring false positives from the historical prose.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "military_uniform",
+          "value": "White military uniform",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "dog_ears",
+          "value": "Folded-down dog ears",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_pantyhose",
+          "value": "Black pantyhose",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "Miniskirt",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:takao_(azur_lane)",
+            "gelbooru:wiki:takao_(azur_lane)"
+          ]
+        }
+      ]
+    }
+  ]
+}

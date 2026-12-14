@@ -1,0 +1,267 @@
+{
+  "character_tag": "gotland_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:gotland_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "gotland_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/gotland_(kancolle).json",
+      "source_tier": 1,
+      "title": "gotland_(kancolle)",
+      "excerpt": "[[Kantai Collection]]'s personification of the Swedish seaplane cruiser HSwMS [i]Gotland[/i]. Designed by [[drew (drew213g)|Drew]].\r\n\r\nShe has [[long_hair|long]] grayish [[blue hair]] tied into a [[single hair bun]] and a [[mole under eye|mole under her left e",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:gotland_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "gotland_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=gotland_(kancolle)",
+      "source_tier": 1,
+      "title": "gotland_(kancolle)",
+      "excerpt": "[[Kantai Collection]] character, [[personification|personifying]] the seaplane cruiser \"HSwMS Gotland\":https://en.wikipedia.org/wiki/HSwMS_Gotland_(1933). She is the game's first Nordic shipgirl as well as the first one from the Swedish Royal Navy (which was a",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "gotland_(kancolle)::default",
+      "variant_tag": "gotland_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Military Uniform",
+          "canonical_tag": "military_uniform",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Mole",
+          "canonical_tag": "mole",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Mole Under Eye",
+          "canonical_tag": "mole_under_eye",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Rudder Footwear",
+          "canonical_tag": "rudder_footwear",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Half Gloves",
+          "canonical_tag": "half_gloves",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "White Gloves",
+          "canonical_tag": "white_gloves",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Single Hair Bun",
+          "canonical_tag": "single_hair_bun",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Socks",
+          "canonical_tag": "socks",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Blue Skirt",
+          "canonical_tag": "blue_skirt",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Blue Sailor Collar",
+          "canonical_tag": "blue_sailor_collar",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Necktie",
+          "canonical_tag": "necktie",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Sailor Collar",
+          "canonical_tag": "sailor_collar",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:gotland_(kancolle)",
+            "gelbooru:wiki:gotland_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "character_tag": "z3_max_schultz_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:z3_max_schultz_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "z3_max_schultz_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/z3_max_schultz_(kancolle).json",
+      "source_tier": 1,
+      "title": "Z3 Max Schultz (Kancolle)",
+      "excerpt": "In Kantai Collection, Z3 Max Schultz has [[short_hair|short]] [[red hair]] and [[brown eyes]]. She wears a [[sailor hat]] that has her [[clothes_writing|name written on it]] and a [[sailor dress]] that matches [[z1 leberecht maass (kancolle)|Z1 Leberecht Maass']].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:z3_max_schultz_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "z3_max_schultz_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=z3_max_schultz_(kancolle)",
+      "source_tier": 1,
+      "title": "Z3 Max Schultz (Kancolle)",
+      "excerpt": "In Kantai Collection, Z3 Max Schultz has [[short_hair|short]] [[red hair]] and [[brown eyes]]. She wears a [[sailor hat]] that has her [[clothes_writing|name written on it]] and a [[sailor dress]] that matches [[z1 leberecht maass (kancolle)|Z1 Leberecht Maass']].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "z3_max_schultz_(kancolle)::default",
+      "variant_tag": "z3_max_schultz_(kancolle)",
+      "display_name": "Default Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base Kantai Collection design only: short red hair, brown eyes, sailor hat, and matching sailor dress. The white sailor bikini and its bow belong to a separate summer appearance. The ring candidate is a substring match in during and is omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:z3_max_schultz_(kancolle)",
+            "gelbooru:wiki:z3_max_schultz_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:z3_max_schultz_(kancolle)",
+            "gelbooru:wiki:z3_max_schultz_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:z3_max_schultz_(kancolle)",
+            "gelbooru:wiki:z3_max_schultz_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "sailor_hat",
+          "value": "Sailor hat",
+          "source_refs": [
+            "danbooru:wiki:z3_max_schultz_(kancolle)",
+            "gelbooru:wiki:z3_max_schultz_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sailor_dress",
+          "value": "Sailor dress matching Z1 Leberecht Maass",
+          "source_refs": [
+            "danbooru:wiki:z3_max_schultz_(kancolle)",
+            "gelbooru:wiki:z3_max_schultz_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

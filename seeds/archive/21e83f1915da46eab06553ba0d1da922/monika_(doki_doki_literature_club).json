@@ -1,0 +1,168 @@
+{
+  "character_tag": "monika_(doki_doki_literature_club)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:monika_(doki_doki_literature_club)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "monika_(doki_doki_literature_club)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/monika_(doki_doki_literature_club).json",
+      "source_tier": 1,
+      "title": "monika_(doki_doki_literature_club)",
+      "excerpt": "Monika is one of the four main girls in [[Doki Doki Literature Club]]. She acts as president of the literature club.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:monika_(doki_doki_literature_club)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "monika_(doki_doki_literature_club)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=monika_(doki_doki_literature_club)",
+      "source_tier": 1,
+      "title": "monika_(doki_doki_literature_club)",
+      "excerpt": "Monika is one of the four main girls in [[Doki Doki Literature Club]]. She acts as president of the literature club.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "monika_(doki_doki_literature_club)::default",
+      "variant_tag": "monika_(doki_doki_literature_club)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "White Bow",
+          "canonical_tag": "white_bow",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Green Eyes",
+          "canonical_tag": "green_eyes",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Thighhighs",
+          "canonical_tag": "black_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Kneehighs",
+          "canonical_tag": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Over Kneehighs",
+          "canonical_tag": "over_kneehighs",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:monika_(doki_doki_literature_club)",
+            "gelbooru:wiki:monika_(doki_doki_literature_club)"
+          ]
+        }
+      ]
+    }
+  ]
+}

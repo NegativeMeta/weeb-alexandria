@@ -1,0 +1,159 @@
+{
+  "character_tag": "mysterious_heroine_xx_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mysterious_heroine_xx_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mysterious_heroine_xx_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mysterious_heroine_xx_(fate).json",
+      "source_tier": 1,
+      "title": "mysterious_heroine_xx_(fate)",
+      "excerpt": "Foreigner-class version of [[Mysterious Heroine X (fate)|]]. She has three distinct designs depending on her Ascension level:\r\n\r\n* [[mysterious heroine xx (first ascension) (fate)|First Ascension]] is her wearing a [[full armor]] [[exoskeleton]].\r\n* [[mysterio",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:mysterious_heroine_xx_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mysterious_heroine_xx_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mysterious_heroine_xx_(fate)",
+      "source_tier": 1,
+      "title": "mysterious_heroine_xx_(fate)",
+      "excerpt": "Foreigner-class version of [[Mysterious Heroine X (fate)|]]. She has three distinct designs depending on her Ascension level:\r\n\r\n* [[mysterious_heroine_xx_(first_ascension)_(fate)|First Ascension]] is her as a [[mecha musume]] wearing [[full armor]].\r\n* [[myst",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mysterious_heroine_xx_(fate)::default",
+      "variant_tag": "mysterious_heroine_xx_(fate)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "body",
+          "value": "Medium Breasts",
+          "canonical_tag": "medium_breasts",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Baseball Cap",
+          "canonical_tag": "baseball_cap",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Blue Scarf",
+          "canonical_tag": "blue_scarf",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Scarf",
+          "canonical_tag": "scarf",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Armor",
+          "canonical_tag": "armor",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Bikini",
+          "canonical_tag": "bikini",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Full Armor",
+          "canonical_tag": "full_armor",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Bikini",
+          "canonical_tag": "white_bikini",
+          "source_refs": [
+            "danbooru:wiki:mysterious_heroine_xx_(fate)",
+            "gelbooru:wiki:mysterious_heroine_xx_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

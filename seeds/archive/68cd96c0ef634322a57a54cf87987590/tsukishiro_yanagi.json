@@ -1,0 +1,63 @@
+{
+  "character_tag": "tsukishiro_yanagi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tsukishiro_yanagi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tsukishiro_yanagi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tsukishiro_yanagi.json",
+      "source_tier": 1,
+      "title": "Tsukishiro Yanagi",
+      "excerpt": "She is a [[pink hair]]ed girl with [[pink eyes]] and wearing [[glasses]]. Her weapon of choice is a [[naginata]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tsukishiro_yanagi::default",
+      "variant_tag": "tsukishiro_yanagi",
+      "display_name": "Default Zenless Zone Zero appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The Danbooru wiki gives the supported hair, eye, glasses, and weapon details. The cat depiction is a separate tagged look; its current snapshot has no accepted visual feature candidates.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink hair",
+          "source_refs": [
+            "danbooru:wiki:tsukishiro_yanagi"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "Pink eyes",
+          "source_refs": [
+            "danbooru:wiki:tsukishiro_yanagi"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "Glasses",
+          "source_refs": [
+            "danbooru:wiki:tsukishiro_yanagi"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Wields a naginata",
+          "source_refs": [
+            "danbooru:wiki:tsukishiro_yanagi"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "character_tag": "stark_(sousou_no_frieren)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:stark_(sousou_no_frieren)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "stark_(sousou_no_frieren)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/stark_(sousou_no_frieren).json",
+      "source_tier": 1,
+      "title": "stark_(sousou_no_frieren)",
+      "excerpt": "Stark is a Human Warrior. After his village was attacked by Demons, he fled and was taken in by [[Eisen (sousou no frieren)|]], before eventually joining [[Frieren]]'s party as their vanguard.\r\n\r\nStar",
+      "captured_at": "2026-11-05",
+      "source_sha256": "6f7d6dff650bd8a97737dfc223cbaee90d07235b69700515da6dc431e1608e60"
+    },
+    {
+      "id": "gelbooru:wiki:stark_(sousou_no_frieren)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "stark_(sousou_no_frieren)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=stark_(sousou_no_frieren)",
+      "source_tier": 1,
+      "title": "stark_(sousou_no_frieren)",
+      "excerpt": "Stark is a Human Warrior. After his village was attacked by Demons, he fled and was taken in by [[Eisen (sousou no frieren)|]], before eventually joining [[Frieren]]'s party as their vanguard.\r\n\r\nStar",
+      "captured_at": "2026-11-05",
+      "source_sha256": "6f7d6dff650bd8a97737dfc223cbaee90d07235b69700515da6dc431e1608e60"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "stark_(sousou_no_frieren)::default",
+      "variant_tag": "stark_(sousou_no_frieren)",
+      "display_name": "stark_(sousou_no_frieren) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Frieren vanguard warrior. Short spiky black/red two-tone hair, orange eyes. Black sleeveless shirt, black pants, white sash, bandaged arms; red coat and fingerless gloves when out.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "Belt",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "orange_eyes",
+          "value": "Orange Eyes",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black Gloves",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "bracelet",
+          "value": "Bracelet",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "Fingerless Gloves",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "Gloves",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black Hair",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red Hair",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "Two Tone Hair",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "red_coat",
+          "value": "Red Coat",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "Ring",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "Black Pants",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "Scar",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Collar",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Weapon",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon_on_back",
+          "value": "Weapon On Back",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "Sleeveless",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "Black Shirt",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared Shirt",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "sleeveless_shirt",
+          "value": "Sleeveless Shirt",
+          "source_refs": [
+            "danbooru:wiki:stark_(sousou_no_frieren)",
+            "gelbooru:wiki:stark_(sousou_no_frieren)"
+          ]
+        }
+      ]
+    }
+  ]
+}

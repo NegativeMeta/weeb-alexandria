@@ -1,0 +1,249 @@
+{
+  "character_tag": "nakano_ichika",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nakano_ichika",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nakano_ichika",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nakano_ichika.json",
+      "source_tier": 1,
+      "title": "nakano_ichika",
+      "excerpt": "A character in [[Go-toubun no Hanayome]] and eldest of the Nakano [[quintuplets|Quintuplet]] sisters. Ichika is caring, thoughtful, and wise, being a responsible older sister. She enjoys sleeping and her room is incredibly messy. She aspires to become a movie ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nakano_ichika",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nakano_ichika",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nakano_ichika",
+      "source_tier": 1,
+      "title": "nakano_ichika",
+      "excerpt": "A character in [[Go-toubun no Hanayome]] and eldest of the Nakano [[quintuplets|Quintuplet]] sisters. Ichika is caring, thoughtful, and wise, being a responsible older sister. She enjoys sleeping and her room is incredibly messy. She aspires to become a movie ",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nakano_ichika::default",
+      "variant_tag": "nakano_ichika",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Asymmetrical Sidelocks",
+          "canonical_tag": "asymmetrical_sidelocks",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sidelocks",
+          "canonical_tag": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Black Jacket",
+          "canonical_tag": "black_jacket",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Open Jacket",
+          "canonical_tag": "open_jacket",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Green Skirt",
+          "canonical_tag": "green_skirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sweater",
+          "canonical_tag": "sweater",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sweater Around Waist",
+          "canonical_tag": "sweater_around_waist",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Yellow Sweater",
+          "canonical_tag": "yellow_sweater",
+          "source_refs": [
+            "danbooru:wiki:nakano_ichika",
+            "gelbooru:wiki:nakano_ichika"
+          ]
+        }
+      ]
+    }
+  ]
+}

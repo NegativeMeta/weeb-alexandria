@@ -1,0 +1,47 @@
+{
+  "character_tag": "mankanshoku_mako",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mankanshoku_mako",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mankanshoku_mako",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mankanshoku_mako.json",
+      "source_tier": 1,
+      "title": "Mankanshoku Mako",
+      "excerpt": "She has short brown hair styled in a [[bob cut]] and typically wears a standard blue [[serafuku]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mankanshoku_mako::default",
+      "variant_tag": "mankanshoku_mako",
+      "display_name": "Mako's standard blue serafuku appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local wikis describe short brown bobbed hair and a standard blue serafuku.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Short brown hair styled in a bob cut",
+          "source_refs": [
+            "danbooru:wiki:mankanshoku_mako"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "Standard blue serafuku",
+          "source_refs": [
+            "danbooru:wiki:mankanshoku_mako"
+          ]
+        }
+      ]
+    }
+  ]
+}

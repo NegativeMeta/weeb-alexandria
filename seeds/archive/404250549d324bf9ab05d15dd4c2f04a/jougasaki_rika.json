@@ -1,0 +1,51 @@
+{
+  "character_tag": "jougasaki_rika",
+  "sources": [
+    {
+      "id": "danbooru:wiki:jougasaki_rika",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "jougasaki_rika",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/jougasaki_rika.json",
+      "source_tier": 1,
+      "title": "Jougasaki Rika",
+      "excerpt": "She is 12, with long, [[blonde hair]] and a [[kogal]] fashion sense.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:jougasaki_rika",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "jougasaki_rika",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=jougasaki_rika",
+      "source_tier": 1,
+      "title": "Jougasaki Rika",
+      "excerpt": "She is 12, with long, [[blonde hair]] and a [[kogal]] fashion sense.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "jougasaki_rika::default",
+      "variant_tag": "jougasaki_rika",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only the appearance detail represented in this candidate snapshot is included; outfit styling is not mapped to a specific appearance feature here.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:jougasaki_rika",
+            "gelbooru:wiki:jougasaki_rika"
+          ]
+        }
+      ]
+    }
+  ]
+}

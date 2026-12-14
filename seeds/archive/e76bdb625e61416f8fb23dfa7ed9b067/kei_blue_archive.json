@@ -1,0 +1,68 @@
+{
+  "character_tag": "kei_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kei_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kei_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kei_(blue_archive).json",
+      "source_tier": 1,
+      "title": "Kei (Blue Archive)",
+      "excerpt": "Originally depicted as being visually identical to [[Aris (blue archive)|]], with the difference being the [[glowing eyes|glowing]] [[pink eyes]] and, sometimes, [[red halo]], and a tsundere personality.",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:kei_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kei_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kei_(blue_archive)",
+      "source_tier": 1,
+      "title": "Kei (Blue Archive)",
+      "excerpt": "Depicted as being visually identical to [[Aris (blue archive)|]], with the difference being [[glowing_eyes|glowing]] [[pink eyes]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kei_(blue_archive)::default",
+      "variant_tag": "kei_(blue_archive)",
+      "display_name": "Kei's original Aris-like appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The original presentation is described as visually identical to Aris apart from glowing pink eyes and, sometimes, a red halo. The later robot bodies and Decagrammaton white dress are separate appearances and are not merged here; these wikis do not provide candidate rows for the original body's shared traits.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "glowing_eyes",
+          "value": "Glowing eyes",
+          "source_refs": [
+            "danbooru:wiki:kei_(blue_archive)",
+            "gelbooru:wiki:kei_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "Pink eyes",
+          "source_refs": [
+            "danbooru:wiki:kei_(blue_archive)",
+            "gelbooru:wiki:kei_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "halo",
+          "value": "Red halo in some depictions",
+          "source_refs": [
+            "danbooru:wiki:kei_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

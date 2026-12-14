@@ -1,0 +1,80 @@
+{
+  "character_tag": "anya_(spy_x_family)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:anya_(spy_x_family)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "anya_(spy_x_family)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/anya_(spy_x_family)",
+      "source_tier": 1,
+      "title": "anya_(spy_x_family)",
+      "excerpt": "Has [[pink hair]] with [[hairpods]] covering [[cone hair bun]]s.",
+      "captured_at": "2026-12-01",
+      "source_sha256": "a4690e643ea7d698d2cd10e384ae6f4094d2617cf6f85496cf77890f5b77e649"
+    },
+    {
+      "id": "gelbooru:wiki:anya_(spy_x_family)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "anya_(spy_x_family)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=anya_(spy_x_family)",
+      "source_tier": 1,
+      "title": "anya_(spy_x_family)",
+      "excerpt": "アーニャ・フォージャー Anya Forger",
+      "captured_at": "2026-12-01",
+      "source_sha256": "6fc44b1634c00dcec731dbc24680fd6d889fa746f3f46e65fffb5de30f8f7b81"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "anya_(spy_x_family)::default",
+      "variant_tag": "anya_(spy_x_family)",
+      "display_name": "anya_(spy_x_family) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Spy x Family. Young girl, former experimental subject (Subject 007), telepath. Pink hair with hairpods covering cone hair buns. Large green eyes. Two black hair decorations resembling horns or ears. Cheerful, playful child. Plushies (Director Chimera, Agent Penguinman) excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink Hair",
+          "source_refs": [
+            "danbooru:wiki:anya_(spy_x_family)",
+            "gelbooru:wiki:anya_(spy_x_family)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green Eyes",
+          "source_refs": [
+            "danbooru:wiki:anya_(spy_x_family)",
+            "gelbooru:wiki:anya_(spy_x_family)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairpods",
+          "value": "Hairpods",
+          "source_refs": [
+            "danbooru:wiki:anya_(spy_x_family)",
+            "gelbooru:wiki:anya_(spy_x_family)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "cone_hair_bun",
+          "value": "Cone Hair Bun",
+          "source_refs": [
+            "danbooru:wiki:anya_(spy_x_family)",
+            "gelbooru:wiki:anya_(spy_x_family)"
+          ]
+        }
+      ]
+    }
+  ]
+}

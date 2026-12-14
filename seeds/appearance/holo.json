@@ -1,0 +1,100 @@
+{
+  "character_tag": "holo",
+  "sources": [
+    {
+      "id": "danbooru:wiki:holo",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "holo",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/holo.json",
+      "source_tier": 1,
+      "title": "Holo",
+      "excerpt": "She has a [[long_hair|long]] [[brown hair]] ([[orange_hair|orange]] in some art), [[wolf ears]], [[wolf tail]] and [[red eyes]].",
+      "captured_at": "2026-09-14T20:40:00+00:00",
+      "source_sha256": "0ced07289c37ec0e0d61c79e34ee2a35a1cf12eb469b84b14e4f274a8f7588b2"
+    },
+    {
+      "id": "gelbooru:wiki:holo",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "holo",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=holo",
+      "source_tier": 1,
+      "title": "Holo",
+      "excerpt": "Wolf goddess and heroine of Spice_and_Wolf . Not to be confused with hologram .",
+      "captured_at": "2026-09-14T20:40:00+00:00",
+      "source_sha256": "b71547f4fbb6f1259b73f6905bacd479575fa6d3fe47814d6df4834456dd882c"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "holo::default",
+      "variant_tag": "holo",
+      "display_name": "Holo default Spice and Wolf appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Spice and Wolf wolf harvest deity. Default form: long brown hair (orange in some art), wolf ears, wolf tail, red eyes.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "orange_hair",
+          "value": "Orange hair (alternative)",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "wolf_ears",
+          "value": "Wolf ears",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "wolf_tail",
+          "value": "Wolf tail",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "wolf_girl",
+          "value": "Wolf girl",
+          "source_refs": [
+            "danbooru:wiki:holo"
+          ]
+        }
+      ]
+    }
+  ]
+}

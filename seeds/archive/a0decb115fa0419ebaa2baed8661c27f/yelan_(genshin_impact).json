@@ -1,0 +1,159 @@
+{
+  "character_tag": "yelan_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yelan_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yelan_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yelan_(genshin_impact).json",
+      "source_tier": 1,
+      "title": "yelan_(genshin_impact)",
+      "excerpt": "[[green eyes]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yelan_(genshin_impact)::default",
+      "variant_tag": "yelan_(genshin_impact)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Genshin Impact Yelan default; green eyes, short black-blue gradient hair, backless blue dress-suit, single elbow glove, white fur-trimmed jacket on shoulders.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "green eyes",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "gradient_hair",
+          "value": "gradient hair",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "diagonal_bangs",
+          "value": "diagonal bangs",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "mole_on_breast",
+          "value": "mole on breast",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole",
+          "value": "mole",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "blue_dress",
+          "value": "blue dress",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "single_elbow_glove",
+          "value": "single elbow glove",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "white_jacket",
+          "value": "white jacket",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "fur_trimmed_jacket",
+          "value": "fur trimmed jacket",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket_on_shoulders",
+          "value": "jacket on shoulders",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "danbooru:wiki:yelan_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

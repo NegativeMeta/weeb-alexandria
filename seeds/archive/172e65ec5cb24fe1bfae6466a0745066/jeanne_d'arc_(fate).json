@@ -1,0 +1,55 @@
+{
+  "character_tag": "jeanne_d'arc_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:jeanne_d'arc_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "jeanne_d'arc_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/jeanne_d'arc_(fate).json",
+      "source_tier": 1,
+      "title": "Jeanne d'Arc (Fate)",
+      "excerpt": "As shown in [[Fate/Apocrypha]] and [[Fate/Zero]], she is a [[blonde hair]]ed woman with [[blue eyes|blue]] eyes ([[purple eyes|purple]] when in [[Laeticia (fate)|]]'s body), having a long [[braid]].",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "jeanne_d'arc_(fate)::default",
+      "variant_tag": "jeanne_d'arc_(fate)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Base Jeanne d'Arc appearance; purple eyes are specific to the Laeticia body and Alter/Santa/costume variants are excluded. Unsupported armor, dress, and ring candidates excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:jeanne_d'arc_(fate)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:jeanne_d'arc_(fate)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "Long braid",
+          "source_refs": [
+            "danbooru:wiki:jeanne_d'arc_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "character_tag": "laffey_(azur_lane)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:laffey_(azur_lane)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "laffey_(azur_lane)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/laffey_(azur_lane).json",
+      "source_tier": 1,
+      "title": "Laffey (Azur Lane)",
+      "excerpt": "She is a petite girl with [[red eyes]] and [[white hair]] tied in fluffy [[twintails]], and posesses a [[hairband]] with [[fake animal ears|fake]] [[rabbit ears]]. Her outfit consists of a [[white camisole]], a [[red skirt|red]] [[pleated skirt]], [[white thighhighs]], or [[thigh boots]], depending on the artist, with [[rudder footwear|rudders attached]], and a [[pink jacket]].",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:laffey_(azur_lane)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "laffey_(azur_lane)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=laffey_(azur_lane)",
+      "source_tier": 1,
+      "title": "Laffey (Azur Lane)",
+      "excerpt": "She is a petite girl with [[red eyes]] and [[white hair]] tied in fluffy [[twintails]], and posesses a [[hairband]] with [[fake_animal_ears|fake]] [[rabbit ears]]. Her outfit consists of a [[white_camisole|white]] [[camisole]], a [[red_skirt|red]] [[pleated skirt]], [[white_legwear|white]] [[thighhighs]], or [[thigh boots]], depending on the artist, with [[rudder_footwear|rudders attached]], and a [[pink_jacket|pink]] [[jacket]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "laffey_(azur_lane)::default",
+      "variant_tag": "laffey_(azur_lane)",
+      "display_name": "Laffey's default Azur Lane appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe the default design. The thigh-highs or thigh boots are artist-dependent; the default profile records the explicitly described white thigh-highs and rudders attached to the footwear.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "petite",
+          "value": "Petite build",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "fake_animal_ears",
+          "value": "Fake rabbit ears",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "rabbit_ears",
+          "value": "Rabbit ears",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "rudder_footwear",
+          "value": "Footwear with attached rudders",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White hair",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "Fluffy twin tails",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairband",
+          "value": "Hairband with fake rabbit ears",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_jacket",
+          "value": "Pink jacket",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "White thigh-highs",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "red_skirt",
+          "value": "Red skirt",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:laffey_(azur_lane)",
+            "gelbooru:wiki:laffey_(azur_lane)"
+          ]
+        }
+      ]
+    }
+  ]
+}

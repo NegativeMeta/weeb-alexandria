@@ -1,0 +1,159 @@
+{
+  "character_tag": "gregor_(project_moon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:gregor_(project_moon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "gregor_(project_moon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/gregor_(project_moon).json",
+      "source_tier": 1,
+      "title": "gregor_(project_moon)",
+      "excerpt": "short]] [[brown hair]] kept in a [[low ponytail",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "gregor_(project_moon)::default",
+      "variant_tag": "gregor_(project_moon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Limbus Company Sinner No.13 (Gregor); base uniform; insectile right arm and tattoo excluded from base visual features.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_ponytail",
+          "value": "low ponytail",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_vest",
+          "value": "black vest",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "vest",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "collared shirt",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "short_sleeves",
+          "value": "short sleeves",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "black pants",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "red necktie",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "necktie",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "weapon",
+          "source_refs": [
+            "danbooru:wiki:gregor_(project_moon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

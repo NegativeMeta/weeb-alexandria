@@ -1,0 +1,143 @@
+{
+  "character_tag": "ootori_emu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ootori_emu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ootori_emu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ootori_emu.json",
+      "source_tier": 1,
+      "title": "ootori_emu",
+      "excerpt": "She has [[short hair|short]] [[pink hair|]] ([[bob cut]]) and [[pink eyes]]. [[Blunt bangs]] may also be depicted.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ootori_emu::default",
+      "variant_tag": "ootori_emu",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Project Sekai Ootori Emu normal wear; short pink bob blunt bangs pink eyes, pink jacket/blue overalls/yellow shirt. Unit-outfit and school-uniform candidates excluded as variants.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "pink eyes",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_jacket",
+          "value": "pink jacket",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cardigan",
+          "value": "cardigan",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_cardigan",
+          "value": "pink cardigan",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_overalls",
+          "value": "blue overalls",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "overalls",
+          "value": "overalls",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "yellow_shirt",
+          "value": "yellow shirt",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:ootori_emu"
+          ]
+        }
+      ]
+    }
+  ]
+}

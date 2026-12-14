@@ -1,0 +1,63 @@
+{
+  "character_tag": "suou_momoko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:suou_momoko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "suou_momoko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/suou_momoko.json",
+      "source_tier": 1,
+      "title": "suou_momoko",
+      "excerpt": "She has [[blue eyes]] and [[short hair|short]] [[brown hair]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "suou_momoko::default",
+      "variant_tag": "suou_momoko",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "IM@S Million Live Suou Momoko; blue eyes short brown hair. Fang/alternate-hair candidates excluded as noise.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "danbooru:wiki:suou_momoko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:suou_momoko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:suou_momoko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:suou_momoko"
+          ]
+        }
+      ]
+    }
+  ]
+}

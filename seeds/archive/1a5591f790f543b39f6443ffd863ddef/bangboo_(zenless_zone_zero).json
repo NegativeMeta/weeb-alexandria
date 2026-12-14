@@ -1,0 +1,87 @@
+{
+  "character_tag": "bangboo_(zenless_zone_zero)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:bangboo_(zenless_zone_zero)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "bangboo_(zenless_zone_zero)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/bangboo_(zenless_zone_zero).json",
+      "source_tier": 1,
+      "title": "bangboo_(zenless_zone_zero)",
+      "excerpt": "<i>Ehn-nah, ehn-noo ah-noo-nah...</i>\r\n\r\nCompanion units in [[Zenless Zone Zero]]. Typically appear as a [[doll]]-like robot with [[rabbit ears]], though many personalized variants of bangboo exist.\r\n\r\nInvented by [[Sunbringer (zenless zone zero)|]], they were",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:bangboo_(zenless_zone_zero)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "bangboo_(zenless_zone_zero)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=bangboo_(zenless_zone_zero)",
+      "source_tier": 1,
+      "title": "bangboo_(zenless_zone_zero)",
+      "excerpt": "<i>Ehn-nah, ehn-noo ah-noo-nah...</i>\r\n\r\nCompanion units in [[Zenless Zone Zero]]. Typically appear as a [[doll]]-like robot with [[rabbit ears]], though many personalized variants of bangboo exist.\r\n\r\nOriginally created to assist New Eridu residents with evac",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "bangboo_(zenless_zone_zero)::default",
+      "variant_tag": "bangboo_(zenless_zone_zero)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "ears",
+          "value": "Rabbit Ears",
+          "canonical_tag": "rabbit_ears",
+          "source_refs": [
+            "danbooru:wiki:bangboo_(zenless_zone_zero)",
+            "gelbooru:wiki:bangboo_(zenless_zone_zero)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Bangboo 18 (Zenless Zone Zero)",
+          "canonical_tag": "bangboo_18_(zenless_zone_zero)",
+          "source_refs": [
+            "danbooru:wiki:bangboo_(zenless_zone_zero)",
+            "gelbooru:wiki:bangboo_(zenless_zone_zero)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Bangvolver (Zenless Zone Zero)",
+          "canonical_tag": "bangvolver_(zenless_zone_zero)",
+          "source_refs": [
+            "danbooru:wiki:bangboo_(zenless_zone_zero)",
+            "gelbooru:wiki:bangboo_(zenless_zone_zero)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Golden Bangboo",
+          "canonical_tag": "golden_bangboo",
+          "source_refs": [
+            "danbooru:wiki:bangboo_(zenless_zone_zero)",
+            "gelbooru:wiki:bangboo_(zenless_zone_zero)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:bangboo_(zenless_zone_zero)",
+            "gelbooru:wiki:bangboo_(zenless_zone_zero)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "character_tag": "seiun_sky_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:seiun_sky_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "seiun_sky_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/seiun_sky_(umamusume).json",
+      "source_tier": 1,
+      "title": "seiun_sky_(umamusume)",
+      "excerpt": "[[Umamusume]] character, voiced by [[Kitou Akari]]. \r\n\r\nA [[tomboy]]ish yet easy going girl, who often likes to tease her fellow [[horse girl]]s or her [[Trainer (Umamusume)|]].\r\n\r\nh4. Appearance\r\n\r\n* !post #3076099: [[Tracen School Uniform]]\r\n* !post #7607802",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:seiun_sky_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "seiun_sky_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=seiun_sky_(umamusume)",
+      "source_tier": 1,
+      "title": "seiun_sky_(umamusume)",
+      "excerpt": "[[Umamusume]] character.\r\n\r\nA tomboy yet easy going girl, who often likes to tease her fellow umamusume or her [[Trainer (Umamusume)|]].\r\n\r\n* !post #3076099: [[Tracen School Uniform]]\r\n* !post #7607802: Racing Outfit \r\n* !post #3076100: Racing Outfit (Draft)\r\n",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "seiun_sky_(umamusume)::default",
+      "variant_tag": "seiun_sky_(umamusume)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Tracen School Uniform",
+          "canonical_tag": "tracen_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Halo",
+          "canonical_tag": "halo",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Horse Girl",
+          "canonical_tag": "horse_girl",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Tomboy",
+          "canonical_tag": "tomboy",
+          "source_refs": [
+            "danbooru:wiki:seiun_sky_(umamusume)",
+            "gelbooru:wiki:seiun_sky_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

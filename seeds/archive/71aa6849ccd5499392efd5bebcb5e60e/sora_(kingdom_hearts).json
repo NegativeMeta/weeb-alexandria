@@ -1,0 +1,95 @@
+{
+  "character_tag": "sora_(kingdom_hearts)",
+  "sources": [
+    {
+      "id": "e621:wiki:sora_(kingdom_hearts)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "sora_(kingdom_hearts)",
+      "source_url": "https://e621.net/wiki_pages/sora_(kingdom_hearts).json",
+      "source_tier": 1,
+      "title": "sora_(kingdom_hearts)",
+      "excerpt": "He has brown [[spiky hair]], [[blue eyes]], tan-colored skin, and wears a chain necklace with a silver crown-shaped pendant.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sora_(kingdom_hearts)::default",
+      "variant_tag": "sora_(kingdom_hearts)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kingdom Hearts Sora; brown spiky hair, blue eyes, silver crown pendant chain, white gloves, black hooded jacket shirt, baggy pants and large shoes. KH1 black/red baseline; KH2 black upgrades excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "pendant",
+          "value": "pendant",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "belt",
+          "source_refs": [
+            "e621:wiki:sora_(kingdom_hearts)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "character_tag": "lusamine_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lusamine_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lusamine_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lusamine_(pokemon).json",
+      "source_tier": 1,
+      "title": "Lusamine (Pokemon)",
+      "excerpt": "She has [[green eyes]] and [[very long hair|very long]] [[blonde hair]] worn [[hair over one eye|over one eye]]. She wears a [[short dress|short]] [[white dress|white]] [[sleeveless dress]] with [[white leggings|white]] [[leggings]] and [[high heels]]. She has [[yellow nails|yellow]] [[nail polish]] and has a [[diamond (shape)|diamond-shaped]] [[green gem|emerald]] on her chest.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lusamine_(pokemon)::default",
+      "variant_tag": "lusamine_(pokemon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Pokémon Sun and Moon default design only; the Nihilego fusion, anime, Masters EX, and costume variants are separate appearances.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very long hair",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_over_one_eye",
+          "value": "Hair worn over one eye",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "short_dress",
+          "value": "Short dress",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White dress",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sleeveless_dress",
+          "value": "Sleeveless dress",
+          "source_refs": [
+            "danbooru:wiki:lusamine_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

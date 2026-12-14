@@ -1,0 +1,279 @@
+{
+  "character_tag": "minato_aqua_(sailor)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:minato_aqua_(sailor)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "minato_aqua_(sailor)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/minato_aqua_(sailor).json",
+      "source_tier": 1,
+      "title": "minato_aqua_(sailor)",
+      "excerpt": "based on a [[serafuku]] and consists of a [[white shirt|white]] short-sleeved [[sailor shirt]] with a [[blue sailor collar|blue]] [[frilled sailor collar]] , a",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "minato_aqua_(sailor)::default",
+      "variant_tag": "minato_aqua_(sailor)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Hololive Minato Aqua 5th costume; serafuku white sailor shirt blue frilled collar blue choker ribbon blue bowtie blue pleated high-waist suspender miniskirt, white hooded open jacket cat hood long sleeves, white pantyhose black loafers, cat ears and cat tail with bow, anchor hair ornament blue hairband braid twintails. Hair color has no candidate row (hololive Aqua is blue-haired but this costume keeps base).",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "medium hair",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "cat_ears",
+          "value": "cat ears",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "serafuku",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_skirt",
+          "value": "blue skirt",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "high_waist_skirt",
+          "value": "high waist skirt",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "suspender_skirt",
+          "value": "suspender skirt",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "blue_bowtie",
+          "value": "blue bowtie",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "hooded_jacket",
+          "value": "hooded jacket",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_jacket",
+          "value": "open jacket",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "white_jacket",
+          "value": "white jacket",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_pantyhose",
+          "value": "white pantyhose",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_shoes",
+          "value": "black shoes",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "anchor_hair_ornament",
+          "value": "anchor hair ornament",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blue_hairband",
+          "value": "blue hairband",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bow_hairband",
+          "value": "bow hairband",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "braid",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairband",
+          "value": "hairband",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "tail_ribbon",
+          "value": "tail ribbon",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twin_braids",
+          "value": "twin braids",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "baseball_cap",
+          "value": "baseball cap",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "blue_hat",
+          "value": "blue hat",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat_under_hood",
+          "value": "hat under hood",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:minato_aqua_(sailor)"
+          ]
+        }
+      ]
+    }
+  ]
+}

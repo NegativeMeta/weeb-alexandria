@@ -1,0 +1,131 @@
+{
+  "character_tag": "anis_(nikke)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:anis_(nikke)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "anis_(nikke)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/anis_(nikke).json",
+      "source_tier": 1,
+      "title": "Anis (Nikke)",
+      "excerpt": "She has [[short hair|short]] [[brown hair]] with bangs, [[yellow eyes|yellow]]/[[brown eyes]], and [[huge breasts]].\r\n\r\nShe wears a [[black headwear|black]] [[beret]], [[black jacket]], [[grey shirt|grey]]/[[white shirt|white]] [[crop top]], [[black shorts|black]] [[short shorts]], [[black gloves|black]] [[fingerless gloves]], [[black thighhighs]], [[thigh strap]]s, and [[black shoes|black]] [[high heels]]. She carries a [[grenade launcher]] and has several [[40mm grenade]]s strapped to her default gear.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:anis_(nikke)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "anis_(nikke)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=anis_(nikke)",
+      "source_tier": 1,
+      "title": "Anis (Nikke)",
+      "excerpt": "She has [[yellow eyes|yellow]]/[[brown eyes]], [[huge breasts]], and [[short hair|short]] [[brown hair]] with [[bangs]]. She wears a [[black headwear|black]] [[beret]], [[black jacket]], [[grey shirt|grey]]/[[white shirt|white]] [[crop top]], [[black shorts|black]] [[short shorts]], [[black gloves|black]] [[fingerless gloves]], [[black thighhighs]], [[thigh strap]]s, and [[black footwear|black]] [[high heels]]. Depicted [[holding gun|holding]] a [[grenade launcher]] and has several [[40mm grenade]]s strapped to her default gear.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "anis_(nikke)::default",
+      "variant_tag": "anis_(nikke)",
+      "display_name": "Default Counters squad appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Anis's default Counters squad equipment. Eye color and crop-top color vary across the local descriptions, so no fixed color is recorded. Sparkling Summer, STAR/T.T. Star, and the later Overspec appearance remain separate.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "beret",
+          "value": "Black beret",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black jacket",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "Crop top; the sources vary between gray and white",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "Black shorts",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "short_shorts",
+          "value": "Short shorts",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "Fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "Black thigh-highs",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)",
+            "gelbooru:wiki:anis_(nikke)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_shoes",
+          "value": "Black shoes",
+          "source_refs": [
+            "danbooru:wiki:anis_(nikke)"
+          ]
+        }
+      ]
+    }
+  ]
+}

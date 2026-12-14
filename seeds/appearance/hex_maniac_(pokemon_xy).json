@@ -1,0 +1,51 @@
+{
+  "character_tag": "hex_maniac_(pokemon_xy)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hex_maniac_(pokemon_xy)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hex_maniac_(pokemon_xy)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hex_maniac_(pokemon_xy).json",
+      "source_tier": 1,
+      "title": "Hex Maniac",
+      "excerpt": "They appear as young [[mojyo]] girls wearing a [[long dress|long]] [[black dress]], with swirly [[@_@]] eyes, and [[messy hair]] with a [[purple hairband]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "2b9860a4035f2639188dffbd6d06cf98bdaf0b678b2d9bfb69c7fdf21eeed492"
+    },
+    {
+      "id": "gelbooru:wiki:hex_maniac_(pokemon_xy)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hex_maniac_(pokemon_xy)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hex_maniac_(pokemon_xy)",
+      "source_tier": 1,
+      "title": "Hex Maniac",
+      "excerpt": "They appear as young [[mojyo]] girls wearing a [[long dress|long]] [[black dress]], with swirly [[@_@]] eyes, and [[messy hair]] with a [[purple hairband]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "2b9860a4035f2639188dffbd6d06cf98bdaf0b678b2d9bfb69c7fdf21eeed492"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hex_maniac_(pokemon_xy)::default",
+      "variant_tag": "hex_maniac_(pokemon_xy)",
+      "display_name": "Hex Maniac XY appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Pokemon XY/ORAS Hex Maniac. Female-presenting interpretation from XY artwork.",
+      "features": [
+        {"facet": "dress", "canonical_tag": "long_dress", "value": "Long dress", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]},
+        {"facet": "dress", "canonical_tag": "black_dress", "value": "Black dress", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]},
+        {"facet": "dress", "canonical_tag": "dress", "value": "Dress", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]},
+        {"facet": "hair", "canonical_tag": "messy_hair", "value": "Messy hair", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]},
+        {"facet": "hair", "canonical_tag": "hair", "value": "Hair", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]},
+        {"facet": "hair_accessory", "canonical_tag": "purple_hairband", "value": "Purple hairband", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]},
+        {"facet": "hair_accessory", "canonical_tag": "hairband", "value": "Hairband", "source_refs": ["danbooru:wiki:hex_maniac_(pokemon_xy)", "gelbooru:wiki:hex_maniac_(pokemon_xy)"]}
+      ]
+    }
+  ]
+}

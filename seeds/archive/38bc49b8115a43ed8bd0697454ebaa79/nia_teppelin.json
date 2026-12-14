@@ -1,0 +1,78 @@
+{
+  "character_tag": "nia_teppelin",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nia_teppelin",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nia_teppelin",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nia_teppelin.json",
+      "source_tier": 1,
+      "title": "nia_teppelin",
+      "excerpt": "Nia Teppelin is one of the heroines of [[Tengen Toppa Gurren Lagann]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nia_teppelin",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nia_teppelin",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nia_teppelin",
+      "source_tier": 1,
+      "title": "nia_teppelin",
+      "excerpt": "An innocent, friendly, and somewhat eccentric girl with wavy hair and flower shaped pupils.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nia_teppelin::default",
+      "variant_tag": "nia_teppelin",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:nia_teppelin",
+            "gelbooru:wiki:nia_teppelin"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:nia_teppelin",
+            "gelbooru:wiki:nia_teppelin"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:nia_teppelin",
+            "gelbooru:wiki:nia_teppelin"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:nia_teppelin",
+            "gelbooru:wiki:nia_teppelin"
+          ]
+        }
+      ]
+    }
+  ]
+}

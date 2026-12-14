@@ -1,0 +1,207 @@
+{
+  "character_tag": "iizunamaru_megumu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:iizunamaru_megumu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "iizunamaru_megumu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/iizunamaru_megumu.json",
+      "source_tier": 1,
+      "title": "iizunamaru_megumu",
+      "excerpt": "She has [[long hair|long]] [[blue hair]] and [[red eyes]]. She may have [[pointy ears]] because she's a tengu, although they're not shown in official art.\r\nShe usually wears a blue [[tokin hat]], a [[blue dress|blue]], [[ribbon trim|trimmed]] [[frilled dress]]. \r\nOver it, a [[shoulder guard]] with a [[gem]] on it, keeping in place a trimmed [[sleeveless coat]] with [[pom pom (clothes)|]]s.\r\nShe wears [[black socks|black]] [[kneehighs|knee-high socks]] and [[blue footwear|blue]] or [[purple footwear|purple]] [[tengu-geta]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "iizunamaru_megumu::default",
+      "variant_tag": "iizunamaru_megumu",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Touhou 17 Megumu; long blue hair red eyes pointy ears (tengu), blue tokin hat, blue frilled dress, sleeveless coat with shoulder guard/gem/pom poms, black kneehighs, blue or purple tengu geta. Hat candidate noise excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "pointy_ears",
+          "value": "pointy ears",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "tokin_hat",
+          "value": "tokin hat",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "blue_dress",
+          "value": "blue dress",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "frilled_dress",
+          "value": "frilled dress",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "sleeveless_coat",
+          "value": "sleeveless coat",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat",
+          "value": "coat",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_socks",
+          "value": "black socks",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "socks",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "blue_footwear",
+          "value": "blue footwear",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "purple_footwear",
+          "value": "purple footwear",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "geta",
+          "value": "geta",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "tengu_geta",
+          "value": "tengu geta",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon_trim",
+          "value": "ribbon trim",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:iizunamaru_megumu"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "character_tag": "male_rover_(wuthering_waves)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:male_rover_(wuthering_waves)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "male_rover_(wuthering_waves)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/male_rover_(wuthering_waves).json",
+      "source_tier": 1,
+      "title": "male_rover_(wuthering_waves)",
+      "excerpt": "Male version of [[Wuthering Waves]]'s protagonist.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:male_rover_(wuthering_waves)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "male_rover_(wuthering_waves)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=male_rover_(wuthering_waves)",
+      "source_tier": 1,
+      "title": "male_rover_(wuthering_waves)",
+      "excerpt": "Male version of [[Wuthering Waves]]'s protagonist.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "male_rover_(wuthering_waves)::default",
+      "variant_tag": "male_rover_(wuthering_waves)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:male_rover_(wuthering_waves)",
+            "gelbooru:wiki:male_rover_(wuthering_waves)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Tacet Mark (Wuthering Waves)",
+          "canonical_tag": "tacet_mark_(wuthering_waves)",
+          "source_refs": [
+            "danbooru:wiki:male_rover_(wuthering_waves)",
+            "gelbooru:wiki:male_rover_(wuthering_waves)"
+          ]
+        }
+      ]
+    }
+  ]
+}

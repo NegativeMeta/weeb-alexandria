@@ -1,0 +1,127 @@
+{
+  "character_tag": "darkness_(konosuba)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:darkness_(konosuba)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "darkness_(konosuba)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/darkness_(konosuba).json",
+      "source_tier": 1,
+      "title": "Darkness (KonoSuba)",
+      "excerpt": "Darkness has [[blue eyes]], [[large breasts]], and [[very long hair|very long]] [[blonde hair]] stylized with a [[braid]], [[ponytail]], and [[bangs]]. She wears red [[x hair ornament|x]] [[hair ornament]]s, a [[red ribbon|red]] [[ribbon]], [[black bodysuit]], [[black gloves]], and yellow [[armor]] that includes a [[boobplate]].",
+      "captured_at": "2026-09-16"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "darkness_(konosuba)::default",
+      "variant_tag": "darkness_(konosuba)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Crusader class from KonoSuba. Gelbooru wiki page contains only name/role and is not used as visual evidence.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very long hair",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "Braid",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "x_hair_ornament",
+          "value": "Crossing red hairclips",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ornament",
+          "value": "Hair ornaments",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "red_ribbon",
+          "value": "Red ribbon",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_bodysuit",
+          "value": "Black bodysuit",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black gloves",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "armor",
+          "value": "Yellow armor",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "boobplate",
+          "value": "Boobplate",
+          "source_refs": [
+            "danbooru:wiki:darkness_(konosuba)"
+          ]
+        }
+      ]
+    }
+  ]
+}

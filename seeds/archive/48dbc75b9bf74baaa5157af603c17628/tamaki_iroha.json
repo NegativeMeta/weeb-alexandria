@@ -1,0 +1,183 @@
+{
+  "character_tag": "tamaki_iroha",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tamaki_iroha",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tamaki_iroha",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tamaki_iroha.json",
+      "source_tier": 1,
+      "title": "tamaki_iroha",
+      "excerpt": "Her [[very long hair|very long]] [[pink hair]] is tied into a pair of [[side braids]] and a [[low ponytail]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tamaki_iroha::default",
+      "variant_tag": "tamaki_iroha",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Magia Record Tamaki Iroha; very long pink side-braids low ponytail blunt bangs sidelocks, pink eyes, school-uniforms with black thighhighs/socks, ring, white shirt. Kimono/miko/detective/rabbit variants excluded; pair multiplicities collapse.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "very long hair",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_braids",
+          "value": "side braids",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "braid",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_ponytail",
+          "value": "low ponytail",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "pink eyes",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "kamihama_university_affiliated_school_uniform",
+          "value": "kamihama university affiliated school uniform",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "takarazaki_school_uniform",
+          "value": "takarazaki school uniform",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_socks",
+          "value": "black socks",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "socks",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "ring",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:tamaki_iroha"
+          ]
+        }
+      ]
+    }
+  ]
+}

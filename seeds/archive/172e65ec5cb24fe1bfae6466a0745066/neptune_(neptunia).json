@@ -1,0 +1,51 @@
+{
+  "character_tag": "neptune_(neptunia)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:neptune_(neptunia)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "neptune_(neptunia)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/neptune_(neptunia).json",
+      "source_tier": 1,
+      "title": "Neptune (Neptunia)",
+      "excerpt": "Her regular appearance consists of a [[hoodie]]/[[hooded jacket]] with [[drawstring]]s that resemble [[usb]] controller plugs, blue-and-white [[striped thighhighs]], and [[D-pad hair ornament]]s. Both her [[purple_eyes|eyes]] and [[short_hair|short]], rather messy [[purple_hair|hair]] are purple.",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:neptune_(neptunia)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "neptune_(neptunia)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=neptune_(neptunia)",
+      "source_tier": 1,
+      "title": "Neptune (Neptunia)",
+      "excerpt": "Her regular appearance consists of a [[hoodie]]/[[hooded jacket]] with [[drawstring]]s that resemble [[usb]] controller plugs, blue-and-white [[striped legwear|striped]] [[thighhighs]], and [[d-pad_hair_ornament|hair clips shaped like D-pads]]. Both her [[purple_eyes|eyes]] and [[short_hair|short]], rather messy [[purple_hair|hair]] are purple.",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "neptune_(neptunia)::default",
+      "variant_tag": "neptune_(neptunia)",
+      "display_name": "Regular appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Regular Neptune design; Purple Heart, NEXT Form, Adult Neptune, and other forms excluded. Ring candidate excluded because it is not supported by the wiki text.",
+      "features": [
+        {"facet":"jewelry","canonical_tag":"drawstring","value":"Drawstrings resembling USB controller plugs","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"hair_accessory","canonical_tag":"hair_ornament","value":"D-pad hair ornament","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"jacket","canonical_tag":"hooded_jacket","value":"Hooded jacket","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"jacket","canonical_tag":"jacket","value":"Jacket","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"eyes","canonical_tag":"purple_eyes","value":"Purple eyes","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"hair","canonical_tag":"purple_hair","value":"Purple hair","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"hair","canonical_tag":"short_hair","value":"Short hair","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"legwear","canonical_tag":"striped_thighhighs","value":"Blue-and-white striped thighhighs","source_refs":["danbooru:wiki:neptune_(neptunia)"]},
+        {"facet":"legwear","canonical_tag":"thighhighs","value":"Thighhighs","source_refs":["danbooru:wiki:neptune_(neptunia)","gelbooru:wiki:neptune_(neptunia)"]}
+      ]
+    }
+  ]
+}

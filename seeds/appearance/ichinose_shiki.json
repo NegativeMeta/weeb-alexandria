@@ -1,0 +1,53 @@
+{
+  "character_tag": "ichinose_shiki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ichinose_shiki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ichinose_shiki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ichinose_shiki.json",
+      "source_tier": 1,
+      "title": "Ichinose Shiki",
+      "excerpt": "It's implied she uses pheromones to attract fans, and even in idol form, her hair looks messy and uncombed.",
+      "captured_at": "2026-09-16",
+      "source_sha256": "03682c27e956c6294d3854d4785fecfed079ff59da8eb449f18edd82c899181b"
+    },
+    {
+      "id": "gelbooru:wiki:ichinose_shiki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ichinose_shiki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ichinose_shiki",
+      "source_tier": 1,
+      "title": "Ichinose Shiki",
+      "excerpt": "It's implied she uses pheromones to attract fans, and even in idol form, her hair looks messy and uncombed.",
+      "captured_at": "2026-09-16",
+      "source_sha256": "03682c27e956c6294d3854d4785fecfed079ff59da8eb449f18edd82c899181b"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ichinose_shiki::default",
+      "variant_tag": "ichinose_shiki",
+      "display_name": "Ichinose Shiki — base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Sparse base profile; only deterministic descriptor extracted from wiki.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Messy, uncombed-looking hair",
+          "source_refs": [
+            "danbooru:wiki:ichinose_shiki",
+            "gelbooru:wiki:ichinose_shiki"
+          ]
+        }
+      ]
+    }
+  ]
+}

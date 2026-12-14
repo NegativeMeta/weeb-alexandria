@@ -1,0 +1,111 @@
+{
+  "character_tag": "hanami_saki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hanami_saki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hanami_saki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hanami_saki.json",
+      "source_tier": 1,
+      "title": "hanami_saki",
+      "excerpt": "She has [[blue eyes]] and [[medium hair|medium]] [[brown hair]] in a [[two side up]] hairstyle with [[hair rings]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hanami_saki::default",
+      "variant_tag": "hanami_saki",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Gakuen Idolmaster Hanami Saki; blue eyes medium brown hair two-side-up hair rings, Hatsuboshi school uniform with pink cropped jacket instead of vest, flower prop.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "medium hair",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "two_side_up",
+          "value": "two side up",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_rings",
+          "value": "hair rings",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "school uniform",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cropped_jacket",
+          "value": "cropped jacket",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_jacket",
+          "value": "pink jacket",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "flower",
+          "value": "flower",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "ring",
+          "source_refs": [
+            "danbooru:wiki:hanami_saki"
+          ]
+        }
+      ]
+    }
+  ]
+}

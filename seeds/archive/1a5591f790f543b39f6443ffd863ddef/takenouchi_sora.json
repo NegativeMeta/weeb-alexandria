@@ -1,0 +1,51 @@
+{
+  "character_tag": "takenouchi_sora",
+  "sources": [
+    {
+      "id": "danbooru:wiki:takenouchi_sora",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "takenouchi_sora",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/takenouchi_sora.json",
+      "source_tier": 1,
+      "title": "takenouchi_sora",
+      "excerpt": "One of the main characters from the anime [[Digimon Adventure]] and [[Digimon Adventure tri.]], and one of the supporting characters in [[Digimon Adventure 02]].\r\n\r\nSora is partnered with [[Piyomon]] and is the bearer of the Crest of Love.\r\n\r\nWhen she was a ch",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:takenouchi_sora",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "takenouchi_sora",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=takenouchi_sora",
+      "source_tier": 1,
+      "title": "takenouchi_sora",
+      "excerpt": "One of the main characters from the anime [[Digimon Adventure]] and [[Digimon Adventure tri.]], and one of the supporting characters in [[Digimon Adventure 02]].\r\n\r\nSora is partnered with [[Piyomon]] and is the bearer of the Crest of Love.\r\n\r\nWhen she was a ch",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "takenouchi_sora::default",
+      "variant_tag": "takenouchi_sora",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:takenouchi_sora",
+            "gelbooru:wiki:takenouchi_sora"
+          ]
+        }
+      ]
+    }
+  ]
+}

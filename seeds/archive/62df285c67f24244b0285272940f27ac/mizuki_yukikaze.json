@@ -1,0 +1,89 @@
+{
+  "character_tag": "mizuki_yukikaze",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mizuki_yukikaze",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mizuki_yukikaze",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mizuki_yukikaze.json",
+      "source_tier": 1,
+      "title": "mizuki_yukikaze",
+      "excerpt": "Character from the series [[taimanin_(series)|Taimanin]].",
+      "captured_at": "2026-11-05",
+      "source_sha256": "bac839d5089eb8831e10370d88a69d1371d084a7de051ae3354af4bef557be35"
+    },
+    {
+      "id": "gelbooru:wiki:mizuki_yukikaze",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mizuki_yukikaze",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mizuki_yukikaze",
+      "source_tier": 1,
+      "title": "mizuki_yukikaze",
+      "excerpt": "水城 ゆきかぜ A dark-skinned_female with long brown_hair . She has small_breasts but a prominent butt and hips. She is the protagonist of Taimanin_Yukikaze and is notably the first Taimanin main character t",
+      "captured_at": "2026-11-05",
+      "source_sha256": "fcf41805a4cdce86bc531f30edf0e933df0d12b9671858303d90b57a453ad2a3"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mizuki_yukikaze::default",
+      "variant_tag": "mizuki_yukikaze",
+      "display_name": "mizuki_yukikaze default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Taimanin. Dark-skinned female, long brown hair, small breasts, petite. Taimanin leotard with skirt (middle removed).",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "petite",
+          "value": "Petite",
+          "source_refs": [
+            "danbooru:wiki:mizuki_yukikaze",
+            "gelbooru:wiki:mizuki_yukikaze"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "small_breasts",
+          "value": "Small Breasts",
+          "source_refs": [
+            "danbooru:wiki:mizuki_yukikaze",
+            "gelbooru:wiki:mizuki_yukikaze"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown Hair",
+          "source_refs": [
+            "danbooru:wiki:mizuki_yukikaze",
+            "gelbooru:wiki:mizuki_yukikaze"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:mizuki_yukikaze",
+            "gelbooru:wiki:mizuki_yukikaze"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:mizuki_yukikaze",
+            "gelbooru:wiki:mizuki_yukikaze"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "character_tag": "kousaka_tamaki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kousaka_tamaki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kousaka_tamaki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kousaka_tamaki.json",
+      "source_tier": 1,
+      "title": "kousaka_tamaki",
+      "excerpt": "Has [[large breasts]], often has a [[:3]] expression, light [[brown eyes]] and long dark [[red hair]] usually worn in a [[two side up]] style resembling [[cat ears]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kousaka_tamaki::default",
+      "variant_tag": "kousaka_tamaki",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "To Heart 2 Kousaka Tamaki; light brown eyes long dark red hair two-side-up resembling cat ears, large breasts, :3 expression. Large breasts have no candidate row.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:kousaka_tamaki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:kousaka_tamaki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "two_side_up",
+          "value": "two side up",
+          "source_refs": [
+            "danbooru:wiki:kousaka_tamaki"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "cat_ears",
+          "value": "cat ears",
+          "source_refs": [
+            "danbooru:wiki:kousaka_tamaki"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "character_tag": "mostima_(arknights)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mostima_(arknights)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mostima_(arknights)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mostima_(arknights).json",
+      "source_tier": 1,
+      "title": "Mostima (Arknights)",
+      "excerpt": "A messenger employee of [[penguin_logistics_(arknights)|Penguin Logistics]] who always acts alone. Nothing is known about her previous work history before joining Penguin Logistics. She was sent to Rhodes Island as a liaison for Penguin Logistics, where she assists with a variety of operations. She uses two staves as her choice of weapons, named \"Black Lock\" and \"White Key\" which she uses to slow the nervous system of her enemies, making it feel like she's stopping time.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:mostima_(arknights)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mostima_(arknights)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mostima_(arknights)",
+      "source_tier": 1,
+      "title": "Mostima (Arknights)",
+      "excerpt": "A messenger employee of [[penguin_logistics_(arknights)|Penguin Logistics]] who always acts alone. Nothing is known about her previous work history before joining Penguin Logistics. She was sent to Rhodes Island as a liaison for Penguin Logistics, where she assists with a variety of operations. She uses two staves as her choice of weapons, named \"Black Lock\" and \"White Key\" which she uses to slow the nervous system of her enemies, making it feel like she's stopping time.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mostima_(arknights)::default",
+      "variant_tag": "mostima_(arknights)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only the two named staves are represented by a useful accepted candidate in this snapshot; costumes remain separate.",
+      "features": [
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Two staves: Black Lock and White Key",
+          "source_refs": [
+            "danbooru:wiki:mostima_(arknights)",
+            "gelbooru:wiki:mostima_(arknights)"
+          ]
+        }
+      ]
+    }
+  ]
+}

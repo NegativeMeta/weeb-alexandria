@@ -1,0 +1,103 @@
+{
+  "character_tag": "rider",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:rider",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "rider",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=rider",
+      "source_tier": 1,
+      "title": "Rider",
+      "excerpt": "Rider (ライダー) is a character from Fate/Stay_Night and Fate/Hollow_Ataraxia . Has purple_eyes , very long purple_hair and often wears glasses or a blindfold . She is often seen wearing a black sleeveless mini- dress , black thigh_boots , black and purple elbow_gloves and a purple collar around her neck. She wields two sharp dagger s that are connected by a chain . Also has a forehead_mark on her forehead.",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "rider::default",
+      "variant_tag": "rider",
+      "display_name": "Rider (Medusa) common Fate/Stay Night appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The source identifies Rider from Fate/Stay Night and Fate/Hollow Ataraxia. It describes very long purple hair, purple eyes, and a black sleeveless mini-dress with thigh boots, elbow gloves, and a purple collar. The eye covering varies between glasses and a blindfold; both are recorded as alternatives.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Very long purple hair",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "Glasses in some depictions",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "blindfold",
+          "value": "Blindfold in other depictions",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Black sleeveless mini-dress",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "Sleeveless outfit",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "thigh_boots",
+          "value": "Black thigh boots",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "Black and purple elbow gloves",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Purple collar",
+          "source_refs": [
+            "gelbooru:wiki:rider"
+          ]
+        }
+      ]
+    }
+  ]
+}

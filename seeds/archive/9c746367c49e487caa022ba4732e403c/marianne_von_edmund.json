@@ -1,0 +1,123 @@
+{
+  "character_tag": "marianne_von_edmund",
+  "sources": [
+    {
+      "id": "danbooru:wiki:marianne_von_edmund",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "marianne_von_edmund",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/marianne_von_edmund.json",
+      "source_tier": 1,
+      "title": "marianne_von_edmund",
+      "excerpt": "Character in [[Fire Emblem: Three Houses]] and member of the [[Golden Deer (fire emblem)|]].\r\n\r\nShe has [[blue hair]] typically worn with a [[crown braid]], [[brown eyes]], and [[large breasts]]. She is commonly depicted with [[bags under eyes]] and a shadow o",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:marianne_von_edmund",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "marianne_von_edmund",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=marianne_von_edmund",
+      "source_tier": 1,
+      "title": "marianne_von_edmund",
+      "excerpt": "Character in [[Fire Emblem: Three Houses]].\r\n\r\nShe is a member of the Golden Deer.\r\n\r\nShe has low self-esteem and dislikes talking to people. However, [[hilda_valentine_goneril|Hilda]] is generally depicted as her only friend. She's also fond of animals, in pa",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:marianne_von_edmund",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "marianne_von_edmund",
+      "source_url": "https://e621.net/wiki_pages/marianne_von_edmund.json",
+      "source_tier": 1,
+      "title": "marianne_von_edmund",
+      "excerpt": "Marianne von Edmund is a playable character in [i][[Fire Emblem Three Houses]][/i], as a member of the Golden Deer house. She is a [[human]] [[magic user]] skilled in healing magic. She is very withdrawn, and prefers the company of animals to people. She is al",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "marianne_von_edmund::default",
+      "variant_tag": "marianne_von_edmund",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Bags Under Eyes",
+          "canonical_tag": "bags_under_eyes",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Crown Braid",
+          "canonical_tag": "crown_braid",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:marianne_von_edmund",
+            "gelbooru:wiki:marianne_von_edmund",
+            "e621:wiki:marianne_von_edmund"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "character_tag": "jakuzure_nonon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:jakuzure_nonon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "jakuzure_nonon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/jakuzure_nonon.json",
+      "source_tier": 1,
+      "title": "jakuzure_nonon",
+      "excerpt": "[[Kill la Kill]] character and the only female member of Satsuki's Elite Four. \r\n\r\nShe is a short girl with pink hair and pink eyes. She's known Satsuki since the two were in kindergarten. \r\n\r\nAppeara",
+      "captured_at": "2026-11-05",
+      "source_sha256": "a8907df1435c1c7b8c69d469c10390059ba05c9ffc39759cb12f82f2be513ed7"
+    },
+    {
+      "id": "gelbooru:wiki:jakuzure_nonon",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "jakuzure_nonon",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=jakuzure_nonon",
+      "source_tier": 1,
+      "title": "jakuzure_nonon",
+      "excerpt": "Female character in Kill_La_Kill . A pink_haired teen girl who wears a blue marching band uniform and a tall hat ( shako_cap ) with a skull on top. While wearing her marching band uniform she often ho",
+      "captured_at": "2026-11-05",
+      "source_sha256": "fe2dc0b89a290dd50d62c4671708edcff39055b4dc2e7754c1079ad7f5581ee5"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "jakuzure_nonon::default",
+      "variant_tag": "jakuzure_nonon",
+      "display_name": "jakuzure_nonon default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kill la Kill. Pink hair, pink eyes. Short girl, blue marching band uniform, tall shako cap with skull.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:jakuzure_nonon",
+            "gelbooru:wiki:jakuzure_nonon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink Hair",
+          "source_refs": [
+            "danbooru:wiki:jakuzure_nonon",
+            "gelbooru:wiki:jakuzure_nonon"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:jakuzure_nonon",
+            "gelbooru:wiki:jakuzure_nonon"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "Ring",
+          "source_refs": [
+            "danbooru:wiki:jakuzure_nonon",
+            "gelbooru:wiki:jakuzure_nonon"
+          ]
+        }
+      ]
+    }
+  ]
+}

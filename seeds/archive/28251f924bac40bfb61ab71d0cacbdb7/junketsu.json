@@ -1,0 +1,69 @@
+{
+  "character_tag": "junketsu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:junketsu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "junketsu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/junketsu.json",
+      "source_tier": 1,
+      "title": "junketsu",
+      "excerpt": "[[Kiryuuin Satsuki]]'s uniform in [[Kill la Kill]]. Unlike [[Senketsu]], it never speaks, and its gender (if it has one) is unknown.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:junketsu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "junketsu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=junketsu",
+      "source_tier": 1,
+      "title": "junketsu",
+      "excerpt": "The kamui from the anime Kill_la_Kill designed for Kiryuuin_Satsuki . Thought to be as intelligent as the kamui Senketsu as well as its rival uniform.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "junketsu::default",
+      "variant_tag": "junketsu",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:junketsu",
+            "gelbooru:wiki:junketsu"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:junketsu",
+            "gelbooru:wiki:junketsu"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:junketsu",
+            "gelbooru:wiki:junketsu"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "character_tag": "charizard",
+  "sources": [
+    {
+      "id": "danbooru:wiki:charizard",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "charizard",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/charizard.json",
+      "source_tier": 1,
+      "title": "Charizard",
+      "excerpt": "A large, [[dragon|draconic]] creature with [[horns]], [[wings]], and a [[flame-tipped_tail|flaming tail tip]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "e621:wiki:charizard",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "charizard",
+      "source_url": "https://e621.net/wiki_pages/charizard",
+      "source_tier": 1,
+      "title": "Charizard",
+      "excerpt": "Charizard is a draconic, bipedal Pokémon. It is primarily orange with a cream underside from the chest to the tip of its tail, which burns with a sizable flame. Charizard has a long neck, small blue eyes, raised nostrils, and two blunt horns protruding from the back of its rectangular head. There are two fangs visible in the upper jaw when its mouth is closed. Two large wings with teal undersides sprout from its back, and a horn-like appendage juts out from the third joint of each wing. Charizard's arms are short and skinny compared to its robust belly, and each limb has three white claws. It has stocky legs and cream-colored soles under its feet.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "charizard::default",
+      "variant_tag": "charizard",
+      "display_name": "Canon feral appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_e621_wiki_reviewed",
+      "notes": "This profile follows the canon feral design. Mega X, Mega Y, Gigantamax, and anthro depictions are separate forms. Only accepted candidate traits are recorded, so colors and limb details from e621 remain unstructured for now.",
+      "features": [
+        {
+          "facet": "horns",
+          "canonical_tag": "horns",
+          "value": "Horns",
+          "source_refs": [
+            "danbooru:wiki:charizard",
+            "e621:wiki:charizard"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "Wings",
+          "source_refs": [
+            "danbooru:wiki:charizard",
+            "e621:wiki:charizard"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail with a flame at the tip",
+          "source_refs": [
+            "danbooru:wiki:charizard",
+            "e621:wiki:charizard"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "fangs",
+          "value": "Two visible upper-jaw fangs",
+          "source_refs": [
+            "e621:wiki:charizard"
+          ]
+        }
+      ]
+    }
+  ]
+}

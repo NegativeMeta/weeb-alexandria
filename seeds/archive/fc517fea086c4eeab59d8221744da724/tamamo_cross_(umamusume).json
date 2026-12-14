@@ -1,0 +1,114 @@
+{
+  "character_tag": "tamamo_cross_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tamamo_cross_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tamamo_cross_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tamamo_cross_(umamusume).json",
+      "source_tier": 1,
+      "title": "tamamo_cross_(umamusume)",
+      "excerpt": "She has [[blue eyes]] and [[long hair|long]] [[grey hair]] with [[hair between eyes|hair between her eyes]]. She wears red [[ear covers]], as well as a [[red headband]] [i]and[/i] a red and blue [[hairband]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:tamamo_cross_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tamamo_cross_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tamamo_cross_(umamusume)",
+      "source_tier": 1,
+      "title": "tamamo_cross_(umamusume)",
+      "excerpt": "[[Umamusume]] character.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tamamo_cross_(umamusume)::default",
+      "variant_tag": "tamamo_cross_(umamusume)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Tracen School Uniform",
+          "canonical_tag": "tracen_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Grey Hair",
+          "canonical_tag": "grey_hair",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hairband",
+          "canonical_tag": "hairband",
+          "source_refs": [
+            "danbooru:wiki:tamamo_cross_(umamusume)",
+            "gelbooru:wiki:tamamo_cross_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

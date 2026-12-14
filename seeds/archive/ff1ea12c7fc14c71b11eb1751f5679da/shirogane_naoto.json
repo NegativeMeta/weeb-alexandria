@@ -1,0 +1,63 @@
+{
+  "character_tag": "shirogane_naoto",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shirogane_naoto",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shirogane_naoto",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shirogane_naoto.json",
+      "source_tier": 1,
+      "title": "Shirogane Naoto",
+      "excerpt": "Naoto is [[androgynous]] in appearance, with [[short hair|short]] [[blue hair]] and [[grey eyes]] ([[blue eyes|blue]] in The Animation and Arena). She wears [[yasogami school uniform|Yasogami High's]] [[gakuran]]. Naoto is often seen wearing formal clothing such as blue shirts, ties, and her trademark blue [[newsboy cap|cap]]. She [[reverse trap|crossdresses]] to hide her true gender and her [[large breasts]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shirogane_naoto::default",
+      "variant_tag": "shirogane_naoto",
+      "display_name": "Persona 4 game appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Game appearance only; the cited wiki notes blue eyes in The Animation and Arena. Formal outfits and other adaptation-specific looks stay separate.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:shirogane_naoto"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "Blue hair",
+          "source_refs": [
+            "danbooru:wiki:shirogane_naoto"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "Gray eyes in the Persona 4 game appearance",
+          "source_refs": [
+            "danbooru:wiki:shirogane_naoto"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "yasogami_school_uniform",
+          "value": "Yasogami High school uniform",
+          "source_refs": [
+            "danbooru:wiki:shirogane_naoto"
+          ]
+        }
+      ]
+    }
+  ]
+}

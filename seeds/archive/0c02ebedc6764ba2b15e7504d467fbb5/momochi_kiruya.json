@@ -1,0 +1,39 @@
+{
+  "character_tag": "momochi_kiruya",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:momochi_kiruya",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "momochi_kiruya",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=momochi_kiruya",
+      "source_tier": 1,
+      "title": "momochi_kiruya",
+      "excerpt": "Momochi Kiruya is a Japanese confectionery company that produces traditional Japanese sweets. The tag refers to images of the company's products.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "momochi_kiruya::default",
+      "variant_tag": "momochi_kiruya",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "gelbooru:wiki:momochi_kiruya"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "character_tag": "angewomon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:angewomon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "angewomon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/angewomon.json",
+      "source_tier": 1,
+      "title": "Angewomon",
+      "excerpt": "As their trait, Adult angels have six [[wings]], and Perfect angels have eight [[wings]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "angewomon::default",
+      "variant_tag": "angewomon",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only the explicit wing-count trait is recorded. The six/eight-wing distinction is stated for Angel Digimon stages, not as a complete outfit description.",
+      "features": [
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "Eight wings in the Perfect-stage form",
+          "source_refs": [
+            "danbooru:wiki:angewomon"
+          ]
+        }
+      ]
+    }
+  ]
+}

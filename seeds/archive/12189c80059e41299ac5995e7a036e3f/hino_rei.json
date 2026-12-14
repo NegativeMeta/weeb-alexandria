@@ -1,0 +1,60 @@
+{
+  "character_tag": "hino_rei",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hino_rei",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hino_rei",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hino_rei.json",
+      "source_tier": 1,
+      "title": "Hino Rei",
+      "excerpt": "She is a [[miko|Shinto priestess]] and schoolgirl.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:hino_rei",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hino_rei",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hino_rei",
+      "source_tier": 1,
+      "title": "Hino Rei",
+      "excerpt": "She is a Shinto priestess ( miko ) and schoolgirl.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hino_rei::default",
+      "variant_tag": "hino_rei",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "context",
+          "value": "Shinto priestess",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:hino_rei",
+            "gelbooru:wiki:hino_rei"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:hino_rei",
+            "gelbooru:wiki:hino_rei"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "character_tag": "isabelle_(animal_crossing)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:isabelle_(animal_crossing)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "isabelle_(animal_crossing)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/isabelle_(animal_crossing).json",
+      "source_tier": 1,
+      "title": "isabelle_(animal_crossing)",
+      "excerpt": "Japanese: [b]Shizue[/b]\r\n\r\nThe [[villager (animal crossing)|mayor]]'s secretary in [[Animal Crossing]]: New Leaf. Twin sister of [[Digby (animal crossing)|]]. Always seems to have a [[cocktail|Cuba libre]] going.\r\n\r\nh4. External links\r\n\r\n* \"Animal Crossing Wik",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:isabelle_(animal_crossing)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "isabelle_(animal_crossing)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=isabelle_(animal_crossing)",
+      "source_tier": 1,
+      "title": "isabelle_(animal_crossing)",
+      "excerpt": "The [[villager (animal crossing)|mayor]]'s secretary in [[Animal Crossing]]: New Leaf. Twin sister of [[Digby (animal crossing)|]]. Always seems to have a [[cocktail|Cuba libre]] going.\r\n\r\nh4. External links\r\n\r\n* \"Animal Crossing Wiki: Isabelle\":[https://anima",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:isabelle_(animal_crossing)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "isabelle_(animal_crossing)",
+      "source_url": "https://e621.net/wiki_pages/isabelle_(animal_crossing).json",
+      "source_tier": 1,
+      "title": "isabelle_(animal_crossing)",
+      "excerpt": "thumb #3207146 thumb #2358001 thumb #2184996\n\n[b]Isabelle[/b] (JP [i]Shizue, しずえ[/i]) is a character from the [i][[Animal Crossing]][/i] series of games, she is a yellow and gold [[shih tzu]] [[domestic dog|dog]], and acts as a cheerful secretary to the player",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "isabelle_(animal_crossing)::default",
+      "variant_tag": "isabelle_(animal_crossing)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Bell",
+          "canonical_tag": "hair_bell",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Bun",
+          "canonical_tag": "hair_bun",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Cardigan",
+          "canonical_tag": "cardigan",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pencil Skirt",
+          "canonical_tag": "pencil_skirt",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:isabelle_(animal_crossing)",
+            "gelbooru:wiki:isabelle_(animal_crossing)",
+            "e621:wiki:isabelle_(animal_crossing)"
+          ]
+        }
+      ]
+    }
+  ]
+}

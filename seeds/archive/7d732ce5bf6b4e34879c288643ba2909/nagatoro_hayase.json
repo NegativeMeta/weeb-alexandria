@@ -1,0 +1,47 @@
+{
+  "character_tag": "nagatoro_hayase",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:nagatoro_hayase",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nagatoro_hayase",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nagatoro_hayase",
+      "source_tier": 1,
+      "title": "Nagatoro Hayase",
+      "excerpt": "She is a young high-school student with dark_skin , small_breasts , and dark long_hair . Her body type is small and slender, making her appear to some as a loli . She is an energetic, sarcastic, and cheerful person who often teases her \"senpai\", often bullying him in a light-hearted and playful manner. She has a strong interest in swimming and judo, is known for her smug facial expressions and mischievous pranks.",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nagatoro_hayase::default",
+      "variant_tag": "nagatoro_hayase",
+      "display_name": "Nagatoro's usual appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local description also mentions dark skin and a small, slender build. Her default visual snapshot provides long hair and small breasts as accepted features.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long dark hair",
+          "source_refs": [
+            "gelbooru:wiki:nagatoro_hayase"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "small_breasts",
+          "value": "Small breasts",
+          "source_refs": [
+            "gelbooru:wiki:nagatoro_hayase"
+          ]
+        }
+      ]
+    }
+  ]
+}

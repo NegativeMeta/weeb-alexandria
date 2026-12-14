@@ -1,0 +1,60 @@
+{
+  "character_tag": "charlotte_e._yeager",
+  "sources": [
+    {
+      "id": "danbooru:wiki:charlotte_e._yeager",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "charlotte_e._yeager",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/charlotte_e._yeager.json",
+      "source_tier": 1,
+      "title": "charlotte_e._yeager",
+      "excerpt": "[[Strike Witches]] character. A witch of the [[501st Joint Fighter Wing]]. She originates from [[Liberion]].\r\n\r\nMagnanimous in character, tall and buxom in appearance, Charlotte (\"Shirley\" to her friends) is a thrill-seeker who is fascinated by speed. Concerne",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:charlotte_e._yeager",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "charlotte_e._yeager",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=charlotte_e._yeager",
+      "source_tier": 1,
+      "title": "charlotte_e._yeager",
+      "excerpt": "Charlotte \"Shirley\" E. Yeager (シャーロット・E・イェーガー, Shārotto E Iēgā?) is a witch of the [[501st Joint Fighter Wing]]. She originates from [[Liberion]]. Possibly in reference to model and photographer Bunny Yeager, Charlotte's familiar is the [[rabbit]].\r\n\r\nMagnanim",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "charlotte_e._yeager::default",
+      "variant_tag": "charlotte_e._yeager",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:charlotte_e._yeager",
+            "gelbooru:wiki:charlotte_e._yeager"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:charlotte_e._yeager",
+            "gelbooru:wiki:charlotte_e._yeager"
+          ]
+        }
+      ]
+    }
+  ]
+}

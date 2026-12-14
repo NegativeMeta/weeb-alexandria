@@ -1,0 +1,96 @@
+{
+  "character_tag": "amber_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:amber_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "amber_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/amber_(genshin_impact).json",
+      "source_tier": 1,
+      "title": "Amber (Genshin Impact)",
+      "excerpt": "She has [[long hair|long]], [[brown hair]], [[small breasts|small]]/[[medium breasts]], and [[brown eyes]]. Her default outfit consists of a jumper-like outfit composed of dark [[brown shorts]], a red hoodie-like top, red [[thighhighs]], and white thigh-high [[boots]] embellished with gold linings and symbols.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:amber_(genshin_impact)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "amber_(genshin_impact)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=amber_(genshin_impact)",
+      "source_tier": 1,
+      "title": "Amber (Genshin Impact)",
+      "excerpt": "She has [[long hair|long]], [[brown hair]], [[small_breasts|small]]/[[medium breasts]], [[brown eyes]], and fair skin. She wears a jumper-like outfit composed of dark brown leather [[shorts]], a red hoodie-like top, red [[thighhighs]], and white thigh-high [[boots]] embellished with gold linings and symbols.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "amber_(genshin_impact)::default",
+      "variant_tag": "amber_(genshin_impact)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default outfit only; collaboration and other alternate costumes are excluded. Ambiguous breast-size tags are omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:amber_(genshin_impact)",
+            "gelbooru:wiki:amber_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:amber_(genshin_impact)",
+            "gelbooru:wiki:amber_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:amber_(genshin_impact)",
+            "gelbooru:wiki:amber_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "brown_shorts",
+          "value": "Dark brown shorts",
+          "source_refs": [
+            "danbooru:wiki:amber_(genshin_impact)",
+            "gelbooru:wiki:amber_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "Red thighhighs",
+          "source_refs": [
+            "danbooru:wiki:amber_(genshin_impact)",
+            "gelbooru:wiki:amber_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "White thigh-high boots with gold trim and symbols",
+          "source_refs": [
+            "danbooru:wiki:amber_(genshin_impact)",
+            "gelbooru:wiki:amber_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

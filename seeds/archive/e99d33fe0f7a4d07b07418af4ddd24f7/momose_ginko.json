@@ -1,0 +1,123 @@
+{
+  "character_tag": "momose_ginko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:momose_ginko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "momose_ginko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/momose_ginko.json",
+      "source_tier": 1,
+      "title": "Momose Ginko",
+      "excerpt": "She has [[green eyes]] and [[short hair|short]] [[green hair|green]]-ish [[black hair]] styled in a [[blunt ends|blunt]] [[bob cut]] and [[blunt bangs]] with a [[hair flower]] and [[flower knot]] on her left.\r\n\r\nShe wears [[black pantyhose]] with her [[hasu no sora school uniform|school uniform]].",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:momose_ginko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "momose_ginko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=momose_ginko",
+      "source_tier": 1,
+      "title": "Momose Ginko",
+      "excerpt": "She has [[green eyes]] and [[short hair|short]] [[green hair|green]]-ish [[black hair]] styled in [[blunt bangs]] and [[blunt ends]] with a [[hair flower]] and [[flower knot]] on her left.\r\n\r\nShe wears [[black pantyhose]] with her [[hasu no sora school uniform|school uniform]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "momose_ginko::default",
+      "variant_tag": "momose_ginko",
+      "display_name": "Ginko's Hasu no Sora school-uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis agree on Ginko's green eyes, greenish-black short hair, blunt bangs, flower ornaments, school uniform, and black pantyhose. The wiki lists many named summer and winter costumes as separate looks.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair with a green tint",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "Greenish hair",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_flower",
+          "value": "Hair flower on the left",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "flower_knot",
+          "value": "Flower knot on the left",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "hasu_no_sora_school_uniform",
+          "value": "Hasu no Sora school uniform",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_pantyhose",
+          "value": "Black pantyhose",
+          "source_refs": [
+            "danbooru:wiki:momose_ginko",
+            "gelbooru:wiki:momose_ginko"
+          ]
+        }
+      ]
+    }
+  ]
+}

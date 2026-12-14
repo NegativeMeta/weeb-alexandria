@@ -1,0 +1,207 @@
+{
+  "character_tag": "teruzuki_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:teruzuki_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "teruzuki_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/teruzuki_(kancolle).json",
+      "source_tier": 1,
+      "title": "teruzuki_(kancolle)",
+      "excerpt": "[[long hair|long]] [[light brown hair]] in [[twin braids]] with [[propeller_hair_ornament|propeller hair ornaments]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "teruzuki_(kancolle)::default",
+      "variant_tag": "teruzuki_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Teruzuki; long light brown twin braids propeller ornaments, grey eyes, white sailor shirt black collar, sleeveless black bodysuit, black pleated miniskirt, red rudder boots. Hat neckerchief/thigh-strap candidates excluded (gear/no candidate).",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "light_brown_hair",
+          "value": "light brown hair",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twin_braids",
+          "value": "twin braids",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "braid",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "propeller_hair_ornament",
+          "value": "propeller hair ornament",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ornament",
+          "value": "hair ornament",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "grey eyes",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "sailor_shirt",
+          "value": "sailor shirt",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_sailor_collar",
+          "value": "black sailor collar",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_bodysuit",
+          "value": "black bodysuit",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "bodysuit",
+          "value": "bodysuit",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "black skirt",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "red_footwear",
+          "value": "red footwear",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "rudder_footwear",
+          "value": "rudder footwear",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:teruzuki_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

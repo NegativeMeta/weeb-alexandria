@@ -1,0 +1,55 @@
+{
+  "character_tag": "jack_the_ripper_(fate/apocrypha)",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:jack_the_ripper_(fate/apocrypha)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "jack_the_ripper_(fate/apocrypha)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=jack_the_ripper_(fate/apocrypha)",
+      "source_tier": 1,
+      "title": "Jack the Ripper (Fate)",
+      "excerpt": "A white_hair ed girl with blue_eyes or green_eyes , she is depicted wearing tight clothing and wielding dual_wielding knife .",
+      "captured_at": "2026-09-16"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "jack_the_ripper_(fate/apocrypha)::default",
+      "variant_tag": "jack_the_ripper_(fate/apocrypha)",
+      "display_name": "Assassin of Black default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "gelbooru_wiki_reviewed",
+      "notes": "Base appearance from gelbooru wiki prose. Eyes recorded as both blue and green because the source states 'blue_eyes or green_eyes'.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White hair",
+          "source_refs": [
+            "gelbooru:wiki:jack_the_ripper_(fate/apocrypha)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes (alternative per source)",
+          "source_refs": [
+            "gelbooru:wiki:jack_the_ripper_(fate/apocrypha)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes (alternative per source)",
+          "source_refs": [
+            "gelbooru:wiki:jack_the_ripper_(fate/apocrypha)"
+          ]
+        }
+      ]
+    }
+  ]
+}

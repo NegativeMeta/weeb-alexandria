@@ -1,0 +1,119 @@
+{
+  "character_tag": "lovely_labrynth_of_the_silver_castle",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lovely_labrynth_of_the_silver_castle",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lovely_labrynth_of_the_silver_castle",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lovely_labrynth_of_the_silver_castle.json",
+      "source_tier": 1,
+      "title": "lovely_labrynth_of_the_silver_castle",
+      "excerpt": "She is a [[white hair]]-ed [[demon girl]] with large [[demon horns]] and [[grey eyes]]. She has [[twin drills|drill]] [[twintails]], and wears a [[white dress]] with [[armored corset]] and [[leotard]]-like undergarments, exposing her [[cleavage]], [[large breasts]], and in her official art, her [[armpits]]. She has [[multiple_wings|two pairs of]] [[demon wings]], one at her back and one [[low wings|at her hips]]. Her weapon of choice is a large labrys.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lovely_labrynth_of_the_silver_castle::default",
+      "variant_tag": "lovely_labrynth_of_the_silver_castle",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Yu-Gi-Oh! Lovely Labrynth; white-haired demon girl grey eyes large demon horns drill twintails, white dress armored corset leotard undergarments exposing cleavage large breasts armpits, two pairs of demon wings (back and hips), large labrys weapon.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "grey eyes",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "demon_horns",
+          "value": "demon horns",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "white dress",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armored_corset",
+          "value": "armored corset",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "demon_wings",
+          "value": "demon wings",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "low_wings",
+          "value": "low wings",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "multiple_wings",
+          "value": "multiple wings",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "wings",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "demon_girl",
+          "value": "demon girl",
+          "source_refs": [
+            "danbooru:wiki:lovely_labrynth_of_the_silver_castle"
+          ]
+        }
+      ]
+    }
+  ]
+}

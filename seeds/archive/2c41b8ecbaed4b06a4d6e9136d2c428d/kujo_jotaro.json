@@ -1,0 +1,135 @@
+{
+  "character_tag": "kujo_jotaro",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kujo_jotaro",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kujo_jotaro",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kujo_jotaro.json",
+      "source_tier": 1,
+      "title": "kujo_jotaro",
+      "excerpt": "Almost invariably depicted wearing a [[long coat]] and a [[hat]] with a frayed back that seems to blend with his hair.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kujo_jotaro::default",
+      "variant_tag": "kujo_jotaro",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "JoJo Kujo Jotaro; signature long coat and fray-backed hat, gakuran-derived uniform base, stud earrings, multiple belts with triangle prints, collar chain. Hair color never named in wiki so only generic hair.",
+      "features": [
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "long_coat",
+          "value": "long coat",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat",
+          "value": "coat",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "school uniform",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "earrings",
+          "value": "earrings",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "stud_earrings",
+          "value": "stud earrings",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "jewelry",
+          "value": "jewelry",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "multiple_belts",
+          "value": "multiple belts",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "triangle_print",
+          "value": "triangle print",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar_chain_(jewelry)",
+          "value": "collar chain (jewelry)",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:kujo_jotaro"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "character_tag": "specter_(arknights)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:specter_(arknights)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "specter_(arknights)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/specter_(arknights).json",
+      "source_tier": 1,
+      "title": "Specter (Arknights)",
+      "excerpt": "Uses a circular saw as her preferred weapon.",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:specter_(arknights)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "specter_(arknights)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=specter_(arknights)",
+      "source_tier": 1,
+      "title": "Specter (Arknights)",
+      "excerpt": "Uses a circular saw as her preferred weapon.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "specter_(arknights)::default",
+      "variant_tag": "specter_(arknights)",
+      "display_name": "Specter's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local wikis provide no clothing or body description, but both identify a circular saw as her preferred weapon. This sparse profile records that confirmed prop only; her listed skins and alternate form remain separate appearances for later batches.",
+      "features": [
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Circular saw",
+          "source_refs": [
+            "danbooru:wiki:specter_(arknights)",
+            "gelbooru:wiki:specter_(arknights)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "character_tag": "akigumo_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akigumo_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akigumo_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akigumo_(kancolle).json",
+      "source_tier": 1,
+      "title": "Akigumo (Kancolle)",
+      "excerpt": "She wears a [[school uniform]] identical to the Yuugumo-class, with a [[pleated skirt]], [[vest]] and [[pantyhose]]. This is due to being placed together along other Yuugumo-class (as described below).\r\n\r\nFor Fall 2016, she participates in the Nakau promotion with a bowl of Katsudon.\r\n\r\nFor Fall, Christmas and End of Year 2017, she is outfitted in casual dress with a dark green blouse and a long yellow skirt. She is carrying a tablet PC which is used for drawing what appears to be a new doujin manga. The Christmas revision has her being exhausted from work but with a nearly complete version of the same page she was working on. The End of the Year revision has her doing the advertisement for her doujin, implying it was about [[kazagumo (kancolle)|Kazagumo]]. The New Year 2018 version has her drinking a beer, satisfied of her completed work. The equivalents for 2018 (The Christmas crunch time series) has her drinking more and more energy drinks and culminating with the removing of her blouse. The tablet PC shows a remodeled Kazagumo in increasingly complete versions. For New Year 2019, she switches to a new outfit and drinks beer to celebrate.\r\n\r\nShe has [[long hair|long]] [[brown hair]] and [[green eyes]], and wears her hair in a [[ponytail]] with a brown [[hair ribbon]]. She also has a [[mole_under_eye|mole under her right eye]] which is sometimes omitted by fan artists due to not being easily obvious. Her iconic [[grin]] is often parodied.",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:akigumo_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akigumo_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akigumo_(kancolle)",
+      "source_tier": 1,
+      "title": "Akigumo (Kancolle)",
+      "excerpt": "She wears a [[school uniform]] identical to the Yuugumo-class, with a [[pleated skirt]], [[vest]] and [[pantyhose]]. This is due to being placed together along other Yuugumo-class (as described below).\r\n\r\nFor Fall 2016, she participates in the Nakau promotion with a bowl of Katsudon.\r\n\r\nFor Fall, Christmas and End of Year 2017, she is outfitted in casual dress with a dark green blouse and a long yellow skirt. She is carrying a tablet PC which is used for drawing what appears to be a new doujin manga. The Christmas revision has her being exhausted from work but with a nearly complete version of the same page she was working on. The End of the Year revision has her doing the advertisement for her doujin, implying it was about [[kazagumo (kancolle)|Kazagumo]]. The New Year 2018 version has her drinking a beer, satisfied of her completed work. The equivalents for 2018 (The Christmas crunch time series) has her drinking more and more energy drinks and culminating with the removing of her blouse. The tablet PC shows a remodeled Kazagumo in increasingly complete versions. For New Year 2019, she switches to a new outfit and drinks beer to celebrate.\r\n\r\nShe has [[long hair|long]] [[brown hair]] and [[green eyes]], and wears her hair in a [[ponytail]] with a brown [[hair ribbon]]. She also has a [[mole_under_eye|mole under her right eye]] which is sometimes omitted by fan artists due to not being easily obvious. Her iconic [[grin]] is often parodied.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akigumo_(kancolle)::default",
+      "variant_tag": "akigumo_(kancolle)",
+      "display_name": "Akigumo's standard Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "local_booru_wiki_reviewed",
+      "notes": "Both local wikis describe her Yuugumo-class school uniform and long brown hair, green eyes, ponytail, brown hair ribbon and mole under the right eye. The casual Fall/Christmas outfits are distinct variants; the promotional bowl, hat, ring and tail rows are accidental substring or scene matches and are excluded.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "Yuugumo-class school uniform",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_eye",
+          "value": "Mole beneath the right eye (sometimes omitted by fan artists)",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "Brown hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "Vest",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "Pantyhose",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:akigumo_(kancolle)",
+            "gelbooru:wiki:akigumo_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

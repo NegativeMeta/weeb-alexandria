@@ -1,0 +1,51 @@
+{
+  "character_tag": "sylveon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sylveon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sylveon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sylveon.json",
+      "source_tier": 1,
+      "title": "sylveon",
+      "excerpt": "[[Pokemon|Pokémon]] #700 in the National PokéDex, a Fairy-type Pokémon. \r\n\r\nIt evolves from [[Eevee]] when leveled up knowing a Fairy-type move and having at least two Affection hearts. The method of getting Affection has changed from game to game, since Generation 6. \r\n\r\nSylveon is a quadruped, mammalian Pokémon covered primarily in pale cream-colored fur with pinkish feet, ears, and tail. There are two [[bow]]s on its body, one on its left ear and one around its neck, from which two feelers adorn it. The bows are pale cream with pinkish centers, while the feelers are pale cream with pinkish and blue tips. It has short, slender legs and small paws with three visible toes on each foot. Its eyes are blue with white pupils and no visible sclera.\r\n\r\nThe shiny variant keeps the cream-colored fur, but replaces the pink fur with a minty blue color. The ribbons end with a pinkish color, and its eyes are red instead of blue. \r\n\r\nJapanese name: [b]Nymphia[/b]\r\n\r\n\"Bulbapedia page\":[https://bulbapedia.bulbagarden.net/wiki/Sylveon_(Pok%C3%A9mon)]\r\n\r\nPrior Pokémon: [[Aurorus]]\r\nNext Pokémon: [[Hawlucha]]",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "e621:wiki:sylveon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "sylveon",
+      "source_url": "https://e621.net/wiki_pages/sylveon.json",
+      "source_tier": 1,
+      "title": "sylveon",
+      "excerpt": "thumb #836011 thumb #481344 thumb #415952\n\n[b]Sylveon[/b] is a Fairy-type Pokémon introduced in the Sixth Generation of Pokémon. It evolves from [[Eevee]] when leveled up while knowing a Fairy-type move and either having at least two hearts of affection in Pokémon-Amie (Gen 6) or high friendship, taking priority over Espeon or Umbreon if applicable (Gen 7 onward).\n\nh4. Anatomy tags\n\nColors tags assume character is using on model colorations. Actual colors may vary.\n- TODO: Include shiny fur coloration tags \n\n* Fur: [[white_fur]] [[pink_fur]] [[two_tone_fur]]\n* Ears: [[pink_ears]] [[blue_inner_ear]] [[monotone_ears]]\n* Tail: [[pink_tail]] [[monotone_tail]]\n* Markings: [[socks_(marking)]]\n\nh6. Ribbon tagging\n\n* [[bow_(anatomy)]] - The bow itself does not count as a ribbon.\n** [[hair_bow_(anatomy)]] - Tag only if it is visible.\n** [[neck_bow_(anatomy)]] - Tag only if it is visible.\n* [[ribbons_(anatomy)]] \n\nh4. See Also:\n\n* [[pokemon (species)]]\n** [[eevee]]\n*** [[gigantamax_eevee]]\n** [[eeveelution]]\n*** [[vaporeon]]\n*** [[jolteon]]\n*** [[flareon]]\n*** [[espeon]]\n*** [[umbreon]]\n*** [[leafeon]]\n*** [[glaceon]]\n*** sylveon",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sylveon::default",
+      "variant_tag": "sylveon",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_e621_wiki_reviewed",
+      "notes": "The current candidate projection validates the paired bow. The source also describes fur colors, ears, tail and feelers; those await species-anatomy facets. Shiny coloration is a separate variant.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "A bow on the left ear and another around the neck",
+          "source_refs": [
+            "danbooru:wiki:sylveon",
+            "e621:wiki:sylveon"
+          ]
+        }
+      ]
+    }
+  ]
+}

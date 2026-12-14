@@ -1,0 +1,143 @@
+{
+  "character_tag": "meisho_doto_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:meisho_doto_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "meisho_doto_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/meisho_doto_(umamusume).json",
+      "source_tier": 1,
+      "title": "meisho_doto_(umamusume)",
+      "excerpt": "She has [[purple eyes]] and [[medium hair|medium]] [[two-tone_hair|two-tone]] [[brown_hair|brown]] and  [[pink hair|light pink hair]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "meisho_doto_(umamusume)::default",
+      "variant_tag": "meisho_doto_(umamusume)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Umamusume Meisho Doto; purple eyes, medium two-tone brown/light pink hair (often depicted white) double-parted bangs and ahoge, right-ear ribbon, Tracen uniform.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "purple eyes",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "medium hair",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "two tone hair",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "hair between eyes",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "double_parted_bangs",
+          "value": "double parted bangs",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ear_ribbon",
+          "value": "ear ribbon",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "tracen_school_uniform",
+          "value": "tracen school uniform",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:meisho_doto_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

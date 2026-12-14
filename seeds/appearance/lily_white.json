@@ -1,0 +1,70 @@
+{
+  "character_tag": "lily_white",
+  "variant_tag": "lily_white",
+  "appearance_key": "lily_white::default",
+  "display_name": "lily_white",
+  "appearance_kind": "default",
+  "is_default": true,
+  "status": "published",
+  "confidence": "high",
+  "provenance": "booru_reviewed",
+  "notes": "Base appearance from wiki review.",
+  "profiles": [
+    {
+      "appearance_key": "lily_white::default",
+      "character_tag": "lily_white",
+      "variant_tag": "lily_white",
+      "display_name": "lily_white",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "booru_reviewed",
+      "notes": "Base appearance from wiki review.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "source_refs": [
+            "gelbooru:wiki:lily_white"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "gelbooru:wiki:lily_white"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "source_refs": [
+            "gelbooru:wiki:lily_white"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "gelbooru:wiki:lily_white"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gelbooru:wiki:lily_white",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "lily_white",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=lily_white",
+      "source_tier": 2,
+      "title": "lily_white",
+      "excerpt": "Usually, Lily has green_eyes , long blonde_hair and a pair of white feathered wings . In most stages, her hat and dress are white, with a red wave pattern outlining the edges.",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "06ade6f6e0e56d694c7354183e9e68ab1a255cc1a5bf82a7461433c9be0f011b"
+    }
+  ]
+}

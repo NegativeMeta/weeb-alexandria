@@ -1,0 +1,127 @@
+{
+  "character_tag": "makaino_ririmu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:makaino_ririmu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "makaino_ririmu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/makaino_ririmu.json",
+      "source_tier": 1,
+      "title": "Makaino Ririmu",
+      "excerpt": "She is portrayed with [[grey hair|grey]] or [[brown hair]] with [[pink streaks]], [[red eyes|red]] or [[pink eyes]], [[pointy ears]], and red [[demon wings]]. She is also often depicted with her pink [[stuffed rabbit]] [[Debitto (Makaino Ririmu)|]], and a [[winged heart tattoo]] on her left thigh.\r\n\r\nh4. Costumes\r\n\r\nh5. Official costumes with a model\r\n\r\n* !post #3602973: [[Makaino Ririmu (1st costume)|Original default]]\r\n* !post #9177679: [[Makaino Ririmu (2nd costume)|2nd default]]: Games day\r\n* !post #9177768: [[Makaino Ririmu (3rd costume)|3rd costume]]: Summer dress\r\n* !post #9177850: [[Makaino Ririmu (4th costume)|Current default]]: Serafuku",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:makaino_ririmu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "makaino_ririmu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=makaino_ririmu",
+      "source_tier": 1,
+      "title": "Makaino Ririmu",
+      "excerpt": "She is portrayed with [[short hair|short]] [[grey hair]] with a red [[ahoge]], [[red eyes]], [[pointy ears]], red [[curled horns]], and red [[demon wings]]. For her outfits, see the corresponding pages.\r\n* [[Makaino Ririmu (1st costume)|Original default]]\r\n* [[Makaino Ririmu (2nd costume)|Games Day/second default]]\r\n* [[Makaino Ririmu (3rd costume)|Summer dress]]\r\n* [[Makaino Ririmu (4th costume)|Serafuku/current default]]",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "makaino_ririmu::default",
+      "variant_tag": "makaino_ririmu",
+      "display_name": "Makaino Ririmu's current default Serafuku appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The pages identify Serafuku as her current default and describe pointy ears, demon wings, red eyes, short hair, an ahoge and curled horns. Danbooru also notes alternate brown/grey hair and pink eyes; those alternatives are represented with separate accepted hair/eye tags. Distinct costumes remain separate future appearances.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "Current default Serafuku",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu",
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "pointy_ears",
+          "value": "Pointy ears",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu",
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu",
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "pink_eyes",
+          "value": "Pink eyes in some depictions",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair in some depictions",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey hair",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu",
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Red ahoge",
+          "source_refs": [
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "curled_horns",
+          "value": "Red curled horns",
+          "source_refs": [
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "demon_wings",
+          "value": "Red demon wings",
+          "source_refs": [
+            "danbooru:wiki:makaino_ririmu",
+            "gelbooru:wiki:makaino_ririmu"
+          ]
+        }
+      ]
+    }
+  ]
+}

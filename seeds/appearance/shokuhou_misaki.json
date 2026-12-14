@@ -1,0 +1,170 @@
+{
+  "character_tag": "shokuhou_misaki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shokuhou_misaki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shokuhou_misaki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shokuhou_misaki.json",
+      "source_tier": 1,
+      "title": "Shokuhou Misaki",
+      "excerpt": "A [[ToAru Majutsu no Index]] character. First mentioned in [i]Index[/i], but officially introduced in the [[ToAru Kagaku no Railgun]] manga, and main character of the [[ToAru Kagaku no Mental Out]] manga, Misaki is ",
+      "captured_at": "2026-09-14",
+      "source_sha256": "63e8d834f05055844a5ad0c60545ba3381495b105f27f62355e8f5558d2cbada"
+    },
+    {
+      "id": "gelbooru:wiki:shokuhou_misaki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shokuhou_misaki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shokuhou_misaki",
+      "source_tier": 1,
+      "title": "Shokuhou Misaki",
+      "excerpt": "A [[ToAru Majutsu no Index]] character. First mentioned in [i]Index[/i], but officially introduced in the [[ToAru Kagaku no Railgun]] manga, and main character of the [[ToAru Kagaku no Mental Out]] manga, Misaki is ",
+      "captured_at": "2026-09-14",
+      "source_sha256": "63e8d834f05055844a5ad0c60545ba3381495b105f27f62355e8f5558d2cbada"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shokuhou_misaki::default",
+      "variant_tag": "shokuhou_misaki",
+      "display_name": "Shokuhou Misaki base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Toaru Majutsu no Index / Railgun. Academy City Level 5. Tokiwadai Middle School.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very long hair",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "Yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "sparkling_eyes",
+          "value": "Sparkling eyes",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "White gloves",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "Elbow gloves",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "White thighhighs",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "School uniform",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "tokiwadai_school_gym_uniform",
+          "value": "Tokiwadai School gym uniform",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Bow",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "halo",
+          "value": "Halo",
+          "source_refs": [
+            "danbooru:wiki:shokuhou_misaki",
+            "gelbooru:wiki:shokuhou_misaki"
+          ]
+        }
+      ]
+    }
+  ]
+}

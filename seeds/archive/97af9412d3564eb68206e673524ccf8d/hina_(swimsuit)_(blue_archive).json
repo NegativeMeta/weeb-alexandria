@@ -1,0 +1,63 @@
+{
+  "character_tag": "hina_(swimsuit)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hina_(swimsuit)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hina_(swimsuit)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hina_(swimsuit)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "hina_(swimsuit)_(blue_archive)",
+      "excerpt": "simple [[side ponytail]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hina_(swimsuit)_(blue_archive)::default",
+      "variant_tag": "hina_(swimsuit)_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Blue Archive Hina swimsuit variant; side ponytail, old-school swimsuit, red whistle, black sandals, innertube.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_ponytail",
+          "value": "side ponytail",
+          "source_refs": [
+            "danbooru:wiki:hina_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:hina_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:hina_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sandals",
+          "value": "sandals",
+          "source_refs": [
+            "danbooru:wiki:hina_(swimsuit)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "character_tag": "sirius_symboli_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sirius_symboli_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sirius_symboli_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sirius_symboli_(umamusume).json",
+      "source_tier": 1,
+      "title": "sirius_symboli_(umamusume)",
+      "excerpt": "A prideful [[Umamusume]] character with a motto of \"Sirius the one brightest star\". Her desire is to dominate even global competition. She's brash and foul-mouthed, but how she's got real skills to back up her immense confidence endows her with a charisma of h",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:sirius_symboli_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "sirius_symboli_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=sirius_symboli_(umamusume)",
+      "source_tier": 1,
+      "title": "sirius_symboli_(umamusume)",
+      "excerpt": "A prideful [[Umamusume]] character with a motto of \"Sirius the one brightest star\". Her desire is to dominate even global competition. She's brash and foul-mouthed, but how she's got real skills to back up her immense confidence endows her with a charisma of h",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sirius_symboli_(umamusume)::default",
+      "variant_tag": "sirius_symboli_(umamusume)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Tracen School Uniform",
+          "canonical_tag": "tracen_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:sirius_symboli_(umamusume)",
+            "gelbooru:wiki:sirius_symboli_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:sirius_symboli_(umamusume)",
+            "gelbooru:wiki:sirius_symboli_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

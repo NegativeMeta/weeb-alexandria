@@ -1,0 +1,83 @@
+{
+  "character_tag": "fou_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:fou_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "fou_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/fou_(fate).json",
+      "source_tier": 1,
+      "title": "fou_(fate)",
+      "excerpt": "A small, white, rabbit-like animal with a long fluffy tail that is the unofficial mascot of the Chaldea Security Organization. Likes following [[Mash Kyrielight]] around, even in singularities.\r\n\r\n[spoiler]Revealed to be the Grand Order universe's incarnation ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:fou_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "fou_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=fou_(fate)",
+      "source_tier": 1,
+      "title": "fou_(fate)",
+      "excerpt": "A small, white, rabbit-like animal with a long fluffy tail that is the unofficial mascot of the Chaldea Security Organization. Likes following [[Mash Kyrielight]] around, even in singularities.\r\n\r\n[spoiler]Revealed to be the Grand Order universe's incarnation ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:fou_(fate)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "fou_(fate)",
+      "source_url": "https://e621.net/wiki_pages/fou_(fate).json",
+      "source_tier": 1,
+      "title": "fou_(fate)",
+      "excerpt": "Fou is a squirrel-like creature, \"a cute animal\" that appears to be able to freely walk around the Chaldea Security Organization. It is met by the Fujimaru Ritsuka while it is alongside Mashu.\r\n\r\nMerlin uses Cath Palug to temporarily reveal himself in order to",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "fou_(fate)::default",
+      "variant_tag": "fou_(fate)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:fou_(fate)",
+            "gelbooru:wiki:fou_(fate)",
+            "e621:wiki:fou_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:fou_(fate)",
+            "gelbooru:wiki:fou_(fate)",
+            "e621:wiki:fou_(fate)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:fou_(fate)",
+            "gelbooru:wiki:fou_(fate)",
+            "e621:wiki:fou_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

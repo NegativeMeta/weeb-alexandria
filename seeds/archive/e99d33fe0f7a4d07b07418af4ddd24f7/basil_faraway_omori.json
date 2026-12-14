@@ -1,0 +1,78 @@
+{
+  "character_tag": "basil_(faraway)_(omori)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:basil_(faraway)_(omori)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "basil_(faraway)_(omori)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/basil_(faraway)_(omori).json",
+      "source_tier": 1,
+      "title": "Basil (Faraway) (Omori)",
+      "excerpt": "He has short [[blonde hair]] with a pink [[hair flower]], and wears a [[collared shirt]] under a [[green vest]].",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:basil_(faraway)_(omori)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "basil_(faraway)_(omori)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=basil_(faraway)_(omori)",
+      "source_tier": 1,
+      "title": "Basil (Faraway) (Omori)",
+      "excerpt": "He has short [[blonde hair]] with a pink [[hair flower]], and wears a [[collared shirt]] under a [[green vest]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "basil_(faraway)_(omori)::default",
+      "variant_tag": "basil_(faraway)_(omori)",
+      "display_name": "Basil's Faraway Town appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe this real-world Faraway Town look. The preteen Faraway version and the listed birthday and hospital-gown outfits are separate appearances.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Short blonde hair",
+          "source_refs": [
+            "danbooru:wiki:basil_(faraway)_(omori)",
+            "gelbooru:wiki:basil_(faraway)_(omori)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_flower",
+          "value": "Pink flower in his hair",
+          "source_refs": [
+            "danbooru:wiki:basil_(faraway)_(omori)",
+            "gelbooru:wiki:basil_(faraway)_(omori)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared shirt",
+          "source_refs": [
+            "danbooru:wiki:basil_(faraway)_(omori)",
+            "gelbooru:wiki:basil_(faraway)_(omori)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "green_vest",
+          "value": "Green vest",
+          "source_refs": [
+            "danbooru:wiki:basil_(faraway)_(omori)",
+            "gelbooru:wiki:basil_(faraway)_(omori)"
+          ]
+        }
+      ]
+    }
+  ]
+}

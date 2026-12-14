@@ -1,0 +1,58 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(holonatsu_paradise)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(holonatsu_paradise)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(holonatsu_paradise).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(holonatsu_paradise)",
+      "excerpt": "An [[official alternate costume|official costume]] of [[hololive]]'s [[Inugami Korone]] for [[holoNatsu Paradise]].\r\n\r\nh4. Appearance\r\n\r\n* !post #9604625: Profile (with [[hololive gamers]])\r\n* !post #9653593: Reference sheet",
+      "captured_at": "2026-12-10"
+    },
+    {
+      "id": "gelbooru:wiki:inugami_korone_(holonatsu_paradise)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(holonatsu_paradise)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=inugami_korone_(holonatsu_paradise)",
+      "source_tier": 1,
+      "title": "inugami_korone_(holonatsu_paradise)",
+      "excerpt": "An [[official alternate costume|official costume]] of [[hololive]]'s [[Inugami Korone]] for [[holoNatsu Paradise]].\r\n\r\nh4. Appearance\r\n\r\n* !post #9604625: Profile (with [[hololive gamers]])\r\n* !post #9653593: Reference sheet",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(holonatsu_paradise)",
+      "variant_tag": "inugami_korone_(holonatsu_paradise)",
+      "display_name": "Holonatsu Paradise costume",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki for inugami_korone_(holonatsu_paradise). Facets inferred automatically; review recommended.",
+      "features": [
+        {
+          "facet": "unclassified",
+          "canonical_tag": "hololive_gamers",
+          "value": "hololive gamers",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(holonatsu_paradise)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_alternate_costume",
+          "value": "official alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(holonatsu_paradise)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "character_tag": "shiina_yuika",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shiina_yuika",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shiina_yuika",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shiina_yuika.json",
+      "source_tier": 1,
+      "title": "shiina_yuika",
+      "excerpt": "A [[Nijisanji]] [[virtual YouTuber|VTuber]], part of the now-dissolved [[Nijisanji Gamers]] and designed by [[Kamioka Shun'ya]].\r\n\r\nShe has [[red eyes]] and [[white hair|white]] [[pink hair]], worn in",
+      "captured_at": "2026-11-05",
+      "source_sha256": "75613dfb1f402f934d6548da397d9761125befdf37f21e84d10427ff0d41866f"
+    },
+    {
+      "id": "gelbooru:wiki:shiina_yuika",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shiina_yuika",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shiina_yuika",
+      "source_tier": 1,
+      "title": "shiina_yuika",
+      "excerpt": "A [[Nijisanji]] [[virtual YouTuber]], part of the now-dissolved [[Nijisanji Gamers]] and designed by [[Kamioka Shun'ya]].\r\n\r\nShe has [[red eyes]] and [[white hair|white]] [[pink hair]], worn in a [[po",
+      "captured_at": "2026-11-05",
+      "source_sha256": "9c29875e6deb9ede5c3982279f49efb752b630c5f2509433438dc4e8896738de"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shiina_yuika::default",
+      "variant_tag": "shiina_yuika",
+      "display_name": "shiina_yuika default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Nijisanji VTuber. Red eyes, white/pink long low ponytail tied with red ribbon. Default school uniform.",
+      "features": [
+        {
+          "facet": "context",
+          "canonical_tag": "miko",
+          "value": "Miko",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red Eyes",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink Hair",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White Hair",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "Hair Ribbon",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_ponytail",
+          "value": "Low Ponytail",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "Ribbon",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "bikini",
+          "value": "Bikini",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:shiina_yuika",
+            "gelbooru:wiki:shiina_yuika"
+          ]
+        }
+      ]
+    }
+  ]
+}

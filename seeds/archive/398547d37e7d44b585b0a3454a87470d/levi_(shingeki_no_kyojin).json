@@ -1,0 +1,55 @@
+{
+  "character_tag": "levi_(shingeki_no_kyojin)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:levi_(shingeki_no_kyojin)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "levi_(shingeki_no_kyojin)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/levi_(shingeki_no_kyojin).json",
+      "source_tier": 1,
+      "title": "levi_(shingeki_no_kyojin)",
+      "excerpt": "[b]Corporal Levi[/b] (リヴァイ) is a character from [[Shingeki no Kyojin]], has short [[black hair]] and [[black eyes]], usually [[dual wielding]] two [[sword|swords]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "levi_(shingeki_no_kyojin)::default",
+      "variant_tag": "levi_(shingeki_no_kyojin)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "SnK Levi Ackerman; short black hair black eyes, Scouting Legion uniform. Hat candidate excluded as noise; dual swords are prop.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "black_eyes",
+          "value": "black eyes",
+          "source_refs": [
+            "danbooru:wiki:levi_(shingeki_no_kyojin)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:levi_(shingeki_no_kyojin)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:levi_(shingeki_no_kyojin)"
+          ]
+        }
+      ]
+    }
+  ]
+}

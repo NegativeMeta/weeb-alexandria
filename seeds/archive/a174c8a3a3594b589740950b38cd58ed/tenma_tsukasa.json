@@ -1,0 +1,87 @@
+{
+  "character_tag": "tenma_tsukasa",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tenma_tsukasa",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tenma_tsukasa",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tenma_tsukasa.json",
+      "source_tier": 1,
+      "title": "tenma_tsukasa",
+      "excerpt": "Tsukasa has [[orange eyes]], [[short hair|short]] [[blonde hair|blonde]]-[[orange hair|orange]] [[gradient hair]], and sometimes [[double-parted bangs]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tenma_tsukasa::default",
+      "variant_tag": "tenma_tsukasa",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Project Sekai Tenma Tsukasa; orange eyes short blonde-orange gradient hair, sometimes double-parted bangs. Self-proclaimed genius actor, leader of Wonderlands x Showtime. Hat candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "orange_eyes",
+          "value": "orange eyes",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "blonde hair",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "orange_hair",
+          "value": "orange hair",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "gradient_hair",
+          "value": "gradient hair",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "double_parted_bangs",
+          "value": "double parted bangs",
+          "source_refs": [
+            "danbooru:wiki:tenma_tsukasa"
+          ]
+        }
+      ]
+    }
+  ]
+}

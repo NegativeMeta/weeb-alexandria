@@ -1,0 +1,86 @@
+{
+  "character_tag": "shibuya_kanon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shibuya_kanon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shibuya_kanon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shibuya_kanon.json",
+      "source_tier": 1,
+      "title": "Shibuya Kanon",
+      "excerpt": "She has [[long hair|long]] or [[medium hair|medium]]-length [[orange hair]] which [[flipped bangs|flips up to the left]] and [[purple eyes]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:shibuya_kanon",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shibuya_kanon",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shibuya_kanon",
+      "source_tier": 1,
+      "title": "Shibuya Kanon",
+      "excerpt": "She has [[long hair|long]] or [[medium hair|medium]]-length [[orange hair]] and [[purple eyes]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shibuya_kanon::default",
+      "variant_tag": "shibuya_kanon",
+      "display_name": "Shibuya Kanon's usual appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe orange hair and purple eyes. The Danbooru page adds that her hair flips up to the left and describes its length as long or medium.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:shibuya_kanon",
+            "gelbooru:wiki:shibuya_kanon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair (source also allows medium length)",
+          "source_refs": [
+            "danbooru:wiki:shibuya_kanon",
+            "gelbooru:wiki:shibuya_kanon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium-length hair (source also allows long length)",
+          "source_refs": [
+            "danbooru:wiki:shibuya_kanon",
+            "gelbooru:wiki:shibuya_kanon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "orange_hair",
+          "value": "Orange hair",
+          "source_refs": [
+            "danbooru:wiki:shibuya_kanon",
+            "gelbooru:wiki:shibuya_kanon"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "flipped_bangs",
+          "value": "Bangs flipped up to the left",
+          "source_refs": [
+            "danbooru:wiki:shibuya_kanon"
+          ]
+        }
+      ]
+    }
+  ]
+}

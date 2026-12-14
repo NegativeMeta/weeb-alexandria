@@ -1,0 +1,56 @@
+{
+  "character_tag": "shampoo_(ranma_1/2)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shampoo_(ranma_1/2)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shampoo_(ranma_1/2)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shampoo_(ranma_1/2).json",
+      "source_tier": 1,
+      "title": "Shampoo (Ranma 1/2)",
+      "excerpt": "She has [[long_hair|long]] [[purple hair]] with [[bangs]], [[double bun]]s, and [[sidelocks]] with [[hair bow]]s and [[hair bell]]s, and [[red_eyes|red]], [[purple eyes|purple]], or [[brown eyes]]. She typically wears [[Chinese clothes]] (such as a [[china dress]]), and sometimes also an [[apron]] when working for her grandmother",
+      "captured_at": "2026-09-15",
+      "source_sha256": ""
+    },
+    {
+      "id": "gelbooru:wiki:shampoo_(ranma_1/2)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shampoo_(ranma_1/2)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shampoo_(ranma_1/2)",
+      "source_tier": 1,
+      "title": "Shampoo (Ranma 1/2)",
+      "excerpt": "She has long purple_hair with bangs , double_bun s, and sidelocks with hair_bow s and hair_bell s, and red_eyes , purple_eyes , or brown_eyes . She typically wears Chinese_clothes (such as a china_dress ), and sometimes also an apron when working for her grandmother Cologne_(ranma_1/2) 's restaurant.",
+      "captured_at": "2026-09-15",
+      "source_sha256": ""
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shampoo_(ranma_1/2)::default",
+      "variant_tag": "shampoo_(ranma_1/2)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base Shampoo appearance from Ranma 1/2. Chinese clothes/china dress is her typical outfit; apron is situational (when working at her grandmother's restaurant).",
+      "features": [
+        {"facet": "hair", "value": "Long hair", "canonical_tag": "long_hair", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "hair", "value": "Purple hair", "canonical_tag": "purple_hair", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "hair_accessory", "value": "Sidelocks", "canonical_tag": "sidelocks", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "hair_accessory", "value": "Hair bows", "canonical_tag": "hair_bow", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "hair_accessory", "value": "Hair bells", "canonical_tag": "hair_bell", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "eyes", "value": "Red eyes", "canonical_tag": "red_eyes", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "eyes", "value": "Purple eyes", "canonical_tag": "purple_eyes", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "eyes", "value": "Brown eyes", "canonical_tag": "brown_eyes", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "dress", "value": "China dress", "canonical_tag": "china_dress", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "dress", "value": "Dress", "canonical_tag": "dress", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "accessories", "value": "Apron", "canonical_tag": "apron", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]},
+        {"facet": "jewelry", "value": "Ring", "canonical_tag": "ring", "source_refs": ["danbooru:wiki:shampoo_(ranma_1/2)", "gelbooru:wiki:shampoo_(ranma_1/2)"]}
+      ]
+    }
+  ]
+}

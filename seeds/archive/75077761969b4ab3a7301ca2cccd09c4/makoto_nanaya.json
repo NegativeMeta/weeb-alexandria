@@ -1,0 +1,263 @@
+{
+  "character_tag": "makoto_nanaya",
+  "sources": [
+    {
+      "id": "danbooru:wiki:makoto_nanaya",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "makoto_nanaya",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/makoto_nanaya.json",
+      "source_tier": 1,
+      "title": "makoto_nanaya",
+      "excerpt": "A character in the [[Blazblue]] series. Makoto is a [[squirrel girl|squirrel]] beastkin, and was bullied at the academy she attended because of it. [[Tsubaki Yayoi]] and [[Noel Vermillion]] stood up for her and they became fast friends.\r\n\r\nShe later worked in ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:makoto_nanaya",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "makoto_nanaya",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=makoto_nanaya",
+      "source_tier": 1,
+      "title": "makoto_nanaya",
+      "excerpt": "A character in the [[Blazblue]] series. Makoto is a [[squirrel ears|squirrel]] beastkin, and was bullied at the academy she attended because of it. [[Tsubaki Yayoi]] and [[Noel Vermillion]] stood up for her and they became fast friends.\r\n\r\nShe later worked in ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:makoto_nanaya",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "makoto_nanaya",
+      "source_url": "https://e621.net/wiki_pages/makoto_nanaya.json",
+      "source_tier": 1,
+      "title": "makoto_nanaya",
+      "excerpt": "[b]Makoto Nanaya[/b] is a playable character starting from [i][[blazblue|BlazBlue: Continuum Shift II]][/i]. She is a former classmate and friend of Tsubaki Yayoi, Noel Vermillion, Mai Natsume, and Kajun Faycott as well as a former schoolmate of Carl Clover an",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "makoto_nanaya::default",
+      "variant_tag": "makoto_nanaya",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Black Gloves",
+          "canonical_tag": "black_gloves",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Fingerless Gloves",
+          "canonical_tag": "fingerless_gloves",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Antenna Hair",
+          "canonical_tag": "antenna_hair",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Thighhighs",
+          "canonical_tag": "black_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Microskirt",
+          "canonical_tag": "microskirt",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Orange Shorts",
+          "canonical_tag": "orange_shorts",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Squirrel Girl",
+          "canonical_tag": "squirrel_girl",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Squirrel Tail",
+          "canonical_tag": "squirrel_tail",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Crop Top",
+          "canonical_tag": "crop_top",
+          "source_refs": [
+            "danbooru:wiki:makoto_nanaya",
+            "gelbooru:wiki:makoto_nanaya",
+            "e621:wiki:makoto_nanaya"
+          ]
+        }
+      ]
+    }
+  ]
+}

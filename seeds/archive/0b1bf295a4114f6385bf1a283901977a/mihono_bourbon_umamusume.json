@@ -1,0 +1,83 @@
+{
+  "character_tag": "mihono_bourbon_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mihono_bourbon_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mihono_bourbon_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mihono_bourbon_(umamusume).json",
+      "source_tier": 1,
+      "title": "Mihono Bourbon (Umamusume)",
+      "excerpt": "She has [[long hair|long]] [[brown_hair|brown]] [[inward flipped hair]] with [[double-parted bangs]] decorated with a [[metal_hairband|metal]] [[hairband]].\r\n\r\nh4. Appearance\r\n\r\n* !post #3076169: [[Tracen School Uniform]]",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:mihono_bourbon_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mihono_bourbon_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mihono_bourbon_(umamusume)",
+      "source_tier": 1,
+      "title": "Mihono Bourbon (Umamusume)",
+      "excerpt": "* !post #3076169: [[Tracen School Uniform]]\r\n* !post #7607885: Racing Outfit",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mihono_bourbon_(umamusume)::default",
+      "variant_tag": "mihono_bourbon_(umamusume)",
+      "display_name": "Mihono Bourbon's standard Tracen School Uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The Danbooru wiki describes her long brown hair, double-parted bangs and metal hairband; both local wikis list the Tracen School Uniform before her separately named racing and costume variants. Generic duplicate tags and unrelated linked characters are excluded.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "tracen_school_uniform",
+          "value": "Tracen School Uniform",
+          "source_refs": [
+            "danbooru:wiki:mihono_bourbon_(umamusume)",
+            "gelbooru:wiki:mihono_bourbon_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:mihono_bourbon_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:mihono_bourbon_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "double_parted_bangs",
+          "value": "Double-parted bangs",
+          "source_refs": [
+            "danbooru:wiki:mihono_bourbon_(umamusume)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "metal_hairband",
+          "value": "Metal hairband",
+          "source_refs": [
+            "danbooru:wiki:mihono_bourbon_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

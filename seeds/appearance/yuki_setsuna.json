@@ -1,0 +1,67 @@
+{
+  "character_tag": "yuki_setsuna",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yuki_setsuna",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yuki_setsuna",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yuki_setsuna.json",
+      "source_tier": 1,
+      "title": "Yuki Setsuna",
+      "excerpt": "She has [[black eyes|black]] or [[grey eyes]] and [[long hair|long]] [[black hair]] and styled with [[one side up]] and worn with [[hair flower]]s and [[feather hair ornament]]s. She wears an elaborate [[idol clothes|idol costume]] consisting of a [[collared shirt|collared]] [[white shirt|white]] [[frilled shirt]], a [[red bowtie]] a [[double-breasted]] [[black vest|black]] [[underbust]] vest with gold [[buttons]] on it, a [[yellow jacket|light yellow]] [[cropped jacket]] with golden [[aiguillette]]s, [[white gloves|white]] [[half gloves]], a [[red skirt|red]] [[frilled skirt|frilled]] [[miniskirt]], [[mismatched legwear|mismatched]] [[pink legwear|pink]] and [[blue legwear|blue]] [[thighhighs]] and [[black footwear|black]] [[lace-up boots]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "aa8208afd7d296e8a079d7a93ca2bc8cb8ec9ae70d3d64e0960b2301baca0de2"
+    },
+    {
+      "id": "gelbooru:wiki:yuki_setsuna",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yuki_setsuna",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yuki_setsuna",
+      "source_tier": 1,
+      "title": "Yuki Setsuna",
+      "excerpt": "She has [[black eyes|black]] or [[grey eyes]] and [[long hair|long]] [[black hair]] and styled with [[one side up]] and worn with [[hair flower]]s and [[feather hair ornament]]s. She wears an elaborate [[idol clothes|idol costume]] consisting of a [[collared shirt|collared]] [[white shirt|white]] [[frilled shirt]], a [[red bowtie]] a [[double-breasted]] [[black vest|black]] [[underbust]] vest with gold [[buttons]] on it, a [[yellow jacket|light yellow]] [[cropped jacket]] with golden [[aiguillette]]s, [[white gloves|white]] [[half gloves]], a [[red skirt|red]] [[frilled skirt|frilled]] [[miniskirt]], [[mismatched legwear|mismatched]] [[pink legwear|pink]] and [[blue legwear|blue]] [[thighhighs]] and [[black footwear|black]] [[lace-up boots]].",
+      "captured_at": "2026-09-13",
+      "source_sha256": "aa8208afd7d296e8a079d7a93ca2bc8cb8ec9ae70d3d64e0960b2301baca0de2"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yuki_setsuna::default",
+      "variant_tag": "yuki_setsuna",
+      "display_name": "Yuki Setsuna default idol appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Love Live! Nijigasaki High School Idol Club. Default idol costume (A・ZU・NA).",
+      "features": [
+        {"facet": "eyes", "canonical_tag": "black_eyes", "value": "Black eyes", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "eyes", "canonical_tag": "grey_eyes", "value": "Grey eyes", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "hair", "canonical_tag": "black_hair", "value": "Black hair", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "hair", "canonical_tag": "long_hair", "value": "Long hair", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "hair_accessory", "canonical_tag": "feather_hair_ornament", "value": "Feather hair ornament", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "hair_accessory", "canonical_tag": "hair_flower", "value": "Hair flower", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "upper_body", "canonical_tag": "collared_shirt", "value": "Collared shirt", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "upper_body", "canonical_tag": "frilled_shirt", "value": "Frilled shirt", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "upper_body", "canonical_tag": "white_shirt", "value": "White shirt", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "neck", "canonical_tag": "red_bowtie", "value": "Red bowtie", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "jacket", "canonical_tag": "black_vest", "value": "Black vest", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "accessories", "canonical_tag": "buttons", "value": "Buttons", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "jacket", "canonical_tag": "cropped_jacket", "value": "Cropped jacket", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "jacket", "canonical_tag": "yellow_jacket", "value": "Yellow jacket", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "gloves", "canonical_tag": "white_gloves", "value": "White gloves", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "gloves", "canonical_tag": "half_gloves", "value": "Half gloves", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "lower_body", "canonical_tag": "red_skirt", "value": "Red skirt", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "lower_body", "canonical_tag": "frilled_skirt", "value": "Frilled skirt", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "lower_body", "canonical_tag": "miniskirt", "value": "Miniskirt", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "legwear", "canonical_tag": "mismatched_legwear", "value": "Mismatched legwear", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "legwear", "canonical_tag": "thighhighs", "value": "Thighhighs", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "footwear", "canonical_tag": "black_footwear", "value": "Black footwear", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]},
+        {"facet": "footwear", "canonical_tag": "lace_up_boots", "value": "Lace-up boots", "source_refs": ["danbooru:wiki:yuki_setsuna", "gelbooru:wiki:yuki_setsuna"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "character_tag": "mei_(overwatch)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mei_(overwatch)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mei_(overwatch)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mei_(overwatch).json",
+      "source_tier": 1,
+      "title": "mei_(overwatch)",
+      "excerpt": "[i]\"Our world is worth fighting for.\"[/i]\r\n\r\nReal Name: Mei-Ling Zhou\r\nAge: 31\r\nOccupation: Climatologist, Adventurer \r\nCountry: China \r\n\r\nA defense-class character in [[Overwatch]]. Mei was assigned to a monitoring station in the Antarctic when a polar storm ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:mei_(overwatch)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mei_(overwatch)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mei_(overwatch)",
+      "source_tier": 1,
+      "title": "mei_(overwatch)",
+      "excerpt": "[i]\"Our world is worth fighting for.\"[/i]\r\n\r\nReal Name: Mei-Ling Zhou\r\nAge: 31\r\nOccupation: Climatologist, Adventurer \r\nCountry: China \r\n\r\nA defense-class character in [[Overwatch]]. Mei was assigned to a monitoring station in the Antarctic when a polar storm ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:mei_(overwatch)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "mei_(overwatch)",
+      "source_url": "https://e621.net/wiki_pages/mei_(overwatch).json",
+      "source_tier": 1,
+      "title": "mei_(overwatch)",
+      "excerpt": "[b]Mei-Ling Zhou\nAge: 31\nOccupation: Climatologist, \"Adventurer\"\nBase of Operations: Xi'an, China (Formerly)\nAffiliation: Overwatch (Formerly)\n[/b]\n\nPlayable character from the first person action shooter [i]Overwatch[/i] created by [i]Blizzard Entertainment[/",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mei_(overwatch)::default",
+      "variant_tag": "mei_(overwatch)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Blue Bodysuit",
+          "canonical_tag": "blue_bodysuit",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Bodysuit",
+          "canonical_tag": "bodysuit",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Glasses",
+          "canonical_tag": "glasses",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Brown Boots",
+          "canonical_tag": "brown_boots",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Snow Boots",
+          "canonical_tag": "snow_boots",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Blue Gloves",
+          "canonical_tag": "blue_gloves",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "White Coat",
+          "canonical_tag": "white_coat",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Blue Tank Top",
+          "canonical_tag": "blue_tank_top",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Crop Top",
+          "canonical_tag": "crop_top",
+          "source_refs": [
+            "danbooru:wiki:mei_(overwatch)",
+            "gelbooru:wiki:mei_(overwatch)",
+            "e621:wiki:mei_(overwatch)"
+          ]
+        }
+      ]
+    }
+  ]
+}

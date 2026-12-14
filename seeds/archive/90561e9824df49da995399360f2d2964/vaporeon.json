@@ -1,0 +1,87 @@
+{
+  "character_tag": "vaporeon",
+  "sources": [
+    {
+      "id": "danbooru:wiki:vaporeon",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "vaporeon",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/vaporeon.json",
+      "source_tier": 1,
+      "title": "vaporeon",
+      "excerpt": "[[pokemon (creature)|Pokémon]] #0134 in the National Pokédex, a Water-type.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:vaporeon",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "vaporeon",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=vaporeon",
+      "source_tier": 1,
+      "title": "vaporeon",
+      "excerpt": "Pokémon #134 in the National Pokédex.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "vaporeon::default",
+      "variant_tag": "vaporeon",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "face",
+          "value": "Mole",
+          "canonical_tag": "mole",
+          "source_refs": [
+            "danbooru:wiki:vaporeon",
+            "gelbooru:wiki:vaporeon"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:vaporeon",
+            "gelbooru:wiki:vaporeon"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:vaporeon",
+            "gelbooru:wiki:vaporeon"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:vaporeon",
+            "gelbooru:wiki:vaporeon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:vaporeon",
+            "gelbooru:wiki:vaporeon"
+          ]
+        }
+      ]
+    }
+  ]
+}

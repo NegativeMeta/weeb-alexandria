@@ -1,0 +1,51 @@
+{
+  "character_tag": "osaki_amana",
+  "sources": [
+    {
+      "id": "danbooru:wiki:osaki_amana",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "osaki_amana",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/osaki_amana.json",
+      "source_tier": 1,
+      "title": "osaki_amana",
+      "excerpt": "Bright [[gyaru]] from [[Idolmaster Shiny Colors]] and [[twins|twin]] sister of [[Osaki Tenka]]. Her bangs curl to the right side of her face, going in the opposite direction of her sisters bangs.\r\n\r\nShe is in the unit [[Alstroemeria_(idolmaster)|]].\r\n\r\nThe 'li",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:osaki_amana",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "osaki_amana",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=osaki_amana",
+      "source_tier": 1,
+      "title": "osaki_amana",
+      "excerpt": "Bright [[gyaru]] from [[Idolmaster Shiny Colors]] and [[twins|twin]] sister of [[Osaki Tenka]]. Her bangs curl to the right side of her face, going in the opposite direction of her sisters bangs.\r\n\r\nShe is in the unit [[Alstroemeria_(idolmaster)|]].\r\n\r\nThe 'li",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "osaki_amana::default",
+      "variant_tag": "osaki_amana",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:osaki_amana",
+            "gelbooru:wiki:osaki_amana"
+          ]
+        }
+      ]
+    }
+  ]
+}

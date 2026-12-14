@@ -1,0 +1,279 @@
+{
+  "character_tag": "von_lycaon",
+  "sources": [
+    {
+      "id": "e621:wiki:von_lycaon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "von_lycaon",
+      "source_url": "https://e621.net/wiki_pages/von_lycaon.json",
+      "source_tier": 1,
+      "title": "von_lycaon",
+      "excerpt": "Lycaon is a tall (standing at 198 cm / 6'6\"), anthropomorphic white [[wolf]] with red eyes and white hair with black highlights.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "von_lycaon::default",
+      "variant_tag": "von_lycaon",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "ZZZ Von Lycaon; tall anthropomorphic white wolf red eyes white hair black highlights, right eye eyepatch, grey vest white shirt collar, grey pants, black fingerless gloves, arm belt pocket watch tail belt, fluffy wolf tail, wolf ears, short sleeves. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "streaked_hair",
+          "value": "streaked hair",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "wolf_ears",
+          "value": "wolf ears",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "wolf_tail",
+          "value": "wolf tail",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "fluffy_tail",
+          "value": "fluffy tail",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "eyepatch",
+          "value": "eyepatch",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "black gloves",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "fingerless gloves",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "grey_vest",
+          "value": "grey vest",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "vest",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "undershirt",
+          "value": "undershirt",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "grey_pants",
+          "value": "grey pants",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collared_vest",
+          "value": "collared vest",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "arm_belt",
+          "value": "arm belt",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "belt",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "breast_pocket",
+          "value": "breast pocket",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "pocket",
+          "value": "pocket",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "pocket_watch",
+          "value": "pocket watch",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "tail_belt",
+          "value": "tail belt",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "short_sleeves",
+          "value": "short sleeves",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "flower",
+          "value": "flower",
+          "source_refs": [
+            "e621:wiki:von_lycaon"
+          ]
+        }
+      ]
+    }
+  ]
+}

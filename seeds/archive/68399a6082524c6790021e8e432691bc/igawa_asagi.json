@@ -1,0 +1,51 @@
+{
+  "character_tag": "igawa_asagi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:igawa_asagi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "igawa_asagi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/igawa_asagi.json",
+      "source_tier": 1,
+      "title": "igawa_asagi",
+      "excerpt": "Character from the series [[taimanin_(series)|Taimanin]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:igawa_asagi",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "igawa_asagi",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=igawa_asagi",
+      "source_tier": 1,
+      "title": "igawa_asagi",
+      "excerpt": "The heroine of Taimanin Asagi and one of the more popular characters created by the company Lilith-Soft . She is a busty blue haired female ninja with a hair antennae who hunts demons and plans to settle down with her boyfriend Sawaki Kyosuke. Unfortunately, h",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "igawa_asagi::default",
+      "variant_tag": "igawa_asagi",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Bodysuit",
+          "canonical_tag": "bodysuit",
+          "source_refs": [
+            "danbooru:wiki:igawa_asagi",
+            "gelbooru:wiki:igawa_asagi"
+          ]
+        }
+      ]
+    }
+  ]
+}

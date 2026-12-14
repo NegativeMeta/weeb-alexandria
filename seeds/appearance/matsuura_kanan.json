@@ -1,0 +1,88 @@
+{
+  "character_tag": "matsuura_kanan",
+  "sources": [
+    {
+      "id": "danbooru:wiki:matsuura_kanan",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "matsuura_kanan",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/matsuura_kanan.json",
+      "source_tier": 1,
+      "title": "Matsuura Kanan",
+      "excerpt": "She has [[purple eyes]] and [[long hair|long]] [[blue hair|blue]] or [[purple hair]] in a [[ponytail]].",
+      "captured_at": "2026-09-16",
+      "source_sha256": "170f5a16c3a3c7d8b1dabc867617a1e37af91e601f67c1804737f519fc97a284"
+    },
+    {
+      "id": "gelbooru:wiki:matsuura_kanan",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "matsuura_kanan",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=matsuura_kanan",
+      "source_tier": 1,
+      "title": "Matsuura Kanan",
+      "excerpt": "She has purple_eyes and long, blue_hair or purple_hair worn in a ponytail .",
+      "captured_at": "2026-09-16",
+      "source_sha256": "d250733fc61a5e75e99c908743e4eea016adbb9383261ce88617cf5db9589b59"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "matsuura_kanan::default",
+      "variant_tag": "matsuura_kanan",
+      "display_name": "Matsuura Kanan — base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Hair color explicitly ambiguous in source (blue or purple); both tags retained with conflict registered.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:matsuura_kanan",
+            "gelbooru:wiki:matsuura_kanan"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:matsuura_kanan",
+            "gelbooru:wiki:matsuura_kanan"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:matsuura_kanan",
+            "gelbooru:wiki:matsuura_kanan"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "conflict_key": "hair_color",
+          "facet": "hair",
+          "alternatives": [
+            "blue_hair",
+            "purple_hair"
+          ],
+          "status": "open",
+          "reason": "Danbooru wiki says 'blue hair or purple hair'; Gelbooru wiki says 'blue_hair or purple_hair'. No deterministic single color established.",
+          "source_refs": [
+            "danbooru:wiki:matsuura_kanan",
+            "gelbooru:wiki:matsuura_kanan"
+          ],
+          "resolution_note": "Retain both candidate tags; defer single color until a source scopes one color as canonical."
+        }
+      ]
+    }
+  ]
+}

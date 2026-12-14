@@ -1,0 +1,143 @@
+{
+  "character_tag": "tone_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tone_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tone_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tone_(kancolle).json",
+      "source_tier": 1,
+      "title": "tone_(kancolle)",
+      "excerpt": "She has [[long hair|long]], [[brown hair]] in [[twintails]] with two white [[hair ribbon]] accessories.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tone_(kancolle)::default",
+      "variant_tag": "tone_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Tone heavy cruiser (pre-upgrade); long brown twintails with two white hair ribbons, strand between eyes, green short dress skirt black belt, single left elbow glove aircraft catapult, single black thighhigh left leg. Hat/ring noise excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "hair between eyes",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "short_dress",
+          "value": "short dress",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "belt",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "single_elbow_glove",
+          "value": "single elbow glove",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "single_thighhigh",
+          "value": "single thighhigh",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "uneven_legwear",
+          "value": "uneven legwear",
+          "source_refs": [
+            "danbooru:wiki:tone_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

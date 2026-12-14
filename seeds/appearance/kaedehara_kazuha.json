@@ -1,0 +1,125 @@
+{
+  "character_tag": "kaedehara_kazuha",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kaedehara_kazuha_(cadillac)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kaedehara_kazuha_(cadillac).json",
+      "source_tier": 1,
+      "title": "Kaedehara Kazuha (Cadillac)",
+      "excerpt": "]] [[suit]] consisting of a [[black jacket]] worn over a [[white shirt|w",
+      "captured_at": "2026-09-16",
+      "source_sha256": "b379195d7bdab6c9c46a00b9f584ba6e91784993a67148ce23020e433f3a1f06"
+    },
+    {
+      "id": "gelbooru:wiki:kaedehara_kazuha_(cadillac)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kaedehara_kazuha_(cadillac)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kaedehara_kazuha_(cadillac)",
+      "source_tier": 1,
+      "title": "Kaedehara Kazuha (Cadillac)",
+      "excerpt": "]] [[suit]] consisting of a [[black jacket]] worn over a [[white shirt|w",
+      "captured_at": "2026-09-16",
+      "source_sha256": "a3becac81ab626646d41a50c0554bbf45039a7651cfab4653fd2f1ae023a2945"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kaedehara_kazuha::kaedehara_kazuha_(cadillac)",
+      "variant_tag": "kaedehara_kazuha_(cadillac)",
+      "display_name": "Kaedehara Kazuha — Cadillac Collaboration Costume",
+      "appearance_kind": "variant",
+      "is_default": false,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Cadillac collaboration costume only; base profile and other variants excluded.",
+      "features": [
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black jacket",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared shirt",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "grey_vest",
+          "value": "Grey vest",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "Red necktie",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "Collar",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "Black pants",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "Black footwear",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "Shoes",
+          "source_refs": [
+            "danbooru:wiki:kaedehara_kazuha_(cadillac)",
+            "gelbooru:wiki:kaedehara_kazuha_(cadillac)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "character_tag": "zhu_yuan",
+  "sources": [
+    {
+      "id": "danbooru:wiki:zhu_yuan",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "zhu_yuan",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/zhu_yuan.json",
+      "source_tier": 1,
+      "title": "Zhu Yuan",
+      "excerpt": "She is portrayed with [[long hair|long]] [[black hair]] with [[orange hair|orange]] [[streaked hair|streaks]] with an [[ahoge]] and tied to a [[ponytail]], [[orange eyes]], and [[large breasts]]. Her outfit, fitting of her [[policewoman]] role, consists of a [[white shirt|white]] [[collared shirt]], [[checkered necktie]], [[blue jacket]] with the name \"PubSec\" [[print jacket|inscribed]], [[black gloves]], [[headset]], [[high-waist pants|high-waist]] [[black pants]], and [[blue shoes]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "zhu_yuan::default",
+      "variant_tag": "zhu_yuan",
+      "display_name": "Default New Eridu Public Security appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "This is Zhu Yuan's profile-art police uniform. Features follow the Danbooru appearance description; the substring-derived tail candidate is not a real trait and is excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "orange_hair",
+          "value": "Orange streaks in the black hair",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "streaked_hair",
+          "value": "Hair with orange streaks",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "orange_eyes",
+          "value": "Orange eyes",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared shirt",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "checkered_necktie",
+          "value": "Checkered necktie",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "blue_jacket",
+          "value": "Blue jacket",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "print_jacket",
+          "value": "Jacket printed with the name PubSec",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black gloves",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "high_waist_pants",
+          "value": "High-waisted pants",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "Black pants",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "blue_shoes",
+          "value": "Blue shoes",
+          "source_refs": [
+            "danbooru:wiki:zhu_yuan"
+          ]
+        }
+      ]
+    }
+  ]
+}

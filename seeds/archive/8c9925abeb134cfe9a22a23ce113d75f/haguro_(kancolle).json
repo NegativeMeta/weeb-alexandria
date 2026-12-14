@@ -1,0 +1,188 @@
+{
+  "character_tag": "haguro_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:haguro_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "haguro_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/haguro_(kancolle).json",
+      "source_tier": 1,
+      "title": "haguro_(kancolle)",
+      "excerpt": "[[Kantai Collection]]'s personification of the Japanese heavy cruiser [i]Haguro[/i]. Character design by [[Bob (biyonbiyon)|Bob]], voiced by [[Taneda Risa]].\r\n\r\nShe has [[short hair|short]] [[black ha",
+      "captured_at": "2026-11-05",
+      "source_sha256": "62a237ece812792266f2ae53322d539e80cf69157ba802918454312c520bd92c"
+    },
+    {
+      "id": "gelbooru:wiki:haguro_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "haguro_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=haguro_(kancolle)",
+      "source_tier": 1,
+      "title": "haguro_(kancolle)",
+      "excerpt": "[i][[Kantai Collection]][/i]'s personification of the Japanese heavy cruiser [i]Haguro[/i]. \r\nCharacter design by [[Bob (biyonbiyon)|Bob]], voiced by [[Taneda Risa]].\r\n\r\nShe is portrayed with [[short_",
+      "captured_at": "2026-11-05",
+      "source_sha256": "77838a68051120556a8810a741514e163e8d5c1c343f70be205437beb412cd23"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "haguro_(kancolle)::default",
+      "variant_tag": "haguro_(kancolle)",
+      "display_name": "haguro_(kancolle) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection heavy cruiser. Short black bob cut, brown eyes. Purple Myoukou-class military uniform, black pencil skirt, white pantyhose, white elbow gloves.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Bow",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "military_uniform",
+          "value": "Military Uniform",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown Eyes",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "Elbow Gloves",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "Gloves",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "White Gloves",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black Hair",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ornament",
+          "value": "Hair Ornament",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "Pantyhose",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "Black Skirt",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pencil_skirt",
+          "value": "Pencil Skirt",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "Scar",
+          "source_refs": [
+            "danbooru:wiki:haguro_(kancolle)",
+            "gelbooru:wiki:haguro_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

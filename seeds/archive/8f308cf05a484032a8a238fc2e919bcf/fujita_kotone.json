@@ -1,0 +1,168 @@
+{
+  "character_tag": "fujita_kotone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:fujita_kotone",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "fujita_kotone",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/fujita_kotone.json",
+      "source_tier": 1,
+      "title": "Fujita Kotone",
+      "excerpt": "She has [[long hair|long]] [[blonde hair]] in [[low twin braids]] tied with [[black ribbon|black]] [[hair ribbon]]s.\r\n\r\nHer typical outfit consists of a [[yellow shirt]], a [[purple skirt|purple]] [[plaid skirt|plaid]] [[pleated skirt]], and a [[white jacket|white]], [[purple jacket|purple]], and [[green jacket|green]] [[multicolored jacket|multicolored]] [[open jacket]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:fujita_kotone",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "fujita_kotone",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=fujita_kotone",
+      "source_tier": 1,
+      "title": "Fujita Kotone",
+      "excerpt": "She has [[long hair|long]] [[blonde hair]] in [[low twin braids]] tied with [[black ribbon|black]] [[hair ribbon]]s.\r\n\r\nHer typical outfit consists of a [[yellow shirt]], a [[purple skirt|purple]] [[plaid skirt|plaid]] [[pleated skirt]], and a [[white jacket|white]], [[purple jacket|purple]], and [[green jacket|green]] [[multicolored jacket|multicolored]] [[open jacket]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "fujita_kotone::default",
+      "variant_tag": "fujita_kotone",
+      "display_name": "Fujita Kotone's typical outfit",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis agree on Kotone's long blonde hair in low twin braids with black ribbons, a yellow shirt, a purple plaid pleated skirt and an open multicolored jacket with white, purple and green panels.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Long blonde hair",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twin_braids",
+          "value": "Low twin braids",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_ribbon",
+          "value": "Black ribbons tying the braids",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "Hair ribbons",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "white_jacket",
+          "value": "White jacket panel",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "purple_jacket",
+          "value": "Purple jacket panel",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "green_jacket",
+          "value": "Green jacket panel",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "multicolored_jacket",
+          "value": "Multicolored jacket",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_jacket",
+          "value": "Open jacket",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "purple_skirt",
+          "value": "Purple skirt",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "plaid_skirt",
+          "value": "Plaid skirt",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "yellow_shirt",
+          "value": "Yellow shirt",
+          "source_refs": [
+            "danbooru:wiki:fujita_kotone",
+            "gelbooru:wiki:fujita_kotone"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "character_tag": "yaoyorozu_momo",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yaoyorozu_momo",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yaoyorozu_momo",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yaoyorozu_momo.json",
+      "source_tier": 1,
+      "title": "yaoyorozu_momo",
+      "excerpt": "She has [[black hair]] [[hair_pulled_back|pulled back]]  in a [[ponytail]], and [[large breasts]]. Her hero costume is a red [[bodysuit]] with a [[center opening]], exposing her [[midriff]] and [[cleavage]] (in order to make more surface area available for creating large objects).",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:yaoyorozu_momo",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yaoyorozu_momo",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yaoyorozu_momo",
+      "source_tier": 1,
+      "title": "yaoyorozu_momo",
+      "excerpt": "She has [[black hair]] [[hair_pulled_back|pulled back]]  in a [[ponytail]], and [[large breasts]]. Her hero costume is a red [[bodysuit]] with a [[center opening]], exposing her [[midriff]] and [[cleavage]] (in order to make more surface area available for creating large objects).",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yaoyorozu_momo::default",
+      "variant_tag": "yaoyorozu_momo",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Boku no Hero Academia Class 1-A vice president. Quirk: Creation. Black hair in ponytail. Red bodysuit hero costume with center opening exposing midriff and cleavage.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:yaoyorozu_momo",
+            "gelbooru:wiki:yaoyorozu_momo"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_pulled_back",
+          "value": "Hair pulled back",
+          "source_refs": [
+            "danbooru:wiki:yaoyorozu_momo",
+            "gelbooru:wiki:yaoyorozu_momo"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:yaoyorozu_momo",
+            "gelbooru:wiki:yaoyorozu_momo"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "bodysuit",
+          "value": "Red bodysuit hero costume with center opening",
+          "source_refs": [
+            "danbooru:wiki:yaoyorozu_momo",
+            "gelbooru:wiki:yaoyorozu_momo"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "notes": "Danbooru and Gelbooru wiki reviewed. Hero costume is base appearance."
+}

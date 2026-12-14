@@ -1,0 +1,108 @@
+{
+  "character_tag": "unicorn_(azur_lane)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:unicorn_(azur_lane)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "unicorn_(azur_lane)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/unicorn_(azur_lane).json",
+      "source_tier": 1,
+      "title": "unicorn_(azur_lane)",
+      "excerpt": "[[Azur Lane]]'s personification of the [i]HMS Unicorn[/i] (I72), a light aircraft carrier and aircraft repair ship. Character design by [[Kaede (Yumesaki Kaede)|]], voiced by [[Kakuma Ai]].\r\n\r\nShe is portrayed as a shy [[petite]] [[oppai_loli|big breasted girl]] with [[long hair|long]] [[purple hair]] and [[purple eyes]]. In her default outfit she wears a [[white dress]] and carries a [[stuffed winged unicorn]] she names \"Yuni\". Most notably, she sees the [[Commander (azur lane)|]] as a big brother. \r\n\r\nOften portrayed alongside [[Illustrious (Azur lane)|]] as both were historically built at Harland and Wolff's Belfast shipyard.\r\n\r\nh4. Skins\r\n\r\n* !post #2895370: Default\r\n* !post #5383130: [[Unicorn (retrofit) (azur lane)|Retrofit]] \r\n* !post #3427402: [[Unicorn (long-awaited date) (azur lane)|Long-awaited Date]]\r\n* !post #3017516: [[Unicorn (the gift of spring) (azur lane)|The Gift of Spring]]\r\n* !post #2912374: [[Unicorn (Little Star Songstress) (Azur Lane)|Little Star Songstress]]\r\n* !post #3779129: [[Unicorn (Prayer of Plum and Snow) (Azur Lane)|Prayer of Plum and Snow]]\r\n* !post #3975258: [[Unicorn (A Dream of Pure Vows) (Azur Lane)|A Dream of Pure Vows]]\r\n* !post #5926095: [[Unicorn (Angelic Night) (Azur Lane)|Angelic Night]]\r\n* !post #4547988: [[Unicorn (Icy-sweet Storytime) (Azur Lane)|Icy-Sweet Storytime]]\r\n* !post #6141898: [[unicorn (angelic nurse) (azur lane)|Angelic Nurse]]\r\n* !post #6359658: [[Unicorn (blissful movement) (azur lane)|Blissful Movement]]\r\n* !post #7386970: [[Unicorn (snow white guardian angel) (azur lane)|Snow White Guardian Angel]]\r\n* !post #7985246: [[Unicorn (champion of unicorn) (azur lane)|Champion of Unicorn]]\r\n\r\nh4. External links\r\n\r\n* \"Azur Lane Wiki: Unicorn\":https://azurlane.koumakan.jp/Unicorn\r\n* \"Wikipedia: HMS [i]Unicorn[/i] (I72)\":[https://en.wikipedia.org/wiki/HMS_Unicorn_(I72)]",
+      "sha256": "e5fc5f5ce2223d91441e45faeef42156924dd03a61c88efae9d4823d113d2c68",
+      "captured_at": "2026-09-16T22:42:01.955716+00:00"
+    },
+    {
+      "id": "gelbooru:wiki:unicorn_(azur_lane)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "unicorn_(azur_lane)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=unicorn_(azur_lane)",
+      "source_tier": 1,
+      "title": "unicorn_(azur_lane)",
+      "excerpt": "[[Azur Lane]]'s personification of the [i]HMS Unicorn[/i] (I72), a light aircraft carrier and aircraft repair ship. Character design by [[Kaede (Yumesaki Kaede)|]], voiced by [[Kakuma Ai]].\r\n\r\nShe is portrayed as a shy [[petite]] [[oppai_loli|big breasted girl]] with [[long hair|long]] [[purple hair]] and [[purple eyes]]. In her default outfit she wears a [[white dress]] and carries a [[stuffed winged unicorn]] she names \"Yuni\". Most notably, she sees the [[Commander (azur lane)|]] as a big brother. \r\n\r\nOften portrayed alongside [[Illustrious (Azur lane)|]] as both were historically built at Harland and Wolff's Belfast shipyard.\r\n\r\nh4. Skins\r\n\r\n* !post #2895370: Default\r\n* !post #5383130: [[Unicorn (retrofit) (azur lane)|Retrofit]] \r\n* !post #3427402: [[Unicorn (long-awaited date) (azur lane)|Long-awaited Date]]\r\n* !post #3017516: [[Unicorn (the gift of spring) (azur lane)|The Gift of Spring]]\r\n* !post #2912374: [[Unicorn (Little Star Songstress) (Azur Lane)|Little Star Songstress]]\r\n* !post #3779129: [[Unicorn (Prayer of Plum and Snow) (Azur Lane)|Prayer of Plum and Snow]]\r\n* !post #3975258: [[Unicorn (A Dream of Pure Vows) (Azur Lane)|A Dream of Pure Vows]]\r\n* !post #5926095: [[Unicorn (Angelic Night) (Azur Lane)|Angelic Night]]\r\n* !post #4547988: [[Unicorn (Icy-sweet Storytime) (Azur Lane)|Icy-Sweet Storytime]]\r\n* !post #6141898: [[unicorn (angelic nurse) (azur lane)|Angelic Nurse]]\r\n* !post #6359658: [[Unicorn (blissful movement) (azur lane)|Blissful Movement]]\r\n* !post #7386970: [[Unicorn (snow white guardian angel) (azur lane)|Snow White Guardian Angel]]\r\n* !post #7985246: [[Unicorn (champion of unicorn) (azur lane)|Champion of Unicorn]]\r\n\r\nh4. External links\r\n\r\n* \"Azur Lane Wiki: Unicorn\":https://azurlane.koumakan.jp/Unicorn\r\n* \"Wikipedia: HMS [i]Unicorn[/i] (I72)\":[https://en.wikipedia.org/wiki/HMS_Unicorn_(I72)]",
+      "sha256": "e5fc5f5ce2223d91441e45faeef42156924dd03a61c88efae9d4823d113d2c68",
+      "captured_at": "2026-09-16T22:42:01.955716+00:00"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "unicorn_(azur_lane)::default",
+      "variant_tag": "default",
+      "display_name": "Unicorn (Azur Lane)",
+      "appearance_kind": "base",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base appearance from Danbooru and Gelbooru wikis.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "petite",
+          "value": "Petite",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White Dress",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple Eyes",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long Hair",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple Hair",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "Ring",
+          "source_refs": [
+            "danbooru:wiki:unicorn_(azur_lane)"
+          ]
+        }
+      ]
+    }
+  ]
+}

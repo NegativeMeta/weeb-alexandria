@@ -1,0 +1,131 @@
+{
+  "character_tag": "murano_sayaka",
+  "sources": [
+    {
+      "id": "danbooru:wiki:murano_sayaka",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "murano_sayaka",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/murano_sayaka.json",
+      "source_tier": 1,
+      "title": "Murano Sayaka",
+      "excerpt": "She has [[blue eyes]] and [[long hair|long]] [[blue hair]]. Her hair in her first two years is usually tied with [[blue ribbon|blue]] [[hair ribbon|ribbons]] in [[low twintails]]. In her third and final year, she has it in a [[half updo]] tied with two ribbons, one blue and one [[red ribbon|red]], and a [[star hair ornament]], all located at the back of her head. She also has a [[mole on neck|mole on her neck]].\r\n\r\nShe typically wears her [[winter uniform|winter]] [[hasu no sora school uniform|uniform]] with an [[open cardigan|open]] [[brown cardigan|brown]] [[cardigan]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:murano_sayaka",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "murano_sayaka",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=murano_sayaka",
+      "source_tier": 1,
+      "title": "Murano Sayaka",
+      "excerpt": "She has [[blue eyes]] and [[long hair|long]] [[dark blue hair]]. Her hair is usually tied with [[blue ribbon|blue]] [[hair ribbon|ribbons]] in [[low twintails]]. She also has a [[mole on neck|mole on her neck]].\r\n\r\nShe typically wears her [[winter uniform|winter]] [[hasu no sora school uniform|uniform]] with an [[open cardigan|open]] [[brown cardigan|brown]] [[cardigan]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "murano_sayaka::default",
+      "variant_tag": "murano_sayaka",
+      "display_name": "School uniform, first/second-year hairstyle",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The Hasu no Sora winter school uniform and her first/second-year low twin tails. Her third-year half-updo with red and blue ribbons plus a star ornament, and named stage or seasonal costumes, remain separate appearances.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "Blue hair",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twintails",
+          "value": "Low twin tails",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blue_ribbon",
+          "value": "Blue hair ribbons",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_on_neck",
+          "value": "Mole on her neck",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "winter_uniform",
+          "value": "Winter school uniform",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "hasu_no_sora_school_uniform",
+          "value": "Hasu no Sora school uniform",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_cardigan",
+          "value": "Open cardigan",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "brown_cardigan",
+          "value": "Brown cardigan",
+          "source_refs": [
+            "danbooru:wiki:murano_sayaka",
+            "gelbooru:wiki:murano_sayaka"
+          ]
+        }
+      ]
+    }
+  ]
+}

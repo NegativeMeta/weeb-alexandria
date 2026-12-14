@@ -1,0 +1,105 @@
+{
+  "character_tag": "akizuki_ritsuko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akizuki_ritsuko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akizuki_ritsuko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akizuki_ritsuko.json",
+      "source_tier": 1,
+      "title": "akizuki_ritsuko",
+      "excerpt": "She has [[brown eyes]], wears [[glasses]], and her [[brown hair]] is often tied into [[twin braids]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:akizuki_ritsuko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akizuki_ritsuko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akizuki_ritsuko",
+      "source_tier": 1,
+      "title": "akizuki_ritsuko",
+      "excerpt": "A bespectacled brown haired girl whose hair is often done in pigtails.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akizuki_ritsuko::default",
+      "variant_tag": "akizuki_ritsuko",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Glasses",
+          "canonical_tag": "glasses",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twin Braids",
+          "canonical_tag": "twin_braids",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:akizuki_ritsuko",
+            "gelbooru:wiki:akizuki_ritsuko"
+          ]
+        }
+      ]
+    }
+  ]
+}

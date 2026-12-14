@@ -1,0 +1,87 @@
+{
+  "character_tag": "mydei_(honkai:_star_rail)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mydei_(honkai:_star_rail)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mydei_(honkai:_star_rail)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mydei_(honkai:_star_rail).json",
+      "source_tier": 1,
+      "title": "Mydei (Honkai: Star Rail)",
+      "excerpt": "He has [[blonde hair]] with [[red hair|red]] [[gradient hair|gradient ends]], [[red eyes]], and multiple [[tattoo]]s on his torso. His default outfit consists of [[gauntlets]] with [[vambraces]], golden [[leg armor]] and [[armored boots]], [[gold armlet]], and a [[red cape]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:mydei_(honkai:_star_rail)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mydei_(honkai:_star_rail)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mydei_(honkai:_star_rail)",
+      "source_tier": 1,
+      "title": "Mydei (Honkai: Star Rail)",
+      "excerpt": "He has [[blonde hair]] with [[red hair|red]] [[gradient hair|gradient ends]], [[red eyes]], and multiple [[tattoo]]s on his torso. His default outfit consists of [[gauntlets]] with [[vambraces]], golden [[leg armor]] and [[armored boots]], [[gold armlet]], and a [[red cape]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mydei_(honkai:_star_rail)::default",
+      "variant_tag": "mydei_(honkai:_star_rail)",
+      "display_name": "Default Mydeimos appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default outfit only; younger, chef, alternate-spacetime, Chimerric Park, and other listed designs stay separate. Cape and armor candidates have mismatched facets in the candidate index, so the profile keeps only the accurately classified accepted traits.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:mydei_(honkai:_star_rail)",
+            "gelbooru:wiki:mydei_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "gradient_hair",
+          "value": "Blonde hair with red gradient ends",
+          "source_refs": [
+            "danbooru:wiki:mydei_(honkai:_star_rail)",
+            "gelbooru:wiki:mydei_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red gradient at the hair ends",
+          "source_refs": [
+            "danbooru:wiki:mydei_(honkai:_star_rail)",
+            "gelbooru:wiki:mydei_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:mydei_(honkai:_star_rail)",
+            "gelbooru:wiki:mydei_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Armored boots",
+          "source_refs": [
+            "danbooru:wiki:mydei_(honkai:_star_rail)",
+            "gelbooru:wiki:mydei_(honkai:_star_rail)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "character_tag": "sonia_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sonia_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sonia_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sonia_(pokemon).json",
+      "source_tier": 1,
+      "title": "Sonia (Pokemon)",
+      "excerpt": "She has [[aqua eyes]] and [[wavy hair|wavy]] [[long hair|long]] [[orange hair|hair]] with [[heart hair ornament|hearts]] worn in a [[side ponytail|ponytail]]. She [[eyewear on head|wears]] [[black-framed eyewear|black-framed]] [[orange-tinted eyewear|tinted]] [[sunglasses]], a [[crop top|cropped]] [[aqua shirt|aqua]] [[ribbed shirt|ribbed]] [[cropped shirt|shirt]] under a [[buttons|buttoned]] [[brown coat|coat]] (a [[lab coat]] in her professor attire), a [[bracelet]], [[aqua nails|aqua]] [[nail polish|nail polish]], [[jeans]], [[aqua boots|aqua]] [[high heel boots]], and a [[handbag]].",
+      "captured_at": "2026-09-24"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sonia_(pokemon)::default",
+      "variant_tag": "sonia_(pokemon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Sword and Shield baseline appearance. Professor attire, later game appearances, and anime costumes are left for separate variant profiles.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "aqua_eyes",
+          "value": "Aqua eyes",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "wavy_hair",
+          "value": "Wavy hair",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "orange_hair",
+          "value": "Orange hair",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "heart_hair_ornament",
+          "value": "Heart-shaped hair ornament",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_ponytail",
+          "value": "Side ponytail",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "Cropped top",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "aqua_shirt",
+          "value": "Aqua shirt",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "ribbed_shirt",
+          "value": "Ribbed shirt",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "brown_coat",
+          "value": "Brown coat",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High-heel boots",
+          "source_refs": [
+            "danbooru:wiki:sonia_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

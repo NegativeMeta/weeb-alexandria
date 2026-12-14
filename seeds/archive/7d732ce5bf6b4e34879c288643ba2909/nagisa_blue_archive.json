@@ -1,0 +1,184 @@
+{
+  "character_tag": "nagisa_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nagisa_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nagisa_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nagisa_(blue_archive).json",
+      "source_tier": 1,
+      "title": "Nagisa (Blue Archive)",
+      "excerpt": "She has [[long hair|long]] light [[brown hair]], [[brown eyes]] and [[white wings|white]] [[feathered wings|feathered]] [[angel wings]]. Her usual hairstyle is a [[crown braid]] with [[double-parted bangs]] and decorate with a pair of [[hair flower]]s.\r\n\r\nHer default outfit consists of a [[white shrug]] worn over a [[white dress|white]] [[double-breasted]] [[sailor dress]] with [[long sleeves]] (which gives her [[short over long sleeves]]), a [[white sailor collar]] with a [[black neckerchief]], a [[black pantyhose]] and [[white shoes|white]] [[pumps]]. She also has a [[chest harness]] with a [[holster]] hanging from it.",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:nagisa_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nagisa_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nagisa_(blue_archive)",
+      "source_tier": 1,
+      "title": "Nagisa (Blue Archive)",
+      "excerpt": "She has [[long hair|long]] [[light brown hair]], [[brown eyes]] and [[white wings|white]] [[feathered wings|feathered]] [[angel wings]]. Her usual hairstyle is a [[crown braid]] with [[double-parted bangs]] and decorate with a pair of [[hair flower]]s.\r\n\r\nHer default outfit consists of a [[white shrug|white]] [[shrug (clothing)|]] worn over a [[white dress|white]] [[double-breasted]] [[sailor dress]] with [[long sleeves]] (which gives her [[short over long sleeves]]), a [[white sailor collar]] with a [[black neckerchief]], a [[black pantyhose]] and [[white footwear|white]] [[pumps]]. She also has a [[chest harness]] with a [[holster]] hanging from it.",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nagisa_(blue_archive)::default",
+      "variant_tag": "nagisa_(blue_archive)",
+      "display_name": "Default Blue Archive appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis agree on Nagisa's long light-brown hair, brown eyes, crown braid, flowers, wings, white sailor dress, sleeves, and pantyhose. The source also describes a white shrug, black neckerchief, chest harness, and holster.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Light brown hair",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crown_braid",
+          "value": "Crown braid",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "double_parted_bangs",
+          "value": "Double-parted bangs",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_flower",
+          "value": "Pair of hair flowers",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "angel_wings",
+          "value": "Angel wings",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "feathered_wings",
+          "value": "Feathered wings",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "white_wings",
+          "value": "White wings",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sailor_dress",
+          "value": "White sailor dress",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White dress",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "white_sailor_collar",
+          "value": "White sailor collar",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_pantyhose",
+          "value": "Black pantyhose",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_shoes",
+          "value": "White shoes",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "short_over_long_sleeves",
+          "value": "Short over long sleeves",
+          "source_refs": [
+            "danbooru:wiki:nagisa_(blue_archive)",
+            "gelbooru:wiki:nagisa_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

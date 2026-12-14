@@ -1,0 +1,186 @@
+{
+  "character_tag": "akuma_homura",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akuma_homura",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akuma_homura",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akuma_homura.json",
+      "source_tier": 1,
+      "title": "akuma_homura",
+      "excerpt": "An alternate form of [[Akemi Homura]] seen in [[Mahou Shoujo Madoka Magica: Hangyaku no Monogatari]].\r\n\r\nUsually drawn with [[feathered wings]], a [[black dress]] with [[bare shoulders]], a [[choker]], [[argyle thighhighs]] with [[high heels]] and [[black glov",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:akuma_homura",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akuma_homura",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akuma_homura",
+      "source_tier": 1,
+      "title": "akuma_homura",
+      "excerpt": "Higher Form of Akemi_Homura and stronger than Ultimate Madoka. Akuma means \"demon\" or \"devil\" in Japanese",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akuma_homura::default",
+      "variant_tag": "akuma_homura",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Black Dress",
+          "canonical_tag": "black_dress",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Purple Eyes",
+          "canonical_tag": "purple_eyes",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Black Gloves",
+          "canonical_tag": "black_gloves",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Elbow Gloves",
+          "canonical_tag": "elbow_gloves",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Bow",
+          "canonical_tag": "hair_bow",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Argyle Thighhighs",
+          "canonical_tag": "argyle_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Choker",
+          "canonical_tag": "choker",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "wings",
+          "value": "Feathered Wings",
+          "canonical_tag": "feathered_wings",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        },
+        {
+          "facet": "wings",
+          "value": "Wings",
+          "canonical_tag": "wings",
+          "source_refs": [
+            "danbooru:wiki:akuma_homura",
+            "gelbooru:wiki:akuma_homura"
+          ]
+        }
+      ]
+    }
+  ]
+}

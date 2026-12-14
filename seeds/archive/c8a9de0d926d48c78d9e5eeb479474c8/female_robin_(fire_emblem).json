@@ -1,0 +1,47 @@
+{
+  "character_tag": "female_robin_(fire_emblem)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:female_robin_(fire_emblem)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "female_robin_(fire_emblem)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/female_robin_(fire_emblem).json",
+      "source_tier": 1,
+      "title": "female_robin_(fire_emblem)",
+      "excerpt": "canonically she has white-haired [[twintails]] and a fairly average height and bust size.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "female_robin_(fire_emblem)::default",
+      "variant_tag": "female_robin_(fire_emblem)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Fire Emblem Female Robin; white-haired twintails canonical look. White hair has no candidate row; tail candidate excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:female_robin_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:female_robin_(fire_emblem)"
+          ]
+        }
+      ]
+    }
+  ]
+}

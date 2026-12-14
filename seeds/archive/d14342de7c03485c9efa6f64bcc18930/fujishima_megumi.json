@@ -1,0 +1,64 @@
+{
+  "character_tag": "fujishima_megumi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:fujishima_megumi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "fujishima_megumi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/fujishima_megumi.json",
+      "source_tier": 1,
+      "title": "fujishima_megumi",
+      "excerpt": "A [[virtual youtuber|virtual school idol]] and member of [[Love Live! Hasu no Sora Jogakuin School Idol Club]]'s [[Mira-Cra Park!]] from the [[hasu no daisankaku|102nd graduating class]]. \r\n\r\nShe has been working in the entertainment industry from a young age, so she is aware of her cuteness and is willing to work hard to be seen as such. She is childhood friends with [[Osawa Rurino]].\r\n\r\nShe has [[long hair|long]] [[brown hair]] and [[purple eyes]]. Her hair is typically put up in a [[two side ",
+      "captured_at": "2026-09-17",
+      "source_sha256": "d79514f3c183c519947111ecfff1b6a2cb26df6cbc9e4c2d95441ac61a73620b"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "fujishima_megumi::default",
+      "variant_tag": "fujishima_megumi",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Virtual school idol from Link! Like! Love Live! Mira-Cra Park.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:fujishima_megumi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:fujishima_megumi"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:fujishima_megumi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "two_side_up",
+          "value": "Two side up hairstyle",
+          "source_refs": [
+            "danbooru:wiki:fujishima_megumi"
+          ]
+        }
+      ]
+    }
+  ]
+}

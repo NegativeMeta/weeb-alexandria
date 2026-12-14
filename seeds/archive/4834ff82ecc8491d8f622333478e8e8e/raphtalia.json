@@ -1,0 +1,313 @@
+{
+  "character_tag": "raphtalia",
+  "sources": [
+    {
+      "id": "danbooru:wiki:raphtalia",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "raphtalia",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/raphtalia.json",
+      "source_tier": 1,
+      "title": "raphtalia",
+      "excerpt": "One of the main characters in [[Tate no Yuusha no Nariagari]]. She is a [[raccoon girl]] who is sold as a slave to [[Iwatani Naofumi]] aka the Shield Hero to compensate for his lack of offensive power.\r\n\r\nShe has [[raccoon ears]], a [[raccoon tail]], [[red eye",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:raphtalia",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "raphtalia",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=raphtalia",
+      "source_tier": 1,
+      "title": "raphtalia",
+      "excerpt": "One of the main characters in [[Tate no Yuusha no Nariagari]]. She is a [[raccoon girl]] who is sold as a slave to [[Iwatani Naofumi]] aka the Shield Hero to compensate for his lack of offensive power.\r\n\r\nShe has [[raccoon ears]], a [[raccoon tail]], [[red eye",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:raphtalia",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "raphtalia",
+      "source_url": "https://e621.net/wiki_pages/raphtalia.json",
+      "source_tier": 1,
+      "title": "raphtalia",
+      "excerpt": "https://myanimelist.net/character/112893/Raphtalia\r\n\r\nFrom the anime [[The Rising of the Shield Hero]]\r\n\r\n[b]Raphtalia[/b] (ラフタリア)\r\nAge: 10 (mentally), 17 (biologically)\r\n\r\nRaphtalia is a Tanuki-type Demi-Human who was the first real member of the Shield Hero'",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "raphtalia::default",
+      "variant_tag": "raphtalia",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Belt",
+          "canonical_tag": "belt",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Brown Belt",
+          "canonical_tag": "brown_belt",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "body",
+          "value": "Medium Breasts",
+          "canonical_tag": "medium_breasts",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Gown",
+          "canonical_tag": "gown",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Short Dress",
+          "canonical_tag": "short_dress",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Pink Eyes",
+          "canonical_tag": "pink_eyes",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Brown Footwear",
+          "canonical_tag": "brown_footwear",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Knee Boots",
+          "canonical_tag": "knee_boots",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Brown Gloves",
+          "canonical_tag": "brown_gloves",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Neck Ribbon",
+          "canonical_tag": "neck_ribbon",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Red Ribbon",
+          "canonical_tag": "red_ribbon",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sidelocks",
+          "canonical_tag": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Raccoon Girl",
+          "canonical_tag": "raccoon_girl",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Raccoon Tail",
+          "canonical_tag": "raccoon_tail",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:raphtalia",
+            "gelbooru:wiki:raphtalia",
+            "e621:wiki:raphtalia"
+          ]
+        }
+      ]
+    }
+  ]
+}

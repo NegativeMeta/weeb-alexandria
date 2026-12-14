@@ -1,0 +1,105 @@
+{
+  "character_tag": "akamatsu_kaede",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akamatsu_kaede",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akamatsu_kaede",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akamatsu_kaede.json",
+      "source_tier": 1,
+      "title": "Akamatsu Kaede",
+      "excerpt": "She has [[blonde hair]] with an [[ahoge]] on top, and wears [[musical note hair ornament]]s. Her school uniform consists of a purple [[sweater vest]] with an orange [[necktie]], along with a purple [[pleated skirt]] with a [[staff (music)|musical staff]] print. Also tends to wear a white [[randoseru]].\r\n\r\n[spoiler]Kaede wanted to end the killing game by catching the mastermind. Taking advantage of a plan suggested by [[Saihara Shuichi]] to catch the mastermind, she secretly sets up a deadly trap in the library. However, this accidently ends up causing the death of [[Amami Rantaro]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:akamatsu_kaede",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akamatsu_kaede",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akamatsu_kaede",
+      "source_tier": 1,
+      "title": "Akamatsu Kaede",
+      "excerpt": "She has [[blonde hair]] with an [[ahoge]] on top, and wears [[musical note hair ornament]]s. Her school uniform consists of a purple [[sweater vest]] with an orange [[necktie]], along with a purple [[pleated skirt]] with a [[staff (music)|musical staff]] print. Also tends to wear a white [[randoseru]].\r\n\r\n[spoiler]Kaede wanted to end the killing game by catching the mastermind. Taking advantage of a plan suggested by [[Saihara Shuichi]] to catch the mastermind, she secretly sets up a deadly trap in the library. However, this accidently ends up causing the death of [[Amami Rantaro]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akamatsu_kaede::default",
+      "variant_tag": "akamatsu_kaede",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Standard school design; accessories and outfits not described in the source excerpt are omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "musical_note_hair_ornament",
+          "value": "Musical note hair ornaments",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "sweater_vest",
+          "value": "Purple sweater vest",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "School uniform",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "Orange necktie",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Purple pleated skirt with a musical staff print",
+          "source_refs": [
+            "danbooru:wiki:akamatsu_kaede",
+            "gelbooru:wiki:akamatsu_kaede"
+          ]
+        }
+      ]
+    }
+  ]
+}

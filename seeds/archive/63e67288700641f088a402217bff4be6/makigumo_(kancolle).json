@@ -1,0 +1,175 @@
+{
+  "character_tag": "makigumo_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:makigumo_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "makigumo_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/makigumo_(kancolle).json",
+      "source_tier": 1,
+      "title": "makigumo_(kancolle)",
+      "excerpt": "She has [[pink hair]] with [[double bun]] and [[twintails]], [[yellow eyes]], and large [[glasses]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "makigumo_(kancolle)::default",
+      "variant_tag": "makigumo_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Makigumo Yuugumo-class; pink double-bun twintails, yellow eyes glasses, halterneck purple pleated dress over white long-sleeve shirt, blue bowtie, grey pantyhose lace-up boots. Tail/hat noise excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "glasses",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "pleated_dress",
+          "value": "pleated dress",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "long sleeves",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeves_past_wrists",
+          "value": "sleeves past wrists",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "blue_bowtie",
+          "value": "blue bowtie",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "bowtie",
+          "value": "bowtie",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "grey_pantyhose",
+          "value": "grey pantyhose",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "lace_up_boots",
+          "value": "lace up boots",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:makigumo_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

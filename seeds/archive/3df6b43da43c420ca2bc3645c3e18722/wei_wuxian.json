@@ -1,0 +1,105 @@
+{
+  "character_tag": "wei_wuxian",
+  "sources": [
+    {
+      "id": "danbooru:wiki:wei_wuxian",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "wei_wuxian",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/wei_wuxian.json",
+      "source_tier": 1,
+      "title": "wei_wuxian",
+      "excerpt": "He has a [[high ponytail]] with a [[red ribbon]]. He wears a [[black hanfu]] with a [[red sash]] and [[black boots]], and wields a [[chenqing flute|Chenqing]] flute and a [[suibian sword|Suibian]",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:wei_wuxian",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "wei_wuxian",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=wei_wuxian",
+      "source_tier": 1,
+      "title": "wei_wuxian",
+      "excerpt": "Wei Wuxian is the main protagonist of the novel \"Mo Dao Zu Shi\" and the main character of the anime and manga adaptation \"The Grandmaster of Demonic Cultivation\".",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "wei_wuxian::default",
+      "variant_tag": "wei_wuxian",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "footwear",
+          "value": "Black Boots",
+          "canonical_tag": "black_boots",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "High Ponytail",
+          "canonical_tag": "high_ponytail",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Red Ribbon",
+          "canonical_tag": "red_ribbon",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:wei_wuxian",
+            "gelbooru:wiki:wei_wuxian"
+          ]
+        }
+      ]
+    }
+  ]
+}

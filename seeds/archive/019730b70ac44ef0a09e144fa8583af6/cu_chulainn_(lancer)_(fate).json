@@ -1,0 +1,79 @@
+{
+  "character_tag": "cu_chulainn_(lancer)_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:cu_chulainn_(lancer)_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "cu_chulainn_(lancer)_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/cu_chulainn_(lancer)_(fate).json",
+      "source_tier": 1,
+      "title": "cu_chulainn_(lancer)_(fate)",
+      "excerpt": "He has [[red eyes]] and long [[blue hair]] tied into a [[ponytail]]. He is often seen wearing form-fitting blue [[armor]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "cu_chulainn_(lancer)_(fate)::default",
+      "variant_tag": "cu_chulainn_(lancer)_(fate)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Fate/stay night Cu Chulainn Lancer; red eyes, long blue hair in a ponytail, form-fitting blue armor (Gae Bolg spear). Apron/ring/tail/flower/samurai candidates are costume/prop noise, excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "danbooru:wiki:cu_chulainn_(lancer)_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:cu_chulainn_(lancer)_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:cu_chulainn_(lancer)_(fate)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:cu_chulainn_(lancer)_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armor",
+          "value": "armor",
+          "source_refs": [
+            "danbooru:wiki:cu_chulainn_(lancer)_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:cu_chulainn_(lancer)_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

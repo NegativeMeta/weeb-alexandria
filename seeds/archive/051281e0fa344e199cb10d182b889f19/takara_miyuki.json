@@ -1,0 +1,63 @@
+{
+  "character_tag": "takara_miyuki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:takara_miyuki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "takara_miyuki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/takara_miyuki.json",
+      "source_tier": 1,
+      "title": "takara_miyuki",
+      "excerpt": "She is a taller, curvy girl with long [[pink hair]], [[glasses]], and [[purple eyes]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "takara_miyuki::default",
+      "variant_tag": "takara_miyuki",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Lucky Star Takara Miyuki; taller curvy girl, long pink hair, glasses, purple eyes.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:takara_miyuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:takara_miyuki"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "glasses",
+          "source_refs": [
+            "danbooru:wiki:takara_miyuki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "purple eyes",
+          "source_refs": [
+            "danbooru:wiki:takara_miyuki"
+          ]
+        }
+      ]
+    }
+  ]
+}

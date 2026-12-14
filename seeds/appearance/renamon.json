@@ -1,0 +1,66 @@
+{
+  "character_tag": "renamon",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:renamon",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "renamon",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=renamon",
+      "source_tier": 1,
+      "title": "Renamon",
+      "excerpt": "Appears as a [[furry female|furry]] [[fox girl]] with [[yellow fur|yellow]]/[[orange fur|orange]] and [[white fur|white]] [[body fur]] wth a [[neck fur|neck tuft]], [[black sclera]] with [[blue eyes]], a [[facial mark]] beneath one eye, and a [[leg tattoo]].",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "e621:wiki:renamon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "renamon",
+      "source_url": "https://e621.net/wiki_pages/renamon.json",
+      "source_tier": 1,
+      "title": "Renamon",
+      "excerpt": "Renamon is typically covered in [[yellow fur]] with white or tan countershading down the front, and including the dipstick markings on the tail and ears. Other notable traits include the fox like ears, and muzzle, [[big_tuft|thick tufts]] of fur on the shoulders, and arms, and purple [[double tomoe]] [[thigh markings]]. The default model of this species also [[clothed|wears clothing]] in the form of purple [[bridal gauntlets]].",
+      "captured_at": "2026-09-16"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "renamon::default",
+      "variant_tag": "renamon",
+      "display_name": "Renamon default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_e621_wiki_reviewed",
+      "notes": "Digimon species-anchored appearance. blue_eyes and fox_girl from gelbooru wiki; bridal_gauntlets (default clothing) from e621 wiki. yellow_fur/white_fur and body fur descriptors observed in multiple sources but kept pending separate appearance-candidate expansion.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes with black sclera",
+          "source_refs": [
+            "gelbooru:wiki:renamon"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "fox_girl",
+          "value": "Fox girl",
+          "source_refs": [
+            "gelbooru:wiki:renamon"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "bridal_gauntlets",
+          "value": "Purple bridal gauntlets (default clothing)",
+          "source_refs": [
+            "e621:wiki:renamon"
+          ]
+        }
+      ]
+    }
+  ]
+}

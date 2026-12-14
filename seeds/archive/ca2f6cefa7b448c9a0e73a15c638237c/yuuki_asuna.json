@@ -1,0 +1,39 @@
+{
+  "character_tag": "yuuki_asuna",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:yuuki_asuna",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yuuki_asuna",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yuuki_asuna",
+      "source_tier": 1,
+      "title": "Yuuki Asuna",
+      "excerpt": "Yuuki Asuna is a female character from the anime series Sword Art Online, depicted as a petite girl with short black hair and a sweet expression.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yuuki_asuna::default",
+      "variant_tag": "yuuki_asuna",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only the petite build is included because it is the sole accepted visual candidate in this snapshot; the text's black hair and length are not mapped to candidates yet.",
+      "features": [
+        {
+          "facet": "body",
+          "canonical_tag": "petite",
+          "value": "Petite build",
+          "source_refs": [
+            "gelbooru:wiki:yuuki_asuna"
+          ]
+        }
+      ]
+    }
+  ]
+}

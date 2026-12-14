@@ -1,0 +1,69 @@
+{
+  "character_tag": "dan_heng_(honkai:_star_rail)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:dan_heng_(honkai:_star_rail)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "dan_heng_(honkai:_star_rail)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/dan_heng_(honkai:_star_rail).json",
+      "source_tier": 1,
+      "title": "dan_heng_(honkai:_star_rail)",
+      "excerpt": "A playable character in [[Honkai: Star Rail]]. Voiced by [[Itou Kent]] (JP) and [[Nicholas Leung]] (EN). \r\n\r\nThe cold and reserved train guard of the [[Astral Express (honkai: star rail)|]]. Wielding a spear named Cloud Piercer, he joined the Astral Express crew to escape his secluded past. He is portrayed with [[short hair|short]] [[black hair]] and [[green eyes]]. \r\n\r\nh4. Appearance\r\n\r\nh6. [[Dan Heng (Hunt) (Honkai: Star Rail)|Hunt]] (Default)\r\n\r\n* !post #7689858: [[Dan Heng (Hunt) (Honkai: Star Rail)|Hunt]]\r\n* !post #7060430: [[Dan Heng (Beta Design) (Honkai: Star Rail)|Beta Design]]\r\n* !post #6727976: [[Dan Heng (Feast) (Honkai: Star Rail)|Feast]]\r\n* !post #6601891: [[Dan Heng (KFC) (Honkai: Star Rail)|2023 KFC Collaboration]]\r\n* !post #6284786: [[Dan Heng (Next Stop Yi County) (Honkai: Star Rail)|Yi County Collaboration]]\r\n* !post #8120700: [[Dan Heng (Impression) (Honkai: Star Rail)|Impression]]\r\n\r\nh6. [[Dan Heng (Imbibitor Lunae) (Honkai: Star Rail)|Imbibitor Lunae]]\r\n\r\n* !post #7691302: [[Dan Heng (Imbibitor Lunae) (Honkai: Star Rail)|Imbibitor Lunae]]\r\n* !post #6639804: [[Dan Feng (Honkai: Star Rail)|]]\r\n\r\nh6. [[Dan Heng (Permansor Terrae) (Honkai: Star Rail)|Permansor Terrae]]\r\n\r\n* !post #9750485: [[Dan Heng (Permansor Terrae) (Honkai: Star Rail)|Permansor Terrae]]\r\n* !post #10100927: [[Dan Heng (Lurking) (Honkai: Star Rail)|Lurking]]\r\n* !post #10117375: [[Dan Heng (Alternate Spacetime) (Honkai: Star Rail)|Alternate Spacetime]] \r\n\r\nh4. See also\r\n\r\n* [[Dan Heng (Rice Dumpling) (Honkai: Star Rail)|]]",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:dan_heng_(honkai:_star_rail)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "dan_heng_(honkai:_star_rail)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=dan_heng_(honkai:_star_rail)",
+      "source_tier": 1,
+      "title": "dan_heng_(honkai:_star_rail)",
+      "excerpt": "A playable character in [[Honkai: Star Rail]]. Voiced by [[Itou Kent]]. \r\n\r\nThe cold and reserved train guard of the [[Astral Express (honkai: star rail)|]]. Wielding a spear named Cloud Piercer, he joined the Astral Express crew to escape his secluded past. \r\n\r\nHe is portrayed with [[short hair|short]] [[black hair]] and [[green eyes]]. \r\n\r\nh4. Playable Variations\r\n\r\n* !post #7691302: [[Dan Heng (Imbibitor Lunae) (Honkai: Star Rail)|Imbibitor Lunae]]\r\n\r\nh4. Appearance\r\n\r\n* !post #7689858: Splash art\r\n* !post #7060430: [[Dan Heng (Beta Design) (Honkai: Star Rail)|Beta design]]\r\n* !post #6727976: [[Dan Heng (Feast) (Honkai: Star Rail)|Feast]]\r\n* !post #6601891: [[Dan Heng (KFC) (Honkai: Star Rail)|2023 KFC Collaboration]]\r\n* !post #6284786: [[Dan Heng (Next Stop Yi County) (Honkai: Star Rail)|Yi County Collaboration]]\r\n\r\nh4. Profile\r\n\r\n[expand]\r\nA cold and reserved young man who wields a spear known as Cloud-Piercer. He acts as the train's guard on its long Trailblaze journey.\r\n\r\nHe carefully observes the changes in everything around him, albeit with a calm demeanor that may appear to be indifference. He faithfully records everything they encounter on the Trailblaze path in the Express's archives.\r\n\r\nDan Heng never talks much about his past. In fact, he joined the crew of the Express to escape from it.\r\n\r\nBut will the Express really be able to take him far away from his past?\r\n[/expand]\r\n\r\nh4. See Also\r\n\r\n* [[Dan Heng (Rice Dumpling) (Honkai: Star Rail)|Ruan Mei's creation: Rice Dumpling]]",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "dan_heng_(honkai:_star_rail)::default",
+      "variant_tag": "dan_heng_(honkai:_star_rail)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default Hunt appearance. Imbibitor Lunae and later forms are separate variants.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:dan_heng_(honkai:_star_rail)",
+            "gelbooru:wiki:dan_heng_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:dan_heng_(honkai:_star_rail)",
+            "gelbooru:wiki:dan_heng_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:dan_heng_(honkai:_star_rail)",
+            "gelbooru:wiki:dan_heng_(honkai:_star_rail)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "character_tag": "lum",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lum",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lum",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lum.json",
+      "source_tier": 1,
+      "title": "Lum",
+      "excerpt": "Lum is royalty and the daughter of the Oni alien [[lum's_father|Invader]] and is capable of [[flying]] and generating massive [[electricity|electrical discharges]]. Often seen wearing a [[tiger print]] [[bikini]]. She has [[green hair]] in the original anime and [[multicolored hair]] in the manga and rebooted anime.",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lum::default",
+      "variant_tag": "lum",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Anime and manga hair-color alternatives retained as source-backed alternatives; ring candidate excluded because the wiki text does not support it.",
+      "features": [
+        {
+          "facet": "upper_body",
+          "canonical_tag": "bikini",
+          "value": "Tiger-print bikini",
+          "source_refs": [
+            "danbooru:wiki:lum"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "tiger_print",
+          "value": "Tiger print",
+          "source_refs": [
+            "danbooru:wiki:lum"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "Green hair in the original anime",
+          "source_refs": [
+            "danbooru:wiki:lum"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "multicolored_hair",
+          "value": "Multicolored hair in the manga and rebooted anime",
+          "source_refs": [
+            "danbooru:wiki:lum"
+          ]
+        }
+      ]
+    }
+  ]
+}

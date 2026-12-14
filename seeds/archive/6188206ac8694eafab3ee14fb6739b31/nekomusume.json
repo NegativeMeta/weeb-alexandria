@@ -1,0 +1,79 @@
+{
+  "character_tag": "nekomusume",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nekomusume",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nekomusume",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nekomusume.json",
+      "source_tier": 1,
+      "title": "nekomusume",
+      "excerpt": "Her appearance has varied over time, but she typically wears a [[red dress]] with a [[pink bow|pink]] [[hair bow]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nekomusume::default",
+      "variant_tag": "nekomusume",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Gegege no Kitarou Nekomusume; typically red dress with pink hair bow across era variants (series 1-6). Purple/red/bowl hair candidates are era-specific fragments, excluded.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "red_dress",
+          "value": "red dress",
+          "source_refs": [
+            "danbooru:wiki:nekomusume"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:nekomusume"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_bow",
+          "value": "hair bow",
+          "source_refs": [
+            "danbooru:wiki:nekomusume"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "pink_bow",
+          "value": "pink bow",
+          "source_refs": [
+            "danbooru:wiki:nekomusume"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:nekomusume"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "cat_girl",
+          "value": "cat girl",
+          "source_refs": [
+            "danbooru:wiki:nekomusume"
+          ]
+        }
+      ]
+    }
+  ]
+}

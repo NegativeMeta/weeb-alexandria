@@ -1,0 +1,285 @@
+{
+  "character_tag": "anyoji_hime",
+  "sources": [
+    {
+      "id": "danbooru:wiki:anyoji_hime",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "anyoji_hime",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/anyoji_hime.json",
+      "source_tier": 1,
+      "title": "anyoji_hime",
+      "excerpt": "A [[virtual youtuber|virtual school idol]] and member of [[Love Live! Hasu no Sora Jogakuin School Idol Club]]'s [[Mira-Cra Park!]] from the [[hasu no shousankaku|104th graduating class]]. \r\n\r\nShe loves [[playing video games]], particularly shooters, and is al",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:anyoji_hime",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "anyoji_hime",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=anyoji_hime",
+      "source_tier": 1,
+      "title": "anyoji_hime",
+      "excerpt": "A character from [[Link! Like! Love Live!]] who joined the Hasu no Sora Jogakuin School Idol Club in the 104th term. She is a gamer at heart, and also a massive fan of Mira-Cra Park! from long before she herself joined.\r\n\r\nShe has [[blue eyes]] and [[very long",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "anyoji_hime::default",
+      "variant_tag": "anyoji_hime",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Hasu No Sora School Uniform",
+          "canonical_tag": "hasu_no_sora_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Summer Uniform",
+          "canonical_tag": "summer_uniform",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Winter Uniform",
+          "canonical_tag": "winter_uniform",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Gradient Hair",
+          "canonical_tag": "gradient_hair",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Very Long Hair",
+          "canonical_tag": "very_long_hair",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Black Ribbon",
+          "canonical_tag": "black_ribbon",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Blunt Bangs",
+          "canonical_tag": "blunt_bangs",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Intakes",
+          "canonical_tag": "hair_intakes",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Ribbon",
+          "canonical_tag": "hair_ribbon",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sidelocks",
+          "canonical_tag": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Swept Bangs",
+          "canonical_tag": "swept_bangs",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Hooded Jacket",
+          "canonical_tag": "hooded_jacket",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Open Jacket",
+          "canonical_tag": "open_jacket",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Pink Jacket",
+          "canonical_tag": "pink_jacket",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "White Jacket",
+          "canonical_tag": "white_jacket",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:anyoji_hime",
+            "gelbooru:wiki:anyoji_hime"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "character_tag": "yoru_(chainsaw_man)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yoru_(chainsaw_man)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yoru_(chainsaw_man)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yoru_(chainsaw_man).json",
+      "source_tier": 1,
+      "title": "Yoru (Chainsaw Man)",
+      "excerpt": "Takes on [[Mitaka Asa|Asa]]'s appearance, but slightly taller, with [[scar on cheek|facial scars]] and [[ringed eyes]]",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:yoru_(chainsaw_man)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yoru_(chainsaw_man)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yoru_(chainsaw_man)",
+      "source_tier": 1,
+      "title": "Yoru (Chainsaw Man)",
+      "excerpt": "Takes on [[Mitaka Asa|Asa]]'s appearance, but slightly taller, with [[scar on cheek|facial scars]] and [[ringed eyes]]",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yoru_(chainsaw_man)::default",
+      "variant_tag": "yoru_(chainsaw_man)",
+      "display_name": "War Devil possession appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The wikis describe Yoru as taking Asa's appearance with facial scars and ringed eyes. This profile records only those distinctive traits for Yoru.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "ringed_eyes",
+          "value": "Ringed eyes",
+          "source_refs": [
+            "danbooru:wiki:yoru_(chainsaw_man)",
+            "gelbooru:wiki:yoru_(chainsaw_man)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "Facial scars",
+          "source_refs": [
+            "danbooru:wiki:yoru_(chainsaw_man)",
+            "gelbooru:wiki:yoru_(chainsaw_man)"
+          ]
+        }
+      ]
+    }
+  ]
+}

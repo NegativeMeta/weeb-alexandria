@@ -1,0 +1,78 @@
+{
+  "character_tag": "gentildonna_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:gentildonna_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "gentildonna_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/gentildonna_(umamusume).json",
+      "source_tier": 1,
+      "title": "gentildonna_(umamusume)",
+      "excerpt": "[[Umamusume]] character. Voiced by [[Serizawa Yuu]].\r\n\r\nGentildonna is Japan's fourth Triple Tiara and the fourth Triple Tiara [[horse girl]] to be added in game.\r\n\r\nReferred either as \"The Oni Lady\" or \"Gorilla\":[/pools/26993], due to the real horse being not",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:gentildonna_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "gentildonna_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=gentildonna_(umamusume)",
+      "source_tier": 1,
+      "title": "gentildonna_(umamusume)",
+      "excerpt": "[[Umamusume]] character.\r\n\r\nFirst mentioned by Gold Ship during Season 3 of the anime. Gentildonna is Japan's fourth Triple Tiara and the fourth Triple Tiara umamusume to be added in game.\r\n\r\nReferred either as \"The Oni Lady\" or \"Gorilla\", due to IRL being not",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "gentildonna_(umamusume)::default",
+      "variant_tag": "gentildonna_(umamusume)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Tracen School Uniform",
+          "canonical_tag": "tracen_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:gentildonna_(umamusume)",
+            "gelbooru:wiki:gentildonna_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:gentildonna_(umamusume)",
+            "gelbooru:wiki:gentildonna_(umamusume)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:gentildonna_(umamusume)",
+            "gelbooru:wiki:gentildonna_(umamusume)"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Horse Girl",
+          "canonical_tag": "horse_girl",
+          "source_refs": [
+            "danbooru:wiki:gentildonna_(umamusume)",
+            "gelbooru:wiki:gentildonna_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

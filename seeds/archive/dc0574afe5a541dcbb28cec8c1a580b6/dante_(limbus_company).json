@@ -1,0 +1,127 @@
+{
+  "character_tag": "dante_(limbus_company)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:dante_(limbus_company)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "dante_(limbus_company)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/dante_(limbus_company).json",
+      "source_tier": 1,
+      "title": "dante_(limbus_company)",
+      "excerpt": "red coat]] and [[black shirt|black]] [[collared shirt",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "dante_(limbus_company)::default",
+      "variant_tag": "dante_(limbus_company)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Limbus Company executive manager (Dante); red clock head on fire excluded from base visual features.",
+      "features": [
+        {
+          "facet": "gender",
+          "canonical_tag": "1other",
+          "value": "1other",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "red_coat",
+          "value": "red coat",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "black shirt",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "collared shirt",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "black pants",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "red necktie",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "necktie",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "black gloves",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:dante_(limbus_company)"
+          ]
+        }
+      ]
+    }
+  ]
+}

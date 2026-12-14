@@ -1,0 +1,809 @@
+[
+  {
+    "character": "Hatsune Miku",
+    "expected": "hatsune_miku",
+    "dominant": "hatsune_miku",
+    "dominant_posts": 144723,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "hatsune_miku",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": [
+        "hatsune_miku"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "hatsune_miku",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "hatsune_miku",
+      "profiles": 1,
+      "features": 8,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Gawr Gura",
+    "expected": "gawr_gura",
+    "dominant": "gawr_gura",
+    "dominant_posts": 17354,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "gawr_gura",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "gawr_gura",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "gawr_gura",
+      "profiles": 3,
+      "features": 16,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Inugami Korone",
+    "expected": "inugami_korone",
+    "dominant": "inugami_korone",
+    "dominant_posts": 7019,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "inugami_korone",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "inugami_korone",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "inugami_korone",
+      "profiles": 4,
+      "features": 32,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Usada Pekora",
+    "expected": "usada_pekora",
+    "dominant": "usada_pekora",
+    "dominant_posts": 11327,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "usada_pekora",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "usada_pekora",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "usada_pekora",
+      "profiles": 2,
+      "features": 14,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Shirakami Fubuki",
+    "expected": "shirakami_fubuki",
+    "dominant": "shirakami_fubuki",
+    "dominant_posts": 15101,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "shirakami_fubuki",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "shirakami_fubuki",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "shirakami_fubuki",
+      "profiles": 2,
+      "features": 13,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Mori Calliope",
+    "expected": "mori_calliope",
+    "dominant": "mori_calliope",
+    "dominant_posts": 11918,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "mori_calliope",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "mori_calliope",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "mori_calliope",
+      "profiles": 2,
+      "features": 11,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Anya Forger",
+    "expected": "anya_(spy_x_family)",
+    "dominant": "loid_forger",
+    "dominant_posts": 2439,
+    "resolve": {
+      "s": 2.71,
+      "recommended_tag": "anya_(spy_x_family)",
+      "found": false,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "low",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 1,
+      "top": [
+        "anya_(spy_x_family)",
+        "anya_fromel",
+        "anya_flomer"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.5,
+      "recommended_tag": "anya",
+      "found": false
+    },
+    "get_character": {
+      "s": 1.0,
+      "found": false,
+      "character_tag": null,
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": [
+        "anya_flormer",
+        "anya_flomer",
+        "anya_(spy_x_family)"
+      ]
+    }
+  },
+  {
+    "character": "Yor Forger",
+    "expected": "yor_(spy_x_family)",
+    "dominant": "yor_forger",
+    "dominant_posts": 274,
+    "resolve": {
+      "s": 0.45,
+      "recommended_tag": "yor_briar",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 1,
+      "top": [
+        "yor_briar",
+        "yor_forger",
+        "yoro"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 1.56,
+      "recommended_tag": "twilight_(spy_x_family)",
+      "found": false
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "yor_briar",
+      "profiles": 1,
+      "features": 6,
+      "resolution": "alias",
+      "candidates": []
+    }
+  },
+  {
+    "character": "Hu Tao",
+    "expected": "hu_tao_(genshin_impact)",
+    "dominant": "hu_tao_(genshin_impact)",
+    "dominant_posts": 14950,
+    "resolve": {
+      "s": 0.42,
+      "recommended_tag": "hu_tao_(genshin_impact)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "alias",
+      "category": "character",
+      "notes": 2,
+      "top": [
+        "hu_tao_(genshin_impact)",
+        "tao_blu",
+        "tao_jun"
+      ],
+      "candidates": [
+        "hu_tao_(genshin_impact)"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "hu_tao_(genshin_impact)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "hu_tao_(genshin_impact)",
+      "profiles": 1,
+      "features": 5,
+      "resolution": "alias",
+      "candidates": []
+    }
+  },
+  {
+    "character": "Raiden Shogun",
+    "expected": "raiden_shogun",
+    "dominant": "raiden_shogun",
+    "dominant_posts": 21107,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "raiden_shogun",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": [
+        "raiden_shogun"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "raiden_shogun",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "raiden_shogun",
+      "profiles": 1,
+      "features": 5,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Furina",
+    "expected": "furina_(genshin_impact)",
+    "dominant": "furina_(genshin_impact)",
+    "dominant_posts": 13067,
+    "resolve": {
+      "s": 1.48,
+      "recommended_tag": "furina_(genshin_impact)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 2,
+      "top": [
+        "furina_(genshin_impact)",
+        "furina_(old_design)_(genshin_impact)",
+        "furina_(live_actually)_(genshin_impact)"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "furina_(genshin_impact)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.6,
+      "found": true,
+      "character_tag": "furina_(genshin_impact)",
+      "profiles": 1,
+      "features": 5,
+      "resolution": "alias_column",
+      "candidates": []
+    }
+  },
+  {
+    "character": "Nahida",
+    "expected": "nahida_(genshin_impact)",
+    "dominant": "nahida_(genshin_impact)",
+    "dominant_posts": 12656,
+    "resolve": {
+      "s": 1.39,
+      "recommended_tag": "nahida_(genshin_impact)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 2,
+      "top": [
+        "nahida_(genshin_impact)",
+        "nahida_(genshin_cafe_in_seoul)_(genshin_impact)",
+        "nahida_(parallels_meet_school)_(genshin_impact)"
+      ],
+      "candidates": [
+        "nahida_(genshin_impact)"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "nahida_(genshin_impact)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.7,
+      "found": true,
+      "character_tag": "nahida_(genshin_impact)",
+      "profiles": 1,
+      "features": 6,
+      "resolution": "alias_column",
+      "candidates": []
+    }
+  },
+  {
+    "character": "Marin Kitagawa",
+    "expected": "kitagawa_marin",
+    "dominant": "kitagawa_marin",
+    "dominant_posts": 8744,
+    "resolve": {
+      "s": 0.98,
+      "recommended_tag": "kitagawa_marin",
+      "found": false,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "contextual",
+      "category": "character",
+      "notes": 1,
+      "top": [
+        "kitagawa_marin",
+        "marin",
+        "kitagawa_mahiro"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.41,
+      "recommended_tag": "kitagawa_marin",
+      "found": false
+    },
+    "get_character": {
+      "s": 0.97,
+      "found": false,
+      "character_tag": null,
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": [
+        "kitagawa_marin",
+        "marin"
+      ]
+    }
+  },
+  {
+    "character": "Zero Two",
+    "expected": "zero_two_(darling_in_the_franxx)",
+    "dominant": "zero_two_(darling_in_the_franxx)",
+    "dominant_posts": 5932,
+    "resolve": {
+      "s": 0.62,
+      "recommended_tag": "zero_two_(darling_in_the_franxx)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 0,
+      "top": [
+        "zero_two_(darling_in_the_franxx)",
+        "zero_two_(kirby)",
+        "zero_two_(young)_(darling_in_the_franxx)"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "zero_two_(darling_in_the_franxx)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.15,
+      "found": false,
+      "character_tag": "zero_two",
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Asuka Langley",
+    "expected": "asuka_langley_soryu",
+    "dominant": "souryuu_asuka_langley",
+    "dominant_posts": 27609,
+    "resolve": {
+      "s": 0.58,
+      "recommended_tag": "souryuu_asuka_langley",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "contextual",
+      "category": "character",
+      "notes": 0,
+      "top": [
+        "souryuu_asuka_langley",
+        "asuka_langley_souryuu",
+        "asuka_langley_soryu"
+      ],
+      "candidates": [
+        "souryuu_asuka_langley"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 1.07,
+      "recommended_tag": "souryuu_asuka_langley",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.15,
+      "found": false,
+      "character_tag": "asuka_langley",
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Rem",
+    "expected": "rem_(re:zero)",
+    "dominant": "remilia_scarlet",
+    "dominant_posts": 59166,
+    "resolve": {
+      "s": 0.14,
+      "recommended_tag": "rem_(re:zero)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 0,
+      "top": [
+        "rem_(re:zero)",
+        "rem_galleu",
+        "rem_galeu"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "rem_(re:zero)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.16,
+      "found": false,
+      "character_tag": "rem",
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Saber",
+    "expected": "saber_(fate)",
+    "dominant": "saber_(fate)",
+    "dominant_posts": 23972,
+    "resolve": {
+      "s": 0.8,
+      "recommended_tag": "saber_(fate)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 2,
+      "top": [
+        "saber_(fate)",
+        "saber_alter",
+        "saber_lily"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "saber_(fate)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "saber_(fate)",
+      "profiles": 1,
+      "features": 4,
+      "resolution": "alias",
+      "candidates": []
+    }
+  },
+  {
+    "character": "Makima",
+    "expected": "makima_(chainsaw_man)",
+    "dominant": "makima_(chainsaw_man)",
+    "dominant_posts": 12394,
+    "resolve": {
+      "s": 1.87,
+      "recommended_tag": "makima_(chainsaw_man)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 1,
+      "top": [
+        "makima_(chainsaw_man)",
+        "makimachi_misao",
+        "makimaki_(+tic_nee-san)"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "makima_(chainsaw_man)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.82,
+      "found": false,
+      "character_tag": null,
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": [
+        "makima_(chainsaw_man)",
+        "makimachi_misao",
+        "makimaru_hinano"
+      ]
+    }
+  },
+  {
+    "character": "Tifa Lockhart",
+    "expected": "tifa_lockhart",
+    "dominant": "tifa_lockhart",
+    "dominant_posts": 25210,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "tifa_lockhart",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "tifa_lockhart",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "tifa_lockhart",
+      "profiles": 1,
+      "features": 6,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "2B",
+    "expected": "2b_(nier:automata)",
+    "dominant": null,
+    "dominant_posts": 0,
+    "resolve": {
+      "s": 1.66,
+      "recommended_tag": "2b_(nier:automata)",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 1,
+      "top": [
+        "2b_(nier:automata)",
+        "2b_(yorha_unofficial_waterfront_gear)_(nikke)",
+        "2b14_(girls&#039;_frontline)"
+      ],
+      "candidates": [
+        "2b_(nier_automata)"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "2b_(nier:automata)",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.87,
+      "found": false,
+      "character_tag": null,
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": [
+        "2b_(nier:automata)",
+        "2b_(yorha_unofficial_waterfront_gear)_(nikke)",
+        "2ban-tan"
+      ]
+    }
+  },
+  {
+    "character": "Frieren",
+    "expected": "frieren",
+    "dominant": "frieren",
+    "dominant_posts": 15868,
+    "resolve": {
+      "s": 0.0,
+      "recommended_tag": "frieren",
+      "found": true,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "high",
+      "match_type": "exact",
+      "category": null,
+      "notes": 0,
+      "top": [],
+      "candidates": [
+        "frieren"
+      ]
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "frieren",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.0,
+      "found": true,
+      "character_tag": "frieren",
+      "profiles": 1,
+      "features": 7,
+      "resolution": null,
+      "candidates": []
+    }
+  },
+  {
+    "character": "Bocchi",
+    "expected": "gotoh_hitori",
+    "dominant": "bocchi_(bocchi_the_rock!)",
+    "dominant_posts": 10691,
+    "resolve": {
+      "s": 0.31,
+      "recommended_tag": "bocchi_(bocchi_the_rock!)",
+      "found": false,
+      "tag_match": true,
+      "ambiguous": false,
+      "confidence": "medium",
+      "match_type": "fuzzy",
+      "category": "character",
+      "notes": 1,
+      "top": [
+        "bocchi_(bocchi_the_rock!)"
+      ],
+      "candidates": []
+    },
+    "resolve_canonical": {
+      "s": 0.0,
+      "recommended_tag": "gotoh_hitori",
+      "found": true
+    },
+    "get_character": {
+      "s": 0.3,
+      "found": false,
+      "character_tag": null,
+      "profiles": 0,
+      "features": 0,
+      "resolution": null,
+      "candidates": [
+        "bocchi_(bocchi_the_rock!)"
+      ]
+    }
+  }
+]

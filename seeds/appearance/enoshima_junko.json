@@ -1,0 +1,126 @@
+{
+  "character_tag": "enoshima_junko",
+  "variant_tag": "enoshima_junko",
+  "appearance_key": "enoshima_junko::default",
+  "display_name": "enoshima_junko",
+  "appearance_kind": "default",
+  "is_default": true,
+  "status": "published",
+  "confidence": "high",
+  "provenance": "booru_reviewed",
+  "notes": "Base appearance from wiki review.",
+  "profiles": [
+    {
+      "appearance_key": "enoshima_junko::default",
+      "character_tag": "enoshima_junko",
+      "variant_tag": "enoshima_junko",
+      "display_name": "enoshima_junko",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "booru_reviewed",
+      "notes": "Base appearance from wiki review.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bear_hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "big_hair",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:enoshima_junko",
+            "gelbooru:wiki:enoshima_junko"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "danbooru:wiki:enoshima_junko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "enoshima_junko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/enoshima_junko.json",
+      "source_tier": 2,
+      "title": "enoshima_junko",
+      "excerpt": "Has [[long hair|long]] and [[big hair|voluminous]] [[blonde hair]] worn in [[twintails]] and [[blue eyes]]. Wears a [[necktie]] and [[school uniform]], usually open enough to expose her [[cleavage]]. While she always wears a [[bear hair ornament]], her sister, [[Ikusaba Mukuro]] wears a [[rabbit hair ornament]] and a [[hair bow]] when she dresses like Junko.",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "1e5611b94eaed2ca99802e30b9d095185892ce07f532025d061ca8e655a10111"
+    },
+    {
+      "id": "gelbooru:wiki:enoshima_junko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "enoshima_junko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=enoshima_junko",
+      "source_tier": 2,
+      "title": "enoshima_junko",
+      "excerpt": "Has [[long hair|long]] and [[big hair|voluminous]] [[blonde hair]] worn in [[twintails]] and [[blue eyes]]. Wears a [[necktie]] and [[school uniform]], usually open enough to expose her [[cleavage]]. While she always wears a [[bear hair ornament]], [spoiler]her sister, [[Ikusaba Mukuro]] wears an bunny hair ornament and a hair bow, when she dresses like Junko.",
+      "captured_at": "2026-09-13T00:00:00Z",
+      "source_sha256": "1efbfa25caf3aee95aa24ab882f42e5a71d8bb67974c34571545dfe67f370c4a"
+    }
+  ]
+}

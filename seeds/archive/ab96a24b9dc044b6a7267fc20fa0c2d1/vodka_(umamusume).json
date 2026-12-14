@@ -1,0 +1,78 @@
+{
+  "character_tag": "vodka_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:vodka_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "vodka_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/vodka_(umamusume).json",
+      "source_tier": 1,
+      "title": "vodka_(umamusume)",
+      "excerpt": "Character from [[Umamusume]], voiced by [[Oohashi Ayaka]].\r\n\r\nShe is determined to live the cool life, no matter where the road of life takes her. Being influenced by her bike-loving father, Vodka grew up to have the same interests and hobbies, always talking ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:vodka_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "vodka_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=vodka_(umamusume)",
+      "source_tier": 1,
+      "title": "vodka_(umamusume)",
+      "excerpt": "A character from [i][[Umamusume]][/i].\r\nShe is determined to live the cool life, no matter where the road of life takes her. Being influenced by her bike-loving father, Vodka grew up to have the same interests and hobbies, always talking about the latest bikes",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "vodka_(umamusume)::default",
+      "variant_tag": "vodka_(umamusume)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Tracen School Uniform",
+          "canonical_tag": "tracen_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:vodka_(umamusume)",
+            "gelbooru:wiki:vodka_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:vodka_(umamusume)",
+            "gelbooru:wiki:vodka_(umamusume)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:vodka_(umamusume)",
+            "gelbooru:wiki:vodka_(umamusume)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:vodka_(umamusume)",
+            "gelbooru:wiki:vodka_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

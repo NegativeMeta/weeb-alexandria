@@ -1,0 +1,240 @@
+{
+  "character_tag": "louise_francoise_le_blanc_de_la_valliere",
+  "sources": [
+    {
+      "id": "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "louise_francoise_le_blanc_de_la_valliere",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/louise_francoise_le_blanc_de_la_valliere.json",
+      "source_tier": 1,
+      "title": "louise_francoise_le_blanc_de_la_valliere",
+      "excerpt": "She has [[pink eyes]], [[small breasts]]/[[flat chest]], and [[long hair|long]] [[pink hair]] with [[bangs]], [[sidelocks]], and [[hair between eyes]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "louise_francoise_le_blanc_de_la_valliere",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=louise_francoise_le_blanc_de_la_valliere",
+      "source_tier": 1,
+      "title": "louise_francoise_le_blanc_de_la_valliere",
+      "excerpt": "The main female character from zero_no_tsukaima Relationships.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "louise_francoise_le_blanc_de_la_valliere::default",
+      "variant_tag": "louise_francoise_le_blanc_de_la_valliere",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "body",
+          "value": "Small Breasts",
+          "canonical_tag": "small_breasts",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Pink Eyes",
+          "canonical_tag": "pink_eyes",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Footwear",
+          "canonical_tag": "black_footwear",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Neck Ribbon",
+          "canonical_tag": "neck_ribbon",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Red Ribbon",
+          "canonical_tag": "red_ribbon",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sidelocks",
+          "canonical_tag": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Black Cape",
+          "canonical_tag": "black_cape",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hooded Cape",
+          "canonical_tag": "hooded_cape",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Thighhighs",
+          "canonical_tag": "black_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Black Skirt",
+          "canonical_tag": "black_skirt",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:louise_francoise_le_blanc_de_la_valliere",
+            "gelbooru:wiki:louise_francoise_le_blanc_de_la_valliere"
+          ]
+        }
+      ]
+    }
+  ]
+}

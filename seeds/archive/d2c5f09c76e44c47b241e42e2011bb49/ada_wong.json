@@ -1,0 +1,127 @@
+{
+  "character_tag": "ada_wong",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ada_wong",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ada_wong",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ada_wong.json",
+      "source_tier": 1,
+      "title": "ada_wong",
+      "excerpt": "[[brown eyes]] and [[short hair|short]] [[black hair]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ada_wong::default",
+      "variant_tag": "ada_wong",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Resident Evil Ada Wong base; brown eyes short black bob, red dress, black choker, black pantyhose/bracelet/high heels. RE6 jacket/pants and RE4R sweater excluded as version variants.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "red_dress",
+          "value": "red dress",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_choker",
+          "value": "black choker",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "choker",
+          "value": "choker",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_pantyhose",
+          "value": "black pantyhose",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "black footwear",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "bracelet",
+          "value": "bracelet",
+          "source_refs": [
+            "danbooru:wiki:ada_wong"
+          ]
+        }
+      ]
+    }
+  ]
+}

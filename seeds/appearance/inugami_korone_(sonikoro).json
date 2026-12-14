@@ -1,0 +1,178 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(sonikoro)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(sonikoro)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(sonikoro).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(sonikoro)",
+      "excerpt": "The [[official alternate costume|official costume]] of [[hololive]]'s [[Inugami Korone]] that debuted as part of a collaboration with [[SEGA]], the year-long [i]SoniKoro 2022[/i] collab.\r\n\r\nBecoming an official ambassador of [[Sonic (series)|]], Korone's eyes turned [[green eyes|green]] and her hair turned [[blue hair|blue]] to match with her [[Sonic the Hedgehog]] [[hooded jacket]]. She wears a [[black shirt]] with Sega's logo on it and with [[no pants]]. She also carries a [[Knuckles the Echidna]] plushie on her right arm.\r\n\r\nFor the [i]SoniKoro 2024[/i] collab, a merch-only variant of this costume appeared, first revealed as part of Japanese pre-order bonuses for [[Sonic X Shadow Generations]], rendering her hoodie in the style of [[Shadow the Hedgehog]], while her eyes have turned [[red eyes|red]] and her hair [[black hair|black]] (referred to as Shadow Korone, or ShadKoro). Her [[black hoodie]] is accentuated with a [[fur-trimmed collar]] to match Shadow's fur tuff on his chest, and she's also seen wearing [[black shorts]], [[uneven legwear|uneven]] [[black thighhighs]], and Shadow's [[white shoes|white]] and [[red shoes|red]] hover [[shoes]]. The design would later be used for a collab cafe event.\r\n\r\nh4. Appearance\r\n\r\n* !post #5458319: Profile",
+      "captured_at": "2026-12-10"
+    },
+    {
+      "id": "gelbooru:wiki:inugami_korone_(sonikoro)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(sonikoro)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=inugami_korone_(sonikoro)",
+      "source_tier": 1,
+      "title": "inugami_korone_(sonikoro)",
+      "excerpt": "The [[official alternate costume]] of [[hololive]]'s [[Inugami Korone]] that debuted as part of a collaboration with [[SEGA]], the year-long [i]SoniKoro 2022[/i] collab, as seen in post #5458319.\r\n\r\nBecoming an official ambassador of [[Sonic (series)|]], Korone's eyes turned [[green eyes|green]] and her hair turned [[blue hair|blue]] to match with her [[Sonic the Hedgehog]] [[hoodie]]. She wears a [[black shirt]] with Sega's logo on it and with [[no pants]]. She also carries a [[Knuckles the Echidna]] plushie on her right arm.",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(sonikoro)",
+      "variant_tag": "inugami_korone_(sonikoro)",
+      "display_name": "Sonikoro costume",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki for inugami_korone_(sonikoro). Facets inferred automatically; review recommended.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "black_hoodie",
+          "value": "black hoodie",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "black shirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "black shorts",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "fur-trimmed_collar",
+          "value": "fur-trimmed collar",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "green eyes",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "hooded_jacket",
+          "value": "hooded jacket",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "hoodie",
+          "value": "hoodie",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "no_pants",
+          "value": "no pants",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_alternate_costume",
+          "value": "official alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "red_shoes",
+          "value": "red shoes",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "uneven_legwear",
+          "value": "uneven legwear",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_shoes",
+          "value": "white shoes",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(sonikoro)"
+          ]
+        }
+      ]
+    }
+  ]
+}

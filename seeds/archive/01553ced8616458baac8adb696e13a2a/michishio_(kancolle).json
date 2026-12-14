@@ -1,0 +1,170 @@
+{
+  "character_tag": "michishio_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:michishio_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "michishio_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/michishio_(kancolle).json",
+      "source_tier": 1,
+      "title": "michishio_(kancolle)",
+      "excerpt": "The third ship of the Asashio-class Japanese destroyers in [[Kantai Collection]].\r\n\r\nShe has [[light brown hair]], [[short twintails]], [[double bun]]s and [[yellow eyes]] and wears a [[short_sleeves|",
+      "captured_at": "2026-11-05",
+      "source_sha256": "72552244ebc3ee1d9c947df7c046feec9ce0dd44b7ae6e288d8687263191f201"
+    },
+    {
+      "id": "gelbooru:wiki:michishio_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "michishio_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=michishio_(kancolle)",
+      "source_tier": 1,
+      "title": "michishio_(kancolle)",
+      "excerpt": "The third ship of the Asashio-class Japanese destroyers in [[Kantai Collection]].\r\n\r\nShe has [[light brown hair]], [[short twintails]], [[double bun]]s and [[yellow eyes]] and wears a [[short_sleeves|",
+      "captured_at": "2026-11-05",
+      "source_sha256": "72552244ebc3ee1d9c947df7c046feec9ce0dd44b7ae6e288d8687263191f201"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "michishio_(kancolle)::default",
+      "variant_tag": "michishio_(kancolle)",
+      "display_name": "michishio_(kancolle) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection destroyer. Light brown hair, short twintails, double buns, yellow eyes. White short-sleeved shirt, green ascot, skirt with suspenders, black kneehighs.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "suspenders",
+          "value": "Suspenders",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "Yellow Eyes",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "light_brown_hair",
+          "value": "Light Brown Hair",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "short_twintails",
+          "value": "Short Twintails",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "Twintails",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_socks",
+          "value": "Black Socks",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "Kneehighs",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "Socks",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "short_sleeves",
+          "value": "Short Sleeves",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White Shirt",
+          "source_refs": [
+            "danbooru:wiki:michishio_(kancolle)",
+            "gelbooru:wiki:michishio_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

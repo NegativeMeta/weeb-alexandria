@@ -1,0 +1,134 @@
+{
+  "character_tag": "tomioka_giyuu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tomioka_giyuu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tomioka_giyuu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tomioka_giyuu.json",
+      "source_tier": 1,
+      "title": "tomioka_giyuu",
+      "excerpt": "Supporting character in [i][[Kimetsu no Yaiba]][/i].\r\n\r\nGiyuu wears a  [[Demon Slayer uniform]] with gold [[buttons]] and a [[haori]] with two distinct patterns over it. He has a [[long hair|long]] [[",
+      "captured_at": "2026-11-05",
+      "source_sha256": "68bf89ea9ff1c14f9dc28f2311eac9d3b4be5452728d18ed5d368739eb5d41bb"
+    },
+    {
+      "id": "gelbooru:wiki:tomioka_giyuu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tomioka_giyuu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tomioka_giyuu",
+      "source_tier": 1,
+      "title": "tomioka_giyuu",
+      "excerpt": "Supporting character in [i][[Kimetsu no Yaiba]][/i].\r\n\r\nGiyuu wears a  [[Demon Slayer uniform]] with gold [[buttons]] and a [[haori]] with two distinct patterns over it. He has a [[long hair|long]] [[",
+      "captured_at": "2026-11-05",
+      "source_sha256": "68bf89ea9ff1c14f9dc28f2311eac9d3b4be5452728d18ed5d368739eb5d41bb"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tomioka_giyuu::default",
+      "variant_tag": "tomioka_giyuu",
+      "display_name": "tomioka_giyuu default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kimetsu no Yaiba Water Pillar. Demon Slayer uniform with gold buttons, two-pattern haori, long black low ponytail.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "buttons",
+          "value": "Buttons",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "demon_slayer_uniform",
+          "value": "Demon Slayer Uniform",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black Hair",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long Hair",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_ponytail",
+          "value": "Low Ponytail",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "haori",
+          "value": "Haori",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail",
+          "source_refs": [
+            "danbooru:wiki:tomioka_giyuu",
+            "gelbooru:wiki:tomioka_giyuu"
+          ]
+        }
+      ]
+    }
+  ]
+}

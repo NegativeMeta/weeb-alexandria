@@ -1,0 +1,63 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(summer_2022)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(summer_2022)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(summer_2022).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(summer_2022)",
+      "excerpt": "An [[alternate costume|alternate]] [[swimsuit]] for [[hololive]]'s [[Inugami Korone]], based on an [[official artist extra]] by her character designer [[Fukahire (ruinon)|]]. Not to be confused with the official [[hololive Summer 2022 swimsuit]].\r\n\r\nh4. Appearance\r\n\r\n* !post #5546385",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(summer_2022)",
+      "variant_tag": "inugami_korone_(summer_2022)",
+      "display_name": "Summer 2022 costume",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki; facets inferred automatically.",
+      "features": [
+        {
+          "facet": "unclassified",
+          "canonical_tag": "alternate_costume",
+          "value": "alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(summer_2022)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "hololive_summer_2022_swimsuit",
+          "value": "hololive summer 2022 swimsuit",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(summer_2022)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_artist_extra",
+          "value": "official artist extra",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(summer_2022)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "swimsuit",
+          "value": "swimsuit",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(summer_2022)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "character_tag": "citlali_(genshin_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:citlali_(genshin_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "citlali_(genshin_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/citlali_(genshin_impact).json",
+      "source_tier": 1,
+      "title": "Citlali (Genshin Impact)",
+      "excerpt": "She has [[blue eyes]] with [[pink pupils]] with [[triangle facial mark|multiple]] [[facial mark|facial marks]] and [[very long hair|very long]] [[pink hair|pink]] to [[purple hair|purple]] [[gradient hair]] stylized with [[braided sidelocks]] and [[floating headgear]]. Her default outfit is a [[purple leotard|dark purple]] [[backless leotard|backless]] [[halter leotard]], a [[purple sarong]], and [[uneven legwear|uneven]] [[gladiator sandals]]. Other parts of her attire are her [[uneven gloves|uneven]] [[fingerless gloves]], the left being normal length and the right [[single elbow glove|elbow length]], matching [[armlet|armlets]], and [[multiple bracelets|various bracelets]]. Her [[vision (genshin impact)|]] is located by her waist.",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "citlali_(genshin_impact)::default",
+      "variant_tag": "citlali_(genshin_impact)",
+      "display_name": "Default Genshin Impact appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The Danbooru wiki gives this as Citlali's default design, with a dark-purple backless halter leotard and purple sarong. Her eye color, gradient hair, headgear, legwear, sandals, and gloves are also described on the page.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very long hair",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "Pink hair",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Pink-to-purple hair",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "gradient_hair",
+          "value": "Pink-to-purple gradient hair",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braided_sidelocks",
+          "value": "Braided sidelocks",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "floating_headgear",
+          "value": "Floating headgear",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "uneven_legwear",
+          "value": "Uneven legwear",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "gladiator_sandals",
+          "value": "Gladiator sandals",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "Fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "uneven_gloves",
+          "value": "Uneven gloves",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "single_elbow_glove",
+          "value": "One elbow-length glove",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "multiple_bracelets",
+          "value": "Multiple bracelets",
+          "source_refs": [
+            "danbooru:wiki:citlali_(genshin_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

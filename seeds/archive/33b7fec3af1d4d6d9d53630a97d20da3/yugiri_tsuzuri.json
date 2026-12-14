@@ -1,0 +1,276 @@
+{
+  "character_tag": "yugiri_tsuzuri",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yugiri_tsuzuri",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yugiri_tsuzuri",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yugiri_tsuzuri.json",
+      "source_tier": 1,
+      "title": "yugiri_tsuzuri",
+      "excerpt": "She has [[red eyes|red]]/[[pink eyes]] and [[short hair]] which is predominantly [[white hair|white",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:yugiri_tsuzuri",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yugiri_tsuzuri",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yugiri_tsuzuri",
+      "source_tier": 1,
+      "title": "yugiri_tsuzuri",
+      "excerpt": "She has [[red eyes]] and [[short hair]] which is predominantly [[white hair|white]]-to-[[grey hair|grey]] with [[red hair|red]] [[streaked hair|streaks]] and [[colored inn",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yugiri_tsuzuri::default",
+      "variant_tag": "yugiri_tsuzuri",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Hasu No Sora School Uniform",
+          "canonical_tag": "hasu_no_sora_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Summer Uniform",
+          "canonical_tag": "summer_uniform",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Winter Uniform",
+          "canonical_tag": "winter_uniform",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Pink Eyes",
+          "canonical_tag": "pink_eyes",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Shoes",
+          "canonical_tag": "black_shoes",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Black Gloves",
+          "canonical_tag": "black_gloves",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Half Gloves",
+          "canonical_tag": "half_gloves",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Colored Inner Hair",
+          "canonical_tag": "colored_inner_hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Grey Hair",
+          "canonical_tag": "grey_hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Red Hair",
+          "canonical_tag": "red_hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Streaked Hair",
+          "canonical_tag": "streaked_hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "White Hair",
+          "canonical_tag": "white_hair",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Diagonal Bangs",
+          "canonical_tag": "diagonal_bangs",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hairclip",
+          "canonical_tag": "hairclip",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Star Hair Ornament",
+          "canonical_tag": "star_hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Pantyhose",
+          "canonical_tag": "black_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Pantyhose",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Black Choker",
+          "canonical_tag": "black_choker",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Choker",
+          "canonical_tag": "choker",
+          "source_refs": [
+            "danbooru:wiki:yugiri_tsuzuri",
+            "gelbooru:wiki:yugiri_tsuzuri"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "character_tag": "fusou_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:fusou_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "fusou_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/fusou_(kancolle).json",
+      "source_tier": 1,
+      "title": "fusou_(kancolle)",
+      "excerpt": "[[Kantai Collection]]'s personification of the Japanese battleship [i]Fusou[/i]. Character design by [[Rikka (rikka331)|]], voiced by [[Fujita Saki]]. \r\n\r\nShe has [[long hair|long]] [[black hair]] with her real-life pagoda mast as a [[hair ornament]] on her le",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:fusou_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "fusou_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=fusou_(kancolle)",
+      "source_tier": 1,
+      "title": "fusou_(kancolle)",
+      "excerpt": "扶桑 (An ancient chinese name refering to Japan, the name itself being one of many names for a Chinese Hisbiscus in Chinese.)\r\n\r\nFusou is the lead ship of the Fusou-class battleships in [[Kantai Collection]].\r\n\r\nThe Fusou-class ship girls wears a [[nontraditiona",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "fusou_(kancolle)::default",
+      "variant_tag": "fusou_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Floral Print",
+          "canonical_tag": "floral_print",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "value": "Miko",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "context",
+          "value": "Nontraditional Miko",
+          "canonical_tag": "nontraditional_miko",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Kimono",
+          "canonical_tag": "kimono",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "White Kimono",
+          "canonical_tag": "white_kimono",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Ornament",
+          "canonical_tag": "hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Socks",
+          "canonical_tag": "socks",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "White Socks",
+          "canonical_tag": "white_socks",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Hakama Short Skirt",
+          "canonical_tag": "hakama_short_skirt",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Red Skirt",
+          "canonical_tag": "red_skirt",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Detached Sleeves",
+          "canonical_tag": "detached_sleeves",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:fusou_(kancolle)",
+            "gelbooru:wiki:fusou_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

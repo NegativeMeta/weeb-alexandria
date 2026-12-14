@@ -1,0 +1,87 @@
+{
+  "character_tag": "gertrud_barkhorn",
+  "sources": [
+    {
+      "id": "danbooru:wiki:gertrud_barkhorn",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "gertrud_barkhorn",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/gertrud_barkhorn.json",
+      "source_tier": 1,
+      "title": "gertrud_barkhorn",
+      "excerpt": "Gertrud Barkhorn (ゲルトルート・バルクホルン, Gerutorūto Barukuhorun?) is a witch of the [[501st Joint Fighter Wing]], originating from [[Karlsland]]. Some call her by the pet name of Trude (トゥルーデ, Turūde). Her familiar is the German Shorthair Pointer.\r\n\r\nA calm, cool and ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:gertrud_barkhorn",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "gertrud_barkhorn",
+      "source_url": "https://e621.net/wiki_pages/gertrud_barkhorn.json",
+      "source_tier": 1,
+      "title": "gertrud_barkhorn",
+      "excerpt": "h3.Trude, トゥルーデ, ゲルトルート・バルクホルン\r\n\r\nA character from the mixed media series [i]Strike Witches[/i].\r\n\r\nGertrud is a member of the 501st Joint Fighter Wing on assignment from her home of Karlsland.  Her nickname is Trude.\r\n\r\nGertrud's familiar is the German Shorth",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "gertrud_barkhorn::default",
+      "variant_tag": "gertrud_barkhorn",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Buttons",
+          "canonical_tag": "buttons",
+          "source_refs": [
+            "danbooru:wiki:gertrud_barkhorn",
+            "e621:wiki:gertrud_barkhorn"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:gertrud_barkhorn",
+            "e621:wiki:gertrud_barkhorn"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:gertrud_barkhorn",
+            "e621:wiki:gertrud_barkhorn"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:gertrud_barkhorn",
+            "e621:wiki:gertrud_barkhorn"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:gertrud_barkhorn",
+            "e621:wiki:gertrud_barkhorn"
+          ]
+        }
+      ]
+    }
+  ]
+}

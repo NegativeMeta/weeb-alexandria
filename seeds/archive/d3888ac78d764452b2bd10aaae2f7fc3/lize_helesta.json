@@ -1,0 +1,123 @@
+{
+  "character_tag": "lize_helesta",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lize_helesta",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lize_helesta",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lize_helesta.json",
+      "source_tier": 1,
+      "title": "Lize Helesta",
+      "excerpt": "She has [[long hair|long]] [[white hair|white]] with [[blue hair|blue]] [[colored inner hair]] and a blue [[gradient hair|gradient]] and [[purple eyes]]. Her regular hairstyle with her default outfit is [[flipped hair]] with [[blunt bangs]] and [[sidelocks]] decorated with a blue [[hairclip]].",
+      "captured_at": "2026-09-24"
+    },
+    {
+      "id": "danbooru:wiki:lize_helesta_(1st_costume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lize_helesta_(1st_costume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lize_helesta_(1st_costume).json",
+      "source_tier": 1,
+      "title": "Lize Helesta 1st costume",
+      "excerpt": "The default costume of [[Nijisanji]]'s [[Lize Helesta]].\r\n\r\nIt consists of a blue [[hairclip]], [[white shirt]] with [[long sleeves]], a pale [[blue skirt|blue]] [[pleated skirt]] with an [[underbust]] [[double-breasted]] [[high-waist skirt|high-waist]] [[overskirt]], [[blue thighhighs]] with black [[thigh strap]]s, and [[white boots|white]] [[lace-up boots|lace-up]] [[knee boots]].",
+      "captured_at": "2026-09-24"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lize_helesta::default",
+      "variant_tag": "lize_helesta",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Default hairstyle and stable facial traits only. Costume features remain attached to their outfit-specific variants for later batches.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White hair",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "Blue inner hair and blue gradient",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "colored_inner_hair",
+          "value": "Blue inner hair",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "gradient_hair",
+          "value": "Blue gradient hair",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "flipped_hair",
+          "value": "Flipped hair",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "Blue hairclip",
+          "source_refs": [
+            "danbooru:wiki:lize_helesta",
+            "danbooru:wiki:lize_helesta_(1st_costume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

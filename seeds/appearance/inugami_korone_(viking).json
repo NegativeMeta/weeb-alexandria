@@ -1,0 +1,234 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(viking)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(viking)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(viking).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(viking)",
+      "excerpt": "The 7th [[official alternate costume|costume]] of [[hololive]]'s [[Inugami Korone]].\r\n\r\nIt is a [[viking]] themed costume, consisting of [[leather armor|leather]] [[bikini armor]] with a leather [[single pauldron]] on her right shoulder, [[fur-trimmed bracer|fur-trimmed]] [[bracer]]s, a [[red skirt|red]] [[fur skirt|fur]] [[miniskirt]], [[black thighhighs]] and [[brown boots|brown]] [[fur-trimmed boots]] She also has an optional [[blue cape|blue]] [[fur-trimmed cape]] and a [[animal ear helmet]] with dog ears.\r\n\r\nFor her [[official alternate hairstyle|official hairstyle]] with this costume, she has [[long hair|long]] [[messy hair|messy]] with a [[side braid]] and decorated large [[bone hair ornament|bone]] on her forehead. Her [[dog ears]] are also folded down and blended with her hair, making it quite hard to spot at the first glance.\r\n\r\nh4. Appearance\r\n\r\n* !post #7451479: Profile",
+      "captured_at": "2026-12-10"
+    },
+    {
+      "id": "gelbooru:wiki:inugami_korone_(viking)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(viking)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=inugami_korone_(viking)",
+      "source_tier": 1,
+      "title": "inugami_korone_(viking)",
+      "excerpt": "The 7th [[official alternate costume|costume]] of [[hololive]]'s [[Inugami Korone]], as seen in post #7451479.\r\n\r\nIt is a [[viking]] themed costume, consisting of [[leather armor|leather]] [[bikini armor]] with a leather [[single pauldron]] on her right shoulder, [[fur-trimmed bracer|fur-trimmed]] [[bracer]]s, a [[red skirt|red]] [[fur skirt|fur]] [[miniskirt]], [[black thighhighs]] and [[brown footwear|brown]] [[fur-trimmed boots]] She also has an optional [[blue cape|blue]] [[fur-trimmed cape]] and a [[animal ears helmet]] with dog ears.\r\n\r\nHer [[official alternate hairstyle|hairstyle]] with this costume is [[long hair|long]] [[messy hair|messy]] with a [[side braid]] and decorated large [[bone hair ornament|bone]] on her forehead. Her [[dog ears]] are also folded down and blended with her hair, making it quite hard to spot at the first glance.",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(viking)",
+      "variant_tag": "inugami_korone_(viking)",
+      "display_name": "Viking costume",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki for inugami_korone_(viking). Facets inferred automatically; review recommended.",
+      "features": [
+        {
+          "facet": "ears",
+          "canonical_tag": "animal_ear_helmet",
+          "value": "animal ear helmet",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "animal_ears_helmet",
+          "value": "animal ears helmet",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "bikini_armor",
+          "value": "bikini armor",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "blue_cape",
+          "value": "blue cape",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bone_hair_ornament",
+          "value": "bone hair ornament",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "bracer",
+          "value": "bracer",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_boots",
+          "value": "brown boots",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "brown footwear",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "dog_ears",
+          "value": "dog ears",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "fur-trimmed_boots",
+          "value": "fur-trimmed boots",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "fur-trimmed_bracer",
+          "value": "fur-trimmed bracer",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "fur-trimmed_cape",
+          "value": "fur-trimmed cape",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "fur_skirt",
+          "value": "fur skirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "leather_armor",
+          "value": "leather armor",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "messy_hair",
+          "value": "messy hair",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_alternate_costume",
+          "value": "official alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "official_alternate_hairstyle",
+          "value": "official alternate hairstyle",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "red_skirt",
+          "value": "red skirt",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_braid",
+          "value": "side braid",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "single_pauldron",
+          "value": "single pauldron",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "viking",
+          "value": "viking",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(viking)"
+          ]
+        }
+      ]
+    }
+  ]
+}

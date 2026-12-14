@@ -1,0 +1,215 @@
+{
+  "character_tag": "pola_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:pola_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "pola_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/pola_(kancolle)",
+      "source_tier": 1,
+      "title": "pola_(kancolle)",
+      "excerpt": "She has [[grey_hair|gray]] [[wavy hair]], grayish [[brown eyes]], and [[large breasts]]. Her default outfit consists of a black [[bodice]] over a [[white shirt]], [[red skirt|red]] [[miniskirt]] with [[anchor|anchors]] attached, [[red bowtie]], [[white hat|white]] [[mini hat]] patterned off her real-life fire-control director, [[white thighhighs]], and [[grey footwear|grey]] [[boots]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "dfb4ed2dd81b9c70b96a233cc2e302281e075cb5914471c52d609672a13a1864"
+    },
+    {
+      "id": "gelbooru:wiki:pola_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "pola_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=pola_(kancolle)",
+      "source_tier": 1,
+      "title": "pola_(kancolle)",
+      "excerpt": "She is portrayed with [[grey_hair|gray]] [[wavy hair]], grayish [[brown eyes]], and [[large breasts]]. Her default outfit consists of a black [[bodice]] over a [[white shirt]], [[red skirt|red]] [[miniskirt]] with [[anchor|anchors]] attached, [[red bowtie]], [[white hat|white]] [[mini hat]] patterned off her real-life fire-control director, [[white thighhighs]], and [[grey footwear|grey]] [[boots]]. Her damaged portrait features her leaning topless on her gear with several articles of clothing removed and also [[drunk]] (this refers to her sinking, when her surviving crew were rescued intoxicated). ",
+      "captured_at": "2026-12-01",
+      "source_sha256": "fefedf7b9b401579f1faa482cf105e743b7445f010d936206f8bd4bc3c313ee1"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "pola_(kancolle)::default",
+      "variant_tag": "pola_(kancolle)",
+      "display_name": "pola_(kancolle) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection. Italian heavy cruiser Pola. Grey wavy hair, brown eyes, large breasts. Black bodice over white shirt, red miniskirt with anchors, red bowtie, white mini hat, white thighhighs, grey boots. Rigging excluded.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Bow",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown Eyes",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Boots",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "grey_footwear",
+          "value": "Grey Footwear",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey Hair",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "wavy_hair",
+          "value": "Wavy Hair",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "mini_hat",
+          "value": "Mini Hat",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "white_hat",
+          "value": "White Hat",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "White Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "Miniskirt",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "red_skirt",
+          "value": "Red Skirt",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "bowtie",
+          "value": "Bowtie",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_bowtie",
+          "value": "Red Bowtie",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White Shirt",
+          "source_refs": [
+            "danbooru:wiki:pola_(kancolle)",
+            "gelbooru:wiki:pola_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "character_tag": "iskandar_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:iskandar_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "iskandar_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/iskandar_(fate)",
+      "source_tier": 1,
+      "title": "iskandar_(fate)",
+      "excerpt": "A hulking, [[muscular male|muscular]] [[beard|bearded]] man with [[red hair]], [[red eyes]], wearing [[leather]] armor, including a [[breastplate]] with a [[front slit]] and a [[fur-trimmed_cape|fur-trimmed]] [[red cape]]. When wearing casual clothes, he's usually shown with a short sleeved [[T-shirt]] and [[jeans]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "3f58600e72917f7768699b391ee3d8e3a70cf15f3f1fb2c081cf225def8effae"
+    },
+    {
+      "id": "gelbooru:wiki:iskandar_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "iskandar_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=iskandar_(fate)",
+      "source_tier": 1,
+      "title": "iskandar_(fate)",
+      "excerpt": "A hulking, [[muscular male|muscular]] [[beard|bearded]] man with [[red hair]], [[red eyes]], wearing [[leather]] armor, including a [[breastplate]] with a [[front slit]] and a [[fur-trimmed_cape|fur-trimmed]] [[red cape]]. When wearing casual clothes, he's usually shown with a short sleeved [[T-shirt]] and [[jeans]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "21d01619b1469fc1ab96fee589006d433d952ac5710403aeca59275adf3b78a1"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "iskandar_(fate)::default",
+      "variant_tag": "iskandar_(fate)",
+      "display_name": "iskandar_(fate) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Fate/Zero. Rider-class servant of Waver Velvet (Alexander the Great). Hulking muscular bearded man, red hair, red eyes, leather armor with breastplate and front slit, fur-trimmed red cape. Casual: short-sleeved T-shirt and jeans. Props (Bucephalus) excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red Eyes",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red Hair",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "cape",
+          "value": "Cape",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "fur_trimmed_cape",
+          "value": "Fur Trimmed Cape",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "red_cape",
+          "value": "Red Cape",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "Ring",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "armor",
+          "value": "Armor",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:iskandar_(fate)",
+            "gelbooru:wiki:iskandar_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

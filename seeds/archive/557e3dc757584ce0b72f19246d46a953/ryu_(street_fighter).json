@@ -1,0 +1,132 @@
+{
+  "character_tag": "ryu_(street_fighter)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:ryu_(street_fighter)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "ryu_(street_fighter)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/ryu_(street_fighter).json",
+      "source_tier": 1,
+      "title": "ryu_(street_fighter)",
+      "excerpt": "[i]You must defeat Sheng Long to stand a chance.[/i]\r\n--Ryu, American version of [[Street Fighter II (series)|Street Fighter II]]\r\n[tn]Mistranslation of the win quote, 昇龍拳を破らぬ限り、お前に勝ち目はない! ([i]lit.[/i] \"If you cannot overcome the Shouryuuken, you don't stand a",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:ryu_(street_fighter)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "ryu_(street_fighter)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=ryu_(street_fighter)",
+      "source_tier": 1,
+      "title": "ryu_(street_fighter)",
+      "excerpt": "[i]You must defeat Sheng Long to stand a chance.[/i]\r\n--Ryu, American version of [[Street Fighter II (series)|Street Fighter II]]\r\n[tn]Mistranslation of the win quote, 昇龍拳を破らぬ限り、お前に勝ち目はない! ([i]lit.[/i] \"If you cannot overcome the Shouryuuken, you don't stand a",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "ryu_(street_fighter)::default",
+      "variant_tag": "ryu_(street_fighter)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Fingerless Gloves",
+          "canonical_tag": "fingerless_gloves",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Torn Sleeves",
+          "canonical_tag": "torn_sleeves",
+          "source_refs": [
+            "danbooru:wiki:ryu_(street_fighter)",
+            "gelbooru:wiki:ryu_(street_fighter)"
+          ]
+        }
+      ]
+    }
+  ]
+}

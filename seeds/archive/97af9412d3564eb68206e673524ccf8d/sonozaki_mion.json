@@ -1,0 +1,191 @@
+{
+  "character_tag": "sonozaki_mion",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sonozaki_mion",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sonozaki_mion",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sonozaki_mion.json",
+      "source_tier": 1,
+      "title": "sonozaki_mion",
+      "excerpt": "[[green eyes]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sonozaki_mion::default",
+      "variant_tag": "sonozaki_mion",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Higurashi Sonozaki Mion school attire; green eyes, long green hair parted bangs high ponytail.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "green eyes",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "green hair",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "parted_bangs",
+          "value": "parted bangs",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "high_ponytail",
+          "value": "high ponytail",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "collared shirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "yellow_vest",
+          "value": "yellow vest",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_vest",
+          "value": "open vest",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "vest",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "red necktie",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "necktie",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "red_skirt",
+          "value": "red skirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "long_skirt",
+          "value": "long skirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:sonozaki_mion"
+          ]
+        }
+      ]
+    }
+  ]
+}

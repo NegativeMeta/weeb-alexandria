@@ -1,0 +1,111 @@
+{
+  "character_tag": "misumi_uika",
+  "character_display_name": "Misumi Uika",
+  "sources": [
+    {
+      "id": "danbooru:wiki:misumi_uika",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "misumi_uika",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/misumi_uika.json",
+      "source_tier": 1,
+      "title": "misumi_uika",
+      "excerpt": "She has [[purple eyes]] and [[medium hair|medium]] [[blonde hair]]. Her casual outfit consists of a [[baseball cap]], a [[short sleeves|short sleeved]] [[white shirt]], a long [[brown skirt]] and black [[converse]] [[sneakers]].",
+      "captured_at": "2026-09-16",
+      "source_sha256": "c50759e52585fa02ce6f752fd3713ce841fb735339378c30424ead4f146d529e"
+    },
+    {
+      "id": "gelbooru:wiki:misumi_uika",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "misumi_uika",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=misumi_uika",
+      "source_tier": 1,
+      "title": "misumi_uika",
+      "excerpt": "Character from [[BanG Dream! It's MyGO!!!!!]], guitarist and vocalist of [[ave_mujica_(bang_dream!)|Ave Mujica]] and [[sumimi_(bang_dream!)|Sumimi]].",
+      "captured_at": "2026-09-16",
+      "source_sha256": "02f29c6454c52c62d66318e6e26be4be668d1aad0d71d3f1e0d2c99eb7857e35"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "misumi_uika::default",
+      "variant_tag": "misumi_uika",
+      "display_name": "Casual base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "BanG Dream! It's MyGO!!!!! guitarist/vocalist of Ave Mujica and Sumimi. Base casual outfit per Danbooru wiki; band names and alternate costumes (Caged Singer, Perro) excluded from base profile.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium hair",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "baseball_cap",
+          "value": "Baseball cap",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "short_sleeves",
+          "value": "Short sleeves",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "brown_skirt",
+          "value": "Brown skirt",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sneakers",
+          "value": "Sneakers",
+          "source_refs": [
+            "danbooru:wiki:misumi_uika"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "notes": "Sunglasses mentioned in source but no appearance candidate was registered for it, so not published. Dog-girl/golden retriever depiction is a fanart/Arknights-collab motif, not base identity."
+}

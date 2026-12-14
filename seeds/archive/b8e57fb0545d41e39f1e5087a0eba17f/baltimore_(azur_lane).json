@@ -1,0 +1,63 @@
+{
+  "character_tag": "baltimore_(azur_lane)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:baltimore_(azur_lane)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "baltimore_(azur_lane)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/baltimore_(azur_lane).json",
+      "source_tier": 1,
+      "title": "baltimore_(azur_lane)",
+      "excerpt": "with [[short_hair|short]], [[brown hair]], [[yellow eyes]] and [[large breasts]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "baltimore_(azur_lane)::default",
+      "variant_tag": "baltimore_(azur_lane)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Azur Lane Baltimore CA-68; tomboy short brown hair yellow eyes large breasts. Large breasts have no candidate row.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:baltimore_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:baltimore_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:baltimore_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:baltimore_(azur_lane)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "character_tag": "miyafuji_yoshika",
+  "sources": [
+    {
+      "id": "danbooru:wiki:miyafuji_yoshika",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "miyafuji_yoshika",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/miyafuji_yoshika.json",
+      "source_tier": 1,
+      "title": "Miyafuji Yoshika",
+      "excerpt": "Miyafuji Yoshika (宮藤芳佳) is the main character of [[Strike Witches]]. She has short [[brown hair]] and wears a [[school swimsuit]] under her [[school uniform|blue school uniform]].",
+      "captured_at": "2026-10-06"
+    },
+    {
+      "id": "gelbooru:wiki:miyafuji_yoshika",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "miyafuji_yoshika",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=miyafuji_yoshika",
+      "source_tier": 1,
+      "title": "Miyafuji Yoshika",
+      "excerpt": "A teen girl with short brown hair.",
+      "captured_at": "2026-10-06"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "miyafuji_yoshika::default",
+      "variant_tag": "miyafuji_yoshika",
+      "display_name": "Miyafuji Yoshika's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Danbooru describe el pelo corto castano y el uniforme escolar azul con el traje de bano escolar debajo; Gelbooru coincide en el pelo corto castano. La cola y las orejas de Mameshiba solo aparecen cuando usa su magia, por lo que quedan fuera del perfil base. Solo se publican los pares que existen como candidatos en la proyeccion: el builder no genero candidatos para school_swimsuit ni short_hair (sus observaciones quedaron sin faceta), asi que se difieren en lugar de inventarse. Se descartan falsos positivos: hat (de 'that'), ring (de 'during', 'tiring', 'hearing'), oni (de 'protagonist', 'summoning'), elf (de 'selfless') y tabi (de 'stabilizer').",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Short brown hair",
+          "source_refs": [
+            "danbooru:wiki:miyafuji_yoshika",
+            "gelbooru:wiki:miyafuji_yoshika"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "Blue school uniform",
+          "source_refs": [
+            "danbooru:wiki:miyafuji_yoshika"
+          ]
+        }
+      ]
+    }
+  ]
+}

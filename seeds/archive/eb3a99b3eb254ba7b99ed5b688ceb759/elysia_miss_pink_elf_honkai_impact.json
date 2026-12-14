@@ -1,0 +1,114 @@
+{
+  "character_tag": "elysia_(miss_pink_elf)_(honkai_impact)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "elysia_(miss_pink_elf)_(honkai_impact)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/elysia_(miss_pink_elf)_(honkai_impact).json",
+      "source_tier": 1,
+      "title": "Elysia (Miss Pink Elf) (Honkai Impact)",
+      "excerpt": "Her \"Miss Pink Elf\" outfit consists of a [[strapless]] [[white shirt|white top]], [[black shrug]], [[black shorts|black]] [[short shorts]], [[black thighhighs|black]] [[high heel boots|high heel]] [[thigh boots]], and a [[single glove|single]] [[black gloves|black glove]] on her left hand.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "elysia_(miss_pink_elf)_(honkai_impact)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=elysia_(miss_pink_elf)_(honkai_impact)",
+      "source_tier": 1,
+      "title": "Elysia (Miss Pink Elf) (Honkai Impact)",
+      "excerpt": "Her \"Miss Pink Elf\" outfit consists of a [[strapless]] [[white shirt]] top, [[black shrug]], [[black shorts|black]] [[short shorts]], [[black thighhighs|black]] [[high heel boots|high heel]] [[thigh boots]], and a [[single glove|single]] [[black gloves|black glove]] on her left hand.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "elysia_(miss_pink_elf)_(honkai_impact)::default",
+      "variant_tag": "elysia_(miss_pink_elf)_(honkai_impact)",
+      "display_name": "Miss Pink Elf battlesuit",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "This is Elysia's default Miss Pink Elf battlesuit. Summer Miss Elf, Miss Pink, and XMas Cottage are separate outfits. The candidate snapshot does not support the strapless top or black shrug, so those details are left out.",
+      "features": [
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White top",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "Black short shorts",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "short_shorts",
+          "value": "Short shorts",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "Black thigh-high legwear",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "thigh_boots",
+          "value": "Thigh-high boots",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High-heeled boots",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Single black glove on the left hand",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "single_glove",
+          "value": "Single glove on the left hand",
+          "source_refs": [
+            "danbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)",
+            "gelbooru:wiki:elysia_(miss_pink_elf)_(honkai_impact)"
+          ]
+        }
+      ]
+    }
+  ]
+}

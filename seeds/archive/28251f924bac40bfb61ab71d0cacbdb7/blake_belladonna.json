@@ -1,0 +1,393 @@
+{
+  "character_tag": "blake_belladonna",
+  "sources": [
+    {
+      "id": "danbooru:wiki:blake_belladonna",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "blake_belladonna",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/blake_belladonna.json",
+      "source_tier": 1,
+      "title": "blake_belladonna",
+      "excerpt": "Blake Belladonna is one of the main characters of [[RWBY]], a 3DCG series produced by Rooster Teeth.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:blake_belladonna",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "blake_belladonna",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=blake_belladonna",
+      "source_tier": 1,
+      "title": "blake_belladonna",
+      "excerpt": "A mysterious dark haired cat like teen girl with yellow eyes and an animal ear-esque bow on her head.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "blake_belladonna::default",
+      "variant_tag": "blake_belladonna",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Black Bow",
+          "canonical_tag": "black_bow",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "ears",
+          "value": "Cat Ears",
+          "canonical_tag": "cat_ears",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Yellow Eyes",
+          "canonical_tag": "yellow_eyes",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Footwear",
+          "canonical_tag": "black_footwear",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Arm Ribbon",
+          "canonical_tag": "arm_ribbon",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Bow",
+          "canonical_tag": "hair_bow",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Neck Ribbon",
+          "canonical_tag": "neck_ribbon",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Coattails",
+          "canonical_tag": "coattails",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Vest",
+          "canonical_tag": "vest",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Pantyhose",
+          "canonical_tag": "black_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Garter Straps",
+          "canonical_tag": "garter_straps",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Pantyhose",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pantyhose Under Shorts",
+          "canonical_tag": "pantyhose_under_shorts",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Plaid Skirt",
+          "canonical_tag": "plaid_skirt",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "White Shorts",
+          "canonical_tag": "white_shorts",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Black Scarf",
+          "canonical_tag": "black_scarf",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Scarf",
+          "canonical_tag": "scarf",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Kama (Weapon)",
+          "canonical_tag": "kama_(weapon)",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Single Detached Sleeve",
+          "canonical_tag": "single_detached_sleeve",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Blouse",
+          "canonical_tag": "blouse",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Crop Top",
+          "canonical_tag": "crop_top",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sleeveless Shirt",
+          "canonical_tag": "sleeveless_shirt",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:blake_belladonna",
+            "gelbooru:wiki:blake_belladonna"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "character_tag": "akiyama_mizuki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akiyama_mizuki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akiyama_mizuki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akiyama_mizuki.json",
+      "source_tier": 1,
+      "title": "akiyama_mizuki",
+      "excerpt": "A [[Project Sekai]] character. A student of [[Kamiyama High School uniform (project sekai)|Kamiyama High School]] and the animator of [[25-Ji Nightcord de. (project sekai)|]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:akiyama_mizuki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akiyama_mizuki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akiyama_mizuki",
+      "source_tier": 1,
+      "title": "akiyama_mizuki",
+      "excerpt": "A [[Project Sekai]] character. A student of [[Kamiyama High School uniform (project sekai)|Kamiyama High School]] and the animator of [[25-Ji Nightcord de. (project sekai)|]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akiyama_mizuki::default",
+      "variant_tag": "akiyama_mizuki",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "context",
+          "value": "Miko",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Kamiyama High School Uniform (Project Sekai)",
+          "canonical_tag": "kamiyama_high_school_uniform_(project_sekai)",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Pink Eyes",
+          "canonical_tag": "pink_eyes",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "gender",
+          "value": "1Other",
+          "canonical_tag": "1other",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Drill Hair",
+          "canonical_tag": "drill_hair",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Side Ponytail",
+          "canonical_tag": "side_ponytail",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:akiyama_mizuki",
+            "gelbooru:wiki:akiyama_mizuki"
+          ]
+        }
+      ]
+    }
+  ]
+}

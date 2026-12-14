@@ -1,0 +1,191 @@
+{
+  "character_tag": "yang_xiao_long",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yang_xiao_long",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yang_xiao_long",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yang_xiao_long.json",
+      "source_tier": 1,
+      "title": "Yang Xiao Long",
+      "excerpt": "She has [[purple eyes]] and [[long hair|long]] [[wavy hair|wavy]] [[blonde hair]] with an [[ahoge]], and has fairly [[large breasts]]. \r\n\r\nShe wields a pair of [[shotgun]]/gauntlet (technically [[vambraces]]) hybrid weapons named [[ember_celica_(rwby)|Ember Celica]], classified as \"Dual Ranged Shot Gauntlets\" (DRSG). Her weapons eject [[shell_casing|shell casings]]. Her symbol is a burning heart. Her eyes turn [[red eyes|red]] and [[fire]] surrounds her when her semblance (special ability) activates, which converts the damage she takes into additional strength. \r\n\r\nYang tends to wear yellow/orange/brown/black clothing. Her default outfit includes a long [[orange scarf]] wrapped around her neck, a [[cropped jacket|cropped]] [[brown jacket]] with [[puffy short sleeves]] over a [[cleavage]]-revealing [[crop top|cropped]] [[yellow tube top]], [[black gloves|black]] [[fingerless gloves]] underneath her weapon Ember Celica, a brown [[belt]] with [[buckle]] that secures a short [[waist cape]] over [[black shorts|black]] [[shorts]], an [[uneven legwear|asymmetrical]] pair of [[kneehighs|kneehigh]] and [[over-kneehighs|over-kneehigh]] socks, and [[brown footwear|brown]] [[high heel boots|high heel]] [[knee boots]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yang_xiao_long::default",
+      "variant_tag": "yang_xiao_long",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default outfit only. Beacon school uniform, activated red eyes/fire, later scar/prosthetic states, and other variants are excluded.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "wavy_hair",
+          "value": "Wavy hair",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "orange_scarf",
+          "value": "Long orange scarf",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "brown_jacket",
+          "value": "Brown cropped jacket",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cropped_jacket",
+          "value": "Cropped jacket",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "puffy_short_sleeves",
+          "value": "Puffy short sleeves",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "Cropped yellow tube top",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "Fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "Brown belt with a buckle",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_shorts",
+          "value": "Black shorts",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "uneven_legwear",
+          "value": "Asymmetrical legwear",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "Knee-high sock on one leg",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "over_kneehighs",
+          "value": "Over-knee sock on the other leg",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "Brown footwear",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High-heeled boots",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "knee_boots",
+          "value": "Knee boots",
+          "source_refs": [
+            "danbooru:wiki:yang_xiao_long"
+          ]
+        }
+      ]
+    }
+  ]
+}

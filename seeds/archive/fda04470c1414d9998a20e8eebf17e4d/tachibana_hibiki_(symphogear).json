@@ -1,0 +1,78 @@
+{
+  "character_tag": "tachibana_hibiki_(symphogear)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tachibana_hibiki_(symphogear)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tachibana_hibiki_(symphogear)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tachibana_hibiki_(symphogear).json",
+      "source_tier": 1,
+      "title": "tachibana_hibiki_(symphogear)",
+      "excerpt": "She's one of the six main protagonists of the [[Senki Zesshou Symphogear]] series.\r\n\r\nShe is a Symphogear user and wields the Gungnir relic.\r\n\r\nHibiki has orange eyes with short light brown hair fastened with two red clips on either side of her head. She is mo",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:tachibana_hibiki_(symphogear)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tachibana_hibiki_(symphogear)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tachibana_hibiki_(symphogear)",
+      "source_tier": 1,
+      "title": "tachibana_hibiki_(symphogear)",
+      "excerpt": "She's one of the six main protagonists of the [[Senki Zesshou Symphogear]] series.\r\n\r\nShe is a Symphogear user and wields the Gungnir relic.\r\n\r\nHibiki has orange eyes with short light brown hair fastened with two red clips on either side of her head. She is mo",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tachibana_hibiki_(symphogear)::default",
+      "variant_tag": "tachibana_hibiki_(symphogear)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:tachibana_hibiki_(symphogear)",
+            "gelbooru:wiki:tachibana_hibiki_(symphogear)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:tachibana_hibiki_(symphogear)",
+            "gelbooru:wiki:tachibana_hibiki_(symphogear)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:tachibana_hibiki_(symphogear)",
+            "gelbooru:wiki:tachibana_hibiki_(symphogear)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:tachibana_hibiki_(symphogear)",
+            "gelbooru:wiki:tachibana_hibiki_(symphogear)"
+          ]
+        }
+      ]
+    }
+  ]
+}

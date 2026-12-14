@@ -1,0 +1,213 @@
+{
+  "character_tag": "blue_oak",
+  "sources": [
+    {
+      "id": "danbooru:wiki:blue_oak",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "blue_oak",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/blue_oak.json",
+      "source_tier": 1,
+      "title": "blue_oak",
+      "excerpt": "[b]Blue[/b], known as [b]Green[/b] (グリーン) in Japan, is a character introduced in [i][[pokemon|Pokémon]] [[pokemon red/green/blue/yellow|Red and Green]][/i].\r\n\r\n[quote]\r\nThis highly skilled, powerhouse Trainer prominent in Kanto is the grandson of the famous [[",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:blue_oak",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "blue_oak",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=blue_oak",
+      "source_tier": 1,
+      "title": "blue_oak",
+      "excerpt": "[b]Blue[/b], known as [b]Green[/b] (グリーン) in Japan, is a character introduced in [i][[pokemon|Pokémon]] [[pokemon rgby|Red and Green]][/i].\r\n\r\nThis highly skilled, powerhouse Trainer prominent in Kanto is the grandson of the famous Professor Oak. [[Red (pokemo",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "blue_oak::default",
+      "variant_tag": "blue_oak",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Belt",
+          "canonical_tag": "belt",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Belt Buckle",
+          "canonical_tag": "belt_buckle",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Black Belt",
+          "canonical_tag": "black_belt",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Breast Pocket",
+          "canonical_tag": "breast_pocket",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Pocket",
+          "canonical_tag": "pocket",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Grey Footwear",
+          "canonical_tag": "grey_footwear",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Orange Hair",
+          "canonical_tag": "orange_hair",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Spiked Hair",
+          "canonical_tag": "spiked_hair",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Grey Jacket",
+          "canonical_tag": "grey_jacket",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Leather Jacket",
+          "canonical_tag": "leather_jacket",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Brown Pants",
+          "canonical_tag": "brown_pants",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:blue_oak",
+            "gelbooru:wiki:blue_oak"
+          ]
+        }
+      ]
+    }
+  ]
+}

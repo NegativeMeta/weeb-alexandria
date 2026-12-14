@@ -1,0 +1,87 @@
+{
+  "character_tag": "nanachi_(made_in_abyss)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nanachi_(made_in_abyss)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nanachi_(made_in_abyss)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nanachi_(made_in_abyss).json",
+      "source_tier": 1,
+      "title": "nanachi_(made_in_abyss)",
+      "excerpt": "Nanachi looks like an [[furry|anthropomorphic]] rabbit with goat-like [[horizontal pupils]] and a long tail.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nanachi_(made_in_abyss)::default",
+      "variant_tag": "nanachi_(made_in_abyss)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Made in Abyss Nanachi; anthropomorphic rabbit with goat-like horizontal pupils and long tail, often wearing a horned helmet; white hair and yellow eyes unchanged from human form; gender tagged 1other. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "gender",
+          "canonical_tag": "1other",
+          "value": "1other",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "yellow_eyes",
+          "value": "yellow eyes",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "horned_helmet",
+          "value": "horned helmet",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "helmet",
+          "value": "helmet",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:nanachi_(made_in_abyss)"
+          ]
+        }
+      ]
+    }
+  ]
+}

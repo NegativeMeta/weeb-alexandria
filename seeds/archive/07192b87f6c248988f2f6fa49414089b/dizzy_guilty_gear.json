@@ -1,0 +1,51 @@
+{
+  "character_tag": "dizzy_(guilty_gear)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:dizzy_(guilty_gear)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "dizzy_(guilty_gear)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/dizzy_(guilty_gear).json",
+      "source_tier": 1,
+      "title": "Dizzy (Guilty Gear)",
+      "excerpt": "She is not fully able to control her Gear powers, and her [[wings]] can transform (into [[Undine (guilty gear)|]] and [[Necro_(guilty_gear)|]]) and fight for her, against her will if necessary.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "e621:wiki:dizzy_(guilty_gear)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "dizzy_(guilty_gear)",
+      "source_url": "https://e621.net/wiki_pages/dizzy_(guilty_gear).json",
+      "source_tier": 1,
+      "title": "Dizzy (Guilty Gear)",
+      "excerpt": "sporting a reptile tail and two wings. Her left wing is [[Undine]], her right wing is [[Necro (Guilty Gear)|Necro]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "dizzy_(guilty_gear)::default",
+      "variant_tag": "dizzy_(guilty_gear)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only the wing feature available in this batch's appearance-candidate projection is included.",
+      "features": [
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "Two wings that manifest as Undine and Necro",
+          "source_refs": [
+            "danbooru:wiki:dizzy_(guilty_gear)",
+            "e621:wiki:dizzy_(guilty_gear)"
+          ]
+        }
+      ]
+    }
+  ]
+}

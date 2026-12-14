@@ -1,0 +1,159 @@
+{
+  "character_tag": "yoisaki_kanade",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yoisaki_kanade",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yoisaki_kanade",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yoisaki_kanade.json",
+      "source_tier": 1,
+      "title": "yoisaki_kanade",
+      "excerpt": "A [[Project Sekai]] character. She is the leader of [[25-ji Nightcord de. (project sekai)|]] music circle. Voiced by [[Kusunoki Tomori]] \r\n\r\nKanade has [[very long hair|very long]] [[straight hair|straight]] light [[blue hair|blue]]/[[grey hair|grey]] hair, wi",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:yoisaki_kanade",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yoisaki_kanade",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yoisaki_kanade",
+      "source_tier": 1,
+      "title": "yoisaki_kanade",
+      "excerpt": "A [[Project Sekai]] character. She is the leader of [[25-ji Nightcord de. (project sekai)|]] music circle. \r\n\r\nh4. Appearance and outfit\r\n* !post #7365769\r\n* !post #7365770: 3rd anniversary outfit\r\nKanade has [[straight hair|straight]] [[very long hair|very lo",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yoisaki_kanade::default",
+      "variant_tag": "yoisaki_kanade",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Long Hair Between Eyes",
+          "canonical_tag": "long_hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Grey Hair",
+          "canonical_tag": "grey_hair",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Straight Hair",
+          "canonical_tag": "straight_hair",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Very Long Hair",
+          "canonical_tag": "very_long_hair",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeves Past Wrists",
+          "canonical_tag": "sleeves_past_wrists",
+          "source_refs": [
+            "danbooru:wiki:yoisaki_kanade",
+            "gelbooru:wiki:yoisaki_kanade"
+          ]
+        }
+      ]
+    }
+  ]
+}

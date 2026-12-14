@@ -1,0 +1,78 @@
+{
+  "character_tag": "falin_touden",
+  "sources": [
+    {
+      "id": "danbooru:wiki:falin_touden",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "falin_touden",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/falin_touden.json",
+      "source_tier": 1,
+      "title": "Falin Touden",
+      "excerpt": "Like her brother, she has [[brown eyes]] (although they are often [[closed eyes|closed]]) and [[grey hair|platinum]]-[[blonde hair|blonde]] hair. Her adventuring garb includes a [[blue headwear|blue hat]] and [[blue robe|blue]]-and-[[white robe]], and she wields a [[mace]] that resembles a street light.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:falin_touden",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "falin_touden",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=falin_touden",
+      "source_tier": 1,
+      "title": "Falin Touden",
+      "excerpt": "Like her brother, she has [[brown eyes]] (although they are often [[closed eyes|closed]]) and [[grey hair|platinum]]-[[blonde hair|blonde]] hair. Her adventuring garb includes a [[blue headwear|blue hat]] and [[blue robe|blue]]-and-[[white robe]], and she wields a [[mace]] that resembles a street light.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "falin_touden::default",
+      "variant_tag": "falin_touden",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default tallman design only; her chimera transformation is a separate form and is excluded here. The source describes her hair as platinum blonde, so the linked grey-hair tag is not treated as a second hair color.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Platinum blonde hair",
+          "source_refs": [
+            "danbooru:wiki:falin_touden",
+            "gelbooru:wiki:falin_touden"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:falin_touden",
+            "gelbooru:wiki:falin_touden"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "closed_eyes",
+          "value": "Often closed eyes",
+          "source_refs": [
+            "danbooru:wiki:falin_touden",
+            "gelbooru:wiki:falin_touden"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "robe",
+          "value": "Blue-and-white adventuring robe",
+          "source_refs": [
+            "danbooru:wiki:falin_touden",
+            "gelbooru:wiki:falin_touden"
+          ]
+        }
+      ]
+    }
+  ]
+}

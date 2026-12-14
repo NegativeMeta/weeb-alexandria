@@ -1,0 +1,71 @@
+{
+  "character_tag": "hishikawa_rikka",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hishikawa_rikka",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hishikawa_rikka",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hishikawa_rikka.json",
+      "source_tier": 1,
+      "title": "hishikawa_rikka",
+      "excerpt": "Rikka has [[blue eyes]] and [[long hair|long]] [[blue hair]]. Sometimes she wears [[red-framed eyewear|red-framed]] [[glasses]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hishikawa_rikka::default",
+      "variant_tag": "hishikawa_rikka",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "DokiDoki Precure Hishikawa Rikka; blue eyes, long blue hair, sometimes red-framed glasses. Cure Diamond form excluded as alternate variant.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "danbooru:wiki:hishikawa_rikka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:hishikawa_rikka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "blue hair",
+          "source_refs": [
+            "danbooru:wiki:hishikawa_rikka"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:hishikawa_rikka"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "glasses",
+          "source_refs": [
+            "danbooru:wiki:hishikawa_rikka"
+          ]
+        }
+      ]
+    }
+  ]
+}

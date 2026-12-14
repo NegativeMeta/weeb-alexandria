@@ -1,0 +1,330 @@
+{
+  "character_tag": "taigei_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:taigei_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "taigei_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/taigei_(kancolle).json",
+      "source_tier": 1,
+      "title": "taigei_(kancolle)",
+      "excerpt": "[[Kantai Collection]]'s personification of the Japanese submarine tender [i]Taigei[/i]. Upon remodel her name changes to [[Ryuuhou (Kancolle)|]]. Character design by [[Kujou Ichiso]], voiced by [[Ogura Yui]].\r\n\r\nShe has [[long hair|long]] [[purple hair]] with ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:taigei_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "taigei_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=taigei_(kancolle)",
+      "source_tier": 1,
+      "title": "taigei_(kancolle)",
+      "excerpt": "大鯨 （\"Great Whale\"）\r\n\r\nSubmarine Tender Taigei, later known as Light Aircraft Carrier Ryuuhou, in [[Kantai Collection]].\r\n\r\nCharacter design by [[Kujou Ichiso]], voiced by [[Ogura Yui]].\r\n\r\nh4. Appearance\r\nShe wears a white and blue [[serafuku]] with a red [[ne",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "taigei_(kancolle)::default",
+      "variant_tag": "taigei_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Apron",
+          "canonical_tag": "apron",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "White Apron",
+          "canonical_tag": "white_apron",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Kimono",
+          "canonical_tag": "kimono",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Serafuku",
+          "canonical_tag": "serafuku",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Rudder Footwear",
+          "canonical_tag": "rudder_footwear",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Sandals",
+          "canonical_tag": "sandals",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Purple Hair",
+          "canonical_tag": "purple_hair",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Flaps",
+          "canonical_tag": "hair_flaps",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Low Twintails",
+          "canonical_tag": "low_twintails",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Pantyhose",
+          "canonical_tag": "black_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Pantyhose",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Blue Skirt",
+          "canonical_tag": "blue_skirt",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Blue Sailor Collar",
+          "canonical_tag": "blue_sailor_collar",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Necklace",
+          "canonical_tag": "necklace",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Long Sleeves",
+          "canonical_tag": "long_sleeves",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Bikini",
+          "canonical_tag": "bikini",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sailor Shirt",
+          "canonical_tag": "sailor_shirt",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:taigei_(kancolle)",
+            "gelbooru:wiki:taigei_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

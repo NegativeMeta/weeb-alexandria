@@ -1,0 +1,239 @@
+{
+  "character_tag": "kuroshio_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kuroshio_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kuroshio_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kuroshio_(kancolle).json",
+      "source_tier": 1,
+      "title": "kuroshio_(kancolle)",
+      "excerpt": "She is portrayed with [[short_hair|short]] [[black hair]] with a [[hairclip]] on the left side, and [[green eyes]]. Her default outfit is the Konishi-style [i]Kagerou[/i]-class uniform: a [[black vest]], [[white shirt]], [[bike shorts]] [[shorts_under_skirt|under]] the [[pleated skirt]], [[white gloves]], [[grey socks|grey kneehighs]], and [[brown footwear|brown]] [[loafers]]. Each class member has a different color for their [[neck ribbon]]: hers is [[blue ribbon|blue]]/[[black ribbon|black]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kuroshio_(kancolle)::default",
+      "variant_tag": "kuroshio_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Kuroshio; short black hair hairclip green eyes small breasts, Kagerou-class uniform black vest white shirt bike shorts under pleated skirt white gloves grey kneehighs brown loafers, blue/black neck ribbon. Tail candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "green eyes",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "small_breasts",
+          "value": "small breasts",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "hairclip",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_ribbon",
+          "value": "black ribbon",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blue_ribbon",
+          "value": "blue ribbon",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "neck_ribbon",
+          "value": "neck ribbon",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_vest",
+          "value": "black vest",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "vest",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "bike_shorts",
+          "value": "bike shorts",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts_under_skirt",
+          "value": "shorts under skirt",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "shorts",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "white gloves",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "grey_socks",
+          "value": "grey socks",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "socks",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "brown footwear",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:kuroshio_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

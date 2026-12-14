@@ -1,0 +1,63 @@
+{
+  "character_tag": "hoshino_(swimsuit)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hoshino_(swimsuit)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hoshino_(swimsuit)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hoshino_(swimsuit)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "Hoshino (Swimsuit) (Blue Archive)",
+      "excerpt": "In this costume, Hoshino wears a simple [[white bikini|white]] [[frilled bikini]] and a simple [[blue jacket]]. She also has a [[sunglasses]] [[eyewear on head|on top of her head]]. She's almost always seen with her whale-shaped floatie as seen in the character art.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hoshino_(swimsuit)_(blue_archive)::default",
+      "variant_tag": "hoshino_(swimsuit)_(blue_archive)",
+      "display_name": "Hoshino's official summer swimsuit appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "local_booru_wiki_reviewed",
+      "notes": "The Danbooru wiki identifies this tag as Hoshino's official summer costume and describes the white frilled bikini, blue jacket and sunglasses on her head. The ring candidate comes from the unrelated phrase about wearing a school swimsuit and is excluded.",
+      "features": [
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "Sunglasses resting on top of her head",
+          "source_refs": [
+            "danbooru:wiki:hoshino_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "blue_jacket",
+          "value": "Blue jacket",
+          "source_refs": [
+            "danbooru:wiki:hoshino_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "frilled_bikini",
+          "value": "Frilled bikini",
+          "source_refs": [
+            "danbooru:wiki:hoshino_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_bikini",
+          "value": "White bikini",
+          "source_refs": [
+            "danbooru:wiki:hoshino_(swimsuit)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "character_tag": "kurosawa_dia",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kurosawa_dia",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kurosawa_dia",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kurosawa_dia.json",
+      "source_tier": 1,
+      "title": "Kurosawa Dia",
+      "excerpt": "She has [[aqua eyes]], [[long hair|long]] [[black hair]] with [[blunt bangs]], and a [[mole under mouth|mole below her mouth]].",
+      "captured_at": "2026-09-24"
+    },
+    {
+      "id": "gelbooru:wiki:kurosawa_dia",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kurosawa_dia",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kurosawa_dia",
+      "source_tier": 1,
+      "title": "Kurosawa Dia",
+      "excerpt": "One of the main characters of love_live!_sunshine!! and member of Aqours. A strict girl with green_eyes and long, black_hair . She has a mole_under_mouth . She's 17 years old and older sister of kurosawa_ruby . her image color is red",
+      "captured_at": "2026-09-24"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kurosawa_dia::default",
+      "variant_tag": "kurosawa_dia",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base visual traits only. Eye color is omitted because the local Danbooru and Gelbooru wiki entries disagree (aqua vs. green). Costume details are not described in the character wiki excerpt.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:kurosawa_dia",
+            "gelbooru:wiki:kurosawa_dia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:kurosawa_dia"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:kurosawa_dia"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_mouth",
+          "value": "Mole below the mouth",
+          "source_refs": [
+            "danbooru:wiki:kurosawa_dia",
+            "gelbooru:wiki:kurosawa_dia"
+          ]
+        }
+      ]
+    }
+  ]
+}

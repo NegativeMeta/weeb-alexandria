@@ -1,0 +1,60 @@
+{
+  "character_tag": "mayano_top_gun_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mayano_top_gun_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mayano_top_gun_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mayano_top_gun_(umamusume).json",
+      "source_tier": 1,
+      "title": "Mayano Top Gun (Umamusume)",
+      "excerpt": "A little maverick of a throughbred, Mayano Top Gun is a young-looking [[horse girl]] obsessed with aviation and trying to be [[age_conscious|treated as an adult]], demanding her [[Trainer (Umamusume)|]] take her on dates and bothering more \"mature\" girls for advice on how to be a lady. At the same time, she has many \"gifted child\" traits, such as an incredible talent for analyzing race strategies, quickly becoming bored of the \"easy\" training regiments she's given, and having a somewhat lacking attention span.\r\n\r\nIn real life, the horse was named after the film [[Top Gun]] (her jacket is nearly identical to that worn by [[Pete \"Maverick\" Mitchell]]), and fanartists often depict her alongside [[Tom Cruise]] or military aircraft from the movie. When [[Top Gun: Maverick]] was released in Japan, she was part of a cross-promotion to \"advertise the movie\":[/posts/5348482], with her voice actress attending a major premier.\r\n\r\nh4. Appearance\r\n\r\n* !post #3076236: [[Tracen School Uniform]]",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:mayano_top_gun_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mayano_top_gun_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mayano_top_gun_(umamusume)",
+      "source_tier": 1,
+      "title": "Mayano Top Gun (Umamusume)",
+      "excerpt": "A little Maverick of a throughbred, Mayano Top Gun is a young-looking [[horse girl]] who is named as well as having part of her personality based around the movie [[Top Gun]]. When she isn't spouting aeronautical references, she is trying (too hard) to be [[age_conscious|treated as an adult]], yet despite of this she is notably capable of learning quick and is able to grasp the situation such as answering a math question. This is reflect in game where she is capable of running in different strategies.\r\n\r\nHer racing outfit was influenced by the movie [[Top Gun]] (her jacket is nearly identical to that worn by [[Pete \"Maverick\" Mitchell]]). When it came to promote [[Top Gun: Maverick]] (or, rather, due to her very presence), she was the natural choice to \"advertise the movie\":[/posts/5348482].\r\n\r\nh4. Appearance\r\n\r\n* !post #3076236: [[Tracen School Uniform]]",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mayano_top_gun_(umamusume)::default",
+      "variant_tag": "mayano_top_gun_(umamusume)",
+      "display_name": "Mayano Top Gun in the Tracen school uniform",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local page identifies Mayano as a horse girl and explicitly lists the Tracen School Uniform as an appearance. Other appearance entries list distinct racing, casual and event outfits without describing their visual details.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "tracen_school_uniform",
+          "value": "Tracen School Uniform",
+          "source_refs": [
+            "danbooru:wiki:mayano_top_gun_(umamusume)",
+            "gelbooru:wiki:mayano_top_gun_(umamusume)"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "horse_girl",
+          "value": "Horse girl",
+          "source_refs": [
+            "danbooru:wiki:mayano_top_gun_(umamusume)",
+            "gelbooru:wiki:mayano_top_gun_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

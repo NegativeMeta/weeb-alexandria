@@ -1,0 +1,240 @@
+{
+  "character_tag": "leaf_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:leaf_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "leaf_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/leaf_(pokemon).json",
+      "source_tier": 1,
+      "title": "leaf_(pokemon)",
+      "excerpt": "[b]Leaf[/b] is the female player character in [[pokemon firered and leafgreen|Pokémon FireRed and LeafGreen]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:leaf_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "leaf_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=leaf_(pokemon)",
+      "source_tier": 1,
+      "title": "leaf_(pokemon)",
+      "excerpt": "[b]Leaf[/b] is the female player character in [i][[pokemon frlg|Pokémon FireRed and LeafGreen]][/i].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "leaf_(pokemon)::default",
+      "variant_tag": "leaf_(pokemon)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "White Shoes",
+          "canonical_tag": "white_shoes",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Wristband",
+          "canonical_tag": "wristband",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Flaps",
+          "canonical_tag": "hair_flaps",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Bucket Hat",
+          "canonical_tag": "bucket_hat",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "White Hat",
+          "canonical_tag": "white_hat",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Blue Socks",
+          "canonical_tag": "blue_socks",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Loose Socks",
+          "canonical_tag": "loose_socks",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Socks",
+          "canonical_tag": "socks",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Red Skirt",
+          "canonical_tag": "red_skirt",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Blue Shirt",
+          "canonical_tag": "blue_shirt",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sleeveless Shirt",
+          "canonical_tag": "sleeveless_shirt",
+          "source_refs": [
+            "danbooru:wiki:leaf_(pokemon)",
+            "gelbooru:wiki:leaf_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

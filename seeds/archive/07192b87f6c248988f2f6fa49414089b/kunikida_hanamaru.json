@@ -1,0 +1,68 @@
+{
+  "character_tag": "kunikida_hanamaru",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kunikida_hanamaru",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kunikida_hanamaru",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kunikida_hanamaru.json",
+      "source_tier": 1,
+      "title": "Kunikida Hanamaru",
+      "excerpt": "She has [[yellow eyes]] and [[medium hair|medium]]/[[long hair|long]], [[brown hair]] with [[sidelocks]]. She is close friends with [[Kurosawa Ruby]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:kunikida_hanamaru",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kunikida_hanamaru",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kunikida_hanamaru",
+      "source_tier": 1,
+      "title": "Kunikida Hanamaru",
+      "excerpt": "She has brown_eyes and long, brown_hair . She's 15 years old. Her image color is yellow",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kunikida_hanamaru::default",
+      "variant_tag": "kunikida_hanamaru",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only hair details that are consistent or directly described are included. The local sources disagree on eye color, so no eye-color tag is asserted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:kunikida_hanamaru",
+            "gelbooru:wiki:kunikida_hanamaru"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:kunikida_hanamaru",
+            "gelbooru:wiki:kunikida_hanamaru"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:kunikida_hanamaru"
+          ]
+        }
+      ]
+    }
+  ]
+}

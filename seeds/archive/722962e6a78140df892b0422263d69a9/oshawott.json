@@ -1,0 +1,47 @@
+{
+  "character_tag": "oshawott",
+  "sources": [
+    {
+      "id": "danbooru:wiki:oshawott",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "oshawott",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/oshawott.json",
+      "source_tier": 1,
+      "title": "oshawott",
+      "excerpt": "Based off a [[sea otter]]. Has [[white skin]] and an aqua torso, along with [[freckles|freckled cheeks]] and a [[seashell]] on its stomach.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "oshawott::default",
+      "variant_tag": "oshawott",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Pokemon Oshawott 0501 sea otter; white face/limbs aqua torso, freckled cheeks, scalchop seashell weapon on stomach. White/aqua colors have no candidate rows.",
+      "features": [
+        {
+          "facet": "face",
+          "canonical_tag": "freckles",
+          "value": "freckles",
+          "source_refs": [
+            "danbooru:wiki:oshawott"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:oshawott"
+          ]
+        }
+      ]
+    }
+  ]
+}

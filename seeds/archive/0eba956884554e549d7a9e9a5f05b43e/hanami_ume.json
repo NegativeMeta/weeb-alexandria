@@ -1,0 +1,143 @@
+{
+  "character_tag": "hanami_ume",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hanami_ume",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hanami_ume",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hanami_ume",
+      "source_tier": 1,
+      "title": "hanami_ume",
+      "excerpt": "She has [[brown eyes]] and [[medium hair|medium]] [[brown hair]] with an [[ahoge]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "0b36cbe4c0f3229d65b60d914039e19f6eef6e1afe88c6860caedd6cda66c46f"
+    },
+    {
+      "id": "gelbooru:wiki:hanami_ume",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hanami_ume",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hanami_ume",
+      "source_tier": 1,
+      "title": "hanami_ume",
+      "excerpt": "She has [[brown eyes]] and [[medium hair|medium]] [[brown hair]] with an [[ahoge]].",
+      "captured_at": "2026-12-01",
+      "source_sha256": "0b36cbe4c0f3229d65b60d914039e19f6eef6e1afe88c6860caedd6cda66c46f"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hanami_ume::default",
+      "variant_tag": "hanami_ume",
+      "display_name": "hanami_ume default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Gakuen Idolmaster. Hanami Saki's younger sister and rival. Brown eyes, medium brown hair with ahoge. Hatsuboshi Gakuen school uniform with pink cardigan instead of standard vest. Props excluded.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown Eyes",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown Hair",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium Hair",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hatsuboshi_gakuen_school_uniform",
+          "value": "Hatsuboshi Gakuen School Uniform",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cardigan",
+          "value": "Cardigan",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "pink_cardigan",
+          "value": "Pink Cardigan",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "Vest",
+          "source_refs": [
+            "danbooru:wiki:hanami_ume",
+            "gelbooru:wiki:hanami_ume"
+          ]
+        }
+      ]
+    }
+  ]
+}

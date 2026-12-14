@@ -1,0 +1,135 @@
+{
+  "character_tag": "heathcliff_(project_moon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:heathcliff_(project_moon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "heathcliff_(project_moon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/heathcliff_(project_moon).json",
+      "source_tier": 1,
+      "title": "heathcliff_(project_moon)",
+      "excerpt": "He has [[short hair|short]], [[messy hair|messy]], [[brown hair|brown hair]], [[dark skin]], [[purple eyes]], [[scar|scars]] across his entire body",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "heathcliff_(project_moon)::default",
+      "variant_tag": "heathcliff_(project_moon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Limbus Company Heathcliff Sinner 07; short messy brown hair, purple eyes, scars across body, white collared shirt red necktie black pants. Ring/collar/baseball-bat prop candidates excluded; dark_skin has no candidate pair.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "messy_hair",
+          "value": "messy hair",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "purple eyes",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "scar",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "collared shirt",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_necktie",
+          "value": "red necktie",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "necktie",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "black pants",
+          "source_refs": [
+            "danbooru:wiki:heathcliff_(project_moon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

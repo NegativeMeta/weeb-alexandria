@@ -1,0 +1,39 @@
+{
+  "character_tag": "aino_minako",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:aino_minako",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "aino_minako",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=aino_minako",
+      "source_tier": 1,
+      "title": "Aino Minako",
+      "excerpt": "A blonde teen girl who wears a red hair ribbon.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "aino_minako::default",
+      "variant_tag": "aino_minako",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Only the red hair ribbon has an appearance candidate in this snapshot; Sailor V and Sailor Venus outfit details are not mixed into the default profile.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "Red hair ribbon",
+          "source_refs": [
+            "gelbooru:wiki:aino_minako"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "character_tag": "heanna_sumire",
+  "sources": [
+    {
+      "id": "danbooru:wiki:heanna_sumire",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "heanna_sumire",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/heanna_sumire.json",
+      "source_tier": 1,
+      "title": "heanna_sumire",
+      "excerpt": "An idol from [[Love Live! Superstar!!]]. \r\n\r\nShe has [[green eyes]], [[blonde hair]], [[blunt bangs]], and a [[red hairband|red]] [[hairband]] with a small [[white bow|white]] [[bow hairband|bow]]. Sh",
+      "captured_at": "2026-11-05",
+      "source_sha256": "0816f251d7e8a85d15f84efc9a5669d0176adcb57d0db01af2d0441ecf93120e"
+    },
+    {
+      "id": "gelbooru:wiki:heanna_sumire",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "heanna_sumire",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=heanna_sumire",
+      "source_tier": 1,
+      "title": "heanna_sumire",
+      "excerpt": "平安名すみれ A teen girl with long, blonde_hair . She is one of the main characters of love_live!_superstar!! and is a member of Liella. She is a hard-working former child actor who fancies herself a vetera",
+      "captured_at": "2026-11-05",
+      "source_sha256": "809e085104cbc78ea8c271524f11969c21b82d244da82c46d026cd41a1d901e4"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "heanna_sumire::default",
+      "variant_tag": "heanna_sumire",
+      "display_name": "heanna_sumire default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Love Live! Superstar!! idol. Green eyes, blonde hair, blunt bangs, red hairband with white bow. School uniform with white thighhighs.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Bow",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "white_bow",
+          "value": "White Bow",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green Eyes",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde Hair",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt Bangs",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bow_hairband",
+          "value": "Bow Hairband",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairband",
+          "value": "Hairband",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "red_hairband",
+          "value": "Red Hairband",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "White Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:heanna_sumire",
+            "gelbooru:wiki:heanna_sumire"
+          ]
+        }
+      ]
+    }
+  ]
+}

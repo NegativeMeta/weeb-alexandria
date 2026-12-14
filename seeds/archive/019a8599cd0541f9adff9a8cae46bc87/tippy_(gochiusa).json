@@ -1,0 +1,60 @@
+{
+  "character_tag": "tippy_(gochiusa)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tippy_(gochiusa)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tippy_(gochiusa)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tippy_(gochiusa).json",
+      "source_tier": 1,
+      "title": "tippy_(gochiusa)",
+      "excerpt": "A female [[Angora Rabbit]], and a prominent pet character from [[Gochuumon wa Usagi Desu ka?]]",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:tippy_(gochiusa)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tippy_(gochiusa)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tippy_(gochiusa)",
+      "source_tier": 1,
+      "title": "tippy_(gochiusa)",
+      "excerpt": "An [[Angora Rabbit]], and a prominent pet character from [[Gochuumon wa Usagi Desu ka?]]",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tippy_(gochiusa)::default",
+      "variant_tag": "tippy_(gochiusa)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:tippy_(gochiusa)",
+            "gelbooru:wiki:tippy_(gochiusa)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:tippy_(gochiusa)",
+            "gelbooru:wiki:tippy_(gochiusa)"
+          ]
+        }
+      ]
+    }
+  ]
+}

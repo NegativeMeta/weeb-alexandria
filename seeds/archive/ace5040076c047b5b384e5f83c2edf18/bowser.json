@@ -1,0 +1,123 @@
+{
+  "character_tag": "bowser",
+  "sources": [
+    {
+      "id": "danbooru:wiki:bowser",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "bowser",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/bowser.json",
+      "source_tier": 1,
+      "title": "bowser",
+      "excerpt": "The King of the Koopas, and [[Mario]]'s arch-nemesis. He frequently kidnaps [[Princess Peach]] and terrorizes the Mushroom Kingdom.\r\n\r\n[[Bowser Jr.]] is his son. The [[Koopalings]] were formerly considered to be his children as well, but this has been \"officia",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:bowser",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "bowser",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=bowser",
+      "source_tier": 1,
+      "title": "bowser",
+      "excerpt": "The iconic villain of the Super Mario Bros. franchise. He is also known as King Koopa. A giant fire breathing turtle who wears spiked bracelets and has fiery red hair. He first appeared in Super Mario Bros. 1 and has consistently appeared in the Mario series s",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:bowser",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "bowser",
+      "source_url": "https://e621.net/wiki_pages/bowser.json",
+      "source_tier": 1,
+      "title": "bowser",
+      "excerpt": "thumb #2485712 thumb #2560605 thumb #3220269\n\n[b]Bowser[/b], also known as [b]King Koopa[/b] in Japan, is the primary antagonist of the [i][[mario_bros|Mario Bros.]][/i] video game series developed by Nintendo. He is the leader of the turtle-like [[Koopa]] rac",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "bowser::default",
+      "variant_tag": "bowser",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Bracelet",
+          "canonical_tag": "bracelet",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Red Hair",
+          "canonical_tag": "red_hair",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        },
+        {
+          "facet": "horns",
+          "value": "Horns",
+          "canonical_tag": "horns",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:bowser",
+            "gelbooru:wiki:bowser",
+            "e621:wiki:bowser"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "character_tag": "kasane_teto_(utau)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kasane_teto_(utau)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kasane_teto_(utau)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kasane_teto_(utau).json",
+      "source_tier": 1,
+      "title": "kasane_teto_(utau)",
+      "excerpt": "[[Kasane Teto]]'s original [[UTAU]] design, which is basically a derivative of [[Hatsune Miku]]'s original V2 design.\r\n\r\nShe has [[red eyes]] and [[red hair]] with [[twin drills]]. She wears a [[sleeveless shirt]] with [[breast pocket]]s and buttons down the c",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kasane_teto_(utau)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kasane_teto_(utau)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kasane_teto_(utau)",
+      "source_tier": 1,
+      "title": "kasane_teto_(utau)",
+      "excerpt": "[[Kasane Teto]]'s original [[UTAU]] design, which is basically a derivative of [[Hatsune Miku]]'s original V2 design.\r\n\r\nShe has [[red eyes]] and [[red hair]] with [[twin drills]]. She wears a [[sleeveless shirt]] with [[breast pocket]]s and buttons down the c",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kasane_teto_(utau)::default",
+      "variant_tag": "kasane_teto_(utau)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Breast Pocket",
+          "canonical_tag": "breast_pocket",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Buttons",
+          "canonical_tag": "buttons",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Pocket",
+          "canonical_tag": "pocket",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Red Hair",
+          "canonical_tag": "red_hair",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Miniskirt",
+          "canonical_tag": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Pleated Skirt",
+          "canonical_tag": "pleated_skirt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Detached Sleeves",
+          "canonical_tag": "detached_sleeves",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sleeveless Shirt",
+          "canonical_tag": "sleeveless_shirt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(utau)",
+            "gelbooru:wiki:kasane_teto_(utau)"
+          ]
+        }
+      ]
+    }
+  ]
+}

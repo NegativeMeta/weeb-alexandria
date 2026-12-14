@@ -1,0 +1,73 @@
+{
+  "character_tag": "godzilla",
+  "sources": [
+    {
+      "id": "danbooru:wiki:godzilla",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "godzilla",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/godzilla.json",
+      "source_tier": 1,
+      "title": "godzilla",
+      "excerpt": "The titular [[kaiju]] from [[Godzilla (series)|]] series. Characterized as a giant, black, theropod-like creature with [[spines]], [[scales]], and a long [[tail]].\r\n\r\nIts origin and characteristic vary in each films and media it appeared. For example, the one ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:godzilla",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "godzilla",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=godzilla",
+      "source_tier": 1,
+      "title": "godzilla",
+      "excerpt": "The titular [[kaiju|kaiju]] from [[godzilla (series)|Godzilla]] series. Characterized as a giant, black theropod-like creature with spine scales and long tails. Its origin and characteristic vary in each films and media it appeared. For example, the one who ap",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:godzilla",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "godzilla",
+      "source_url": "https://e621.net/wiki_pages/godzilla.json",
+      "source_tier": 1,
+      "title": "godzilla",
+      "excerpt": "The king of the monsters himself. First showing up in 1954 in his self-titled movie as a metaphor for the effects of nuclear destruction, this dinosaurlike monster has gone through many different incarnations over 60+ years.\r\n\r\nNote that Godzilla is usually de",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "godzilla::default",
+      "variant_tag": "godzilla",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:godzilla",
+            "gelbooru:wiki:godzilla",
+            "e621:wiki:godzilla"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:godzilla",
+            "gelbooru:wiki:godzilla",
+            "e621:wiki:godzilla"
+          ]
+        }
+      ]
+    }
+  ]
+}

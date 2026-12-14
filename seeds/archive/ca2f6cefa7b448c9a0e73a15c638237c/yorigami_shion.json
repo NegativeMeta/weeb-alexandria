@@ -1,0 +1,95 @@
+{
+  "character_tag": "yorigami_shion",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yorigami_shion",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yorigami_shion",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yorigami_shion.json",
+      "source_tier": 1,
+      "title": "Yorigami Shion",
+      "excerpt": "Being a Poverty Goddess, Shion is depicted in tatters, unlike her sister. She wears a [[hair bow]] atop her [[blue hair]]. Her hair length is ambiguous; Harukawa's portrait of her depicts her with [[long hair]] blending with her blue aura, but the in-game sprites depict her with [[short hair]]. She has [[blue eyes]]. Shion wears a [[short sleeves|short-sleeved]] [[grey hoodie]] with the [[hood down]] and a [[blue skirt]], going [[barefoot]]. She also has a black [[stuffed cat]] perched on her arm and she holds a [[damaged]] [[bowl]]. Similar to her sister, she wears [[bangle|gold bangles]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yorigami_shion::default",
+      "variant_tag": "yorigami_shion",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Uses her in-game sprite as the starter look, which has short hair. Harukawa's long-haired portrait is kept separate; other unsupported visual details are omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "blue_hair",
+          "value": "Blue hair",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair in the in-game sprites",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_bow",
+          "value": "Hair bow",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_skirt",
+          "value": "Blue skirt",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "short_sleeves",
+          "value": "Short sleeves",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "bangle",
+          "value": "Gold bangles",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "bowl",
+          "value": "Damaged bowl",
+          "source_refs": [
+            "danbooru:wiki:yorigami_shion"
+          ]
+        }
+      ]
+    }
+  ]
+}

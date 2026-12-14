@@ -1,0 +1,135 @@
+{
+  "character_tag": "hina_(dress)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hina_(dress)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hina_(dress)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hina_(dress)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "hina_(dress)_(blue_archive)",
+      "excerpt": "In this outfit, Hina compresses her long hair into a large knot, leaving a [[single sidelock]] on her left hair. She wears a purple [[medium dress]] with a purple [[elbow gloves]] and a [[purple pantyhose]] and a pair of [[purple shoes]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hina_(dress)_(blue_archive)::default",
+      "variant_tag": "hina_(dress)_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Blue Archive Hina (Dress); long hair compressed into large knot with single sidelock, purple medium dress, purple elbow gloves, purple pantyhose, purple shoes. Tail candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "single_sidelock",
+          "value": "single sidelock",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "medium_dress",
+          "value": "medium dress",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "cocktail_dress",
+          "value": "cocktail dress",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "gown",
+          "value": "gown",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "elbow gloves",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "purple_pantyhose",
+          "value": "purple pantyhose",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pantyhose",
+          "value": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "purple_shoes",
+          "value": "purple shoes",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:hina_(dress)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

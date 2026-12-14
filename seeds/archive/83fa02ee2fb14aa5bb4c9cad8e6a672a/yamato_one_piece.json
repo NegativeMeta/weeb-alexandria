@@ -1,0 +1,87 @@
+{
+  "character_tag": "yamato_(one_piece)",
+  "sources": [
+    {
+      "id": "e621:wiki:yamato_(one_piece)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "yamato_(one_piece)",
+      "source_url": "https://e621.net/wiki_pages/yamato_(one_piece)",
+      "source_tier": 1,
+      "title": "Yamato (One Piece)",
+      "excerpt": "Appearance.\r\nYamato is tall, being slightly over twice Luffy's height but not nearly as tall as Kaido. Yamato has long, white hair that is bound between orange rods into a ponytail at the back, which fades into aqua green and then blue the further down it goes, and ends in rectangular locks similar to Kaido. Yamato also has large, orange eyes with prominent eyelashes, and wears gold hoop earrings on both ears and has red horns. Clothing-wise, Yamato wears a pair of red hakama pants and sandals, and, much like Oden, wears a large purple and white nio-daisuki behind the back.[5]\r\n\r\nYamato's current outfit is a sleeveless white garment with a diamond-shaped design on both sides and an indigo, wisp-patterned bottom half. This garment was originally a sleeved kimono with long white sleeves, but these were later ripped off, leaving the garment sleeveless and making it more form-fitting. Also, while in disguise, Yamato originally also wore a hannya mask, which has a wig with an extremely long and wild mane attached to the top and a long goatee attached to the bottom.[5]\r\n\r\nAround 3–4 years ago, Yamato wore a long-sleeved outfit similar to her current one, but with different symbols on the breast area. The symbols resemble an oden skewer.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yamato_(one_piece)::default",
+      "variant_tag": "yamato_(one_piece)",
+      "display_name": "Current One Piece appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Current outfit only. Earlier long-sleeved kimono, disguise, and transformed wolf form are separate appearances. Hair, horns, earrings, clothing, and footwear details come from the e621 wiki; only accepted candidate features are published.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Long white hair fading through aqua green to blue",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail secured by orange rods",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "horns",
+          "value": "Red horns",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "earrings",
+          "value": "Gold hoop earrings",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "kimono",
+          "value": "Current sleeveless kimono-derived garment",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "Sleeveless current outfit",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sandals",
+          "value": "Sandals",
+          "source_refs": [
+            "e621:wiki:yamato_(one_piece)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "character_tag": "hilbert_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hilbert_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hilbert_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hilbert_(pokemon).json",
+      "source_tier": 1,
+      "title": "Hilbert (Pokemon)",
+      "excerpt": "He has [[brown eyes]] and [[short hair|short]] [[brown hair]]. He wears a [[red headwear|red]] [[poke ball print]] [[hat]], a [[black shirt|black]] [[t-shirt]] under a [[long sleeves|long sleeve]] [[blue jacket]], a [[black belt]] with a silver metal [[belt buckle|buckle]], [[grey pants]], [[red footwear|red]] [[shoes]], and carries a [[messenger bag]].",
+      "captured_at": "2026-09-27"
+    },
+    {
+      "id": "gelbooru:wiki:hilbert_(pokemon)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hilbert_(pokemon)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hilbert_(pokemon)",
+      "source_tier": 1,
+      "title": "Hilbert (Pokemon)",
+      "excerpt": "He has [[brown eyes]] and [[short hair|short]] [[brown hair]]. He wears a [[red headwear|red]] [[poke ball print]] [[hat]], a [[black shirt|black]] [[t-shirt]] under a [[long sleeves|long sleeve]] [[blue jacket]], a [[black belt]] with a silver metal [[belt buckle|buckle]], [[grey pants]], [[red footwear|red]] [[shoes]], and carries a [[messenger bag]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hilbert_(pokemon)::default",
+      "variant_tag": "hilbert_(pokemon)",
+      "display_name": "Hilbert's default Pokémon Black and White appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe the standard player-character design. The manga counterpart and Pokémon Masters EX outfits are listed separately and are not combined with this default profile.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "black_belt",
+          "value": "Black belt",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt_buckle",
+          "value": "Silver metal belt buckle",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "poke_ball_print",
+          "value": "Poké Ball print on the hat",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "red_footwear",
+          "value": "Red footwear",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "Red shoes",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Red hat with a Poké Ball print",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "blue_jacket",
+          "value": "Blue jacket",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "grey_pants",
+          "value": "Grey pants",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long sleeves",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_shirt",
+          "value": "Black T-shirt worn under the jacket",
+          "source_refs": [
+            "danbooru:wiki:hilbert_(pokemon)",
+            "gelbooru:wiki:hilbert_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

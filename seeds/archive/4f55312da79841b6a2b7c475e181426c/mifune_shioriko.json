@@ -1,0 +1,111 @@
+{
+  "character_tag": "mifune_shioriko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mifune_shioriko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mifune_shioriko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mifune_shioriko.json",
+      "source_tier": 1,
+      "title": "Mifune Shioriko",
+      "excerpt": "She has [[red eyes|red]] or [[orange eyes|orange eyes]], and a [[short hair|short]] to [[medium hair|medium]] [[green hair|green]]-[[black hair|black]] [[bob cut]] with [[swept bangs]] and a small [[hair ribbon]] on the side. She typically has a clearly defined [[fang]]. As the student council president, sometimes she wears a red [[armband]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mifune_shioriko::default",
+      "variant_tag": "mifune_shioriko",
+      "display_name": "Shioriko's Nijigasaki school-uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The source reports red or orange eyes, green-black hair ranging from short to medium length, and a small side ribbon. Her anime and ALL STARS characterization differ, but the source gives the same core visual description.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes in some depictions",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "orange_eyes",
+          "value": "Orange eyes in other depictions",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair in some depictions",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium-length hair in other depictions",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "Green hair",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "swept_bangs",
+          "value": "Swept bangs",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "Small ribbon on the side of her hair",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "fang",
+          "value": "Fang",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "nijigasaki_school_uniform",
+          "value": "Nijigasaki school uniform",
+          "source_refs": [
+            "danbooru:wiki:mifune_shioriko"
+          ]
+        }
+      ]
+    }
+  ]
+}

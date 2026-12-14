@@ -1,0 +1,123 @@
+{
+  "character_tag": "nikki_(nikki)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nikki_(nikki)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nikki_(nikki)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nikki_(nikki).json",
+      "source_tier": 1,
+      "title": "nikki_(nikki)",
+      "excerpt": "Titular character from the [[Nikki (series)|Nikki series]]. An ordinary girl who was taken to Miraland in order to save it from destruction starting with [[Miracle Nikki]]. Usually accompanied by her cat buddy [[Momo (nikki)|]]. \r\n\r\nIn fanart, outfits that are",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nikki_(nikki)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nikki_(nikki)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nikki_(nikki)",
+      "source_tier": 1,
+      "title": "nikki_(nikki)",
+      "excerpt": "Titular character from the mobile dress-up game franchise NikkiUp2U.\r\n\r\nh4.  See also\r\n\r\n* [[Miracle Nikki]]\r\n* [[Shining Nikki]]",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nikki_(nikki)::default",
+      "variant_tag": "nikki_(nikki)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Pink Eyes",
+          "canonical_tag": "pink_eyes",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:nikki_(nikki)",
+            "gelbooru:wiki:nikki_(nikki)"
+          ]
+        }
+      ]
+    }
+  ]
+}

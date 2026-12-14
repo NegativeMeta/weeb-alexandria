@@ -1,0 +1,114 @@
+{
+  "character_tag": "panty_(psg)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:panty_(psg)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "panty_(psg)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/panty_(psg).json",
+      "source_tier": 1,
+      "title": "Panty (Psg)",
+      "excerpt": "A sexy [[long hair|long haired]] [[blonde hair|blonde]] [[angel]] with [[hair between eyes]] and an [[ahoge]], who is always sleeping with various men. Her casual outfit is a [[red dress]]. Her battle outfit is an angel themed ensemble consisting of a white and frilly [[crop top]], short [[white bridal gauntlets]], a [[white skirt|white]] [[miniskirt]], and [[gold sandals|gold]] [[high heels|high-heeled]] [[gladiator sandals]]. Her [[panties]] transform into a [[handgun]] called \"Backlace\". In Season 2, she later gets a new battle outfit that exposes [[underboob|the bottom of her breasts]], and gives her a [[heart hair ornament]], with Backlace also being upgraded.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:panty_(psg)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "panty_(psg)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=panty_(psg)",
+      "source_tier": 1,
+      "title": "Panty (Psg)",
+      "excerpt": "A sexy [[long hair|long haired]] [[blonde hair|blonde]] [[angel]] with [[hair between eyes]] and an [[ahoge]] who is always sleeping with various men.  Her casual outfit is a [[red dress]].  Her battle outfit is an angel themed ensemble consisting of a white and frilly [[crop top]], a [[white skirt|white]] [[miniskirt]], and [[gold footwear|gold]] [[high heels|high-heeled]] [[gladiator sandals]]. \r\nHer [[panties]] transform into a [[handgun]] called \"Backlace\".",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "panty_(psg)::default",
+      "variant_tag": "panty_(psg)",
+      "display_name": "Angel form",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Records Panty's angel battle look as the default profile. Her casual red dress and the Season 2 battle redesign are separate looks and are excluded; the current candidate projection does not distinguish them as separate variants.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde hair",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Hair between the eyes",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "White frilly crop top",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "White miniskirt",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "white_skirt",
+          "value": "White skirt",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "gladiator_sandals",
+          "value": "High-heeled gladiator sandals",
+          "source_refs": [
+            "danbooru:wiki:panty_(psg)",
+            "gelbooru:wiki:panty_(psg)"
+          ]
+        }
+      ]
+    }
+  ]
+}

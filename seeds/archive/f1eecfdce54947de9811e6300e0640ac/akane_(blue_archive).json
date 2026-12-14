@@ -1,0 +1,120 @@
+{
+  "character_tag": "akane_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akane_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akane_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akane_%28blue_archive%29.json",
+      "source_tier": 1,
+      "title": "akane_(blue_archive)",
+      "excerpt": "Akane has a [[long hair|long]] light [[brown hair]] with [[hair between eyes|one large strand in the middle between her eyes]], and a pair of light [[brown eyes]] with [[glasses]]. She wears the [[long skirt]] version of her C&C [[maid|maid uniform]] with her trademark large [[brown shawl]] under her shoulders.",
+      "captured_at": "2026-11-06",
+      "source_sha256": "959ec6b1b69fa648cae99418f3b713a101d7506fbe655e65131b91e6239efea3"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akane_(blue_archive)::default",
+      "variant_tag": "akane_(blue_archive)",
+      "display_name": "Akane (Blue Archive) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Blue Archive Millennium C&C agent (Murokasa Akane). Long light brown hair with one large strand between the eyes, light brown eyes and glasses; long skirt version of the C&C maid uniform with a large brown shawl over the shoulders.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Hair between eyes",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "Brown eyes",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "Glasses",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Maid uniform",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "brown_shawl",
+          "value": "Brown shawl",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "shawl",
+          "value": "Shawl",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "long_skirt",
+          "value": "Long skirt",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:akane_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

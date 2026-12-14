@@ -1,0 +1,39 @@
+{
+  "character_tag": "hibiki_(blue_archive)",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:hibiki_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hibiki_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hibiki_(blue_archive)",
+      "source_tier": 1,
+      "title": "Hibiki (Blue Archive)",
+      "excerpt": "Uses a 60mm ANTOS [[mortar (weapon)|]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hibiki_(blue_archive)::default",
+      "variant_tag": "hibiki_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The default art is identified by the local wiki; this snapshot accepts only her specific 60mm ANTOS mortar as a useful appearance feature. Cheer Squad is a separate outfit.",
+      "features": [
+        {
+          "facet": "props",
+          "canonical_tag": "mortar_(weapon)",
+          "value": "60mm ANTOS mortar",
+          "source_refs": [
+            "gelbooru:wiki:hibiki_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

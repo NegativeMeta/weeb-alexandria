@@ -1,0 +1,267 @@
+{
+  "character_tag": "mogami_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:mogami_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "mogami_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/mogami_(kancolle).json",
+      "source_tier": 1,
+      "title": "mogami_(kancolle)",
+      "excerpt": "[b]最上[/b] (Named after the Mogami River, lit. [i]\"Best\"[/i])\r\n\r\nThe lead ship of the [i]Mogami-class[/i] heavy cruisers in [i][[Kantai Collection]][/i]. \r\nCharacter design by [[Shibafu (glock23)]], voiced by [[Suzaki Aya]].\r\n\r\nh4. Personality\r\nMogami is a fran",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:mogami_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "mogami_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=mogami_(kancolle)",
+      "source_tier": 1,
+      "title": "mogami_(kancolle)",
+      "excerpt": "[b]最上[/b] (Named after the Mogami River, lit. [i]\"Best\"[/i])\r\n\r\nThe lead ship of the [i]Mogami-class[/i] heavy cruisers in [i][[Kantai Collection]][/i]. \r\nCharacter design by [[Shibafu (glock23)]], voiced by [[Suzaki Aya]].\r\n\r\nh4. Personality\r\nMogami is a fran",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "mogami_(kancolle)::default",
+      "variant_tag": "mogami_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "body",
+          "value": "Small Breasts",
+          "canonical_tag": "small_breasts",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Green Eyes",
+          "canonical_tag": "green_eyes",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Lace Up Boots",
+          "canonical_tag": "lace_up_boots",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blue Hair",
+          "canonical_tag": "blue_hair",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Green Hair",
+          "canonical_tag": "green_hair",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Swept Bangs",
+          "canonical_tag": "swept_bangs",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Socks",
+          "canonical_tag": "black_socks",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Kneehighs",
+          "canonical_tag": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Socks",
+          "canonical_tag": "socks",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Sailor Collar",
+          "canonical_tag": "sailor_collar",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Long Sleeves",
+          "canonical_tag": "long_sleeves",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Tomboy",
+          "canonical_tag": "tomboy",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sailor Shirt",
+          "canonical_tag": "sailor_shirt",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:mogami_(kancolle)",
+            "gelbooru:wiki:mogami_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

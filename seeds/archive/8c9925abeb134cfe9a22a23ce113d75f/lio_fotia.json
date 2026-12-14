@@ -1,0 +1,224 @@
+{
+  "character_tag": "lio_fotia",
+  "sources": [
+    {
+      "id": "danbooru:wiki:lio_fotia",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "lio_fotia",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/lio_fotia.json",
+      "source_tier": 1,
+      "title": "lio_fotia",
+      "excerpt": "Character from [i][[Promare]][/i].\r\n\r\nHis hair is usually [[short hair|short]] and [[green hair|green]].\r\n\r\nHe often has an [[androgynous]] appearance.\r\n\r\nHis usual attire is [[biker clothes]], consis",
+      "captured_at": "2026-11-05",
+      "source_sha256": "27584602d1211d03c715497e0800668ee6c55059285870d61b3e9a1f8158e492"
+    },
+    {
+      "id": "gelbooru:wiki:lio_fotia",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "lio_fotia",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=lio_fotia",
+      "source_tier": 1,
+      "title": "lio_fotia",
+      "excerpt": "Character from [i][[Promare]][/i].\r\n\r\nHis hair is usually [[short hair|short]] and [[green hair|green]].\r\n\r\nHe often has an [[androgynous]] appearance. \r\nSometimes he is [[crossdressing]], frequently ",
+      "captured_at": "2026-11-05",
+      "source_sha256": "d86c864a1b12e5c21051783a1661898700093cbfaddd398aa8fd7938b68e6bc2"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "lio_fotia::default",
+      "variant_tag": "lio_fotia",
+      "display_name": "lio_fotia default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Promare. Short green hair, androgynous. Biker clothes: black leather jacket over white shirt with frilled long sleeves, black pants with knee pads, half gloves, black boots, multiple belts, thigh straps.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "Belt",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "multiple_belts",
+          "value": "Multiple Belts",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "crossdressing",
+          "value": "Crossdressing",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "Dress",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_boots",
+          "value": "Black Boots",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Boots",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black Gloves",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "Gloves",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "half_gloves",
+          "value": "Half Gloves",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "Green Hair",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black Jacket",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "Jacket",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "leather_jacket",
+          "value": "Leather Jacket",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_pants",
+          "value": "Black Pants",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "frilled_sleeves",
+          "value": "Frilled Sleeves",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "Long Sleeves",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White Shirt",
+          "source_refs": [
+            "danbooru:wiki:lio_fotia",
+            "gelbooru:wiki:lio_fotia"
+          ]
+        }
+      ]
+    }
+  ]
+}

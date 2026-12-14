@@ -1,0 +1,175 @@
+{
+  "character_tag": "uehara_ayumu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:uehara_ayumu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "uehara_ayumu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/uehara_ayumu.json",
+      "source_tier": 1,
+      "title": "Uehara Ayumu",
+      "excerpt": "A character from [[Love Live! Nijigasaki High School Idol Club]]. The [i]de facto[/i] onstage leader of the Nijigasaki High School Idol Club, Ayumu is a hardworking girl that puts her all into what she does. She can be very clumsy at times.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:nijigasaki_school_uniform",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nijigasaki_school_uniform",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nijigasaki_school_uniform.json",
+      "source_tier": 2,
+      "title": "nijigasaki_school_uniform",
+      "excerpt": "The [[school uniform]] worn by students of Nijigasaki High School (虹ヶ咲学園) in [[Love Live! School idol festival]] and [[Love Live! Nijigasaki High School Idol Club]]. It comes in 2 main variants; a winter version and a summer version.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:green_eyes",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "green_eyes",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/green_eyes.json",
+      "source_tier": 2,
+      "title": "green_eyes",
+      "excerpt": "A character with green colored eyes.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:yellow_eyes",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yellow_eyes",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yellow_eyes.json",
+      "source_tier": 2,
+      "title": "yellow_eyes",
+      "excerpt": "A character with yellow colored eyes.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:medium_hair",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "medium_hair",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/medium_hair.json",
+      "source_tier": 2,
+      "title": "medium_hair",
+      "excerpt": "Hair that is approximately shoulder-length. Hair longer than shoulder-length is [[long hair]].",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:orange_hair",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "orange_hair",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/orange_hair.json",
+      "source_tier": 2,
+      "title": "orange_hair",
+      "excerpt": "Hair that is colored orange.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:pink_hair",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "pink_hair",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/pink_hair.json",
+      "source_tier": 2,
+      "title": "pink_hair",
+      "excerpt": "Hair that is colored pink.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:hair",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hair",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hair.json",
+      "source_tier": 2,
+      "title": "hair",
+      "excerpt": "Use [[severed hair]] instead when hair is present as an object detached from anyone's head.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:blunt_bangs",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "blunt_bangs",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/blunt_bangs.json",
+      "source_tier": 2,
+      "title": "blunt_bangs",
+      "excerpt": "A hairstyle where the [[bangs]] are cut in a sharp, straight line across the entire length of the forehead. Mutually exclusive with [[swept bangs]] and [[asymmetrical bangs]].",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:braid",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "braid",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/braid.json",
+      "source_tier": 2,
+      "title": "braid",
+      "excerpt": "For characters with a braid or braids in their hair.  A braid is an interweaving of three or more locks of hair together.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:bun_with_braided_base",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "bun_with_braided_base",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/bun_with_braided_base.json",
+      "source_tier": 2,
+      "title": "bun_with_braided_base",
+      "excerpt": "A [[hair bun]] with a [[braid]] wrapped around the base.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:hairclip",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hairclip",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hairclip.json",
+      "source_tier": 2,
+      "title": "hairclip",
+      "excerpt": "A decorative clip or clasp generally used to hold hair in place or for fashion purposes. Also known as a barrette or a hair slide.",
+      "captured_at": "2026-09-16"
+    },
+    {
+      "id": "danbooru:wiki:swept_bangs",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "swept_bangs",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/swept_bangs.json",
+      "source_tier": 2,
+      "title": "swept_bangs",
+      "excerpt": "[[Bangs]] that are combed loosely to one side or the other, usually with a less distinct part than [[parted bangs]].",
+      "captured_at": "2026-09-16"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "uehara_ayumu::default",
+      "variant_tag": "uehara_ayumu",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Love Live! Nijigasaki High School Idol Club member. Base appearance from explicit wiki description: yellow-green eyes, shoulder-length pink-orange hair in half updo with swept bangs, blunt bangs held by hairclips, and a single side bun with braided base. Nijigasaki school uniform as standard outfit.",
+      "features": [
+        {"facet": "eyes", "canonical_tag": "green_eyes", "value": "Green eyes", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:green_eyes"]},
+        {"facet": "eyes", "canonical_tag": "yellow_eyes", "value": "Yellow eyes", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:yellow_eyes"]},
+        {"facet": "hair", "canonical_tag": "hair", "value": "Hair", "source_refs": ["danbooru:wiki:uehara_ayumu"]},
+        {"facet": "hair", "canonical_tag": "medium_hair", "value": "Medium hair", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:medium_hair"]},
+        {"facet": "hair", "canonical_tag": "orange_hair", "value": "Orange hair", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:orange_hair"]},
+        {"facet": "hair", "canonical_tag": "pink_hair", "value": "Pink hair", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:pink_hair"]},
+        {"facet": "hair_accessory", "canonical_tag": "blunt_bangs", "value": "Blunt bangs", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:blunt_bangs"]},
+        {"facet": "hair_accessory", "canonical_tag": "braid", "value": "Braid", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:braid"]},
+        {"facet": "hair_accessory", "canonical_tag": "bun_with_braided_base", "value": "Bun with braided base", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:bun_with_braided_base"]},
+        {"facet": "hair_accessory", "canonical_tag": "hairclip", "value": "Hairclip", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:hairclip"]},
+        {"facet": "hair_accessory", "canonical_tag": "swept_bangs", "value": "Swept bangs", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:swept_bangs"]},
+        {"facet": "dress", "canonical_tag": "nijigasaki_school_uniform", "value": "Nijigasaki school uniform", "source_refs": ["danbooru:wiki:uehara_ayumu", "danbooru:wiki:nijigasaki_school_uniform"]}
+      ]
+    }
+  ]
+}

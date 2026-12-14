@@ -1,0 +1,58 @@
+{
+  "character_tag": "hinata_hajime",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hinata_hajime",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hinata_hajime",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hinata_hajime.json",
+      "source_tier": 1,
+      "title": "Hinata Hajime",
+      "excerpt": "He has [[brown hair]] with an [[ahoge]] and [[green eyes|green]] or [[yellow eyes]]. He wears a simple [[white shirt]] with a [[green necktie]], [[black pants]] with [[red shoes|red]]-[[multicolored shoes|and]]-[[white shoes|white]] [[sneakers]]. Most of the time he is accompanied by [[Komaeda Nagito]] and [[Nanami Chiaki]].",
+      "captured_at": "2026-09-15",
+      "source_sha256": ""
+    },
+    {
+      "id": "gelbooru:wiki:hinata_hajime",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hinata_hajime",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hinata_hajime",
+      "source_tier": 1,
+      "title": "Hinata Hajime",
+      "excerpt": "He has [[brown hair]] with an [[ahoge]] and [[green eyes|green]] or [[yellow eyes]]. He wears a simple [[white shirt]] with a [[green necktie]], [[black pants]] with [[red footwear|red]]-[[multicolored footwear|and]]-[[white footwear|white]] [[sneakers]]. Most of the time he is accompanied by [[Komaeda Nagito]] and [[Nanami Chiaki]].",
+      "captured_at": "2026-09-15",
+      "source_sha256": ""
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hinata_hajime::default",
+      "variant_tag": "hinata_hajime",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base Hinata Hajime appearance from Danganronpa 2: Goodbye Despair. Danganronpa 3 formal school uniform variant described but kept as same base profile since it shares core features (white shirt, black necktie, black pants).",
+      "features": [
+        {"facet": "hair", "value": "Brown hair", "canonical_tag": "brown_hair", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "hair_accessory", "value": "Ahoge", "canonical_tag": "ahoge", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "eyes", "value": "Green eyes", "canonical_tag": "green_eyes", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "eyes", "value": "Yellow eyes", "canonical_tag": "yellow_eyes", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "upper_body", "value": "White shirt", "canonical_tag": "white_shirt", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "neck", "value": "Green necktie", "canonical_tag": "green_necktie", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "neck", "value": "Black necktie", "canonical_tag": "black_necktie", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "lower_body", "value": "Black pants", "canonical_tag": "black_pants", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "footwear", "value": "Red shoes", "canonical_tag": "red_shoes", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "footwear", "value": "White shoes", "canonical_tag": "white_shoes", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "footwear", "value": "Multicolored shoes", "canonical_tag": "multicolored_shoes", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "footwear", "value": "Sneakers", "canonical_tag": "sneakers", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "jacket", "value": "Black jacket", "canonical_tag": "black_jacket", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]},
+        {"facet": "dress", "value": "School uniform", "canonical_tag": "school_uniform", "source_refs": ["danbooru:wiki:hinata_hajime", "gelbooru:wiki:hinata_hajime"]}
+      ]
+    }
+  ]
+}

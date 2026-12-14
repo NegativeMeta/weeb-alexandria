@@ -1,0 +1,150 @@
+{
+  "character_tag": "nishizumi_shiho",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nishizumi_shiho",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nishizumi_shiho",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nishizumi_shiho.json",
+      "source_tier": 1,
+      "title": "nishizumi_shiho",
+      "excerpt": "Her default outfit consists of a [[black suit]] with pair of black [[jodhpurs]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:nishizumi_shiho",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nishizumi_shiho",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nishizumi_shiho",
+      "source_tier": 1,
+      "title": "nishizumi_shiho",
+      "excerpt": "A character from the series [[Girls und Panzer]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nishizumi_shiho::default",
+      "variant_tag": "nishizumi_shiho",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Black Suit",
+          "canonical_tag": "black_suit",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Ooarai School Uniform",
+          "canonical_tag": "ooarai_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Straight Hair",
+          "canonical_tag": "straight_hair",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Blunt Bangs",
+          "canonical_tag": "blunt_bangs",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Crop Top",
+          "canonical_tag": "crop_top",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:nishizumi_shiho",
+            "gelbooru:wiki:nishizumi_shiho"
+          ]
+        }
+      ]
+    }
+  ]
+}

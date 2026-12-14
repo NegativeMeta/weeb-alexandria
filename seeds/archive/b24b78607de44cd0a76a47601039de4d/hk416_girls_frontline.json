@@ -1,0 +1,87 @@
+{
+  "character_tag": "hk416_(girls'_frontline)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hk416_(girls'_frontline)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hk416_(girls'_frontline)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hk416_(girls'_frontline).json",
+      "source_tier": 1,
+      "title": "Hk416 (Girls' Frontline)",
+      "excerpt": "She has [[long hair|long]] [[grey hair|grey]], [[aqua hair|aqua]], or [[white hair]], [[green eyes]], and wears a black [[beret]], [[military jacket]], [[plaid skirt]], and [[black thighhighs]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hk416_(girls'_frontline)::default",
+      "variant_tag": "hk416_(girls'_frontline)",
+      "display_name": "HK416's standard Girls' Frontline appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The local wiki lists grey, aqua or white hair across depictions; grey is used for the standard profile while other colors remain alternate depictions. It also directly describes green eyes, a black beret, military jacket, plaid skirt and black thighhighs. The Fang row comes from a named skin and the 404 row is squad membership, not species.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey hair in the standard appearance",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "beret",
+          "value": "Black beret",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "military_jacket",
+          "value": "Black military jacket",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "Black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "plaid_skirt",
+          "value": "Plaid skirt",
+          "source_refs": [
+            "danbooru:wiki:hk416_(girls'_frontline)"
+          ]
+        }
+      ]
+    }
+  ]
+}

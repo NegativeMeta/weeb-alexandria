@@ -1,0 +1,39 @@
+{
+  "character_tag": "kino_makoto",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:kino_makoto",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kino_makoto",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kino_makoto",
+      "source_tier": 1,
+      "title": "Kino Makoto",
+      "excerpt": "A brown-haired girl from the series Bishoujo_Senshi_Sailor_Moon (aka. Pretty Soldier Sailor Moon ) by Takeuchi_Naoko . She is physically very strong, and the tallest girl compared to her close friends. She's also noted for having the largest bust among her friends (who are rather curvy in their own right) Despite her tough appearance, she is very gentle, and always wears pink rose earrings and a sea-green hair tie. She is also a good cook and signed up for home economics. From danbooru.donmai.us/wiki_pages/12123",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kino_makoto::default",
+      "variant_tag": "kino_makoto",
+      "display_name": "Makoto Kino's described everyday appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The accepted local candidate is her pink rose earrings. The same Gelbooru description mentions a sea-green hair tie, but that trait is missing from the accepted candidate snapshot and is left for a future extractor or variant pass.",
+      "features": [
+        {
+          "facet": "jewelry",
+          "canonical_tag": "earrings",
+          "value": "Pink rose earrings",
+          "source_refs": [
+            "gelbooru:wiki:kino_makoto"
+          ]
+        }
+      ]
+    }
+  ]
+}

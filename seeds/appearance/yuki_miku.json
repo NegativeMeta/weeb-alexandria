@@ -1,0 +1,43 @@
+{
+  "character_tag": "yuki_miku",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yuki_miku",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yuki_miku",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yuki_miku.json",
+      "source_tier": 1,
+      "title": "yuki_miku",
+      "excerpt": "A winter-themed version of Hatsune Miku used for the annual SNOW MIKU event running concurrently with the Sapporo (city)|Sapporo Snow Festival. There are snowflakes printed into her hair, and she wears an ice-blue outfit with parts done in glimmering silver. Her partner is a small white rabbit named Rabbit Yukine. Since 2012, there is a yearly contest to decide which fan-submitted design will be used as the official Yuki Miku of that year.",
+      "captured_at": "2026-09-16",
+      "source_sha256": "5b3308c61437e5d9a3f3e3a1b32c00b7bb95ce817366abec6323aba5a7624e3b"
+    },
+    {
+      "id": "gelbooru:wiki:yuki_miku",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yuki_miku",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yuki_miku",
+      "source_tier": 1,
+      "title": "yuki_miku",
+      "excerpt": "A Winter theme version of Hatsune Miku used for the annual SNOW MIKU FESTIVAL running concurrently with the Sapporo (city)|Sapporo Winter Festival. There are snowflakes printed into her hair, and she wears an ice-blue outfit with parts done in glimmering silver. Her partner is a small white rabbit named Rabbit Yukine. Since 2012, there is a yearly contest to decide which fan-submitted design will be used as the official Yuki Miku of that year.",
+      "captured_at": "2026-09-16",
+      "source_sha256": "2f4d1f5fc26352237c4c2f27db76c0d735327134132737e40920bfa399b85251"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yuki_miku::default",
+      "variant_tag": "yuki_miku",
+      "display_name": "Yuki Miku — base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "reviewed",
+      "confidence": "low",
+      "provenance": "danbooru_gelbooru_wiki_reviewed_deferred",
+      "notes": "Wiki enumerates 16 distinct annual versions (2010-2026), each with a different official design. The 2011 version is noted as 'Now used as the default Yuki Miku' in Danbooru wiki, but the yearly-contest structure means no single stable base appearance exists without determining the current designated default. Candidate builder produced 204 candidates spanning all annual variants (band_uniform, bubble_skirt, beret, cape, capelet, detached_collar, frilled_dress, etc.), none attributable to a single base profile without explicit version scoping. Deferred: requires determining the current official default version and reviewing its variant-specific wiki page before publishing any profile.",
+      "features": []
+    }
+  ]
+}

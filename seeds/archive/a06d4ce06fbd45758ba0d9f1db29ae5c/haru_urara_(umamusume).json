@@ -1,0 +1,96 @@
+{
+  "character_tag": "haru_urara_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:haru_urara_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "haru_urara_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/haru_urara_(umamusume).json",
+      "source_tier": 1,
+      "title": "Haru Urara (Umamusume)",
+      "excerpt": "A very cheerful and friendly [[horse girl]] who never gives up",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:haru_urara_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "haru_urara_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=haru_urara_(umamusume)",
+      "source_tier": 1,
+      "title": "Haru Urara (Umamusume)",
+      "excerpt": "A very cheerful and friendly [[horse girl]] who never gives up.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "haru_urara_(umamusume)::default",
+      "variant_tag": "haru_urara_(umamusume)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Tracen School Uniform",
+          "canonical_tag": "tracen_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:haru_urara_(umamusume)",
+            "gelbooru:wiki:haru_urara_(umamusume)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:haru_urara_(umamusume)",
+            "gelbooru:wiki:haru_urara_(umamusume)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Halo",
+          "canonical_tag": "halo",
+          "source_refs": [
+            "danbooru:wiki:haru_urara_(umamusume)",
+            "gelbooru:wiki:haru_urara_(umamusume)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:haru_urara_(umamusume)",
+            "gelbooru:wiki:haru_urara_(umamusume)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:haru_urara_(umamusume)",
+            "gelbooru:wiki:haru_urara_(umamusume)"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Horse Girl",
+          "canonical_tag": "horse_girl",
+          "source_refs": [
+            "danbooru:wiki:haru_urara_(umamusume)",
+            "gelbooru:wiki:haru_urara_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

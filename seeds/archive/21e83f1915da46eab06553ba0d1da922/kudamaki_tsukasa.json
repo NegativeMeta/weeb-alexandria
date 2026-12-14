@@ -1,0 +1,177 @@
+{
+  "character_tag": "kudamaki_tsukasa",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kudamaki_tsukasa",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kudamaki_tsukasa",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kudamaki_tsukasa.json",
+      "source_tier": 1,
+      "title": "kudamaki_tsukasa",
+      "excerpt": "She is a [[fox girl]] with [[brown eyes]], [[short hair|short]] [[blonde hair]], [[fox ears]] and [[fox tail|tail]]. She wears a [[white romper]] decorated w",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kudamaki_tsukasa",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kudamaki_tsukasa",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kudamaki_tsukasa",
+      "source_tier": 1,
+      "title": "kudamaki_tsukasa",
+      "excerpt": "She is a [[fox girl]] with [[brown eyes]], [[short hair|short]] [[blonde hair]], [[fox ears]] and [[fox tail|tail]]. She wears a [[white romper]] decorated w",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kudamaki_tsukasa::default",
+      "variant_tag": "kudamaki_tsukasa",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "White Romper",
+          "canonical_tag": "white_romper",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "ears",
+          "value": "Fox Ears",
+          "canonical_tag": "fox_ears",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Brown Eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Green Ribbon",
+          "canonical_tag": "green_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Neck Ribbon",
+          "canonical_tag": "neck_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sleeve Ribbon",
+          "canonical_tag": "sleeve_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Socks",
+          "canonical_tag": "socks",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Fox Girl",
+          "canonical_tag": "fox_girl",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Fox Tail",
+          "canonical_tag": "fox_tail",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:kudamaki_tsukasa",
+            "gelbooru:wiki:kudamaki_tsukasa"
+          ]
+        }
+      ]
+    }
+  ]
+}

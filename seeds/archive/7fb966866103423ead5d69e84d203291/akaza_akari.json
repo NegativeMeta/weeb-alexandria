@@ -1,0 +1,62 @@
+{
+  "character_tag": "akaza_akari",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akaza_akari",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akaza_akari",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akaza_akari",
+      "source_tier": 1,
+      "title": "akaza_akari",
+      "excerpt": "Sometimes nicknamed [I][[akkari~n|Akarin]][/I], Akari is supposedly the main protagonist of [[YuruYuri]]. However, as she is an ordinary person and often pales in comparison to the other characters, she is often bantered with her small presence and pushed into the background. Her friends often peg her character as having the ability to turn invisible and fire her '[[double bun|hair buns]]' like missiles. ",
+      "captured_at": "2026-12-01",
+      "source_sha256": "8383e6851f8b35866f6e5118ce1dd4ac2a6f033523a2d776e7889e1a737224a4"
+    },
+    {
+      "id": "gelbooru:wiki:akaza_akari",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akaza_akari",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akaza_akari",
+      "source_tier": 1,
+      "title": "akaza_akari",
+      "excerpt": "A red haired teen girl with a double bun hairstyle from Yuru_yuri . She is a cheerful and friendly girl who is friends with the other main characters of Yuru-yuri. She is initially presented as the protagonist of the series and in the anime features prominently in the opening. Unfortunately for her, her friends eventually note in a meta conversation that Akari is rather forgettable. Akari becomes the unluckiest character in the series after the conversation starts a running joke in the series where Akari ends up being pushed into the background, forgotten about by the others, and often becoming invisible because she lacks the presence the other characters have. Akari desperately tries to stand out, with little success. Her older sister Akane is obsessed with her, but Akari is oblivious to how deep Akane's obsession goes and views her as an affectionate older sister. She is voiced by Mikami_Shiori .",
+      "captured_at": "2026-12-01",
+      "source_sha256": "25e0cde00fb1d1a1aba59bb4e0d327589917aa1a958fdf9a4a2fdb99f0f304e0"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akaza_akari::default",
+      "variant_tag": "akaza_akari",
+      "display_name": "akaza_akari default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "YuruYuri. Red haired teen girl with double bun hairstyle. Cheerful and friendly. Props excluded.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:akaza_akari",
+            "gelbooru:wiki:akaza_akari"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:akaza_akari",
+            "gelbooru:wiki:akaza_akari"
+          ]
+        }
+      ]
+    }
+  ]
+}

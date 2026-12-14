@@ -1,0 +1,207 @@
+{
+  "character_tag": "sengoku_nadeko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sengoku_nadeko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sengoku_nadeko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sengoku_nadeko.json",
+      "source_tier": 1,
+      "title": "sengoku_nadeko",
+      "excerpt": "She is a [[shy]] girl with [[medium hair|medium]] length [[brown hair]] and [[brown eyes|eyes]]. She usually wears [[casual]] clothes and is often seen wearing a [[newsboy cap]] and has a [[pouch]] by her side.\r\n\r\nWhen in uniform, she wears a [[Nanahyakuichi Middle School Uniform|Nanahyakuichi Middle School]] [[school uniform|uniform]], with a [[white shirt|white]] [[shirt]] and a [[brown_sailor_collar|brown]] [[serafuku]] collar, and a [[red neckerchief]], along with a [[brown skirt|brown]] [[suspender skirt|suspender]] [[skirt]], [[white socks|white]] [[ankle socks]], and [[brown footwear|brown]] [[loafers|loafer]] [[shoes]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sengoku_nadeko::default",
+      "variant_tag": "sengoku_nadeko",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Monogatari Nadeko; shy medium brown hair brown eyes, casual with cabbie hat and pouch, or Nanahyakuichi middle school uniform white shirt brown serafuku collar red neckerchief brown suspender skirt white ankle socks brown loafers. Ring/green hair/sundress candidates excluded as noise/alternate forms.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "medium hair",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "cabbie_hat",
+          "value": "cabbie hat",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "brown_sailor_collar",
+          "value": "brown sailor collar",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_neckerchief",
+          "value": "red neckerchief",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "sailor_collar",
+          "value": "sailor collar",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "nanahyakuichi_middle_school_uniform",
+          "value": "nanahyakuichi middle school uniform",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "school uniform",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "serafuku",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "brown_skirt",
+          "value": "brown skirt",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "suspender_skirt",
+          "value": "suspender skirt",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "ankle_socks",
+          "value": "ankle socks",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "socks",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_socks",
+          "value": "white socks",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "brown footwear",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "danbooru:wiki:sengoku_nadeko"
+          ]
+        }
+      ]
+    }
+  ]
+}

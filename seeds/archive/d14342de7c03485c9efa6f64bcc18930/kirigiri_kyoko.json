@@ -1,0 +1,152 @@
+{
+  "character_tag": "kirigiri_kyoko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kirigiri_kyoko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kirigiri_kyoko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kirigiri_kyoko.json",
+      "source_tier": 1,
+      "title": "kirigiri_kyoko",
+      "excerpt": "A character from [[Danganronpa: Trigger Happy Havoc]].\r\n\r\nHas [[long hair|long]] [[purple hair]] with a [[side braid]] and [[purple eyes]]. Wears a [[white_shirt|white]] [[collared_shirt|shirt]], [[black jacket]], [[black_skirt|black]] [[pleated skirt]], an [[orange_necktie|orange]]/[[brown necktie]], [[black gloves]], and [[black footwear|black]] [[high heel boots|high heeled]] [[knee boots]].\r\n\r\n[spoiler]Her title is the Ultimate Detective (超高校級の「探偵」), which she could not remember at first due",
+      "captured_at": "2026-09-17",
+      "source_sha256": "5105e399faca629936f9c7a0628d9ad2d9f9e0fb97d3cc4f620ea1960deeca13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kirigiri_kyoko::default",
+      "variant_tag": "kirigiri_kyoko",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_wiki_reviewed",
+      "notes": "Ultimate Detective from Danganronpa: Trigger Happy Havoc.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple hair",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_braid",
+          "value": "Side braid",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "Collared shirt",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "White shirt",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "Black jacket",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "Black skirt",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "Necktie",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "orange_necktie",
+          "value": "Orange necktie",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black gloves",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "knee_boots",
+          "value": "Knee boots",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High-heeled boots",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "Scars hidden under gloves",
+          "source_refs": [
+            "danbooru:wiki:kirigiri_kyoko"
+          ]
+        }
+      ]
+    }
+  ]
+}

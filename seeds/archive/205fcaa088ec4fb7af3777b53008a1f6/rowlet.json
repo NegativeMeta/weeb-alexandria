@@ -1,0 +1,71 @@
+{
+  "character_tag": "rowlet",
+  "sources": [
+    {
+      "id": "e621:wiki:rowlet",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "rowlet",
+      "source_url": "https://e621.net/wiki_pages/rowlet",
+      "source_tier": 1,
+      "title": "Rowlet",
+      "excerpt": "is a small, [[avian]] Pokémon resembling a young [[owl]] with a round body and short legs. Its plumage is primarily [[tan feathers|beige]] with a [[white feathers|white]] [[countershade torso|underside]] and [[mask (marking)|facial disc]]. It has large, [[beady eyes|beady]] [[black eyes]] and a stubby [[beak]]. The top part of its beak is white, while the lower half is an orangeish brown. Its feet have two forward-facing toes and one backward facing toe, the same color as the lower half of its beak. Two [[leaf|leaves]] sprout from its chest, [[pseudo clothing|arranged to resemble a bowtie]]. Additional leaves form its tail and line the undersides of its [[wings]].",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "rowlet::default",
+      "variant_tag": "rowlet",
+      "display_name": "Rowlet's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The detailed e621 wiki describes the bowtie-like chest leaves, black eyes, wings and leaf tail. Several additional feather and beak details have no accepted candidate rows in this snapshot.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "Two chest leaves arranged like a bowtie",
+          "source_refs": [
+            "e621:wiki:rowlet"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "black_eyes",
+          "value": "Large black eyes",
+          "source_refs": [
+            "e621:wiki:rowlet"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "leaf",
+          "value": "Two leaves on the chest",
+          "source_refs": [
+            "e621:wiki:rowlet"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail formed from leaves",
+          "source_refs": [
+            "e621:wiki:rowlet"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "Wings with leaves along their undersides",
+          "source_refs": [
+            "e621:wiki:rowlet"
+          ]
+        }
+      ]
+    }
+  ]
+}

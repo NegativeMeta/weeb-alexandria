@@ -1,0 +1,114 @@
+{
+  "character_tag": "rias_gremory",
+  "sources": [
+    {
+      "id": "danbooru:wiki:rias_gremory",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "rias_gremory",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/rias_gremory.json",
+      "source_tier": 1,
+      "title": "Rias Gremory",
+      "excerpt": "She has [[blue eyes|blue]]/[[green eyes]], [[large breasts]], and [[long hair|long]] [[red hair]] stylized with [[crossed bangs]], an [[ahoge]], and [[hair between eyes]]. She usually wears the [[Kuoh Academy School Uniform]].",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:rias_gremory",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "rias_gremory",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=rias_gremory",
+      "source_tier": 1,
+      "title": "Rias Gremory",
+      "excerpt": "She has [[blue eyes|blue]]/[[green eyes]], [[large breasts]], and [[long hair|long]] [[red hair]] stylized with [[crossed bangs]], an [[ahoge]], and [[hair between eyes]]. She usually wears the [[Kuoh Academy School Uniform]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "rias_gremory::default",
+      "variant_tag": "rias_gremory",
+      "display_name": "Rias Gremory's Kuoh Academy uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe long red hair and the Kuoh Academy uniform. They list her eyes as blue or green, so those colors are recorded as alternatives rather than a single fixed color.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes in some depictions",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes in other depictions",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "Hair between the eyes",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crossed_bangs",
+          "value": "Crossed bangs",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "kuoh_academy_school_uniform",
+          "value": "Kuoh Academy school uniform",
+          "source_refs": [
+            "danbooru:wiki:rias_gremory",
+            "gelbooru:wiki:rias_gremory"
+          ]
+        }
+      ]
+    }
+  ]
+}

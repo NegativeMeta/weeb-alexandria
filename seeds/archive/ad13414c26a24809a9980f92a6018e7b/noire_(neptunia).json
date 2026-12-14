@@ -1,0 +1,114 @@
+{
+  "character_tag": "noire_(neptunia)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:noire_(neptunia)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "noire_(neptunia)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/noire_(neptunia).json",
+      "source_tier": 1,
+      "title": "noire_(neptunia)",
+      "excerpt": "Noire is usually wearing a fancy dress colored dark blue, red, ",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:noire_(neptunia)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "noire_(neptunia)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=noire_(neptunia)",
+      "source_tier": 1,
+      "title": "noire_(neptunia)",
+      "excerpt": "Noire is usually wearing a fancy dress colored dark blue, red, ",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "noire_(neptunia)::default",
+      "variant_tag": "noire_(neptunia)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Buttons",
+          "canonical_tag": "buttons",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:noire_(neptunia)",
+            "gelbooru:wiki:noire_(neptunia)"
+          ]
+        }
+      ]
+    }
+  ]
+}

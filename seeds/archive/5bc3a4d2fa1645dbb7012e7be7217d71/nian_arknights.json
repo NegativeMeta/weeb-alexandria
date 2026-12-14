@@ -1,0 +1,150 @@
+{
+  "character_tag": "nian_(arknights)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nian_(arknights)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nian_(arknights)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nian_(arknights).json",
+      "source_tier": 1,
+      "title": "Nian (Arknights)",
+      "excerpt": "She is portrayed with [[long hair|long]] [[grey hair]] with [[sidelocks]], [[purple eyes]], [[pointy ears]], two [[red horns]], and a [[flame-tipped tail]]  as her main defining physical traits. \r\nHer outfit consists of a red [[bandeau]]-style [[tube top]] exposing her [[midriff]], [[white shorts]] held by a [[black belt]] with an ID attached to it, greyish-white [[boots]], and a [[white jacket]] with a distinctive red pattern on the chest side.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:nian_(arknights)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "nian_(arknights)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=nian_(arknights)",
+      "source_tier": 1,
+      "title": "Nian (Arknights)",
+      "excerpt": "She is portrayed with [[long hair|long]] [[grey hair]] with [[sidelocks]], [[purple eyes]], [[pointy ears]], two [[red horns]], and a [[flame-tipped tail]]  as her main defining physical traits. \r\nHer outfit consists of a red [[bandeau]]-style [[tube top]] exposing her [[midriff]], [[white shorts]] held by a [[black belt]] with an ID attached to it, greyish-white [[boots]], and a [[white jacket]] with a distinctive red pattern on the chest side.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nian_(arknights)::default",
+      "variant_tag": "nian_(arknights)",
+      "display_name": "Default Arknights appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Default look only; Elite II and Unfettered Freedom designs are separate. Features follow the two local wikis, including the flame-tipped tail detail.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey hair",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Sidelocks",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "canonical_tag": "pointy_ears",
+          "value": "Pointed ears",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "red_horns",
+          "value": "Two red horns",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Flame-tipped tail",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "tube_top",
+          "value": "Red bandeau-style tube top",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "black_belt",
+          "value": "Black belt",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "white_shorts",
+          "value": "White shorts",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "Greyish-white boots",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "white_jacket",
+          "value": "White jacket with a red chest-side pattern",
+          "source_refs": [
+            "danbooru:wiki:nian_(arknights)",
+            "gelbooru:wiki:nian_(arknights)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "character_tag": "kasumi_kai_ni_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kasumi_kai_ni_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kasumi_kai_ni_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kasumi_kai_ni_(kancolle).json",
+      "source_tier": 1,
+      "title": "kasumi_kai_ni_(kancolle)",
+      "excerpt": "black [[pinafore dress|pinafore]] [[sleeveless_dress|dress]] over a [[long_sleeves|long-sleeved]] [[white shirt]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kasumi_kai_ni_(kancolle)::default",
+      "variant_tag": "kasumi_kai_ni_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KanColle Kasumi Kai Ni (Rei-go mode); black pinafore sleeveless dress over long-sleeved white shirt, red neck ribbon, belt, black kneehighs, black hair ribbon. Kai Ni-B excluded.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "pinafore_dress",
+          "value": "pinafore dress",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sleeveless_dress",
+          "value": "sleeveless dress",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "long sleeves",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "belt",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_socks",
+          "value": "black socks",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "kneehighs",
+          "value": "kneehighs",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "socks",
+          "value": "socks",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "black_ribbon",
+          "value": "black ribbon",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon",
+          "value": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "red_ribbon",
+          "value": "red ribbon",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "neck_ribbon",
+          "value": "neck ribbon",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:kasumi_kai_ni_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

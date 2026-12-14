@@ -1,0 +1,222 @@
+{
+  "character_tag": "tiki_(fire_emblem)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tiki_(fire_emblem)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tiki_(fire_emblem)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tiki_(fire_emblem).json",
+      "source_tier": 1,
+      "title": "tiki_(fire_emblem)",
+      "excerpt": "She is the Princess of the Divine Dragon tribe, and therefore much older than she appears to be.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:tiki_(fire_emblem)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tiki_(fire_emblem)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tiki_(fire_emblem)",
+      "source_tier": 1,
+      "title": "tiki_(fire_emblem)",
+      "excerpt": "She is the Princess of the Divine Dragon tribe, and therefore much older than she appears to be.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tiki_(fire_emblem)::default",
+      "variant_tag": "tiki_(fire_emblem)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Pink Dress",
+          "canonical_tag": "pink_dress",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Red Dress",
+          "canonical_tag": "red_dress",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Short Dress",
+          "canonical_tag": "short_dress",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Strapless Dress",
+          "canonical_tag": "strapless_dress",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "ears",
+          "value": "Pointy Ears",
+          "canonical_tag": "pointy_ears",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Green Eyes",
+          "canonical_tag": "green_eyes",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Thigh Boots",
+          "canonical_tag": "thigh_boots",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Green Hair",
+          "canonical_tag": "green_hair",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Ornament",
+          "canonical_tag": "hair_ornament",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Cape",
+          "canonical_tag": "cape",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Garter Straps",
+          "canonical_tag": "garter_straps",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:tiki_(fire_emblem)",
+            "gelbooru:wiki:tiki_(fire_emblem)"
+          ]
+        }
+      ]
+    }
+  ]
+}

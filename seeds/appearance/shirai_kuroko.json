@@ -1,0 +1,100 @@
+{
+  "character_tag": "shirai_kuroko",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shirai_kuroko",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shirai_kuroko",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shirai_kuroko.json",
+      "source_tier": 1,
+      "title": "shirai_kuroko",
+      "excerpt": "A character from the light novel series [[Toaru Majutsu No Index]] and its spin-off manga series [[Toaru Kagaku No Railgun]]. Voiced by [[Arai Satomi]]. \r\n\r\nRoommate of [[Misaka Mikoto]] and member of \"[[Judgement armband (toaru)|Judgement]]\", Academy City's student-based disciplinary committee. Kuroko is a Level 4 esper with the power to instantly teleport herself or items in her possession. Has an almost obsession-like crush on Mikoto, much to the latter's annoyance.\r\n\r\nShe has [[brown eyes]], [[long hair|long]] [[brown hair]] tied in [[twintails]] with [[red bow|red]] [[hair bow]]s, and a [[flat chest]]. She is sometimes seen holding [[throwing needles]] as her main weapon.\r\n\r\nh4. Appearance\r\n\r\n* !post #5109055\r\n* !post #637611: [[Shirai Kuroko (Young)|Young]]",
+      "captured_at": "2026-09-15",
+      "source_sha256": "6acf7c9a36ba3b51860ee0bc4084589c21252228b2e3f7a63c1d98882ad71846"
+    },
+    {
+      "id": "gelbooru:wiki:shirai_kuroko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shirai_kuroko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shirai_kuroko",
+      "source_tier": 1,
+      "title": "shirai_kuroko",
+      "excerpt": "A twin tailed thirteen year old girl from To Aru no Majutsu no Index. She is Mikoto's friend and fellow Judgment member. In the main To Aru no Majutsu no Index series, she is a supporting character, but she is one of the main characters of the Mikoto-centred spinoff To Aru Kagaku no Railgun. She is very openly in love with Mikoto and is often aggressive in her advances towards Mikoto who only sees Kuroko as a friend. She provides a good deal of the comedy in To Aru Kagaku no Railgun and is quite perverted; in one episode of Railgun, she famously and shamelessly wears a very revealing swimsuit that covers only a few spots of her body. In sharp contrast to her perverted streak, she speaks in a formal upper class lady-like manner. Kuroko often expresses jealousy whenever she sees Mikoto interact with Touma and senses the attraction Mikoto feels towards him even though Mikoto won't admit so herself. However, she is a capable fighter and a responsible and intelligent Judgement member and law enforcer. She only gets very excitable when Mikoto is involved, but she is able to rein herself in whenever she's working with Mikoto on an assignment. She has the ability to teleport herself and objects and often uses this ability in inventive ways. She is also skilled at hand to hand combat as well. She tends to end her sentences with \"desu no\" Kuroko's voice notably changes pitch often depending on her mood. She can be very high pitched and girlish when she's especially excited and switches to a lower sultry voice whenever she's acting seductive and even lower when especially angry. She is voiced by Arai_Satomi . Her portrayal of the character was well-received and she won the 2010 Best Supporting Actress award at the Annual Voice Actor Awards.",
+      "captured_at": "2026-09-15",
+      "source_sha256": "2bd18d0fd3ba665f204596f8a698a2899f7ffdc0a7e830630eabc581ba4d8b35"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shirai_kuroko::default",
+      "variant_tag": "shirai_kuroko",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Shirai Kuroko from Toaru Majutsu no Index / Toaru Kagaku no Railgun. Main series (mature) appearance. Brown eyes, long brown hair in twintails with red hair bows.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Brown eyes",
+          "canonical_tag": "brown_eyes",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair bow",
+          "canonical_tag": "hair_bow",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Red bow",
+          "canonical_tag": "red_bow",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "value": "Bow",
+          "canonical_tag": "bow",
+          "source_refs": [
+            "danbooru:wiki:shirai_kuroko"
+          ]
+        }
+      ]
+    }
+  ]
+}

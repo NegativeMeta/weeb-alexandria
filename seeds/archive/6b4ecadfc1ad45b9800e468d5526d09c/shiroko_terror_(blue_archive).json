@@ -1,0 +1,92 @@
+{
+  "character_tag": "shiroko_terror_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:shiroko_terror_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "shiroko_terror_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/shiroko_terror_(blue_archive).json",
+      "source_tier": 1,
+      "title": "shiroko_terror_(blue_archive)",
+      "excerpt": "Being a grown-up version of Shiroko, Shiroko*Terror has [[very long hair|longer and messier]] [[grey hair]] that's brighter than Shiroko. Her body is also more developed, being slightly taller and having [[large breasts|larger breasts]] and [[thick thighs|fuller thighs]]. Shiroko*Terror wears a pitch [[black dress]] with [[wide sleeves]] that shows her [[cleavage]] and legs, [[black choker]], and a [[thigh holster]] that [[skindentation|worn tightly around her left leg]].",
+      "captured_at": "2026-09-17"
+    },
+    {
+      "id": "gelbooru:wiki:shiroko_terror_(blue_archive)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "shiroko_terror_(blue_archive)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=shiroko_terror_(blue_archive)",
+      "source_tier": 1,
+      "title": "shiroko_terror_(blue_archive)",
+      "excerpt": "As of her release, her [[Halo]] is repairing and glowing and all of the guilt and sorrow has been disappeared. She is also promoted to be a member of the Student Council.",
+      "captured_at": "2026-09-17"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "shiroko_terror_(blue_archive)::default",
+      "variant_tag": "shiroko_terror_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Blue Archive alternate-timeline Shiroko known as Anubis. Terror appearance: long grey hair, black dress with wide sleeves, black choker, and healing halo. Weapons and non-appearance tags omitted.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Longer and messier grey hair",
+          "source_refs": [
+            "danbooru:wiki:shiroko_terror_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Bright grey hair",
+          "source_refs": [
+            "danbooru:wiki:shiroko_terror_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_dress",
+          "value": "Pitch black dress",
+          "source_refs": [
+            "danbooru:wiki:shiroko_terror_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "wide_sleeves",
+          "value": "Wide sleeves",
+          "source_refs": [
+            "danbooru:wiki:shiroko_terror_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "black_choker",
+          "value": "Black choker",
+          "source_refs": [
+            "danbooru:wiki:shiroko_terror_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "halo",
+          "value": "Healing halo",
+          "source_refs": [
+            "gelbooru:wiki:shiroko_terror_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "notes": "Danbooru and Gelbooru wiki reviewed. Terror appearance kept separate from regular Shiroko and weapon tags omitted."
+}

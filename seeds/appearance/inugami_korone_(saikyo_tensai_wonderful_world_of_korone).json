@@ -1,0 +1,322 @@
+{
+  "character_tag": "inugami_korone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/inugami_korone_(saikyo_tensai_wonderful_world_of_korone).json",
+      "source_tier": 1,
+      "title": "inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "excerpt": "The 5th [[official alternate costume|costume]] of [[hololive]]'s [[Inugami Korone]], first introduced in the music video for her first original song [[Saikyo Tensai Wonderful World of Korone]] before being made a full 3D costume for her 2021 birthday 3D live concert.\r\n\r\nIt consists of a [[white choker]], a [[short dress|short]] [[white dress|white]] [[frilled dress|drilled]] [[strapless dress]] with [[layered dress|multiple layers]], an [[underbust]] [[corset]] with a [[large bow|large]] [[back bow]], a [[pink sash]] going from her shoulder to her waist tied into a [[floral bow|floral]] [[waist bow]], [[puffy short sleeves|short]] [[puffy detached sleeves]], [[white gloves|white]] [[frilled gloves]], [[mismatched legwear|mismatched]] [[red thighhighs|red]] and [[white thighhighs]] and [[white boots|white]] [[high heel boots|high-heel]] [[ankle boots]] with [[colored shoe soles]].\r\n\r\nHer hairstyle with this costume is her [[inugami korone (1st costume)|regular default hairstyle]] with the addition of a small [[tilted headwear|tilted]] [[crow]], [[heart hair ornament|heart]] and [[star hair ornament]]s and a [[red ribbon|red]] [[hair ribbon|ribbon]] [[ribbon in braid|woven into her braids]].\r\n\r\nh4. Appearance\r\n\r\n* !post #4464996: Profile",
+      "captured_at": "2026-12-10"
+    },
+    {
+      "id": "gelbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "source_tier": 1,
+      "title": "inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "excerpt": "The 5th [[official alternate costume|costume]] of [[hololive]]'s [[Inugami Korone]], first introduced in the music video for her first original song [[Saikyo Tensai Wonderful World of Korone]] before being made a full 3D outfit for her 2021 birthday 3D live concert.\r\n\r\nIr consists of a [[white choker]], a [[short dress|short]] [[white dress|white]] [[frilled dress|drilled]] [[strapless dress]] with [[layered dress|multiple layers]], an [[underbust]] [[corset]] with a [[large bow|large]] [[back bow]], a [[pink sash]] going from her shoulder to her waist tied into a [[floral bow|floral]] [[waist bow]], [[puffy short sleeves|short]] [[puffy detached sleeves]], [[white gloves|white]] [[frilled gloves]], [[mismatched legwear|mismatched]] [[red thighhighs|red]] and [[white thighhighs]] and [[white footwear|white]] [[high heel boots|high-heel]] [[ankle boots]] with [[colored shoe soles]].\r\n\r\nHer hairstyle with this outfit is her regular default hairstyle with the addition of a small [[tilted headwear|tilted]] [[crow]], [[heart hair ornament|heart]] and [[star hair ornament]]s and a [[red ribbon|red]] [[hair ribbon|ribbon]] [[ribbon braid|woven into her braids]].",
+      "captured_at": "2026-12-10"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "inugami_korone::inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "variant_tag": "inugami_korone_(saikyo_tensai_wonderful_world_of_korone)",
+      "display_name": "Saikyo Tensai Wonderful World Of Korone costume",
+      "appearance_kind": "costume",
+      "is_default": false,
+      "status": "published",
+      "confidence": "medium",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Auto-generated from Danbooru wiki for inugami_korone_(saikyo_tensai_wonderful_world_of_korone). Facets inferred automatically; review recommended.",
+      "features": [
+        {
+          "facet": "footwear",
+          "canonical_tag": "ankle_boots",
+          "value": "ankle boots",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "back_bow",
+          "value": "back bow",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "colored_shoe_soles",
+          "value": "colored shoe soles",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "corset",
+          "value": "corset",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "crow",
+          "value": "crow",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "floral_bow",
+          "value": "floral bow",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "frilled_dress",
+          "value": "frilled dress",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "frilled_gloves",
+          "value": "frilled gloves",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "hair ribbon",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "heart_hair_ornament",
+          "value": "heart hair ornament",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "high heel boots",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "large_bow",
+          "value": "large bow",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "layered_dress",
+          "value": "layered dress",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "mismatched_legwear",
+          "value": "mismatched legwear",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "official_alternate_costume",
+          "value": "official alternate costume",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "pink_sash",
+          "value": "pink sash",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "puffy_detached_sleeves",
+          "value": "puffy detached sleeves",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "puffy_short_sleeves",
+          "value": "puffy short sleeves",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "red_ribbon",
+          "value": "red ribbon",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "red_thighhighs",
+          "value": "red thighhighs",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon_braid",
+          "value": "ribbon braid",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ribbon_in_braid",
+          "value": "ribbon in braid",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "saikyo_tensai_wonderful_world_of_korone",
+          "value": "saikyo tensai wonderful world of korone",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "short_dress",
+          "value": "short dress",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "star_hair_ornament",
+          "value": "star hair ornament",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "strapless_dress",
+          "value": "strapless dress",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "tilted_headwear",
+          "value": "tilted headwear",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "unclassified",
+          "canonical_tag": "underbust",
+          "value": "underbust",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "waist_bow",
+          "value": "waist bow",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_boots",
+          "value": "white boots",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "white_choker",
+          "value": "white choker",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "white dress",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "white_footwear",
+          "value": "white footwear",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "white gloves",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "white_thighhighs",
+          "value": "white thighhighs",
+          "source_refs": [
+            "danbooru:wiki:inugami_korone_(saikyo_tensai_wonderful_world_of_korone)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "character_tag": "herta_(honkai:_star_rail)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:herta_(honkai:_star_rail)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "herta_(honkai:_star_rail)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/herta_(honkai:_star_rail).json",
+      "source_tier": 1,
+      "title": "Herta (Honkai: Star Rail)",
+      "excerpt": "She (or rather, her puppet) is portrayed with [[long hair|long]] [[brown hair]] with [[hair intakes]], [[purple eyes]], and [[doll joints]]. Her default outfit consists of a [[white dress]] worn under an outer layer [[black dress|black]] [[sailor dress]], [[black hat|black]] [[beret]] with a [[purple flower]], and [[black footwear|black]] [[high heel boots]]. She uses a [[hammer]] as her main weapon.",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:herta_(honkai:_star_rail)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "herta_(honkai:_star_rail)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=herta_(honkai:_star_rail)",
+      "source_tier": 1,
+      "title": "Herta (Honkai: Star Rail)",
+      "excerpt": "She is portrayed with [[long hair|long]] [[brown hair]] with [[hair intakes]], [[purple eyes]], and [[doll joints]]. Her default outfit consists of a [[white dress]] worn under an outer layer [[black dress|black]] [[sailor dress]], [[black hat|black]] [[beret]] with a [[purple flower]], and [[black footwear|black]] [[high heel boots]]. She uses a [[hammer]] as her main weapon.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "herta_(honkai:_star_rail)::default",
+      "variant_tag": "herta_(honkai:_star_rail)",
+      "display_name": "Herta puppet default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Herta's puppet modeled after her younger self, wearing the default outfit. The Herta's adult appearance, Tea Break outfits, and other forms remain separate.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_intakes",
+          "value": "Hair intakes",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "white_dress",
+          "value": "White inner dress",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_dress",
+          "value": "Black outer dress",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sailor_dress",
+          "value": "Sailor-style outer dress",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "black_hat",
+          "value": "Black hat",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "beret",
+          "value": "Black beret",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "purple_flower",
+          "value": "Purple flower on the beret",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_footwear",
+          "value": "Black footwear",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "high_heel_boots",
+          "value": "High-heel boots",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Hammer used as her weapon",
+          "source_refs": [
+            "danbooru:wiki:herta_(honkai:_star_rail)",
+            "gelbooru:wiki:herta_(honkai:_star_rail)"
+          ]
+        }
+      ]
+    }
+  ]
+}

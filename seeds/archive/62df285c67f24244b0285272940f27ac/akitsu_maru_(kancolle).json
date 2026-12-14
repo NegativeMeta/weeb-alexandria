@@ -1,0 +1,170 @@
+{
+  "character_tag": "akitsu_maru_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:akitsu_maru_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "akitsu_maru_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/akitsu_maru_(kancolle).json",
+      "source_tier": 1,
+      "title": "akitsu_maru_(kancolle)",
+      "excerpt": "The personification of the [[Imperial Japanese Army]] escort [[aircraft carrier]] [i]Akitsu Maru[/i] in [[Kantai Collection]].\r\n\r\nShe has [[short hair|short]] [[black hair]] along with [[grey eyes|gre",
+      "captured_at": "2026-11-05",
+      "source_sha256": "1d44846dee49d32f0f565a0b23e3b5cff6504831f84dc36fbd26f852b12c0506"
+    },
+    {
+      "id": "gelbooru:wiki:akitsu_maru_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "akitsu_maru_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=akitsu_maru_(kancolle)",
+      "source_tier": 1,
+      "title": "akitsu_maru_(kancolle)",
+      "excerpt": "The personification of the [[Imperial Japanese Army]] escort [[aircraft carrier]] [i]Akitsu Maru[/i] in [[Kantai Collection]].\r\n\r\nShe has [[short hair|short]] [[black hair]] along with [[grey eyes|gre",
+      "captured_at": "2026-11-05",
+      "source_sha256": "1d44846dee49d32f0f565a0b23e3b5cff6504831f84dc36fbd26f852b12c0506"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "akitsu_maru_(kancolle)::default",
+      "variant_tag": "akitsu_maru_(kancolle)",
+      "display_name": "akitsu_maru_(kancolle) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kantai Collection escort carrier. Short black hair, grey/black eyes, pale skin. Grey military uniform, peaked cap, pleated skirt, thighhighs, white sneakers, randoseru.",
+      "features": [
+        {
+          "facet": "context",
+          "canonical_tag": "miko",
+          "value": "Miko",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "military_uniform",
+          "value": "Military Uniform",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "black_eyes",
+          "value": "Black Eyes",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "Grey Eyes",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sneakers",
+          "value": "Sneakers",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black Hair",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "peaked_cap",
+          "value": "Peaked Cap",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "Thighhighs",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated Skirt",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "Skirt",
+          "source_refs": [
+            "danbooru:wiki:akitsu_maru_(kancolle)",
+            "gelbooru:wiki:akitsu_maru_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

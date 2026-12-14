@@ -1,0 +1,78 @@
+{
+  "character_tag": "barghest_(fate)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:barghest_(fate)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "barghest_(fate)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/barghest_(fate).json",
+      "source_tier": 1,
+      "title": "barghest_(fate)",
+      "excerpt": "A hellhound fairy Saber-class Servant introduced in the Britain Lostbelt of [[Fate/Grand Order]]. Despite her initial introductory title as Fairy Knight Gawain, she is not a genderbent version of [[Gawain (fate)|]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:barghest_(fate)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "barghest_(fate)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=barghest_(fate)",
+      "source_tier": 1,
+      "title": "barghest_(fate)",
+      "excerpt": "A hellhound fairy Saber-class Servant introduced in the Britain Lostbelt of [[Fate/Grand Order]]. She is voiced by [[Inoue Marina]] and designed by [[Melon22]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "barghest_(fate)::default",
+      "variant_tag": "barghest_(fate)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "accessories",
+          "value": "Belt",
+          "canonical_tag": "belt",
+          "source_refs": [
+            "danbooru:wiki:barghest_(fate)",
+            "gelbooru:wiki:barghest_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:barghest_(fate)",
+            "gelbooru:wiki:barghest_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:barghest_(fate)",
+            "gelbooru:wiki:barghest_(fate)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:barghest_(fate)",
+            "gelbooru:wiki:barghest_(fate)"
+          ]
+        }
+      ]
+    }
+  ]
+}

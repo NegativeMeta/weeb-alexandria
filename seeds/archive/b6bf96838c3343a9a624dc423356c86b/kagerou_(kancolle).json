@@ -1,0 +1,249 @@
+{
+  "character_tag": "kagerou_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kagerou_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kagerou_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kagerou_(kancolle).json",
+      "source_tier": 1,
+      "title": "kagerou_(kancolle)",
+      "excerpt": "[i][[Kantai Collection]][/i]'s personification of the Japanese destroyer [i]Kagerou[/i]. Character design by [[Konishi (koconatu)|]], voiced by [[Fujita Saki]].\r\n\r\nh4. Appearance\r\n[tn]See post #2082894 for base.[/tn]\r\n\r\nHer [[school_uniform|uniform]] is shared",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kagerou_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kagerou_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kagerou_(kancolle)",
+      "source_tier": 1,
+      "title": "kagerou_(kancolle)",
+      "excerpt": "[i][[Kantai Collection]][/i]'s personification of the Japanese destroyer [i]Kagerou[/i]. Character design by [[Konishi (koconatu)|]], voiced by [[Fujita Saki]].\r\n\r\nh4. Appearance\r\n[tn]See post #2082894 for base.[/tn]\r\n\r\nHer [[school_uniform|uniform]] is shared",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kagerou_(kancolle)::default",
+      "variant_tag": "kagerou_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "White Gloves",
+          "canonical_tag": "white_gloves",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ahoge",
+          "canonical_tag": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Green Ribbon",
+          "canonical_tag": "green_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Ribbon",
+          "canonical_tag": "hair_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Neck Ribbon",
+          "canonical_tag": "neck_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ribbon",
+          "canonical_tag": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Yellow Ribbon",
+          "canonical_tag": "yellow_ribbon",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Vest",
+          "canonical_tag": "vest",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Bike Shorts",
+          "canonical_tag": "bike_shorts",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts Under Skirt",
+          "canonical_tag": "shorts_under_skirt",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Short Sleeves",
+          "canonical_tag": "short_sleeves",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:kagerou_(kancolle)",
+            "gelbooru:wiki:kagerou_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

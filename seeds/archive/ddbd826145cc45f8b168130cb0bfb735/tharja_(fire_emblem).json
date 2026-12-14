@@ -1,0 +1,73 @@
+{
+  "character_tag": "tharja_(fire_emblem)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tharja_(fire_emblem)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tharja_(fire_emblem)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tharja_(fire_emblem).json",
+      "source_tier": 1,
+      "title": "tharja_(fire_emblem)",
+      "excerpt": "Playable character in [[Fire Emblem Awakening]].\r\n\r\nTharja is a Dark Mage who hails from Plegia, though she does not care about the conflict between Plegia and Ylisse. After joining [[Chrom (fire emblem)|]]'s army, she falls in love with the [[Robin (Fire Embl",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:tharja_(fire_emblem)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "tharja_(fire_emblem)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=tharja_(fire_emblem)",
+      "source_tier": 1,
+      "title": "tharja_(fire_emblem)",
+      "excerpt": "Playable character in [[Fire Emblem Awakening]].\r\n\r\nTharja is a Dark Mage who hails from Plegia, though she does not care about the conflict between Plegia and Ylisse. After joining [[chrom (fire emblem)|Chrom]]'s army, she falls in love with the [[Robin (Fire",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:tharja_(fire_emblem)",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "tharja_(fire_emblem)",
+      "source_url": "https://e621.net/wiki_pages/tharja_(fire_emblem).json",
+      "source_tier": 1,
+      "title": "tharja_(fire_emblem)",
+      "excerpt": "Tharja is a playable character in [i][[Fire Emblem Awakening]][/i]. She is a [[human]] [[magic user]] skilled in dark magic. She is notable for her extremely [[skimpy]] outfit and her [[yandere]]-like obsession with the player character, [[robin_(fire_emblem)|",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tharja_(fire_emblem)::default",
+      "variant_tag": "tharja_(fire_emblem)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:tharja_(fire_emblem)",
+            "gelbooru:wiki:tharja_(fire_emblem)",
+            "e621:wiki:tharja_(fire_emblem)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:tharja_(fire_emblem)",
+            "gelbooru:wiki:tharja_(fire_emblem)",
+            "e621:wiki:tharja_(fire_emblem)"
+          ]
+        }
+      ]
+    }
+  ]
+}

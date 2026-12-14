@@ -1,0 +1,71 @@
+{
+  "character_tag": "koharu_(swimsuit)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:koharu_(swimsuit)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "koharu_(swimsuit)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/koharu_(swimsuit)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "koharu_(swimsuit)_(blue_archive)",
+      "excerpt": "In this costume, Koharu wears a simple [[black bikini]] with a white [[floral print]] and a [[front-tie bikini top]]. She also wears a white and pink scarf wrapped around her lower leg. Her distinct line is shown to stretch all the way to her crotch.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "koharu_(swimsuit)_(blue_archive)::default",
+      "variant_tag": "koharu_(swimsuit)_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Blue Archive Koharu (Swimsuit); simple black bikini with white floral print, front-tie top, white and pink scarf wrapped around lower leg, distinct line to crotch. Hat/weapon candidates excluded.",
+      "features": [
+        {
+          "facet": "upper_body",
+          "canonical_tag": "black_bikini",
+          "value": "black bikini",
+          "source_refs": [
+            "danbooru:wiki:koharu_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "bikini",
+          "value": "bikini",
+          "source_refs": [
+            "danbooru:wiki:koharu_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "floral_print",
+          "value": "floral print",
+          "source_refs": [
+            "danbooru:wiki:koharu_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "scarf",
+          "value": "scarf",
+          "source_refs": [
+            "danbooru:wiki:koharu_(swimsuit)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "canonical_tag": "scar",
+          "value": "scar",
+          "source_refs": [
+            "danbooru:wiki:koharu_(swimsuit)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

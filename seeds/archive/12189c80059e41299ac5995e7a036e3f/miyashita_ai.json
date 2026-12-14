@@ -1,0 +1,222 @@
+{
+  "character_tag": "miyashita_ai",
+  "sources": [
+    {
+      "id": "danbooru:wiki:miyashita_ai",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "miyashita_ai",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/miyashita_ai.json",
+      "source_tier": 1,
+      "title": "Miyashita Ai",
+      "excerpt": "A character in [[Love Live! Nijigasaki High School Idol Club]] and a second year student at Nijigasaki High School.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:miyashita_ai",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "miyashita_ai",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=miyashita_ai",
+      "source_tier": 1,
+      "title": "Miyashita Ai",
+      "excerpt": "宮下愛 A character in Love_Live!_School_Idol_Festival 's Perfect_Dream_Project .",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "miyashita_ai::default",
+      "variant_tag": "miyashita_ai",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Nijigasaki School Uniform",
+          "canonical_tag": "nijigasaki_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Orange Eyes",
+          "canonical_tag": "orange_eyes",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Yellow Eyes",
+          "canonical_tag": "yellow_eyes",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Bracelet",
+          "canonical_tag": "bracelet",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Blonde Hair",
+          "canonical_tag": "blonde_hair",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Medium Hair",
+          "canonical_tag": "medium_hair",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Braid",
+          "canonical_tag": "braid",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Hair Flower",
+          "canonical_tag": "hair_flower",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Side Braid",
+          "canonical_tag": "side_braid",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Sidelocks",
+          "canonical_tag": "sidelocks",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Brown Cardigan",
+          "canonical_tag": "brown_cardigan",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Cardigan",
+          "canonical_tag": "cardigan",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Cardigan Around Waist",
+          "canonical_tag": "cardigan_around_waist",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Jacket",
+          "canonical_tag": "jacket",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Flower",
+          "canonical_tag": "flower",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:miyashita_ai",
+            "gelbooru:wiki:miyashita_ai"
+          ]
+        }
+      ]
+    }
+  ]
+}

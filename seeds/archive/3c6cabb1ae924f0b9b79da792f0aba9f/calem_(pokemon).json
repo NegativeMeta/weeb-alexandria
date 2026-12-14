@@ -1,0 +1,151 @@
+{
+  "character_tag": "calem_(pokemon)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:calem_(pokemon)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "calem_(pokemon)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/calem_(pokemon).json",
+      "source_tier": 1,
+      "title": "calem_(pokemon)",
+      "excerpt": "He has [[grey eyes]] and [[short hair|short]] [[black hair]]. He wears [[black-framed eyewear|black-framed]] [[sunglasses]] [[eyewear on headwear|on]] a [[red hat]], a [[blue jacket|blue]] [[long sleeves|long-sleeve]] [[turtleneck jacket]], a [[mega ring]], [[skinny jeans]], [[black boots]], and carries a [[black bag|black]] [[messenger bag]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "calem_(pokemon)::default",
+      "variant_tag": "calem_(pokemon)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Pokemon XY Calem; grey eyes short black hair, black-framed sunglasses on red hat, blue long-sleeve turtleneck jacket, mega ring, skinny jeans, black boots, black messenger bag. Ring candidate is noise (mega_ring is the documented item).",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "grey_eyes",
+          "value": "grey eyes",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "glasses",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "red_hat",
+          "value": "red hat",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "blue_jacket",
+          "value": "blue jacket",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "turtleneck_jacket",
+          "value": "turtleneck jacket",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "long_sleeves",
+          "value": "long sleeves",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "black_boots",
+          "value": "black boots",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "mega_ring",
+          "value": "mega ring",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "ring",
+          "source_refs": [
+            "danbooru:wiki:calem_(pokemon)"
+          ]
+        }
+      ]
+    }
+  ]
+}

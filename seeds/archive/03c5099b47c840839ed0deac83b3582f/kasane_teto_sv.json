@@ -1,0 +1,105 @@
+{
+  "character_tag": "kasane_teto_(sv)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kasane_teto_(sv)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kasane_teto_(sv)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kasane_teto_(sv).json",
+      "source_tier": 1,
+      "title": "Kasane Teto (Sv)",
+      "excerpt": "Along with her usual [[red hair|red]] [[twin drills]], her hair sports a [[white bow]] on her left drill. She wears a uniform consisting of a [[double-breasted]] [[grey jacket]] with [[shoulder boards]] and [[shoulder belt]], and a [[grey skirt]]. Both have a [[red trim]] and [[striped|stripes]] resembling [[musical staff|music staff]]. She wears [[black footwear|black]] [[lace-up boots]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:kasane_teto_(sv)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kasane_teto_(sv)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kasane_teto_(sv)",
+      "source_tier": 1,
+      "title": "Kasane Teto (Sv)",
+      "excerpt": "Along with her usual [[red hair|red]] [[twin drills]], her hair sports a [[white bow]] on her left drill. She wears a uniform consisting of a [[double-breasted]] [[grey jacket]] with [[shoulder boards]] and [[shoulder belt]], and a [[grey skirt]]. Both have a [[red trim]] and [[striped|stripes]] resembling [[staff (music)|music staff]]. She wears [[black footwear|black]] [[lace-up boots]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kasane_teto_(sv)::default",
+      "variant_tag": "kasane_teto_(sv)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Synthesizer V design only; the original UTAU design and other voicebank looks are not merged into this profile.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "white_bow",
+          "value": "White bow on the left drill",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "shoulder_belt",
+          "value": "Shoulder belt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Synthesizer V uniform",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "grey_jacket",
+          "value": "Grey double-breasted jacket with shoulder boards",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "grey_skirt",
+          "value": "Grey skirt",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "lace_up_boots",
+          "value": "Black lace-up boots",
+          "source_refs": [
+            "danbooru:wiki:kasane_teto_(sv)",
+            "gelbooru:wiki:kasane_teto_(sv)"
+          ]
+        }
+      ]
+    }
+  ]
+}

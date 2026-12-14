@@ -1,0 +1,177 @@
+{
+  "character_tag": "kel_(omori)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kel_(omori)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kel_(omori)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kel_(omori).json",
+      "source_tier": 1,
+      "title": "kel_(omori)",
+      "excerpt": "[[KEL (FARAWAY) (omori)|]] has [[short_hair|short]] [[brown hair]] and [[dark skin]]. He wears a [[orange tank top|orange]] [[tank top]], [[orange shorts]] and [[orange shoes]]. He is sometimes depicted with [[leg hair]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kel_(omori)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kel_(omori)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kel_(omori)",
+      "source_tier": 1,
+      "title": "kel_(omori)",
+      "excerpt": "A character from [[OMORI]].",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kel_(omori)::default",
+      "variant_tag": "kel_(omori)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "footwear",
+          "value": "Orange Shoes",
+          "canonical_tag": "orange_shoes",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Leg Hair",
+          "canonical_tag": "leg_hair",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Purple Hair",
+          "canonical_tag": "purple_hair",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Short Hair",
+          "canonical_tag": "short_hair",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Orange Shorts",
+          "canonical_tag": "orange_shorts",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Purple Shorts",
+          "canonical_tag": "purple_shorts",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Orange Tank Top",
+          "canonical_tag": "orange_tank_top",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sleeveless Shirt",
+          "canonical_tag": "sleeveless_shirt",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Tank Top",
+          "canonical_tag": "tank_top",
+          "source_refs": [
+            "danbooru:wiki:kel_(omori)",
+            "gelbooru:wiki:kel_(omori)"
+          ]
+        }
+      ]
+    }
+  ]
+}

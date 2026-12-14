@@ -49,4 +49,6 @@ models/
 *.log
  
  # Dont mind me
-.claude/
+.claude/backups/
+
+backups/

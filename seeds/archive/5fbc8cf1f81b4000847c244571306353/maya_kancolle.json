@@ -1,0 +1,141 @@
+{
+  "character_tag": "maya_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:maya_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "maya_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/maya_(kancolle).json",
+      "source_tier": 1,
+      "title": "Maya (Kancolle)",
+      "excerpt": "She has [[blue eyes]] and [[short hair|short]] [[brown hair]] with a [[x_hair_ornament|x]] [[hairclip]]  and [[headgear|masts on her head]]. As with the rest of the Takao class, she also has [[large breasts]]. She wears a [[serafuku]] consisting of a blue [[sleeveless]] shirt, a white [[pleated skirt]], [[black gloves]] and a belt around her waist.",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:maya_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "maya_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=maya_(kancolle)",
+      "source_tier": 1,
+      "title": "Maya (Kancolle)",
+      "excerpt": "She has [[blue eyes]] and [[short hair|short]] [[brown hair]] with a [[x_hair_ornament|x]] [[hairclip]]  and [[headgear|masts on her head]]. As with the rest of the Takao class, she also has [[large breasts]]. She wears a [[serafuku]] consisting of a blue [[sleeveless]] shirt, a white [[pleated skirt]], [[black gloves]] and a belt around her waist.",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "maya_(kancolle)::default",
+      "variant_tag": "maya_(kancolle)",
+      "display_name": "Maya's standard Kantai Collection appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "This profile captures Maya's standard serafuku appearance. The page separately describes Kai Ni's altered midriff-baring uniform and headwear; those traits are not mixed into this default profile.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "x_hair_ornament",
+          "value": "X-shaped hair ornament",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "Hairclip",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "headgear",
+          "value": "Mast-like headgear",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "serafuku",
+          "value": "Blue sleeveless serafuku with a white pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "black_gloves",
+          "value": "Black gloves",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "White pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeveless",
+          "value": "Sleeveless top",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "belt",
+          "value": "Belt around the waist",
+          "source_refs": [
+            "danbooru:wiki:maya_(kancolle)",
+            "gelbooru:wiki:maya_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

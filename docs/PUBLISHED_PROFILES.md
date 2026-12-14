@@ -1,6 +1,6 @@
 # Published appearance profiles
 
-Total published profiles: **989**.
+Total published profiles: **1098**.
 
 | Appearance key | Character | Description |
 |---|---|---|

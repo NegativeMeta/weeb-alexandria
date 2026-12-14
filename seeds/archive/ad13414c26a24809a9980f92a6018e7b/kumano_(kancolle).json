@@ -1,0 +1,213 @@
+{
+  "character_tag": "kumano_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kumano_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kumano_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kumano_(kancolle).json",
+      "source_tier": 1,
+      "title": "kumano_(kancolle)",
+      "excerpt": "She has [[long hair|long]] [[brown hair]] in a [[ponytail]] and [[blue eyes]]. Like [[Suzuya (kancolle)|]], she wears a brown [[school uniform]] ([[brown shirt|brown]] [[collared shirt]], [[brown skirt]], [[brown thighhighs]]) and [[b",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kumano_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kumano_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kumano_(kancolle)",
+      "source_tier": 1,
+      "title": "kumano_(kancolle)",
+      "excerpt": "In-game, she has [[long hair|long]] [[brown hair]] in a [[ponytail]] and [[blue eyes]]. Like [[Suzuya (kancolle)|Suzuya]], she wears a brown [[sc",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kumano_(kancolle)::default",
+      "variant_tag": "kumano_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "School Uniform",
+          "canonical_tag": "school_uniform",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Black Footwear",
+          "canonical_tag": "black_footwear",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Shoes",
+          "canonical_tag": "shoes",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Brown Thighhighs",
+          "canonical_tag": "brown_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Brown Skirt",
+          "canonical_tag": "brown_skirt",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Skirt",
+          "canonical_tag": "skirt",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Brown Shirt",
+          "canonical_tag": "brown_shirt",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Collared Shirt",
+          "canonical_tag": "collared_shirt",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:kumano_(kancolle)",
+            "gelbooru:wiki:kumano_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

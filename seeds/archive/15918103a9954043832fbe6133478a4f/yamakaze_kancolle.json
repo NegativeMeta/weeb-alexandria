@@ -1,0 +1,186 @@
+{
+  "character_tag": "yamakaze_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yamakaze_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yamakaze_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yamakaze_(kancolle).json",
+      "source_tier": 1,
+      "title": "Yamakaze (Kancolle)",
+      "excerpt": "Yamakaze wears a heavily modified [[black serafuku]] with [[detached sleeves]], similar to her sister-ships Umikaze and Kawakaze. This includes a large white stripe on the front of the blouse, blue [[neckerchief]], [[black_skirt|black]] [[pleated skirt]] with [[black thighhighs]] forming [[zettai ryouiki]], and [[mary janes]]. She has [[long_hair|long]] [[green_hair|mint-green hair]] tied in a [[ponytail]] with a [[black_ribbon|black]] or [[blue_ribbon|dark blue]] [[hair ribbon]], with long [[sidelocks]] formed from [[parted bangs]] held off with [[hairclip]]s and a single strand of [[hair_between_eyes|hair going between]] her [[green eyes]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:yamakaze_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "yamakaze_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=yamakaze_(kancolle)",
+      "source_tier": 1,
+      "title": "Yamakaze (Kancolle)",
+      "excerpt": "Yamakaze wears a heavily modified [[black serafuku]] with [[detached sleeves]], similar to her sister-ships Umikaze and Kawakaze. This includes a large white stripe on the front of the blouse, blue [[neckerchief]], [[black_skirt|black]] [[pleated skirt]] with [[black thighhighs]] forming [[zettai ryouiki]], and [[mary janes]]. She has [[long_hair|long]] [[green_hair|mint-green hair]] tied in a [[ponytail]] with a [[black_ribbon|black]] or [[blue_ribbon|dark blue]] [[hair ribbon]], with long [[sidelocks]] formed from [[parted bangs]] held off with [[hairclip]]s and a single strand of [[hair_between_eyes|hair going between]] her [[green eyes]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yamakaze_(kancolle)::default",
+      "variant_tag": "yamakaze_(kancolle)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base Yamakaze design only. New Year, Hinamatsuri/miko, and Kai Ni appearances are distinct variants and excluded.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "black_serafuku",
+          "value": "Heavily modified black serafuku",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "detached_sleeves",
+          "value": "Detached sleeves",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "blouse",
+          "value": "Blouse with a large white stripe",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "Black skirt",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "Pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "Black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "mary_janes",
+          "value": "Mary Jane shoes",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "Long hair",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "Mint-green hair",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_ribbon",
+          "value": "Hair ribbon; source says black or dark blue",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "parted_bangs",
+          "value": "Parted bangs",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "sidelocks",
+          "value": "Long sidelocks",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "Hairclips holding the sidelocks",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "A single strand between her eyes",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "Green eyes",
+          "source_refs": [
+            "danbooru:wiki:yamakaze_(kancolle)",
+            "gelbooru:wiki:yamakaze_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

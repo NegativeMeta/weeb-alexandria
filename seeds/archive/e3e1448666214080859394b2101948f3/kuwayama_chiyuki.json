@@ -1,0 +1,51 @@
+{
+  "character_tag": "kuwayama_chiyuki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kuwayama_chiyuki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kuwayama_chiyuki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kuwayama_chiyuki.json",
+      "source_tier": 1,
+      "title": "kuwayama_chiyuki",
+      "excerpt": "Chiyuki is a calm and tender woman from [[Idolmaster Shiny Colors]]. She is in the unit [[Alstroemeria_(idolmaster)|]]. \r\n\r\nShe used to be the oldest idol in the game, but was usurped by [[Aketa Mikoto]].\r\n\r\nHer kind smile makes an impression, and is like ever",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:kuwayama_chiyuki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kuwayama_chiyuki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kuwayama_chiyuki",
+      "source_tier": 1,
+      "title": "kuwayama_chiyuki",
+      "excerpt": "Chiyuki is a calm and tender woman from [[Idolmaster Shiny Colors]]. She is in the unit [[Alstroemeria_(idolmaster)|]]. \r\n\r\nShe used to be the oldest idol in the game, but was usurped by [[Aketa Mikoto]].\r\n\r\nHer kind smile makes an impression, and is like ever",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kuwayama_chiyuki::default",
+      "variant_tag": "kuwayama_chiyuki",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "context",
+          "value": "Miko",
+          "canonical_tag": "miko",
+          "source_refs": [
+            "danbooru:wiki:kuwayama_chiyuki",
+            "gelbooru:wiki:kuwayama_chiyuki"
+          ]
+        }
+      ]
+    }
+  ]
+}

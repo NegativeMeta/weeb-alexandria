@@ -1,0 +1,96 @@
+{
+  "character_tag": "rouge_the_bat",
+  "sources": [
+    {
+      "id": "danbooru:wiki:rouge_the_bat",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "rouge_the_bat",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/rouge_the_bat.json",
+      "source_tier": 1,
+      "title": "rouge_the_bat",
+      "excerpt": "[b]Rouge the Bat[/b] is a character from the [[Sonic (series)|]] franchise.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:rouge_the_bat",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "rouge_the_bat",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=rouge_the_bat",
+      "source_tier": 1,
+      "title": "rouge_the_bat",
+      "excerpt": "A busty and seductive female bat from the Sonic series.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "rouge_the_bat::default",
+      "variant_tag": "rouge_the_bat",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:rouge_the_bat",
+            "gelbooru:wiki:rouge_the_bat"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "value": "Gloves",
+          "canonical_tag": "gloves",
+          "source_refs": [
+            "danbooru:wiki:rouge_the_bat",
+            "gelbooru:wiki:rouge_the_bat"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:rouge_the_bat",
+            "gelbooru:wiki:rouge_the_bat"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:rouge_the_bat",
+            "gelbooru:wiki:rouge_the_bat"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Bat Girl",
+          "canonical_tag": "bat_girl",
+          "source_refs": [
+            "danbooru:wiki:rouge_the_bat",
+            "gelbooru:wiki:rouge_the_bat"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:rouge_the_bat",
+            "gelbooru:wiki:rouge_the_bat"
+          ]
+        }
+      ]
+    }
+  ]
+}

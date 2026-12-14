@@ -1,0 +1,60 @@
+{
+  "character_tag": "rotom_phone",
+  "sources": [
+    {
+      "id": "danbooru:wiki:rotom_phone",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "rotom_phone",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/rotom_phone.json",
+      "source_tier": 1,
+      "title": "rotom_phone",
+      "excerpt": "A [[smartphone]] possessed by a [[Rotom]]. It [[floating|floats]], has a built-in [[pokedex|Pokédex]], and can be attached to a [[bicycle]] to form a [[Rotom Bike]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:rotom_phone",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "rotom_phone",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=rotom_phone",
+      "source_tier": 1,
+      "title": "rotom_phone",
+      "excerpt": "Rotom Phone is a Poké Ball-like device that serves as a phone in the Pokémon franchise, often depicted as a Poké Ball with a phone screen and keypad.",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "rotom_phone::default",
+      "variant_tag": "rotom_phone",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:rotom_phone",
+            "gelbooru:wiki:rotom_phone"
+          ]
+        },
+        {
+          "facet": "markings",
+          "value": "Scar",
+          "canonical_tag": "scar",
+          "source_refs": [
+            "danbooru:wiki:rotom_phone",
+            "gelbooru:wiki:rotom_phone"
+          ]
+        }
+      ]
+    }
+  ]
+}

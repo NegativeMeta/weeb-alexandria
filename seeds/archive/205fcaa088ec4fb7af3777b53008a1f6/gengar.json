@@ -1,0 +1,47 @@
+{
+  "character_tag": "gengar",
+  "sources": [
+    {
+      "id": "e621:wiki:gengar",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "gengar",
+      "source_url": "https://e621.net/wiki_pages/gengar",
+      "source_tier": 1,
+      "title": "Gengar",
+      "excerpt": "Gengar is a dark purple, bipedal Pokémon with a roundish body. It has red eyes and a wide mouth that is usually curled into a sinister grin. Multiple spikes cover its back, and it has large pointed ears. Its arms and legs are short with three digits on both its hands and feet. It also has a stubby tail.",
+      "captured_at": "2026-09-27"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "gengar::default",
+      "variant_tag": "gengar",
+      "display_name": "Gengar's standard appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The e621 wiki explicitly describes red eyes and a stubby tail. Hat and ring candidates are false positives from unrelated words in the wiki text.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "e621:wiki:gengar"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Stubby tail",
+          "source_refs": [
+            "e621:wiki:gengar"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "character_tag": "hanekawa_tsubasa",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hanekawa_tsubasa",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hanekawa_tsubasa",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hanekawa_tsubasa.json",
+      "source_tier": 1,
+      "title": "Hanekawa Tsubasa",
+      "excerpt": "The class president, she has [[large breasts]], [[black hair]] and [[purple eyes]], wears [[glasses]], and often has her hair in [[twin braids]]",
+      "captured_at": "2026-09-26"
+    },
+    {
+      "id": "gelbooru:wiki:hanekawa_tsubasa",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "hanekawa_tsubasa",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=hanekawa_tsubasa",
+      "source_tier": 1,
+      "title": "Hanekawa Tsubasa",
+      "excerpt": "The class president, she has [[large breasts]], [[black hair]] and [[purple eyes]], wears [[glasses]], and often has her hair in [[twin braids]]",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hanekawa_tsubasa::default",
+      "variant_tag": "hanekawa_tsubasa",
+      "display_name": "Tsubasa Hanekawa's usual appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "This profile uses Hanekawa's usual look. Black Hanekawa is a distinct alternate identity with separate hair, eye, and ear traits, so those are not mixed into this profile.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "Black hair",
+          "source_refs": [
+            "danbooru:wiki:hanekawa_tsubasa",
+            "gelbooru:wiki:hanekawa_tsubasa"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple eyes",
+          "source_refs": [
+            "danbooru:wiki:hanekawa_tsubasa",
+            "gelbooru:wiki:hanekawa_tsubasa"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "Glasses",
+          "source_refs": [
+            "danbooru:wiki:hanekawa_tsubasa",
+            "gelbooru:wiki:hanekawa_tsubasa"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twin_braids",
+          "value": "Twin braids",
+          "source_refs": [
+            "danbooru:wiki:hanekawa_tsubasa",
+            "gelbooru:wiki:hanekawa_tsubasa"
+          ]
+        }
+      ]
+    }
+  ]
+}

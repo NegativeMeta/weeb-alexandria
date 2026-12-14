@@ -1,0 +1,267 @@
+{
+  "character_tag": "android_21",
+  "sources": [
+    {
+      "id": "danbooru:wiki:android_21",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "android_21",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/android_21.json",
+      "source_tier": 1,
+      "title": "android_21",
+      "excerpt": "A female [[android]] introduced in [[Dragon Ball FighterZ]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:android_21",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "android_21",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=android_21",
+      "source_tier": 1,
+      "title": "android_21",
+      "excerpt": "人造人間21号 A female android introduced in Dragon_Ball_FighterZ .",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "android_21::default",
+      "variant_tag": "android_21",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Checkered Dress",
+          "canonical_tag": "checkered_dress",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Dress",
+          "canonical_tag": "dress",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Red Dress",
+          "canonical_tag": "red_dress",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Sleeveless Dress",
+          "canonical_tag": "sleeveless_dress",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Turtleneck Dress",
+          "canonical_tag": "turtleneck_dress",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Glasses",
+          "canonical_tag": "glasses",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Ankle Boots",
+          "canonical_tag": "ankle_boots",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Boots",
+          "canonical_tag": "boots",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "value": "Mismatched Footwear",
+          "canonical_tag": "mismatched_footwear",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Brown Hair",
+          "canonical_tag": "brown_hair",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Curly Hair",
+          "canonical_tag": "curly_hair",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "value": "Lab Coat",
+          "canonical_tag": "lab_coat",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Earrings",
+          "canonical_tag": "earrings",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Hoop Earrings",
+          "canonical_tag": "hoop_earrings",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Middle Ring",
+          "canonical_tag": "middle_ring",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Pantyhose",
+          "canonical_tag": "black_pantyhose",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Pantyhose",
+          "canonical_tag": "pantyhose",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Black Sleeves",
+          "canonical_tag": "black_sleeves",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Detached Sleeves",
+          "canonical_tag": "detached_sleeves",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeveless",
+          "canonical_tag": "sleeveless",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "value": "Sleeves Past Wrists",
+          "canonical_tag": "sleeves_past_wrists",
+          "source_refs": [
+            "danbooru:wiki:android_21",
+            "gelbooru:wiki:android_21"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "character_tag": "honolulu_(azur_lane)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:honolulu_(azur_lane)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "honolulu_(azur_lane)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/honolulu_(azur_lane).json",
+      "source_tier": 1,
+      "title": "honolulu_(azur_lane)",
+      "excerpt": "She has [[red hair]] done in [[twintails]] and red eyes, while wearing a one-piece dress",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "honolulu_(azur_lane)::default",
+      "variant_tag": "honolulu_(azur_lane)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Azur Lane Honolulu Brooklyn-class cruiser; red twintails red eyes one-piece dress. Red eyes have no candidate row so omitted from features.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:honolulu_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:honolulu_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:honolulu_(azur_lane)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:honolulu_(azur_lane)"
+          ]
+        }
+      ]
+    }
+  ]
+}

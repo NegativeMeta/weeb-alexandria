@@ -1,0 +1,47 @@
+{
+  "character_tag": "glaceon",
+  "sources": [
+    {
+      "id": "e621:wiki:glaceon",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "glaceon",
+      "source_url": "https://e621.net/wiki_pages/glaceon",
+      "source_tier": 1,
+      "title": "Glaceon",
+      "excerpt": "A teal crest with two dangling flaps adorns its head, resembling hair or [[headgear]]. Glaceon has two dark blue, rhombus-shaped markings on its back; the tip of its tail, [[feet]], and flaps are the same shade of blue.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "glaceon::default",
+      "variant_tag": "glaceon",
+      "display_name": "Default Pokémon design",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base Glaceon species design. The crest is explicitly described as resembling either hair or headgear; its value preserves that ambiguity. Other body/fur traits lack accepted candidate tags in this snapshot.",
+      "features": [
+        {
+          "facet": "headwear",
+          "canonical_tag": "headgear",
+          "value": "Teal head crest with two dangling flaps; source says it resembles hair or headgear",
+          "source_refs": [
+            "e621:wiki:glaceon"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail tip is dark blue",
+          "source_refs": [
+            "e621:wiki:glaceon"
+          ]
+        }
+      ]
+    }
+  ]
+}

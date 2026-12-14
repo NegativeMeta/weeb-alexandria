@@ -1,0 +1,87 @@
+{
+  "character_tag": "arima_kana",
+  "sources": [
+    {
+      "id": "danbooru:wiki:arima_kana",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "arima_kana",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/arima_kana.json",
+      "source_tier": 1,
+      "title": "Arima Kana",
+      "excerpt": "She has [[red eyes]] and [[short hair|short]] [[red hair]] stylized in a [[bob cut]] and [[blunt bangs]]. Usually depicted wearing a [[blue hat|blue]] or [[black hat|black]] [[beret]] or [[hat]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:arima_kana",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "arima_kana",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=arima_kana",
+      "source_tier": 1,
+      "title": "Arima Kana",
+      "excerpt": "She has [[red eyes]] and [[short hair|short]] [[red hair]] stylized in a [[bob cut]] and [[blunt bangs]]. Usually depicted wearing a [[blue hat|blue]] or [[black hat|black]] [[beret]] or [[hat]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "arima_kana::default",
+      "variant_tag": "arima_kana",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The character wiki's typical appearance. The beret is blue or black across depictions, so the profile records the beret without fixing its color.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:arima_kana",
+            "gelbooru:wiki:arima_kana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:arima_kana",
+            "gelbooru:wiki:arima_kana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "Red hair",
+          "source_refs": [
+            "danbooru:wiki:arima_kana",
+            "gelbooru:wiki:arima_kana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "Blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:arima_kana",
+            "gelbooru:wiki:arima_kana"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "beret",
+          "value": "Usually wears a beret; its color varies",
+          "source_refs": [
+            "danbooru:wiki:arima_kana",
+            "gelbooru:wiki:arima_kana"
+          ]
+        }
+      ]
+    }
+  ]
+}

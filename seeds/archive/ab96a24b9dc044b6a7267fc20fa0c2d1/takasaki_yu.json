@@ -1,0 +1,195 @@
+{
+  "character_tag": "takasaki_yu",
+  "sources": [
+    {
+      "id": "danbooru:wiki:takasaki_yu",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "takasaki_yu",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/takasaki_yu.json",
+      "source_tier": 1,
+      "title": "takasaki_yu",
+      "excerpt": "One of the main characters that appear in [[Love Live! Nijigasaki High School Idol Club]] anime. Her official design was revealed during the announcement of the anime, and her official name was decided by community via a poll. She takes the place of [[love liv",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:takasaki_yu",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "takasaki_yu",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=takasaki_yu",
+      "source_tier": 1,
+      "title": "takasaki_yu",
+      "excerpt": "One of the main characters that appear in [[Love Live! Nijigasaki High School Idol Club]] anime. Her official design was revealed during the announcement of the anime, and her official name was decided by community via a poll. She takes the place of [[love liv",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "takasaki_yu::default",
+      "variant_tag": "takasaki_yu",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "dress",
+          "value": "Nijigasaki School Uniform",
+          "canonical_tag": "nijigasaki_school_uniform",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "dress",
+          "value": "Uniform",
+          "canonical_tag": "uniform",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "value": "Green Eyes",
+          "canonical_tag": "green_eyes",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Gradient Hair",
+          "canonical_tag": "gradient_hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Green Hair",
+          "canonical_tag": "green_hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair Between Eyes",
+          "canonical_tag": "hair_between_eyes",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Medium Hair",
+          "canonical_tag": "medium_hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Streaked Hair",
+          "canonical_tag": "streaked_hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Two Tone Hair",
+          "canonical_tag": "two_tone_hair",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Twintails",
+          "canonical_tag": "twintails",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Thighhighs",
+          "canonical_tag": "black_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:takasaki_yu",
+            "gelbooru:wiki:takasaki_yu"
+          ]
+        }
+      ]
+    }
+  ]
+}

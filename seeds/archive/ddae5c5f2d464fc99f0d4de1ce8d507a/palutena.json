@@ -1,0 +1,71 @@
+{
+  "character_tag": "palutena",
+  "sources": [
+    {
+      "id": "danbooru:wiki:palutena",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "palutena",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/palutena.json",
+      "source_tier": 1,
+      "title": "Palutena",
+      "excerpt": "As of [[Kid Icarus Uprising]], her attire is usually comprised of an elegant [[strapless dress]], with a [[chiton]] hanging from a gold [[pendant]]. Her dress has a [[side slit|slit]] on her left side, and wears a [[single thighhigh|single]], [[white legwear|white]] [[thighhighs|thighhigh]] to cover her left leg. She wears [[vambraces]] and [[armlet]]s to cover her arms, as well as [[high heels|high-heeled]] [[sandals]], the left one of which has a leg wrapping. She also wears a [[laurel crown|laurel]] [[tiara]] on her head with a set of small [[forehead jewel]]s, and [[multiple belts|two belts]] where multiple pieces of [[jewelry|gold]] dangle from.",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "palutena::default",
+      "variant_tag": "palutena",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Kid Icarus Uprising design only; the seed uses just visual details represented by accepted candidates.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "strapless_dress",
+          "value": "Strapless dress with a left-side slit",
+          "source_refs": [
+            "danbooru:wiki:palutena"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "pendant",
+          "value": "Gold pendant on a chiton",
+          "source_refs": [
+            "danbooru:wiki:palutena"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "multiple_belts",
+          "value": "Two belts with dangling gold ornaments",
+          "source_refs": [
+            "danbooru:wiki:palutena"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "sandals",
+          "value": "High-heeled sandals",
+          "source_refs": [
+            "danbooru:wiki:palutena"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "single_thighhigh",
+          "value": "Single white thigh-high on the left leg",
+          "source_refs": [
+            "danbooru:wiki:palutena"
+          ]
+        }
+      ]
+    }
+  ]
+}

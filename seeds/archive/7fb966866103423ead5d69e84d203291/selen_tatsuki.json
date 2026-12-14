@@ -1,0 +1,197 @@
+{
+  "character_tag": "selen_tatsuki",
+  "sources": [
+    {
+      "id": "danbooru:wiki:selen_tatsuki",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "selen_tatsuki",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/selen_tatsuki",
+      "source_tier": 1,
+      "title": "selen_tatsuki",
+      "excerpt": "Selen has [[medium hair|medium]] [[purple hair]] in [[twin braids]] with [[hairclip|hairclips]] and [[ahoge]], [[heterochromia]] [[blue eyes|blue]] and [[purple eyes]], and [[pointy ears]] that are usually obscured by her [[purple wings|purple]] [[head wings]]. ",
+      "captured_at": "2026-12-01",
+      "source_sha256": "b24c704ed8b4f00e201a7200db37ccf6a6b9564102fde740a79744d5b9beadf3"
+    },
+    {
+      "id": "gelbooru:wiki:selen_tatsuki",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "selen_tatsuki",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=selen_tatsuki",
+      "source_tier": 1,
+      "title": "selen_tatsuki",
+      "excerpt": "セレン 龍月 A purple_hair woman with two pigtails and dragon like wings coming out of the sides of her head. She has heterochromia , having one purple and one blue eye. She is a virtual_youtuber who's the second dragon_girl in Nijisanji_En 's roster and was part of its second wave, OBSYDIA, debuting on July 17, 2021. She was designed by Kamamesigogo_Maru . She is a mischievous and fun-loving dragon who descended from the sky with a fondness of cracking jokes and trash talk, or as she describes herself, \"I'm not toxic! I'm just sassy!\" She specializes in gaming streams and is notably particularly skilled at hero shooter first person shooters such as Apex Legends and Overwatch. Outside of her streams, she often organizes events and has multiple major projects lined up, much of which she funds herself. She is bilingual, speaking both English and Cantonese. During her tenure at Nijisanji, she was quite popular, with many collaborators outside of Nijisanji speaking fondly of her. In 2023, she won two awards at the first VTuber Awards, BEST FPS VTUBER, and Gamer of the Year. By the end of her Nijsanji career, she had gained over 800,000 subscribers. The sudden end of her Nijisanji career infamously became one of Nijisanji's biggest scandals, and the largest scandal on the VTuber industry during 2024. Selen's final post/project for Nijisanji was a music video cover of the song Last Cup of Coffee by Lilypichu that was briefly released on Christmas of December of 2023 before forcibly being privated by Nijsanji En management themselves who claimed that Selen hadn't properly gotten the necessary permission for it. After a month of relative silence, Nijisanji suddenly announced that Selen had been terminated on February 5, 2024. As more information surrounding the circumstances of her termination became public knowledge, many English-speaking fans and even previous sponsors who happily worked with Selen revolted against Nijisanji, including mass unsubscriptions, sponsors refusing to work with Niji again, and even Selen's chat mods openly revealing her previous indie vtuber channel ( dokibird_(vtuber) ) to encourage fans to give her support for her return to said channel. Youtube: www.youtube.com/channel/UCV1xUwfM2v2oBtT3JNvic3w . (videos all privated)",
+      "captured_at": "2026-12-01",
+      "source_sha256": "6ee9c89d419cde819684a03aa8b378117e2e767e12179e426207550ad0a173b7"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "selen_tatsuki::default",
+      "variant_tag": "selen_tatsuki",
+      "display_name": "selen_tatsuki default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Nijisanji EN VTuber (Obsydia wave). Purple hair in twin braids with hairclips and ahoge, heterochromia (blue and purple eyes), pointy ears obscured by purple head wings, dragon girl. Props excluded.",
+      "features": [
+        {
+          "facet": "ears",
+          "canonical_tag": "pointy_ears",
+          "value": "Pointy Ears",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue Eyes",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple Eyes",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "medium_hair",
+          "value": "Medium Hair",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "purple_hair",
+          "value": "Purple Hair",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "Ahoge",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "Braid",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "Hairclip",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twin_braids",
+          "value": "Twin Braids",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "Hat",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "ring",
+          "value": "Ring",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "dragon_girl",
+          "value": "Dragon Girl",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "Tail",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "head_wings",
+          "value": "Head Wings",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "purple_wings",
+          "value": "Purple Wings",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        },
+        {
+          "facet": "wings",
+          "canonical_tag": "wings",
+          "value": "Wings",
+          "source_refs": [
+            "danbooru:wiki:selen_tatsuki",
+            "gelbooru:wiki:selen_tatsuki"
+          ]
+        }
+      ]
+    }
+  ]
+}

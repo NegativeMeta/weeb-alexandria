@@ -1,0 +1,95 @@
+{
+  "character_tag": "nakasu_kasumi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:nakasu_kasumi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "nakasu_kasumi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/nakasu_kasumi.json",
+      "source_tier": 1,
+      "title": "Nakasu Kasumi",
+      "excerpt": "She has [[red eyes]] and [[short hair|short]], [[grey hair|grey]]-[[brown hair]] in a [[bob cut]] with [[asymmetrical hair|one side slightly longer than the other]] and a [[crescent hair ornament|crescent-shaped]] [[hairclip]]. She wears a [[yellow sweater|yellow]] [[sweater]] under her blazer with the winter uniform and a custom [[argyle sweater vest]] for her summer uniform in ALL STARS. In the anime, she wears a simple [[sweater vest]].",
+      "captured_at": "2026-09-26"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "nakasu_kasumi::default",
+      "variant_tag": "nakasu_kasumi",
+      "display_name": "Kasumi's Nijigasaki school-uniform appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "The source describes a yellow sweater under the winter uniform's blazer. Her ALL STARS summer uniform uses a custom argyle sweater vest, and the anime design uses a simple sweater vest; those outfit variations remain separate.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "Red eyes",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short grey-brown hair",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey tint in her hair",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "Brown hair",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "asymmetrical_hair",
+          "value": "One side slightly longer than the other",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crescent_hair_ornament",
+          "value": "Crescent-shaped hair ornament",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "nijigasaki_school_uniform",
+          "value": "Nijigasaki school uniform",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "yellow_sweater",
+          "value": "Yellow sweater worn under the winter uniform blazer",
+          "source_refs": [
+            "danbooru:wiki:nakasu_kasumi"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "character_tag": "uchiha_sarada",
+  "sources": [
+    {
+      "id": "danbooru:wiki:uchiha_sarada",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "uchiha_sarada",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/uchiha_sarada.json",
+      "source_tier": 1,
+      "title": "uchiha_sarada",
+      "excerpt": "Character from [[Boruto: Naruto Next Generations|]].\r\n\r\nDaughter of [[Uchiha Sasuke]] and [[Haruno Sakura]].",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:uchiha_sarada",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "uchiha_sarada",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=uchiha_sarada",
+      "source_tier": 1,
+      "title": "uchiha_sarada",
+      "excerpt": "うちはサラダ Female character from Naruto and Boruto:_Naruto_The_Movie . She has short, black_hair , black_eyes and wears red-framed_glasses .",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "uchiha_sarada::default",
+      "variant_tag": "uchiha_sarada",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Black Eyes",
+          "canonical_tag": "black_eyes",
+          "source_refs": [
+            "danbooru:wiki:uchiha_sarada",
+            "gelbooru:wiki:uchiha_sarada"
+          ]
+        },
+        {
+          "facet": "face",
+          "value": "Glasses",
+          "canonical_tag": "glasses",
+          "source_refs": [
+            "danbooru:wiki:uchiha_sarada",
+            "gelbooru:wiki:uchiha_sarada"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Black Hair",
+          "canonical_tag": "black_hair",
+          "source_refs": [
+            "danbooru:wiki:uchiha_sarada",
+            "gelbooru:wiki:uchiha_sarada"
+          ]
+        }
+      ]
+    }
+  ]
+}

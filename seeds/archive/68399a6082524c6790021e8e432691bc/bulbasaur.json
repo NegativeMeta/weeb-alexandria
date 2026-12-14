@@ -1,0 +1,73 @@
+{
+  "character_tag": "bulbasaur",
+  "sources": [
+    {
+      "id": "danbooru:wiki:bulbasaur",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "bulbasaur",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/bulbasaur.json",
+      "source_tier": 1,
+      "title": "bulbasaur",
+      "excerpt": "[[pokemon_(creature)|Pokémon]] #0001 in the National Pokédex, a Grass/Poison-type starter.\r\n\r\nA stout, [[dinosaur]]-like creature with a plant [[bud|bulb]] on its back.\r\n\r\nEvolves into [[Ivysaur]], then [[Venusaur]].\r\n\r\nJapanese name: [b]Fushigidane[/b]\r\n\r\nh4.",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:bulbasaur",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "bulbasaur",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=bulbasaur",
+      "source_tier": 1,
+      "title": "bulbasaur",
+      "excerpt": "Pokemon #001 in the National Pokédex, a Grass/Poison-type starter. A dinosaur-like creature with a plant bulb on its back. Evolves into Ivysaur , then Venusaur . Japanese name:",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "e621:wiki:bulbasaur",
+      "source_site": "e621",
+      "source_kind": "wiki",
+      "source_key": "bulbasaur",
+      "source_url": "https://e621.net/wiki_pages/bulbasaur.json",
+      "source_tier": 1,
+      "title": "bulbasaur",
+      "excerpt": "thumb #416233   thumb #274494   thumb #219472\n\"[b]◀[u]Bulbapedia[/u]▶[/b]\":https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(Pokémon)?wprov=sfti1#\n\n[color=species][b]Bulbasaur[/b][/color] (Japanese: [color=species][b]フシギダネ [i]Fushigidane[/i][/b][/color], \"str",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "bulbasaur::default",
+      "variant_tag": "bulbasaur",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:bulbasaur",
+            "gelbooru:wiki:bulbasaur",
+            "e621:wiki:bulbasaur"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Leaf",
+          "canonical_tag": "leaf",
+          "source_refs": [
+            "danbooru:wiki:bulbasaur",
+            "gelbooru:wiki:bulbasaur",
+            "e621:wiki:bulbasaur"
+          ]
+        }
+      ]
+    }
+  ]
+}

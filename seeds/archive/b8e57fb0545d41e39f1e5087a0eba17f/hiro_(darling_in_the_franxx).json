@@ -1,0 +1,159 @@
+{
+  "character_tag": "hiro_(darling_in_the_franxx)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hiro_(darling_in_the_franxx)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hiro_(darling_in_the_franxx)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hiro_(darling_in_the_franxx).json",
+      "source_tier": 1,
+      "title": "hiro_(darling_in_the_franxx)",
+      "excerpt": "Has [[blue eyes]], [[black hair]], and wears a [[school uniform]] that includes [[legwear garter]] when not wearing his [[black bodysuit]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hiro_(darling_in_the_franxx)::default",
+      "variant_tag": "hiro_(darling_in_the_franxx)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "DARLING in the FRANXX Hiro Code:016; blue eyes black hair, school uniform with legwear garter or black pilot bodysuit, childhood fur-trimmed grey winter coat/boots, later blue horns (spoiler form).",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "school uniform",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "legwear_garter",
+          "value": "legwear garter",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "black_bodysuit",
+          "value": "black bodysuit",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "bodysuit",
+          "value": "bodysuit",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "grey_coat",
+          "value": "grey coat",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "winter_coat",
+          "value": "winter coat",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "fur_trimmed_coat",
+          "value": "fur trimmed coat",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat",
+          "value": "coat",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "fur_trimmed_boots",
+          "value": "fur trimmed boots",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "blue_horns",
+          "value": "blue horns",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        },
+        {
+          "facet": "horns",
+          "canonical_tag": "horns",
+          "value": "horns",
+          "source_refs": [
+            "danbooru:wiki:hiro_(darling_in_the_franxx)"
+          ]
+        }
+      ]
+    }
+  ]
+}

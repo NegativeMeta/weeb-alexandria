@@ -1,0 +1,186 @@
+{
+  "character_tag": "aoba_(kancolle)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:aoba_(kancolle)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "aoba_(kancolle)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/aoba_(kancolle).json",
+      "source_tier": 1,
+      "title": "aoba_(kancolle)",
+      "excerpt": "[[Kantai Collection]]'s personification of the Japanese heavy cruiser [i]Aoba[/i].\r\n\r\nShe has [[messy_hair|messy]] [[pink hair]] or [[purple hair]] tied into a [[ponytail]] and held by a [[scrunchie]], and [[blue eyes]]. Her default outfit is a [[white shirt|w",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:aoba_(kancolle)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "aoba_(kancolle)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=aoba_(kancolle)",
+      "source_tier": 1,
+      "title": "aoba_(kancolle)",
+      "excerpt": "[[Kantai Collection]]'s personification of the Japanese heavy cruiser [i]Aoba[/i].\r\n\r\nShe is portrayed with [[messy_hair|messy]] [[pink hair]] or [[purple hair]] (depends on the artist) tied into a [[ponytail]] and held by a [[scrunchie]], and [[blue eyes]]. H",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "aoba_(kancolle)::default",
+      "variant_tag": "aoba_(kancolle)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Blue Eyes",
+          "canonical_tag": "blue_eyes",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Messy Hair",
+          "canonical_tag": "messy_hair",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Pink Hair",
+          "canonical_tag": "pink_hair",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Purple Hair",
+          "canonical_tag": "purple_hair",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "value": "Ponytail",
+          "canonical_tag": "ponytail",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "value": "Hat",
+          "canonical_tag": "hat",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Black Thighhighs",
+          "canonical_tag": "black_thighhighs",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "value": "Thighhighs",
+          "canonical_tag": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "value": "Shorts",
+          "canonical_tag": "shorts",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Blue Sailor Collar",
+          "canonical_tag": "blue_sailor_collar",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "value": "Collar",
+          "canonical_tag": "collar",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Sailor Shirt",
+          "canonical_tag": "sailor_shirt",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "Shirt",
+          "canonical_tag": "shirt",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "value": "White Shirt",
+          "canonical_tag": "white_shirt",
+          "source_refs": [
+            "danbooru:wiki:aoba_(kancolle)",
+            "gelbooru:wiki:aoba_(kancolle)"
+          ]
+        }
+      ]
+    }
+  ]
+}

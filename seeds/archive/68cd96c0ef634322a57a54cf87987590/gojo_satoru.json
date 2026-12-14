@@ -1,0 +1,69 @@
+{
+  "character_tag": "gojo_satoru",
+  "sources": [
+    {
+      "id": "danbooru:wiki:gojo_satoru",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "gojo_satoru",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/gojo_satoru.json",
+      "source_tier": 1,
+      "title": "Gojo Satoru",
+      "excerpt": "He has [[white hair]] and  [[blue eyes]] that he usually hides with a black [[blindfold]].",
+      "captured_at": "2026-09-25"
+    },
+    {
+      "id": "gelbooru:wiki:gojo_satoru",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "gojo_satoru",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=gojo_satoru",
+      "source_tier": 1,
+      "title": "Gojo Satoru",
+      "excerpt": "He has [[white hair]] and  [[blue eyes]] that he usually hides with a black [[blindfold]].",
+      "captured_at": "2026-09-25"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "gojo_satoru::default",
+      "variant_tag": "gojo_satoru",
+      "display_name": "Default blindfolded appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Both local wikis describe white hair, blue eyes, and a black blindfold that usually hides his eyes. Blindfoldless depictions remain a separate look for later coverage.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "White hair",
+          "source_refs": [
+            "danbooru:wiki:gojo_satoru",
+            "gelbooru:wiki:gojo_satoru"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "Blue eyes, usually hidden by the blindfold",
+          "source_refs": [
+            "danbooru:wiki:gojo_satoru",
+            "gelbooru:wiki:gojo_satoru"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "blindfold",
+          "value": "Black blindfold",
+          "source_refs": [
+            "danbooru:wiki:gojo_satoru",
+            "gelbooru:wiki:gojo_satoru"
+          ]
+        }
+      ]
+    }
+  ]
+}

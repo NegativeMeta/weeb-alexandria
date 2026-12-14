@@ -1,0 +1,53 @@
+{
+  "character_tag": "kitasan_black_(umamusume)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:kitasan_black_(umamusume)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "kitasan_black_(umamusume)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/kitasan_black_(umamusume).json",
+      "source_tier": 1,
+      "title": "Kitasan Black (Umamusume)",
+      "excerpt": "* !post #4441679: [[Tracen School Uniform]]",
+      "captured_at": "2026-09-16",
+      "source_sha256": "0c53859f7c52cbd1d8db6e475932bfad4a067d7170809db3542f3b9ffe39822c"
+    },
+    {
+      "id": "gelbooru:wiki:kitasan_black_(umamusume)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "kitasan_black_(umamusume)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=kitasan_black_(umamusume)",
+      "source_tier": 1,
+      "title": "Kitasan Black (Umamusume)",
+      "excerpt": "* !post #4441679: [[Tracen School Uniform]]  ",
+      "captured_at": "2026-09-16",
+      "source_sha256": "453c12fab6cfcb8df617ff79f94f2eb0021c9837bc26b22878be431e98192bd1"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "kitasan_black_(umamusume)::default",
+      "variant_tag": "kitasan_black_(umamusume)",
+      "display_name": "Kitasan Black — base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Base profile; tracen school uniform identified as named outfit page, not merged into base features beyond source-extracted descriptor.",
+      "features": [
+        {
+          "facet": "dress",
+          "canonical_tag": "tracen_school_uniform",
+          "value": "Tracen School Uniform",
+          "source_refs": [
+            "danbooru:wiki:kitasan_black_(umamusume)",
+            "gelbooru:wiki:kitasan_black_(umamusume)"
+          ]
+        }
+      ]
+    }
+  ]
+}

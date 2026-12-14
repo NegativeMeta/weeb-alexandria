@@ -1,0 +1,223 @@
+{
+  "character_tag": "yuigahama_yui",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yuigahama_yui",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yuigahama_yui",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yuigahama_yui.json",
+      "source_tier": 1,
+      "title": "yuigahama_yui",
+      "excerpt": "She has [[brown eyes]] ([[blue eyes]] in the light novels), [[large breasts]], [[short hair]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yuigahama_yui::default",
+      "variant_tag": "yuigahama_yui",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Oregairu Yuigahama Yui; brown eyes (blue in light novels), large breasts, short brown/red/orange-pink hair single side bun bangs, Sobu uniform white collared shirt black blazer red neck ribbon black thighhighs plaid pleated skirt.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "orange_hair",
+          "value": "orange hair",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_bun",
+          "value": "hair bun",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "sobu_high_school_uniform",
+          "value": "sobu high school uniform",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "collared shirt",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "black_jacket",
+          "value": "black jacket",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "jacket",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "red_ribbon",
+          "value": "red ribbon",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "neck_ribbon",
+          "value": "neck ribbon",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "ribbon",
+          "value": "ribbon",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "plaid_skirt",
+          "value": "plaid skirt",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:yuigahama_yui"
+          ]
+        }
+      ]
+    }
+  ]
+}

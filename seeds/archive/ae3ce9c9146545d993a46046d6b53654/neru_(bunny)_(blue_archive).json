@@ -1,0 +1,103 @@
+{
+  "character_tag": "neru_(bunny)_(blue_archive)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:neru_(bunny)_(blue_archive)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "neru_(bunny)_(blue_archive)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/neru_(bunny)_(blue_archive).json",
+      "source_tier": 1,
+      "title": "neru_(bunny)_(blue_archive)",
+      "excerpt": "Neru wears the typical [[playboy bunny]] set that consists of [[red leotard]] with the [[detached collar]] and [[red bowtie]] and [[red shoes]]. She also wears her trademark [[sukajan]] on top of it.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "neru_(bunny)_(blue_archive)::default",
+      "variant_tag": "neru_(bunny)_(blue_archive)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Blue Archive Neru (Bunny); playboy bunny red leotard detached collar red bowtie red shoes, trademark sukajan jacket on top.",
+      "features": [
+        {
+          "facet": "neck",
+          "canonical_tag": "red_bowtie",
+          "value": "red bowtie",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "bowtie",
+          "value": "bowtie",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "detached_collar",
+          "value": "detached collar",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "red_shoes",
+          "value": "red shoes",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "shoes",
+          "value": "shoes",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        },
+        {
+          "facet": "species",
+          "canonical_tag": "playboy_bunny",
+          "value": "playboy bunny",
+          "source_refs": [
+            "danbooru:wiki:neru_(bunny)_(blue_archive)"
+          ]
+        }
+      ]
+    }
+  ]
+}

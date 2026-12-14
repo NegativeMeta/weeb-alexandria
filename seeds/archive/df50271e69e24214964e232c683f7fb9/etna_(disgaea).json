@@ -1,0 +1,150 @@
+{
+  "character_tag": "etna_(disgaea)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:etna_(disgaea)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "etna_(disgaea)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/etna_(disgaea).json",
+      "source_tier": 1,
+      "title": "etna_(disgaea)",
+      "excerpt": "A [[demon_girl|devil]] from the game series [[Disgaea]] on the PS2, she appears in both the original as well as the sequel. She is often accompanied by [[Laharl]] (a child overlord of a netherworld) and [[Flonne]] (an [[angel]]). \r\n\r\nShe has [[red eyes]], [[lo",
+      "captured_at": "2026-08-28"
+    },
+    {
+      "id": "gelbooru:wiki:etna_(disgaea)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "etna_(disgaea)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=etna_(disgaea)",
+      "source_tier": 1,
+      "title": "etna_(disgaea)",
+      "excerpt": "A [[demon_girl|devil]] from the game series [[Disgaea]] on the PS2, she appears in both the original as well as the sequel. She is often accompanied by [[Laharl]] (a child overlord of a netherworld) and [[Flonne]] (an [[angel]]). \r\n\r\nShe has [[red eyes]], [[lo",
+      "captured_at": "2026-08-28"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "etna_(disgaea)::default",
+      "variant_tag": "etna_(disgaea)",
+      "display_name": "Base appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "multi_source_wiki_reviewed",
+      "notes": "Base identity only.",
+      "features": [
+        {
+          "facet": "eyes",
+          "value": "Red Eyes",
+          "canonical_tag": "red_eyes",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Hair",
+          "canonical_tag": "hair",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Long Hair",
+          "canonical_tag": "long_hair",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "value": "Red Hair",
+          "canonical_tag": "red_hair",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "value": "Ring",
+          "canonical_tag": "ring",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "props",
+          "value": "Weapon",
+          "canonical_tag": "weapon",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "species",
+          "value": "Demon Girl",
+          "canonical_tag": "demon_girl",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Demon Tail",
+          "canonical_tag": "demon_tail",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "value": "Tail",
+          "canonical_tag": "tail",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "value": "Demon Wings",
+          "canonical_tag": "demon_wings",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "value": "Mini Wings",
+          "canonical_tag": "mini_wings",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        },
+        {
+          "facet": "wings",
+          "value": "Wings",
+          "canonical_tag": "wings",
+          "source_refs": [
+            "danbooru:wiki:etna_(disgaea)",
+            "gelbooru:wiki:etna_(disgaea)"
+          ]
+        }
+      ]
+    }
+  ]
+}

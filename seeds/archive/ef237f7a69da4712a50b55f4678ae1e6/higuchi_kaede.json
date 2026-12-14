@@ -1,0 +1,170 @@
+{
+  "character_tag": "higuchi_kaede",
+  "sources": [
+    {
+      "id": "danbooru:wiki:higuchi_kaede",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "higuchi_kaede",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/higuchi_kaede.json",
+      "source_tier": 1,
+      "title": "Higuchi Kaede",
+      "excerpt": "She has [[very long hair|very long]] [[grey hair]], usually in a [[ponytail]], and a [[mole under eye|mole under her right eye]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "64068bfdc763a65d19973fce59e0086bfeb0efa218b8a48cb6f19c8ca4771ecf"
+    },
+    {
+      "id": "gelbooru:wiki:higuchi_kaede",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "higuchi_kaede",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=higuchi_kaede",
+      "source_tier": 1,
+      "title": "Higuchi Kaede",
+      "excerpt": "She has [[very long hair|very long]] [[grey hair]], usually in a [[ponytail]], and a [[mole under eye|mole under her right eye]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "b376c193c966f5b58725933db07d657849a871f43e2e7df63d2774563e8b2a3b"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "higuchi_kaede::default",
+      "variant_tag": "higuchi_kaede",
+      "display_name": "higuchi_kaede default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Nijisanji VTuber. Very long grey hair usually in a ponytail; mole under her right eye; school uniform with open jacket and cardigan vest.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "Very long hair",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "Grey hair",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_eye",
+          "value": "Mole under eye",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole",
+          "value": "Mole",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "school_uniform",
+          "value": "School uniform",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "Uniform",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_jacket",
+          "value": "Open jacket",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cardigan_vest",
+          "value": "Cardigan vest",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "cardigan",
+          "value": "Cardigan",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "jacket",
+          "value": "Jacket",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "vest",
+          "value": "Vest",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "Shirt",
+          "source_refs": [
+            "danbooru:wiki:higuchi_kaede",
+            "gelbooru:wiki:higuchi_kaede"
+          ]
+        }
+      ]
+    }
+  ]
+}

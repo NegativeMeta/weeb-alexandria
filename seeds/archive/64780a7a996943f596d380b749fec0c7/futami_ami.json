@@ -1,0 +1,80 @@
+{
+  "character_tag": "futami_ami",
+  "sources": [
+    {
+      "id": "danbooru:wiki:futami_ami",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "futami_ami",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/futami_ami.json",
+      "source_tier": 1,
+      "title": "Futami Ami",
+      "excerpt": "Elder [[twins|twin]] of fellow idol [[Futami Mami]], distinguishable by her right-facing [[side ponytail]] and, in later series, [[short hair|shorter hair]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "9b32ae86ad08b3a87fe5091aad09c497ec8ca37738544199c489ee2c0420770f"
+    },
+    {
+      "id": "gelbooru:wiki:futami_ami",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "futami_ami",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=futami_ami",
+      "source_tier": 1,
+      "title": "Futami Ami",
+      "excerpt": "Elder [[twins|twin]] of fellow idol [[Futami Mami]], distinguishable by her right-facing [[side ponytail]] and, in later series, [[short hair|shorter hair]].",
+      "captured_at": "2026-11-06",
+      "source_sha256": "1a3afb9a204e3a2aa314b96d72bae4122d835ebadf1cdbec310a22c3ed1b44f2"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "futami_ami::default",
+      "variant_tag": "futami_ami",
+      "display_name": "Futami Ami default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Idolmaster idol (Futami twins, elder). Right-facing side ponytail; shorter hair in later series.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short hair",
+          "source_refs": [
+            "danbooru:wiki:futami_ami",
+            "gelbooru:wiki:futami_ami"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:futami_ami",
+            "gelbooru:wiki:futami_ami"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "side_ponytail",
+          "value": "Side ponytail",
+          "source_refs": [
+            "danbooru:wiki:futami_ami",
+            "gelbooru:wiki:futami_ami"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ponytail",
+          "value": "Ponytail",
+          "source_refs": [
+            "danbooru:wiki:futami_ami",
+            "gelbooru:wiki:futami_ami"
+          ]
+        }
+      ]
+    }
+  ]
+}

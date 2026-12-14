@@ -1,0 +1,161 @@
+{
+  "character_tag": "elegg_(nikke)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:elegg_(nikke)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "elegg_(nikke)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/elegg_(nikke).json",
+      "source_tier": 1,
+      "title": "elegg_(nikke)",
+      "excerpt": "A playable character from [[Goddess of Victory: Nikke]]. A member of the [[Electric Shock (nikke)|]] squad with [[Trony (nikke)|]].\r\n\r\nShe specializes in electronics. Her goal is to [[it_runs_doom_(me",
+      "captured_at": "2026-11-05",
+      "source_sha256": "3b4b529a2e0318869a25ae6979e8c1cc1afb432b0cf64bc79d520af19d4ce3e6"
+    },
+    {
+      "id": "gelbooru:wiki:elegg_(nikke)",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "elegg_(nikke)",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=elegg_(nikke)",
+      "source_tier": 1,
+      "title": "elegg_(nikke)",
+      "excerpt": "A playable character from [[Goddess of Victory: Nikke]]. A member of the Electric Shock squad with [[Trony (nikke)|]].\r\n\r\nA Nikke from Electric Shock squad who specializes in electronics. Her goal is ",
+      "captured_at": "2026-11-05",
+      "source_sha256": "e627ec73fe5e0a6746f2f91ce43ec6c9522b7b37bd4f2b5bcdac3e283df0332b"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "elegg_(nikke)::default",
+      "variant_tag": "elegg_(nikke)",
+      "display_name": "elegg_(nikke) default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Goddess of Victory: Nikke. Electric Shock squad. Short two-tone blonde hair covering purple eyes, huge breasts, plump body. Crop top with black sports bra, suspenders, thigh strap, short shorts, bag.",
+      "features": [
+        {
+          "facet": "accessories",
+          "canonical_tag": "suspenders",
+          "value": "Suspenders",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "hair_over_eyes",
+          "value": "Hair Over Eyes",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "Purple Eyes",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "blonde_hair",
+          "value": "Blonde Hair",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "Hair",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "Short Hair",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "two_tone_hair",
+          "value": "Two Tone Hair",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_intakes",
+          "value": "Hair Intakes",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "micro_shorts",
+          "value": "Micro Shorts",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "short_shorts",
+          "value": "Short Shorts",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "shorts",
+          "value": "Shorts",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "weapon",
+          "value": "Weapon",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "crop_top",
+          "value": "Crop Top",
+          "source_refs": [
+            "danbooru:wiki:elegg_(nikke)",
+            "gelbooru:wiki:elegg_(nikke)"
+          ]
+        }
+      ]
+    }
+  ]
+}
