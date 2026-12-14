@@ -1,0 +1,111 @@
+{
+  "character_tag": "purah",
+  "sources": [
+    {
+      "id": "danbooru:wiki:purah",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "purah",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/purah.json",
+      "source_tier": 1,
+      "title": "purah",
+      "excerpt": "h4. Appearance\r\n\r\n* !asset #25480770: Breath of the Wild ([[Purah (Young)|Young]])\r\n* !post #4161538: Hyrule Warriors: Age Of Calamity\r\n* !post #6399640: Tears of the Kingdo",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "purah::default",
+      "variant_tag": "purah",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Zelda Purah; Sheikah researcher, over a century old but appears as 6-year-old due to age-reversing experiment (BotW), re-aged in TotK. White hair in bun, red eyes, round glasses, mask with Lizalfos-like eyes.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "glasses",
+          "value": "glasses",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_bun",
+          "value": "hair bun",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "frilled_skirt",
+          "value": "frilled skirt",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "mary_janes",
+          "value": "mary janes",
+          "source_refs": [
+            "danbooru:wiki:purah"
+          ]
+        }
+      ]
+    }
+  ]
+}

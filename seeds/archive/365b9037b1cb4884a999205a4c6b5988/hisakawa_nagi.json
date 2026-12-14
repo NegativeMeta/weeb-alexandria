@@ -1,0 +1,111 @@
+{
+  "character_tag": "hisakawa_nagi",
+  "sources": [
+    {
+      "id": "danbooru:wiki:hisakawa_nagi",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "hisakawa_nagi",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/hisakawa_nagi.json",
+      "source_tier": 1,
+      "title": "hisakawa_nagi",
+      "excerpt": "Like her sister, she has [[long hair|long]] [[grey hair]] with [[braided bangs]] along the side. Unlike her sister, she wears it in [[low twintails]] with [[blunt bangs]], and has [[brown eyes]] and [[small breasts]]. She's further distinguished by her expressionless face and quirky personality.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "hisakawa_nagi::default",
+      "variant_tag": "hisakawa_nagi",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Idolmaster Cinderella Girls Hisakawa Nagi; long grey hair with braided bangs along side, low twintails with blunt bangs, brown eyes, small breasts, expressionless face, quirky personality. Twin sister Hisakawa Hayate.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "grey_hair",
+          "value": "grey hair",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braided_bangs",
+          "value": "braided bangs",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "blunt_bangs",
+          "value": "blunt bangs",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "braid",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twintails",
+          "value": "low twintails",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "brown_eyes",
+          "value": "brown eyes",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        },
+        {
+          "facet": "body",
+          "canonical_tag": "small_breasts",
+          "value": "small breasts",
+          "source_refs": [
+            "danbooru:wiki:hisakawa_nagi"
+          ]
+        }
+      ]
+    }
+  ]
+}

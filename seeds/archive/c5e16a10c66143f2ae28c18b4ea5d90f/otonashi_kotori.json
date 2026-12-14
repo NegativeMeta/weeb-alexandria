@@ -1,0 +1,71 @@
+{
+  "character_tag": "otonashi_kotori",
+  "sources": [
+    {
+      "id": "danbooru:wiki:otonashi_kotori",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "otonashi_kotori",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/otonashi_kotori.json",
+      "source_tier": 1,
+      "title": "otonashi_kotori",
+      "excerpt": "Usually depicted with [[short_hair|short]] [[green hair]], a [[mole]] on the [[mole_under_mouth|right side]] of her chin and a yellow [[headset]]",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "otonashi_kotori::default",
+      "variant_tag": "otonashi_kotori",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Idolmaster Otonashi Kotori; short green hair, mole on right side of chin, yellow headset. Office clerk at 765 Production.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "green hair",
+          "source_refs": [
+            "danbooru:wiki:otonashi_kotori"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "short_hair",
+          "value": "short hair",
+          "source_refs": [
+            "danbooru:wiki:otonashi_kotori"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:otonashi_kotori"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole",
+          "value": "mole",
+          "source_refs": [
+            "danbooru:wiki:otonashi_kotori"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_mouth",
+          "value": "mole under mouth",
+          "source_refs": [
+            "danbooru:wiki:otonashi_kotori"
+          ]
+        }
+      ]
+    }
+  ]
+}

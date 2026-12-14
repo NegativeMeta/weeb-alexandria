@@ -1,0 +1,159 @@
+{
+  "character_tag": "tsukimura_temari",
+  "sources": [
+    {
+      "id": "danbooru:wiki:tsukimura_temari",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "tsukimura_temari",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/tsukimura_temari.json",
+      "source_tier": 1,
+      "title": "tsukimura_temari",
+      "excerpt": "She has [[green eyes]] and [[long hair|long]] [[green hair]] with [[antenna hair]].\r\n\r\nHer typical outfit consists of a [[green shirt|green]] [[collared shirt]], a [[black skirt|black]] [[pleated skirt]] and an [[open coat|open]] [[grey coat]] with its [[sleeves rolled up]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "tsukimura_temari::default",
+      "variant_tag": "tsukimura_temari",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Gakuen Idolmaster Tsukimura Temari; green eyes long green hair with antenna hair, green collared shirt, black pleated skirt, open grey coat with sleeves rolled up.",
+      "features": [
+        {
+          "facet": "eyes",
+          "canonical_tag": "green_eyes",
+          "value": "green eyes",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "green_hair",
+          "value": "green hair",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "antenna_hair",
+          "value": "antenna hair",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "green_shirt",
+          "value": "green shirt",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "collared_shirt",
+          "value": "collared shirt",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "black_skirt",
+          "value": "black skirt",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pleated_skirt",
+          "value": "pleated skirt",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "grey_coat",
+          "value": "grey coat",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "coat",
+          "value": "coat",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "jacket",
+          "canonical_tag": "open_coat",
+          "value": "open coat",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "sleeves",
+          "canonical_tag": "sleeves_rolled_up",
+          "value": "sleeves rolled up",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "collar",
+          "value": "collar",
+          "source_refs": [
+            "danbooru:wiki:tsukimura_temari"
+          ]
+        }
+      ]
+    }
+  ]
+}

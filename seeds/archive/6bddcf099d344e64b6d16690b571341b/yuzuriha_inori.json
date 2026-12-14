@@ -1,0 +1,199 @@
+{
+  "character_tag": "yuzuriha_inori",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yuzuriha_inori",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yuzuriha_inori",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yuzuriha_inori.json",
+      "source_tier": 1,
+      "title": "yuzuriha_inori",
+      "excerpt": "She has [[long hair|long]] [[pink hair|pink]] [[hair between eyes]] with [[low twintails]] resting [[hair over shoulder|over her shoulders]] and [[hair tubes]] near the shoulder level, and a red [[hairclip]] on the left side of her head.\r\n\r\nHer main outfit is a [[red leotard]] with a [[center opening]], black and orange [[flower ornament|flower ornaments]] on each side near the hip, [[black thighhighs]] that continue up the side of her legs, and [[red gloves|red]] [[elbow gloves|elbow]] [[fingerless gloves]] with [[red sheet|red sheets]] on each.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yuzuriha_inori::default",
+      "variant_tag": "yuzuriha_inori",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Guilty Crown Yuzuriha Inori; long pink hair with hair between eyes, low twintails resting over shoulders, hair tubes near shoulder level, red hairclip on left side. Red leotard with center opening, black and orange flower ornaments near hip, black thighhighs continuing up side of legs, red elbow fingerless gloves with red sheets.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "pink_hair",
+          "value": "pink hair",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_between_eyes",
+          "value": "hair between eyes",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twintails",
+          "value": "low twintails",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_tubes",
+          "value": "hair tubes",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hair_over_shoulder",
+          "value": "hair over shoulder",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "hairclip",
+          "value": "hairclip",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "flower_ornament",
+          "value": "flower ornament",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "elbow_gloves",
+          "value": "elbow gloves",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "fingerless_gloves",
+          "value": "fingerless gloves",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "gloves",
+          "value": "gloves",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "red_gloves",
+          "value": "red gloves",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "black_thighhighs",
+          "value": "black thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "dress",
+          "value": "dress",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "props",
+          "canonical_tag": "flower",
+          "value": "flower",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:yuzuriha_inori"
+          ]
+        }
+      ]
+    }
+  ]
+}

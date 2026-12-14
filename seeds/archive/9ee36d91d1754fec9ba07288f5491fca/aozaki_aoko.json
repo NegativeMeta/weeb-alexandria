@@ -1,0 +1,95 @@
+{
+  "character_tag": "aozaki_aoko",
+  "sources": [
+    {
+      "id": "gelbooru:wiki:aozaki_aoko",
+      "source_site": "gelbooru",
+      "source_kind": "wiki",
+      "source_key": "aozaki_aoko",
+      "source_url": "https://gelbooru.com/index.php?page=wiki&s=view&id=aozaki_aoko",
+      "source_tier": 1,
+      "title": "aozaki_aoko",
+      "excerpt": "A busty, tall young woman with [[very long hair|very long]] [[red hair]] and blue eyes. Often seen wearing a [[white shirt|T-shirt]] and [[blue pants|jeans]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "aozaki_aoko::default",
+      "variant_tag": "aozaki_aoko",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Mahou Tsukai no Yoru Aozaki Aoko; tall busty woman, very long red hair blue eyes (teen: brown hair blue eyes). Often seen wearing white T-shirt and blue jeans.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "very_long_hair",
+          "value": "very long hair",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "red_hair",
+          "value": "red hair",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "blue_eyes",
+          "value": "blue eyes",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "white_shirt",
+          "value": "white shirt",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "shirt",
+          "value": "shirt",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "blue_pants",
+          "value": "blue pants",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        },
+        {
+          "facet": "dress",
+          "canonical_tag": "uniform",
+          "value": "uniform",
+          "source_refs": [
+            "gelbooru:wiki:aozaki_aoko"
+          ]
+        }
+      ]
+    }
+  ]
+}

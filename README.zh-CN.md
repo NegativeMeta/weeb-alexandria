@@ -25,7 +25,7 @@ Weeb Alexandria 是一个项目，旨在将动漫、御宅族、Weeb、NSFW 和 
 
 数据库大小：约 **874 MB**。
 
-已发布的外观档案：**1098** 个（基础 + 服装变体）。完整列表：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
+已发布的外观档案：**1131** 个（基础 + 服装变体）。完整列表：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
 
 快照日期：**2026-12-13**。
 
@@ -190,7 +190,7 @@ hermes mcp add weeb-alexandria \
 
 ## 外观与服装卡片
 
-已发布的 **1098** 个外观档案（基础 + 服装变体）完整列表：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
+已发布的 **1131** 个外观档案（基础 + 服装变体）完整列表：[`docs/PUBLISHED_PROFILES.md`](docs/PUBLISHED_PROFILES.md)。
 
 外观数据分为基础外观以及彼此独立的服装/变体档案。规范数据位于 `tag_library.db`：
 

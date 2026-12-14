@@ -1,0 +1,247 @@
+{
+  "character_tag": "yunyun_(konosuba)",
+  "sources": [
+    {
+      "id": "danbooru:wiki:yunyun_(konosuba)",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "yunyun_(konosuba)",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/yunyun_(konosuba).json",
+      "source_tier": 1,
+      "title": "yunyun_(konosuba)",
+      "excerpt": "Yunyun is a young girl with [[red eyes|crimson-colored eyes]], [[large breasts]], a determined and timid look, and [[long hair|long]] [[black hair]] ([[brown hair|dark brown]] in anime) with a [[crown braid]] and tied in two [[low_twintails|low twin tails]] with [[red bow|red bows]] that lie on her shoulders.",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "yunyun_(konosuba)::default",
+      "variant_tag": "yunyun_(konosuba)",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "KonoSuba Yunyun; red eyes, long black hair (dark brown in anime) crown braid low twin tails with red bows, large breasts, determined and timid, little taller than Megumin. Black cape, blouse, miniskirt pink skirt, pink necktie, pink thighhighs, brown boots.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "black_hair",
+          "value": "black hair",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "brown_hair",
+          "value": "brown hair",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "crown_braid",
+          "value": "crown braid",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "braid",
+          "value": "braid",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "low_twintails",
+          "value": "low twintails",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "red_bow",
+          "value": "red bow",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "bow",
+          "value": "bow",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "red_eyes",
+          "value": "red eyes",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "upper_body",
+          "canonical_tag": "blouse",
+          "value": "blouse",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "miniskirt",
+          "value": "miniskirt",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "pink_skirt",
+          "value": "pink skirt",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "lower_body",
+          "canonical_tag": "skirt",
+          "value": "skirt",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "necktie",
+          "value": "necktie",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "pink_necktie",
+          "value": "pink necktie",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "neck",
+          "canonical_tag": "short_necktie",
+          "value": "short necktie",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "pink_thighhighs",
+          "value": "pink thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "legwear",
+          "canonical_tag": "thighhighs",
+          "value": "thighhighs",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "boots",
+          "value": "boots",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "footwear",
+          "canonical_tag": "brown_footwear",
+          "value": "brown footwear",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "black_cape",
+          "value": "black cape",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "cape",
+          "value": "cape",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hooded_cape",
+          "value": "hooded cape",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "hat",
+          "value": "hat",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:yunyun_(konosuba)"
+          ]
+        }
+      ]
+    }
+  ]
+}

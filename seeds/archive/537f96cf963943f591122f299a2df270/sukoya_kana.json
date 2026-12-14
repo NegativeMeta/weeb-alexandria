@@ -1,0 +1,151 @@
+{
+  "character_tag": "sukoya_kana",
+  "sources": [
+    {
+      "id": "danbooru:wiki:sukoya_kana",
+      "source_site": "danbooru",
+      "source_kind": "wiki",
+      "source_key": "sukoya_kana",
+      "source_url": "https://danbooru.donmai.us/wiki_pages/sukoya_kana.json",
+      "source_tier": 1,
+      "title": "sukoya_kana",
+      "excerpt": "She is portrayed with [[long hair|long]] [[white hair]] with an [[ahoge]] [[hair over one eye|and partially covering her right eye]] and tied into [[twintails]], [[purple eyes]], [[mole under eye|two moles under her left eye]], [[large breasts]], [[bandaged arm]], and [[fangs]].",
+      "captured_at": "2026-12-13"
+    }
+  ],
+  "profiles": [
+    {
+      "appearance_key": "sukoya_kana::default",
+      "variant_tag": "sukoya_kana",
+      "display_name": "Default appearance",
+      "appearance_kind": "default",
+      "is_default": true,
+      "status": "published",
+      "confidence": "high",
+      "provenance": "danbooru_gelbooru_wiki_reviewed",
+      "notes": "Nijisanji Sukoya Kana; long white hair ahoge hair over right eye twintails, purple eyes, two moles under left eye, large breasts, bandaged arm, fangs. Default nurse outfit: white nurse cap, x hair ornament, white apron, white gloves, wrist cuffs, high heels, syringe. Ring candidate excluded as noise.",
+      "features": [
+        {
+          "facet": "hair",
+          "canonical_tag": "white_hair",
+          "value": "white hair",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "long_hair",
+          "value": "long hair",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair",
+          "value": "hair",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "ahoge",
+          "value": "ahoge",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "twintails",
+          "value": "twintails",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "hair_accessory",
+          "canonical_tag": "x_hair_ornament",
+          "value": "x hair ornament",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "hair",
+          "canonical_tag": "hair_over_one_eye",
+          "value": "hair over one eye",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "eyes",
+          "canonical_tag": "purple_eyes",
+          "value": "purple eyes",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "mole_under_eye",
+          "value": "mole under eye",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "face",
+          "canonical_tag": "fangs",
+          "value": "fangs",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "headwear",
+          "canonical_tag": "nurse_cap",
+          "value": "nurse cap",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "accessories",
+          "canonical_tag": "white_apron",
+          "value": "white apron",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "gloves",
+          "canonical_tag": "white_gloves",
+          "value": "white gloves",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "jewelry",
+          "canonical_tag": "syringe",
+          "value": "syringe",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        },
+        {
+          "facet": "tail",
+          "canonical_tag": "tail",
+          "value": "tail",
+          "source_refs": [
+            "danbooru:wiki:sukoya_kana"
+          ]
+        }
+      ]
+    }
+  ]
+}

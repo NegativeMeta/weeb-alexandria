@@ -13846,3 +13846,639 @@ exclusions_added=["christina_(steins;gate)", "lyney_(genshin_impact)", "sendai_k
 10. `asashimo_(kancolle)` — total=3184, danbooru=1407, gelbooru=1777, e621=0
 
 <!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 250 (worker deterministic close)
+
+worker_run_id=add20ca8eefd49f99394f244b464067d
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=f65ee7e896d50dd235ad21b324f0b7c0f1c45a1a9f8baa122889da3ac1c11a22
+source_snapshot_size=874561536
+last_promoted_seed=dr._ratio_(honkai:_star_rail).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `celestia_ludenberg` | 3198 | published | `celestia_ludenberg.json` | Danganronpa Celestia Ludenberg; long black hair twin drills red eyes, gothic lolita clothing frilled white bonnet red necktie. |
+| `saber_lily` | 3195 | deferred | `—` | Only dress/ribbon/ring/skirt/flower/lily/magical_girl/armor candidates; wiki describes magical girl Saber with lily motif; no visual description. |
+| `baiken` | 3194 | published | `baiken.json` | Guilty Gear Baiken; voluminous pink hair ponytail, red eyes, scar over missing left eye, right arm replaced with claw, black/multicolored/white kimono, black jacket on shoulders, cape, sandals. |
+| `uta_(one_piece)` | 3194 | deferred | `—` | 0 candidates; wiki names One Piece Film: RED role and voice actors; no visual description. |
+| `dr._ratio_(honkai:_star_rail)` | 3190 | published | `dr._ratio_(honkai:_star_rail).json` | Honkai Star Rail Dr. Ratio; short blue hair yellow eyes, Greco-Roman style black shirt top, white tunic with Intelligentsia Guild badge, blue pants, golden sandals, signature book. |
+
+review_observations=101
+review_candidates=47
+final_observations=101
+final_candidates=47
+
+### Canonical close metrics
+
+canonical_db_size=874573824
+canonical_db_sha256=2dc38adb1ae20630d7dfda257435cc1dabe256d625dd0fc2fe351325b79b8759
+canonical_published_profiles=1101
+canonical_published_features=11065
+canonical_all_evidence_links=18307
+canonical_published_evidence_links=18240
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["saber_lily", "uta_(one_piece)"]
+
+### Next ranked queue
+
+1. `rosehip_(girls_und_panzer)` — total=3190, danbooru=1480, gelbooru=1710, e621=0
+2. `francesca_lucchini` — total=3189, danbooru=1216, gelbooru=1973, e621=0
+3. `suzuhara_lulu` — total=3187, danbooru=1260, gelbooru=1927, e621=0
+4. `caenis_(fate)` — total=3186, danbooru=1412, gelbooru=1774, e621=0
+5. `asashimo_(kancolle)` — total=3184, danbooru=1407, gelbooru=1777, e621=0
+6. `aozaki_aoko` — total=3175, danbooru=1224, gelbooru=1951, e621=0
+7. `meowth` — total=3175, danbooru=808, gelbooru=2367, e621=0
+8. `mimura_kanako` — total=3174, danbooru=1319, gelbooru=1855, e621=0
+9. `pomni_(the_amazing_digital_circus)` — total=3172, danbooru=879, gelbooru=2293, e621=0
+10. `yunyun_(konosuba)` — total=3170, danbooru=1189, gelbooru=1981, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 251 (worker deterministic close)
+
+worker_run_id=6d431b25e805404582326afea8fe3c9a
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=2dc38adb1ae20630d7dfda257435cc1dabe256d625dd0fc2fe351325b79b8759
+source_snapshot_size=874573824
+last_promoted_seed=asashimo_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `rosehip_(girls_und_panzer)` | 3190 | deferred | `—` | 0 candidates; wiki names GuP Der Film role and appearance links only; no visual description. |
+| `francesca_lucchini` | 3189 | deferred | `—` | Only beret/hat candidates; wiki describes Strike Witches role and age 12; no visual description. |
+| `suzuhara_lulu` | 3187 | deferred | `—` | Wiki describes Nijisanji VTuber personality; light brown hair and pink cardigan are from gelbooru transitive, no danbooru visual description. |
+| `caenis_(fate)` | 3186 | deferred | `—` | Only belt/ring candidates; wiki gives FGO Lancer role and appearance links only; no visual description. |
+| `asashimo_(kancolle)` | 3184 | published | `asashimo_(kancolle).json` | KanColle Asashimo; long multicolored hair (grey outside, purple inside) ponytail hair covering right eye ahoge, grey eyes sharp teeth small breasts, Yuugumo uniform purple halterneck dress white shirt teal bowtie grey/purple pantyhose lace-up boots. |
+
+review_observations=140
+review_candidates=56
+final_observations=140
+final_candidates=56
+
+### Canonical close metrics
+
+canonical_db_size=874590208
+canonical_db_sha256=bb6548b9d029bac83e0871378e8994abd90fa2932bd77c4189489ffbd307bd2a
+canonical_published_profiles=1102
+canonical_published_features=11087
+canonical_all_evidence_links=18329
+canonical_published_evidence_links=18262
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["caenis_(fate)", "francesca_lucchini", "rosehip_(girls_und_panzer)", "suzuhara_lulu"]
+
+### Next ranked queue
+
+1. `aozaki_aoko` — total=3175, danbooru=1224, gelbooru=1951, e621=0
+2. `meowth` — total=3175, danbooru=808, gelbooru=2367, e621=0
+3. `mimura_kanako` — total=3174, danbooru=1319, gelbooru=1855, e621=0
+4. `pomni_(the_amazing_digital_circus)` — total=3172, danbooru=879, gelbooru=2293, e621=0
+5. `yunyun_(konosuba)` — total=3170, danbooru=1189, gelbooru=1981, e621=0
+6. `sunna_(zenless_zone_zero)` — total=3169, danbooru=0, gelbooru=3169, e621=0
+7. `aida_mana` — total=3168, danbooru=905, gelbooru=2263, e621=0
+8. `kusanagi_nene` — total=3166, danbooru=1099, gelbooru=2067, e621=0
+9. `libeccio_(kancolle)` — total=3166, danbooru=1457, gelbooru=1709, e621=0
+10. `scorbunny` — total=3166, danbooru=823, gelbooru=2343, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 252 (worker deterministic close)
+
+worker_run_id=9ee36d91d1754fec9ba07288f5491fca
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=bb6548b9d029bac83e0871378e8994abd90fa2932bd77c4189489ffbd307bd2a
+source_snapshot_size=874590208
+last_promoted_seed=yunyun_(konosuba).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `aozaki_aoko` | 3175 | published | `aozaki_aoko.json` | Mahou Tsukai no Yoru Aozaki Aoko; tall busty woman, very long red hair blue eyes (teen: brown hair blue eyes). Often seen wearing white T-shirt and blue jeans. |
+| `meowth` | 3175 | deferred | `—` | Mascot Pokemon #0052; only hat/ring/tail candidates; no individual default profile. |
+| `mimura_kanako` | 3174 | deferred | `—` | Only flower/species candidates; wiki describes Idolmaster Cinderella Girls role and measurements; no visual description. |
+| `pomni_(the_amazing_digital_circus)` | 3172 | published | `pomni_(the_amazing_digital_circus).json` | The Amazing Digital Circus Pomni; short woman brown hair, red and blue two-tone eyes, blush stickers, squiggle eyes when distressed, full jester garb with jester cap, mismatched gloves and shoes, all with yellow trim. |
+| `yunyun_(konosuba)` | 3170 | published | `yunyun_(konosuba).json` | KonoSuba Yunyun; red eyes, long black hair (dark brown in anime) crown braid low twin tails with red bows, large breasts, determined and timid, black cape, blouse, miniskirt pink skirt, pink necktie, pink thighhighs, brown boots. |
+
+review_observations=94
+review_candidates=54
+final_observations=94
+final_candidates=54
+
+### Canonical close metrics
+
+canonical_db_size=874598400
+canonical_db_sha256=b9747d4ecce5d0e60c392faa88b855d926f77905e883b4d3712fa4664ea00f01
+canonical_published_profiles=1105
+canonical_published_features=11133
+canonical_all_evidence_links=18375
+canonical_published_evidence_links=18308
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["meowth", "mimura_kanako"]
+
+### Next ranked queue
+
+1. `sunna_(zenless_zone_zero)` — total=3169, danbooru=0, gelbooru=3169, e621=0
+2. `aida_mana` — total=3168, danbooru=905, gelbooru=2263, e621=0
+3. `kusanagi_nene` — total=3166, danbooru=1099, gelbooru=2067, e621=0
+4. `libeccio_(kancolle)` — total=3166, danbooru=1457, gelbooru=1709, e621=0
+5. `scorbunny` — total=3166, danbooru=823, gelbooru=2343, e621=0
+6. `yuuki_mikan` — total=3166, danbooru=985, gelbooru=2181, e621=0
+7. `passionlip_(fate)` — total=3164, danbooru=1199, gelbooru=1965, e621=0
+8. `yayoi_(kancolle)` — total=3164, danbooru=1344, gelbooru=1820, e621=0
+9. `enkidu_(fate)` — total=3158, danbooru=995, gelbooru=2163, e621=0
+10. `tsukimura_temari` — total=3158, danbooru=1008, gelbooru=2150, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 253 (worker deterministic close)
+
+worker_run_id=2a186629f9034b0bbd1e2bd1795f38f8
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=b9747d4ecce5d0e60c392faa88b855d926f77905e883b4d3712fa4664ea00f01
+source_snapshot_size=874598400
+last_promoted_seed=libeccio_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `sunna_(zenless_zone_zero)` | 3169 | deferred | `—` | 0 candidates; wiki names ZZZ playable character and appearance links only; no visual description. |
+| `aida_mana` | 3168 | deferred | `—` | 0 candidates; wiki names DokiDoki! Precure lead character and transform; no visual description. |
+| `kusanagi_nene` | 3166 | published | `kusanagi_nene.json` | Project Sekai Kusanagi Nene; purple eyes long green hair with low-tied sidelocks. |
+| `libeccio_(kancolle)` | 3166 | published | `libeccio_(kancolle).json` | KanColle Libeccio; brown long hair twintails, brown eyes, tanned skin, white sleeveless sailor dress with red and green stripes, red and white striped neckerchief, small hat based on superstructure, sandals. |
+| `scorbunny` | 3166 | deferred | `—` | Only orange_eyes candidate; wiki describes white fur rabbit Pokemon; no hair/skin color candidates. |
+
+review_observations=86
+review_candidates=32
+final_observations=86
+final_candidates=32
+
+### Canonical close metrics
+
+canonical_db_size=874606592
+canonical_db_sha256=48f2ccaa68a02ed0c61f62c37018e3152c351ccdaf98d66ee9588172d2bd85b8
+canonical_published_profiles=1107
+canonical_published_features=11159
+canonical_all_evidence_links=18401
+canonical_published_evidence_links=18334
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["aida_mana", "scorbunny", "sunna_(zenless_zone_zero)"]
+
+### Next ranked queue
+
+1. `yuuki_mikan` — total=3166, danbooru=985, gelbooru=2181, e621=0
+2. `passionlip_(fate)` — total=3164, danbooru=1199, gelbooru=1965, e621=0
+3. `yayoi_(kancolle)` — total=3164, danbooru=1344, gelbooru=1820, e621=0
+4. `enkidu_(fate)` — total=3158, danbooru=995, gelbooru=2163, e621=0
+5. `tsukimura_temari` — total=3158, danbooru=1008, gelbooru=2150, e621=0
+6. `dorothea_arnault` — total=3157, danbooru=1109, gelbooru=2048, e621=0
+7. `purah` — total=3154, danbooru=1123, gelbooru=2031, e621=0
+8. `yuzuriha_inori` — total=3151, danbooru=1023, gelbooru=2128, e621=0
+9. `chongyun_(genshin_impact)` — total=3150, danbooru=1310, gelbooru=1840, e621=0
+10. `airi_(blue_archive)` — total=3149, danbooru=1332, gelbooru=1817, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 254 (worker deterministic close)
+
+worker_run_id=6cdfddc4fbf649cea80a594faa5afc5e
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=48f2ccaa68a02ed0c61f62c37018e3152c351ccdaf98d66ee9588172d2bd85b8
+source_snapshot_size=874606592
+last_promoted_seed=tsukimura_temari.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `yuuki_mikan` | 3166 | deferred | `—` | Only brown/yellow eyes and brown hair candidates; wiki names To LOVEru sister role; no visual description. |
+| `passionlip_(fate)` | 3164 | deferred | `—` | Only hair/hat/claw/flower/weapon candidates; wiki describes longer hair and huge breasts; no visual description. |
+| `yayoi_(kancolle)` | 3164 | published | `yayoi_(kancolle).json` | KanColle Yayoi; short purple hair with long locks, blue eyes, Mutsuki-class uniform black serafuku black shirt black sailor collar crescent hair ornament purple neck ribbon, black pleated skirt, black kneehighs with white stripes, grey shoes. |
+| `enkidu_(fate)` | 3158 | published | `enkidu_(fate).json` | Fate Enkidu; long green hair green eyes, androgynous homunculus wearing robe. |
+| `tsukimura_temari` | 3158 | published | `tsukimura_temari.json` | Gakuen Idolmaster Tsukimura Temari; green eyes long green hair with antenna hair, green collared shirt, black pleated skirt, open grey coat with sleeves rolled up. |
+
+review_observations=108
+review_candidates=61
+final_observations=108
+final_candidates=61
+
+### Canonical close metrics
+
+canonical_db_size=874635264
+canonical_db_sha256=15da2d6a32533f30f497b94fa7464f6aa759b190efa5dcdf729da38f888bf7d4
+canonical_published_profiles=1110
+canonical_published_features=11204
+canonical_all_evidence_links=18446
+canonical_published_evidence_links=18379
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["passionlip_(fate)", "yuuki_mikan"]
+
+### Next ranked queue
+
+1. `dorothea_arnault` — total=3157, danbooru=1109, gelbooru=2048, e621=0
+2. `purah` — total=3154, danbooru=1123, gelbooru=2031, e621=0
+3. `yuzuriha_inori` — total=3151, danbooru=1023, gelbooru=2128, e621=0
+4. `chongyun_(genshin_impact)` — total=3150, danbooru=1310, gelbooru=1840, e621=0
+5. `airi_(blue_archive)` — total=3149, danbooru=1332, gelbooru=1817, e621=0
+6. `frye_(splatoon)` — total=3148, danbooru=993, gelbooru=2155, e621=0
+7. `anila_(granblue_fantasy)` — total=3147, danbooru=1399, gelbooru=1748, e621=0
+8. `endeavor_(boku_no_hero_academia)` — total=3145, danbooru=787, gelbooru=2358, e621=0
+9. `hisakawa_nagi` — total=3145, danbooru=1406, gelbooru=1739, e621=0
+10. `kagamihara_nadeshiko` — total=3143, danbooru=1372, gelbooru=1771, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 255 (worker deterministic close)
+
+worker_run_id=6bddcf099d344e64b6d16690b571341b
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=15da2d6a32533f30f497b94fa7464f6aa759b190efa5dcdf729da38f888bf7d4
+source_snapshot_size=874635264
+last_promoted_seed=yuzuriha_inori.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `dorothea_arnault` | 3157 | published | `dorothea_arnault.json` | FE3H Dorothea; former songstress, long brown hair green eyes, curvy figure with large breasts, cleavage. Dancer class. |
+| `purah` | 3154 | published | `purah.json` | Zelda Purah; Sheikah researcher, over a century old but appears as 6-year-old due to age-reversing experiment (BotW), re-aged in TotK. White hair in bun, red eyes, round glasses, mask with Lizalfos-like eyes. |
+| `yuzuriha_inori` | 3151 | published | `yuzuriha_inori.json` | Guilty Crown Yuzuriha Inori; long pink hair with hair between eyes, low twintails resting over shoulders, hair tubes near shoulder level, red hairclip on left side. Red leotard with center opening, black and orange flower ornaments near hip, black thighhighs continuing up side of legs, red elbow fingerless gloves with red sheets. |
+| `chongyun_(genshin_impact)` | 3150 | deferred | `—` | 0 candidates; wiki names Genshin Impact exorcist role and appearance links only; no visual description. |
+| `airi_(blue_archive)` | 3149 | deferred | `—` | 0 candidates; wiki names Blue Archive After-School Sweets Club member and appearance links only; no visual description. |
+
+review_observations=121
+review_candidates=57
+final_observations=121
+final_candidates=57
+
+### Canonical close metrics
+
+canonical_db_size=874647552
+canonical_db_sha256=5e9060768d5f72a2c0fbae8a12e831c40e82773c53d1682d1afe8c2dcd0add11
+canonical_published_profiles=1113
+canonical_published_features=11238
+canonical_all_evidence_links=18480
+canonical_published_evidence_links=18413
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["airi_(blue_archive)", "chongyun_(genshin_impact)"]
+
+### Next ranked queue
+
+1. `frye_(splatoon)` — total=3148, danbooru=993, gelbooru=2155, e621=0
+2. `anila_(granblue_fantasy)` — total=3147, danbooru=1399, gelbooru=1748, e621=0
+3. `endeavor_(boku_no_hero_academia)` — total=3145, danbooru=787, gelbooru=2358, e621=0
+4. `hisakawa_nagi` — total=3145, danbooru=1406, gelbooru=1739, e621=0
+5. `kagamihara_nadeshiko` — total=3143, danbooru=1372, gelbooru=1771, e621=0
+6. `boo_(mario)` — total=3139, danbooru=1267, gelbooru=1872, e621=0
+7. `sukoya_kana` — total=3138, danbooru=1328, gelbooru=1810, e621=0
+8. `battleship_princess` — total=3136, danbooru=1337, gelbooru=1799, e621=0
+9. `yamada_anna` — total=3131, danbooru=1282, gelbooru=1849, e621=0
+10. `t-head_admiral` — total=3130, danbooru=1342, gelbooru=1788, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 256 (worker deterministic close)
+
+worker_run_id=365b9037b1cb4884a999205a4c6b5988
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=5e9060768d5f72a2c0fbae8a12e831c40e82773c53d1682d1afe8c2dcd0add11
+source_snapshot_size=874647552
+last_promoted_seed=hisakawa_nagi.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `frye_(splatoon)` | 3148 | published | `frye_(splatoon).json` | Splatoon 3 Frye; inkling member of Deep Cut, star-shaped pupils, long pointy ears, x hair ornament, hair tie. Default: cropped yellow sleeveless shirt as crop top, yellow shawl, white harem pants, multiple tooth earrings. |
+| `anila_(granblue_fantasy)` | 3147 | published | `anila_(granblue_fantasy).json` | Granblue Fantasy Anila; gentle lamb goddess, horns, large breasts, yellow eyes, long blonde hair with ahoge. |
+| `endeavor_(boku_no_hero_academia)` | 3145 | published | `endeavor_(boku_no_hero_academia).json` | BnHA Endeavor (Todoroki Enji); pro hero, red hair blue eyes, beard and clothing appear on fire. Father of Todoroki Shoto. |
+| `hisakawa_nagi` | 3145 | published | `hisakawa_nagi.json` | Idolmaster Cinderella Girls Hisakawa Nagi; long grey hair with braided bangs along side, low twintails with blunt bangs, brown eyes, small breasts, expressionless face, quirky personality. Twin sister Hisakawa Hayate. |
+| `kagamihara_nadeshiko` | 3143 | deferred | `—` | 0 candidates; wiki names Yurucamp character and appearance links only; no visual description. |
+
+review_observations=95
+review_candidates=42
+final_observations=95
+final_candidates=42
+
+### Canonical close metrics
+
+canonical_db_size=874659840
+canonical_db_sha256=04bff8a8f1ede7f0655fe411c800592e093d362566fbf5d9cd6f24983432ad28
+canonical_published_profiles=1117
+canonical_published_features=11272
+canonical_all_evidence_links=18514
+canonical_published_evidence_links=18447
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kagamihara_nadeshiko"]
+
+### Next ranked queue
+
+1. `boo_(mario)` — total=3139, danbooru=1267, gelbooru=1872, e621=0
+2. `sukoya_kana` — total=3138, danbooru=1328, gelbooru=1810, e621=0
+3. `battleship_princess` — total=3136, danbooru=1337, gelbooru=1799, e621=0
+4. `yamada_anna` — total=3131, danbooru=1282, gelbooru=1849, e621=0
+5. `t-head_admiral` — total=3130, danbooru=1342, gelbooru=1788, e621=0
+6. `re-class_battleship` — total=3123, danbooru=1369, gelbooru=1754, e621=0
+7. `bernadetta_von_varley` — total=3121, danbooru=1188, gelbooru=1933, e621=0
+8. `ichihara_nina` — total=3119, danbooru=1088, gelbooru=2031, e621=0
+9. `maka_albarn` — total=3117, danbooru=895, gelbooru=2222, e621=0
+10. `virtuosa_(arknights)` — total=3114, danbooru=1331, gelbooru=1783, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 257 (worker deterministic close)
+
+worker_run_id=537f96cf963943f591122f299a2df270
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=04bff8a8f1ede7f0655fe411c800592e093d362566fbf5d9cd6f24983432ad28
+source_snapshot_size=874659840
+last_promoted_seed=yamada_anna.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `boo_(mario)` | 3139 | deferred | `—` | Mascot Mario ghost; only bow/black_eyes/hat/tail candidates; no individual default profile. |
+| `sukoya_kana` | 3138 | published | `sukoya_kana.json` | Nijisanji Sukoya Kana; long white hair ahoge hair over right eye twintails, purple eyes, two moles under left eye, large breasts, bandaged arm, fangs. Default nurse outfit: white nurse cap, x hair ornament, white apron, white gloves, wrist cuffs, high heels, syringe. |
+| `battleship_princess` | 3136 | published | `battleship_princess.json` | KanColle Battleship Princess; very long black hair, glowing red eyes, two horns, short black dress. Fondly known as Dyson by fanbase. |
+| `yamada_anna` | 3131 | published | `yamada_anna.json` | Boku no Kokoro no Yabai Yatsu Yamada Anna; long black/dark blue hair, brown eyes, large breasts. Commonly wears school uniform: white shirt, red neck ribbon, black jacket, black pleated skirt, black socks, grey sneakers. |
+| `t-head_admiral` | 3130 | deferred | `—` | Mascot T-head admiral; 0 candidates; no individual default profile. |
+
+review_observations=139
+review_candidates=70
+final_observations=139
+final_candidates=70
+
+### Canonical close metrics
+
+canonical_db_size=874684416
+canonical_db_sha256=65f4f9f9802e743a89da09904ce55cc813953326f3ee24636070034f861104cd
+canonical_published_profiles=1120
+canonical_published_features=11318
+canonical_all_evidence_links=18560
+canonical_published_evidence_links=18493
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["boo_(mario)", "t-head_admiral"]
+
+### Next ranked queue
+
+1. `re-class_battleship` — total=3123, danbooru=1369, gelbooru=1754, e621=0
+2. `bernadetta_von_varley` — total=3121, danbooru=1188, gelbooru=1933, e621=0
+3. `ichihara_nina` — total=3119, danbooru=1088, gelbooru=2031, e621=0
+4. `maka_albarn` — total=3117, danbooru=895, gelbooru=2222, e621=0
+5. `virtuosa_(arknights)` — total=3114, danbooru=1331, gelbooru=1783, e621=0
+6. `ezo_red_fox_(kemono_friends)` — total=3111, danbooru=1424, gelbooru=1687, e621=0
+7. `luma_(mario)` — total=3111, danbooru=922, gelbooru=2189, e621=0
+8. `lucky_beast_(kemono_friends)` — total=3109, danbooru=1339, gelbooru=1770, e621=0
+9. `ichikawa_hinana` — total=3104, danbooru=1310, gelbooru=1794, e621=0
+10. `miyuki_(kancolle)` — total=3104, danbooru=1251, gelbooru=1853, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 258 (worker deterministic close)
+
+worker_run_id=fbfed2b1027f4ffabd5933f31376c7a7
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=65f4f9f9802e743a89da09904ce55cc813953326f3ee24636070034f861104cd
+source_snapshot_size=874684416
+last_promoted_seed=bernadetta_von_varley.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `re-class_battleship` | 3123 | deferred | `—` | 0 candidates; wiki names KanColle abyssal ship and appearance links only; no visual description. |
+| `bernadetta_von_varley` | 3121 | published | `bernadetta_von_varley.json` | FE3H Bernadetta; short purple hair grey eyes small breasts, teenager design Garreg Mach Monastery Uniform long-sleeved black coat with gold trim and black skirt, additionally hoodie, black bike shorts, black thigh boots. Adult design: strapless purple short dress, black thigh boots. |
+| `ichihara_nina` | 3119 | deferred | `—` | Only ring/species candidates; wiki names Idolmaster Cinderella Girls role and kigurumi costumes; no visual description. |
+| `maka_albarn` | 3117 | deferred | `—` | 0 candidates; wiki names Soul Eater protagonist and weapon; no visual description. |
+| `virtuosa_(arknights)` | 3114 | deferred | `—` | Only hat/ring candidates; wiki gives profile table (Laterano, Sankta, 168cm) only; no visual description. |
+
+review_observations=118
+review_candidates=41
+final_observations=118
+final_candidates=41
+
+### Canonical close metrics
+
+canonical_db_size=874700800
+canonical_db_sha256=9ed23bf489b1b18d6d1cfc312740f98f0e732bb77ea2179c1f1de717c93523ac
+canonical_published_profiles=1121
+canonical_published_features=11344
+canonical_all_evidence_links=18586
+canonical_published_evidence_links=18519
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["ichihara_nina", "maka_albarn", "re-class_battleship", "virtuosa_(arknights)"]
+
+### Next ranked queue
+
+1. `ezo_red_fox_(kemono_friends)` — total=3111, danbooru=1424, gelbooru=1687, e621=0
+2. `luma_(mario)` — total=3111, danbooru=922, gelbooru=2189, e621=0
+3. `lucky_beast_(kemono_friends)` — total=3109, danbooru=1339, gelbooru=1770, e621=0
+4. `ichikawa_hinana` — total=3104, danbooru=1310, gelbooru=1794, e621=0
+5. `miyuki_(kancolle)` — total=3104, danbooru=1251, gelbooru=1853, e621=0
+6. `qingyi_(zenless_zone_zero)` — total=3103, danbooru=1177, gelbooru=1926, e621=0
+7. `iochi_mari` — total=3099, danbooru=0, gelbooru=3099, e621=0
+8. `hyakumantenbara_salome` — total=3097, danbooru=1286, gelbooru=1811, e621=0
+9. `mithrun` — total=3096, danbooru=1167, gelbooru=1929, e621=0
+10. `backbeako_(torotei)` — total=3095, danbooru=1085, gelbooru=2010, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 259 (worker deterministic close)
+
+worker_run_id=8d028cd3ea3a418ca4300eaabd68cefc
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=9ed23bf489b1b18d6d1cfc312740f98f0e732bb77ea2179c1f1de717c93523ac
+source_snapshot_size=874700800
+last_promoted_seed=miyuki_(kancolle).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `ezo_red_fox_(kemono_friends)` | 3111 | published | `ezo_red_fox_(kemono_friends).json` | Kemono Friends Ezo Red Fox; long blonde hair black-tipped bangs (no sidelocks, distinguished from Silver Fox), fox ears and tail, orange blazer uniform fur-lined sleeves, white pleated skirt, beige pantyhose fading to white at feet, black gloves, scarf tied into bow. Eyes slightly lighter amber than Silver Fox. |
+| `luma_(mario)` | 3111 | deferred | `—` | 0 candidates; wiki names Mario star-like creatures and appearance links only; no visual description. |
+| `lucky_beast_(kemono_friends)` | 3109 | published | `lucky_beast_(kemono_friends).json` | Kemono Friends Lucky Beast; small robot, mostly light blue and white, darker blue animal ears, striped tail with dark blue or black collar. Consciousness contained in small square on chest. |
+| `ichikawa_hinana` | 3104 | deferred | `—` | 0 candidates; wiki names Idolmaster Shiny Colors role and appearance links only; no visual description. |
+| `miyuki_(kancolle)` | 3104 | published | `miyuki_(kancolle).json` | KanColle Miyuki; short dark brown to black hair, brown eyes, tomboyish personality. Default Special-Type white-and-blue serafuku top and pleated blue skirt. |
+
+review_observations=63
+review_candidates=26
+final_observations=63
+final_candidates=26
+
+### Canonical close metrics
+
+canonical_db_size=874708992
+canonical_db_sha256=9bfb4c72c5526f45971ea002ca6a4f97d5b5751f1b264ca0048969c49ff6e58c
+canonical_published_profiles=1124
+canonical_published_features=11370
+canonical_all_evidence_links=18612
+canonical_published_evidence_links=18545
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["ichikawa_hinana", "luma_(mario)"]
+
+### Next ranked queue
+
+1. `qingyi_(zenless_zone_zero)` — total=3103, danbooru=1177, gelbooru=1926, e621=0
+2. `iochi_mari` — total=3099, danbooru=0, gelbooru=3099, e621=0
+3. `hyakumantenbara_salome` — total=3097, danbooru=1286, gelbooru=1811, e621=0
+4. `mithrun` — total=3096, danbooru=1167, gelbooru=1929, e621=0
+5. `backbeako_(torotei)` — total=3095, danbooru=1085, gelbooru=2010, e621=0
+6. `kazama_asuka` — total=3088, danbooru=742, gelbooru=2346, e621=0
+7. `rainbow_mika` — total=3087, danbooru=737, gelbooru=2350, e621=0
+8. `otonashi_kotori` — total=3084, danbooru=1180, gelbooru=1904, e621=0
+9. `fubuki_kai_ni_(kancolle)` — total=3082, danbooru=1677, gelbooru=1405, e621=0
+10. `noumi_kudryavka` — total=3076, danbooru=768, gelbooru=2308, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 260 (worker deterministic close)
+
+worker_run_id=54076cacbe5c426aa6ed4585dec518db
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=9bfb4c72c5526f45971ea002ca6a4f97d5b5751f1b264ca0048969c49ff6e58c
+source_snapshot_size=874708992
+last_promoted_seed=backbeako_(torotei).json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `qingyi_(zenless_zone_zero)` | 3103 | published | `qingyi_(zenless_zone_zero).json` | ZZZ Qingyi; petite android, very long green hair twintails with sphere hair ornament, single braided sidelocks, blunt bangs, green eyes, small breasts. Standard outfit: sleeveless black cropped top, black elbow-length fingerless gloves, black short shorts, knee pads, black stirrup kneehighs, black shoes/sneakers. |
+| `iochi_mari` | 3099 | deferred | `—` | 0 candidates; wiki names Japanese manga artist; no visual description. |
+| `hyakumantenbara_salome` | 3097 | published | `hyakumantenbara_salome.json` | Nijisanji Hyakumantenbara Salome; long purple hair twin drill style, purple eyes. |
+| `mithrun` | 3096 | published | `mithrun.json` | Dungeon Meshi Mithrun; Canaries squad member, elven criminal/noble. Easily recognized by false eye (sometimes covered by messy silver bangs), cut-off eartips, expressionless face. Former dungeon master. |
+| `backbeako_(torotei)` | 3095 | published | `backbeako_(torotei).json` | Gegege no Kitarou fanmade Beako (Torotei, 2005); non-canonical daughter of Backbeard. Red eyes, long black twintails with hair covering one eye, petite body. Wears two black ribbons in hair, black elbow gloves, black thighhighs with black shoes, black sleeveless dress with white neckerchief. |
+
+review_observations=147
+review_candidates=88
+final_observations=147
+final_candidates=88
+
+### Canonical close metrics
+
+canonical_db_size=874737664
+canonical_db_sha256=0b47f3cee0a70669ade0a4041dfa6e3746d0fc7dd364ecacf9dd7a2bff1c92b0
+canonical_published_profiles=1128
+canonical_published_features=11428
+canonical_all_evidence_links=18670
+canonical_published_evidence_links=18603
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["iochi_mari"]
+
+### Next ranked queue
+
+1. `kazama_asuka` — total=3088, danbooru=742, gelbooru=2346, e621=0
+2. `rainbow_mika` — total=3087, danbooru=737, gelbooru=2350, e621=0
+3. `otonashi_kotori` — total=3084, danbooru=1180, gelbooru=1904, e621=0
+4. `fubuki_kai_ni_(kancolle)` — total=3082, danbooru=1677, gelbooru=1405, e621=0
+5. `noumi_kudryavka` — total=3076, danbooru=768, gelbooru=2308, e621=0
+6. `raising_heart` — total=3073, danbooru=890, gelbooru=2183, e621=0
+7. `pod_(nier:automata)` — total=3072, danbooru=1336, gelbooru=1736, e621=0
+8. `uiharu_kazari` — total=3071, danbooru=1180, gelbooru=1891, e621=0
+9. `dido_(azur_lane)` — total=3068, danbooru=1377, gelbooru=1691, e621=0
+10. `hoshino_fumina` — total=3067, danbooru=1184, gelbooru=1883, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
+
+## General appearance batch 261 (worker deterministic close)
+
+worker_run_id=c5e16a10c66143f2ae28c18b4ea5d90f
+batch_close=complete
+selected_characters=5
+source_snapshot_sha256=0b47f3cee0a70669ade0a4041dfa6e3746d0fc7dd364ecacf9dd7a2bff1c92b0
+source_snapshot_size=874737664
+last_promoted_seed=noumi_kudryavka.json
+
+### Review reservation
+
+| character | total posts | decision | seed | reason |
+| --- | ---: | --- | --- | --- |
+| `kazama_asuka` | 3088 | deferred | `—` | Only species/tomboy candidate; wiki names Tekken character and appearance links only; no visual description. |
+| `rainbow_mika` | 3087 | deferred | `—` | Only accessories/uniform/eyes/footwear/hair/jewelry/neck/sleeves/tail candidates; wiki names Street Fighter wrestler role only; no visual description. |
+| `otonashi_kotori` | 3084 | published | `otonashi_kotori.json` | Idolmaster Otonashi Kotori; short green hair, mole on right side of chin, yellow headset. Office clerk at 765 Production. |
+| `fubuki_kai_ni_(kancolle)` | 3082 | published | `fubuki_kai_ni_(kancolle).json` | KanColle Fubuki Kai Ni; white serafuku retained but with black sailor collar with red stripes, black skirt and black kneehighs with red stripes: default Special Type Kai Ni uniform. |
+| `noumi_kudryavka` | 3076 | published | `noumi_kudryavka.json` | Little Busters Noumi Kudryavka (Kud); long light brown/grey hair, blue eyes. Usually wearing school uniform alongside white beret and white cape. A quarter Japanese, three-quarters Russian. |
+
+review_observations=120
+review_candidates=51
+final_observations=120
+final_candidates=51
+
+### Canonical close metrics
+
+canonical_db_size=874754048
+canonical_db_sha256=56d84a7b3cd0a33168ea0e3ac639a077bb36357e7bc0b4484a91cf769e40e59e
+canonical_published_profiles=1131
+canonical_published_features=11456
+canonical_all_evidence_links=18698
+canonical_published_evidence_links=18631
+canonical_retired_evidence_links=67
+canonical_unjoined_evidence_links=0
+canonical_integrity=ok
+canonical_foreign_key_errors=0
+exclusions_added=["kazama_asuka", "rainbow_mika"]
+
+### Next ranked queue
+
+1. `raising_heart` — total=3073, danbooru=890, gelbooru=2183, e621=0
+2. `pod_(nier:automata)` — total=3072, danbooru=1336, gelbooru=1736, e621=0
+3. `uiharu_kazari` — total=3071, danbooru=1180, gelbooru=1891, e621=0
+4. `dido_(azur_lane)` — total=3068, danbooru=1377, gelbooru=1691, e621=0
+5. `hoshino_fumina` — total=3067, danbooru=1184, gelbooru=1883, e621=0
+6. `sakurako_(blue_archive)` — total=3066, danbooru=1258, gelbooru=1808, e621=0
+7. `cinderella_(nikke)` — total=3065, danbooru=810, gelbooru=2255, e621=0
+8. `hoshizora_miyuki` — total=3064, danbooru=761, gelbooru=2303, e621=0
+9. `sona_(league_of_legends)` — total=3063, danbooru=1138, gelbooru=1925, e621=0
+10. `japanese_crested_ibis_(kemono_friends)` — total=3059, danbooru=1364, gelbooru=1695, e621=0
+
+<!-- worker deterministic close; do not edit this section manually -->
